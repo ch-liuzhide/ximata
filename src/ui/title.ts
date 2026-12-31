@@ -121,7 +121,7 @@ export function drawTitle(s:Surface) {
   const resume=saves.slots[0]
   let y=resume?530:565
   if(resume){titleAction(s,'continue','继续故事','play',146,y,true);y+=91}
-  titleAction(s,'new','开始故事','begin',146,y,!resume);y+=91
+  titleAction(s,'new','新的故事','begin',146,y,!resume);y+=91
   titleAction(s,'load','读取存档','load',146,y,false);y+=91
   titleAction(s,'album','回忆手册','album',146,y,false);y+=91
   titleAction(s,'settings','游戏设置','settings',146,y,false)

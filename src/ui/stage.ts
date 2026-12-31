@@ -1,6 +1,6 @@
 import type {Lettering,ScriptCutaway} from '../core/types'
 import type {Frame, GameContent} from '../core/content'
-import {dot, ease, face, fade, fit, glow, gold, H, label, line, linear, panel, rectangle,
+import {dot, ease, face, fade, fit, font, glow, gold, H, label, line, linear, panel, rectangle,
   song, star, W, white, type ImageGetter, type Pen, clamp} from './ink'
 import {colorOf, revealPending, type Surface} from './screen'
 import {lcdClip,main,side,sideMask} from './lcd'
@@ -627,6 +627,19 @@ function monitorDetail(s:Surface,t:number){
   c.restore()
 }
 
+function remoteBadge(f:Frame):[string,string]{
+  if(f.blocking.inset)return ['共鸣沙盒','#96f8e4']
+  if(f.cutaway)return ['异地连线','#ffd59a']
+  if(/视频/.test(f.location)||(f.actors.some(a=>a.id==='liang')&&/^c0[26]_/.test(f.node.id)))
+    return ['视频通话','#7ef2c9']
+  if(f.actors.some(a=>a.id==='huang'||a.id==='film-li')||/电话|连线贴膜/.test(f.location))
+    return ['语音通话','#7ef2c9']
+  if(/耳/.test(f.location)||/^bg_(overpass|crossing|metro|cafe|storefront|copyshop|bakery|building|home_landing|eighty_steps|tea|wonton|street_bench|chestnuts|newsstand|market|bun|hardware|fruit|fried_noodles|noodle_shop|corner_store|east_bay|rooftop|park|alley|bridge)/.test(f.plate))
+    return ['耳机通话','#96f8e4']
+  if(f.plate==='bg_office_day')return ['手机连线','#9cc8ff']
+  return ['屏幕连线','#96f8e4']
+}
+
 function distant(s:Surface,actors:Actor[],t:number,waiting?:readonly Actor['id'][]){
   const {c,get,v}=s,{frame:f}=v
   const inset=f.blocking.inset
@@ -683,9 +696,11 @@ function distant(s:Surface,actors:Actor[],t:number,waiting?:readonly Actor['id']
   }
   if(inset)drawSandboxScreen(s,x,y,w,h,t)
   fade(c,x,y+h-172,w,172,linear(c,0,y+h-172,0,y+h,'#0b122400','#121431bf'))
-  const info=inset?'共鸣沙盒':f.cutaway?'过场':'另一端'
-  panel(c,x+19,y+17,168,48,20,'#11152fac')
-  dot(c,x+47,y+41,6,'#96f8e4');label(c,info,x+114,y+42,23,white,500,'center')
+  const [info,light]=remoteBadge(f)
+  font(c,23,540)
+  const bw=Math.max(168,Math.ceil(c.measureText(info).width)+82)
+  panel(c,x+19,y+17,bw,48,20,'#11152fc4','#cbdaf240',1)
+  dot(c,x+45,y+41,6,light);label(c,info,x+25+bw/2,y+42,23,white,540,'center')
   panel(c,x+1.5,y+1.5,w-3,h-3,27,'transparent','#cbdaf2b3',3)
   c.restore()
 }

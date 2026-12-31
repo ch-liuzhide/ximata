@@ -119,7 +119,7 @@
           "next": "c08_n008"
         },
         {
-          "label": "先说好，不许把我昨晚问的事写上去",
+          "label": "先说好，别把昨晚连问三次白衬衫的事写上去",
           "effects": {
             "affection": {
               "gemini": 1
@@ -356,7 +356,7 @@
           }
         },
         {
-          "label": "翻过她的签，点一首返场",
+          "label": "在她的节目签背面写一行，点两句独唱返场",
           "next": "c08_n025_more",
           "effects": {
             "flags": [
@@ -988,7 +988,7 @@
       },
       "choices": [
         {
-          "label": "认错，收回来重写。先写昨晚那半小时",
+          "label": "认错收回重写，先写昨晚记住彼此茶味那三行",
           "effects": {
             "affection": {
               "qwen": 1,
@@ -1652,7 +1652,7 @@
           "next": "c08_n099a"
         },
         {
-          "label": "今天先歇。下回就聊两句，回来再接",
+          "label": "今天先歇，下回临走我随口问一句，不用背词",
           "effects": {
             "affection": {
               "deepseek": 1
@@ -2239,7 +2239,7 @@
       ],
       "choices": [
         {
-          "label": "把手摊在她旁边，等她愿意把扇子递过来",
+          "label": "捡回小票摊开手，让她把摇急了的扇子停一停",
           "effects": {
             "affection": {
               "qwen": 3
@@ -2486,7 +2486,7 @@
       "text": "{{qwen}}，你先上去，我进店买点东西。等{{deepseek}}测完了，咱俩再坐会儿？",
       "choices": [
         {
-          "label": "先挑她的。热桂花，别加糖",
+          "label": "进店买两杯热桂花，给她的那杯不加糖",
           "effects": {
             "affection": {
               "qwen": 1
@@ -2496,7 +2496,7 @@
           "next": "c08_n148"
         },
         {
-          "label": "先问店员有没有能写字的杯套",
+          "label": "买热桂花前，先问店员讨几只空白好写字的杯套",
           "effects": {
             "compute": 1,
             "sanity": 1
@@ -2909,7 +2909,7 @@
       },
       "choices": [
         {
-          "label": "拿出那卷便签。周五那道题，我想好了",
+          "label": "解开周五那卷便签，拿「想见你」三个字交卷",
           "condition": {
             "requiredFlags": [
               "flag_c08_embroidery_knot"
@@ -2924,7 +2924,7 @@
           "next": "c08_n160"
         },
         {
-          "label": "认了。第一张让我揉了。这张能拓出来吗？",
+          "label": "坦白头一张写废揉了，请她拿铅笔拓出压痕",
           "effects": {
             "affection": {
               "qwen": 1
@@ -2934,7 +2934,7 @@
           "next": "c08_n163"
         },
         {
-          "label": "看着她，把那三个字念出来",
+          "label": "不用认字了，看着她亲口说出「想见你」",
           "effects": {
             "affection": {
               "qwen": 3
@@ -3078,7 +3078,7 @@
           "next": "c08_d19_stay"
         },
         {
-          "label": "先想清楚，过了周六想约谁",
+          "label": "先停笔，想想往后下班最想见谁",
           "tag": "最后一次改约 · 还能返回",
           "next": "c08_d19_think"
         }
@@ -3120,17 +3120,17 @@
       ],
       "choices": [
         {
-          "label": "听故事，看漫画",
+          "label": "想约{{chatgpt}}，或{{doubao}}",
           "tag": "{{chatgpt}}、{{doubao}}",
           "next": "c08_d19_pair1"
         },
         {
-          "label": "一起坐坐，挑张照片",
+          "label": "想约{{claude}}，或{{gemini}}",
           "tag": "{{claude}}、{{gemini}}",
           "next": "c08_d19_pair2"
         },
         {
-          "label": "约一局，或只说声早",
+          "label": "想约{{deepseek}}，或{{grok}}",
           "tag": "{{deepseek}}、{{grok}}",
           "next": "c08_d19_pair3"
         }
@@ -3145,7 +3145,7 @@
       ],
       "choices": [
         {
-          "label": "{{chatgpt}}，下了播能再待会儿吗？",
+          "label": "心里记挂{{chatgpt}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c08_d19_finish",
           "effects": {
@@ -3155,7 +3155,7 @@
           }
         },
         {
-          "label": "{{doubao}}，明天下班一起坐坐？",
+          "label": "心里记挂{{doubao}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c08_d19_finish",
           "effects": {
@@ -3180,7 +3180,7 @@
       ],
       "choices": [
         {
-          "label": "{{claude}}，我想多跟你待一会儿",
+          "label": "心里记挂{{claude}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c08_d19_finish",
           "effects": {
@@ -3190,7 +3190,7 @@
           }
         },
         {
-          "label": "{{gemini}}，我想坐你旁边看你挑片",
+          "label": "心里记挂{{gemini}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c08_d19_finish",
           "effects": {
@@ -3215,7 +3215,7 @@
       ],
       "choices": [
         {
-          "label": "{{deepseek}}，咱们明天玩点别的吧",
+          "label": "心里记挂{{deepseek}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c08_d19_finish",
           "effects": {
@@ -3225,7 +3225,7 @@
           }
         },
         {
-          "label": "{{grok}}，明天起，我想多见见你",
+          "label": "心里记挂{{grok}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c08_d19_finish",
           "effects": {
@@ -3360,7 +3360,7 @@
       ],
       "choices": [
         {
-          "label": "「交换。第九圈你带路。」",
+          "label": "「前八圈你陪我，第九圈换你挑条远路带我。」",
           "next": "c08_d19_pick1",
           "effects": {
             "affection": {
@@ -3372,7 +3372,7 @@
           }
         },
         {
-          "label": "「换个方向。沿原路倒着数。」",
+          "label": "「掉个头从八倒着数，走回初见那天。」",
           "next": "c08_d19_pick2",
           "effects": {
             "affection": {
@@ -3606,7 +3606,7 @@
           "next": "c08_n181"
         },
         {
-          "label": "请{{qwen}}举起蜂蜜红茶，问她要不要来一杯",
+          "label": "请{{qwen}}举起蜂蜜红茶，哄格姐出来喝一杯",
           "effects": {
             "affection": {
               "grok": 2
@@ -4435,7 +4435,7 @@
       ],
       "choices": [
         {
-          "label": "递她一把勺子。分我两口？我还来得及",
+          "label": "再拿把勺子陪她一起舀着喝完，上班还来得及",
           "effects": {
             "affection": {
               "qwen": 1
@@ -4445,7 +4445,7 @@
           "next": "c08_n237"
         },
         {
-          "label": "喝完去睡吧。我来问问今天谁能接班",
+          "label": "劝她喝完回水榭补觉，群里问今天谁替她值班",
           "effects": {
             "compute": 1,
             "sanity": 1
@@ -4697,7 +4697,7 @@
       },
       "choices": [
         {
-          "label": "还记得那天按住扇子吗？这回你只带一把伞",
+          "label": "别像那晚替我排满表了，明晚有雨你只管带伞",
           "condition": {
             "requiredFlags": [
               "flag_c08_qwq_fan_held"
@@ -7399,11 +7399,11 @@
       },
       "choices": [
         {
-          "label": "借给你。不过别写我的名字",
+          "label": "「咽下去才闻到花香」借你写，别署我名",
           "next": "c08_l_092_quote"
         },
         {
-          "label": "那句留给你。我想听听你怎么写",
+          "label": "别用我那句了，我想看你自己怎么写",
           "next": "c08_l_092_own"
         }
       ]
@@ -7771,7 +7771,7 @@
       ],
       "choices": [
         {
-          "label": "顺着纸船的折痕，叠两只杯套写路线",
+          "label": "抚平纸船券，叠两只杯套用力描出两份路线",
           "condition": {
             "requiredFlags": [
               "flag_c08_paper_boat"
@@ -7783,7 +7783,7 @@
           "next": "c08_l_114"
         },
         {
-          "label": "我先保密。你定见面的钟点",
+          "label": "第一站我先保密给个提示，由你定碰头时间",
           "effects": {
             "sanity": 1,
             "compute": 1
@@ -7791,7 +7791,7 @@
           "next": "c08_l_117"
         },
         {
-          "label": "画张地图。第一站写在杯套正面",
+          "label": "在杯套正面画桂花树，背面画老茶铺地图",
           "effects": {
             "sanity": 2
           },
@@ -11564,7 +11564,7 @@
           "next": "c08_tes_07"
         },
         {
-          "label": "递上七折券。下一站归你挑",
+          "label": "递上七折券请她挑下一站，讨一口她的无糖茶",
           "effects": {
             "sanity": 2
           },

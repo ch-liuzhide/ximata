@@ -110,7 +110,7 @@ export class WebGame {
     if(v.mode==='title')return this.game.manifest.title
     if(v.mode==='ending')return this.game.manifest.endings[v.story.node.endingId!].title
     const {frame:f}=v
-    return [f.date,displayPlace(f.location),f.cutaway?'仅玩家可见':'',deviceCopy(f.shot.device),character(v)?.displayName,f.text].filter(Boolean).join('。')
+    return [f.date,displayPlace(f.location),f.cutaway?'故事另一边':'',deviceCopy(f.shot.device),character(v)?.displayName,f.text].filter(Boolean).join('。')
   }
   private announce(){this.bridge.speak(this.words())}
   private toast(text:string,duration=2.5){

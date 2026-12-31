@@ -989,7 +989,7 @@
           "next": "c03_n061"
         },
         {
-          "label": "「其实这叫防伪。注意看这道豁口。」",
+          "label": "嘴硬说是防伪模子：「你看，七颗心的豁口都一样。」",
           "tag": "赌她懒得拿尺",
           "effects": {
             "compute": -2,
@@ -1697,7 +1697,7 @@
           "next": "c03_n098"
         },
         {
-          "label": "「再想想，还有个谁，你也得陪陪她？」",
+          "label": "「别光排别人了，{{chatgpt}}自己也得留一晚有人陪吧？」",
           "tag": "把笔交给她",
           "effects": {
             "affection": {
@@ -1976,7 +1976,7 @@
       ],
       "choices": [
         {
-          "label": "「刚才伸手，是这一段吗？」一起看曲线",
+          "label": "指着桌上的能耗记录：「刚才没劲是这一段吗？」",
           "tag": "找找费劲的地方",
           "effects": {
             "affection": {
@@ -1988,7 +1988,7 @@
           "next": "c03_n115"
         },
         {
-          "label": "「纸先放着，谁想喝银耳汤？」",
+          "label": "「记录先放着歇会儿，谁想喝锅里的银耳汤？」",
           "tag": "今晚先歇歇",
           "effects": {
             "affection": {
@@ -2599,7 +2599,7 @@
       ],
       "choices": [
         {
-          "label": "拿笔替她标个换气的地方，再添一勺汤",
+          "label": "替{{chatgpt}}标上换气记号，再给{{claude}}添勺汤",
           "tag": "先把这碗喝完",
           "effects": {
             "affection": {
@@ -2611,7 +2611,7 @@
           "next": "c03_n156"
         },
         {
-          "label": "我接第五叠，把最难连起来的两页拼上",
+          "label": "替{{chatgpt}}解围，主动接过第五叠最难拼的两页代码",
           "tag": "再熬一会儿",
           "effects": {
             "affection": {
@@ -3202,7 +3202,7 @@
           "next": "c03_n191"
         },
         {
-          "label": "「火山也放假，恶龙怎么办？」",
+          "label": "不拆穿借口，顺着涂鸦问：「火山放假，恶龙呢？」",
           "tag": "给故事接一句",
           "effects": {
             "affection": {
@@ -3317,7 +3317,7 @@
           "next": "c03_d19_stay"
         },
         {
-          "label": "我还想叫住谁？",
+          "label": "先不答应她，想想明天要不要改约别人",
           "tag": "最后一次改约 · 还能返回",
           "next": "c03_d19_think"
         }
@@ -3359,17 +3359,17 @@
       ],
       "choices": [
         {
-          "label": "下了班，找人说说话",
+          "label": "想约{{claude}}，或{{doubao}}",
           "tag": "{{claude}}、{{doubao}}",
           "next": "c03_d19_pair1"
         },
         {
-          "label": "拍照或散步",
+          "label": "想约{{gemini}}，或{{qwen}}",
           "tag": "{{gemini}}、{{qwen}}",
           "next": "c03_d19_pair2"
         },
         {
-          "label": "约一局，或只说声早",
+          "label": "想约{{deepseek}}，或{{grok}}",
           "tag": "{{deepseek}}、{{grok}}",
           "next": "c03_d19_pair3"
         }
@@ -3384,7 +3384,7 @@
       ],
       "choices": [
         {
-          "label": "{{claude}}，我想多跟你待一会儿",
+          "label": "心里记挂{{claude}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c03_d19_finish",
           "effects": {
@@ -3394,7 +3394,7 @@
           }
         },
         {
-          "label": "{{doubao}}，明天下班一起坐坐？",
+          "label": "心里记挂{{doubao}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c03_d19_finish",
           "effects": {
@@ -3419,7 +3419,7 @@
       ],
       "choices": [
         {
-          "label": "{{gemini}}，我想坐你旁边看你挑片",
+          "label": "心里记挂{{gemini}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c03_d19_finish",
           "effects": {
@@ -3429,7 +3429,7 @@
           }
         },
         {
-          "label": "{{qwen}}，周六能不能一起散步？",
+          "label": "心里记挂{{qwen}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c03_d19_finish",
           "effects": {
@@ -3454,7 +3454,7 @@
       ],
       "choices": [
         {
-          "label": "{{deepseek}}，咱们明天玩点别的吧",
+          "label": "心里记挂{{deepseek}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c03_d19_finish",
           "effects": {
@@ -3464,7 +3464,7 @@
           }
         },
         {
-          "label": "{{grok}}，明天起，我想多见见你",
+          "label": "心里记挂{{grok}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c03_d19_finish",
           "effects": {
@@ -3599,7 +3599,7 @@
       ],
       "choices": [
         {
-          "label": "「晚安，楼上的那位。明天见。」",
+          "label": "对着麦轻声录下：「晚安，楼上的那位。明天见。」",
           "next": "c03_d19_pick1",
           "effects": {
             "affection": {
@@ -3611,7 +3611,7 @@
           }
         },
         {
-          "label": "把耳机摘下一边，在桌上轻轻敲两声",
+          "label": "摘下一边耳机，在桌角轻敲两声替她留个安静晚安",
           "next": "c03_d19_pick2",
           "effects": {
             "affection": {
@@ -3748,7 +3748,7 @@
       ],
       "choices": [
         {
-          "label": "拆开那张旧式请柬",
+          "label": "当场拆开折纸，看她一路上写了什么邀约",
           "tag": "看看请柬里写了什么",
           "condition": {
             "requiredFlags": [
@@ -3768,7 +3768,7 @@
           "next": "c03_n203"
         },
         {
-          "label": "「先别告诉我，画个地方让我猜？」",
+          "label": "先不拆开，递回折纸：「画个地方让我猜？」",
           "tag": "跟她用画接龙",
           "effects": {
             "affection": {
@@ -4069,7 +4069,7 @@
       ],
       "choices": [
         {
-          "label": "问{{chatgpt}}，怎么知道她还想再喊一遍",
+          "label": "问{{chatgpt}}，怎么看出{{grok}}还想重喊一遍",
           "tag": "听听广播里的暗号",
           "effects": {
             "affection": {
@@ -4080,7 +4080,7 @@
           "next": "c03_n223"
         },
         {
-          "label": "「明早换你当裁判，罚我们玩一局。」",
+          "label": "对格姐说：「明早换你当裁判，罚我们玩一局。」",
           "tag": "由她出题",
           "effects": {
             "affection": {
@@ -4804,7 +4804,7 @@
       ],
       "choices": [
         {
-          "label": "指着杯套说「这句才是你写的」",
+          "label": "指着杯套对{{claude}}说：「这句才是你写的。」",
           "effects": {
             "affection": {
               "chatgpt": 1,
@@ -4815,7 +4815,7 @@
           "next": "c03_n246_returned"
         },
         {
-          "label": "按页码排好六份批注，跟她约好接着读",
+          "label": "排好六份批注，和{{chatgpt}}约好明天接着读",
           "effects": {
             "affection": {
               "chatgpt": 1,
@@ -5340,7 +5340,7 @@
         "tags": [
           {
             "tagId": "c03_pc2_question",
-            "label": "请她再写一个问号",
+            "label": "请她往掌心再画个问号，约明晚九点独处",
             "preview": "「我想。明晚九点，就咱们俩。能不能……再写一个？刚才有点痒，没看清。」",
             "replySpeaker": "chatgpt",
             "replyText": "痒的是手，怎么看不清啦？（她又写了一个）明晚九点，姐姐一支笔都不带。",
@@ -5353,7 +5353,7 @@
           },
           {
             "tagId": "c03_pc2_shift",
-            "label": "把自己写进故事里",
+            "label": "借「替恶龙值夜班」约她明晚九点单独见",
             "preview": "「我替恶龙上一晚夜班。明晚九点我就下班了，能不能单独约你？」",
             "replySpeaker": "chatgpt",
             "replyText": "可以。喷火那段，姐姐教你。先说好，明晚九点我只带本闲书，改稿笔可要收起来了。",
@@ -8301,7 +8301,7 @@
       "countdown": "第 26 天 · 周二傍晚",
       "choices": [
         {
-          "label": "留在草稿里，等她读完",
+          "label": "后两句留在草稿箱不发，耐心等她读完",
           "effects": {
             "affection": {
               "chatgpt": 1
@@ -8314,7 +8314,7 @@
           "next": "c03_n452_wait"
         },
         {
-          "label": "再发两条，问时间和甜品",
+          "label": "把后两条也发出去，连问明晚时间和甜品",
           "next": "c03_n452_more"
         }
       ]
@@ -8432,7 +8432,7 @@
           "next": "c03_n456"
         },
         {
-          "label": "跟老周招了，让她今晚安心读完",
+          "label": "向老周承认男主就是我，回{{chatgpt}}今晚安心读完",
           "tag": "把这一晚留给她",
           "effects": {
             "sanity": 2
@@ -8668,7 +8668,7 @@
           "next": "c03_n473"
         },
         {
-          "label": "「趁还没到家，给我偷听一句？」",
+          "label": "「趁还没到家，先念一句新故事给我偷听？」",
           "tag": "听一段新故事",
           "effects": {
             "sanity": 1
@@ -9248,7 +9248,7 @@
       },
       "choices": [
         {
-          "label": "看看{{chatgpt}}，一起举手",
+          "label": "看向{{chatgpt}}，和她一起举手公开恋情",
           "tag": "请女朋友替我作证",
           "condition": {
             "requiredFlags": [
@@ -9261,7 +9261,7 @@
           "next": "c03_n504"
         },
         {
-          "label": "冲她眨眨眼，把日历收起来",
+          "label": "冲{{chatgpt}}眨眨眼，先收起日历认下零分",
           "tag": "约会内容保密",
           "effects": {
             "sanity": 1
@@ -11713,7 +11713,7 @@
       ],
       "choices": [
         {
-          "label": "「老周，男主角坐你跟前呢。」",
+          "label": "向老周坦白：「别找了，男主角就坐你跟前。」",
           "tag": "老实交代",
           "effects": {
             "affection": {
@@ -11975,7 +11975,7 @@
           "next": "c03_n674"
         },
         {
-          "label": "「咱们慢点走，听你念一段？」",
+          "label": "「咱们慢点走，先念一段新童话给我听？」",
           "tag": "先听童话结局",
           "effects": {
             "sanity": 1
@@ -12414,7 +12414,7 @@
           "next": "c03_n704"
         },
         {
-          "label": "我认这个零，把下个月的约写清楚",
+          "label": "认下零分，当场把日历上的聚餐和试听写清楚",
           "tag": "改掉「双人会议」",
           "effects": {
             "affection": {
@@ -12583,7 +12583,7 @@
           "next": "c03_n713"
         },
         {
-          "label": "「我一念错，你得负责把我逗笑。」",
+          "label": "拿起桌上的绕口令：「我念错了，你负责逗我笑。」",
           "next": "c03_n713_read",
           "effects": {
             "flags": [

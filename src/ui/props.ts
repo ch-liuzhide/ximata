@@ -138,7 +138,7 @@ function delivery(c:Pen,d:Device,t:number){
 }
 // Origin is the top left corner of the inner glass. Keep the hinge and
 // the gap beyond the railing visible to the left of the delivery screen.
-function phone(c:Pen,d:Device,t:number){
+function phone(c:Pen,d:Device,t:number,shiftLeft=false){
   const talk=d.view==='group'
   c.save()
   if(d.bedside){
@@ -146,8 +146,9 @@ function phone(c:Pen,d:Device,t:number){
     glow(c,1632,603,1328,'#a3caff46')
     glow(c,668,611,878,'#8bc6fb46')
   }
-  c.translate(d.bedside?372:talk?744:817,d.bedside?130:61)
+  c.translate(d.bedside?372:shiftLeft?196:talk?744:817,d.bedside?130:shiftLeft?98:61)
   if(d.bedside)c.scale(.935,.935)
+  else if(shiftLeft)c.scale(.86,.86)
   c.translate(316,415);c.rotate(talk?.037:-.035);c.translate(-316,-415)
   c.shadowBlur=66;c.shadowOffsetY=28;c.shadowColor='#0d16286e'
   panel(c,-23,-24,678,1244,88,'#253646')
@@ -258,7 +259,7 @@ export function props(s:Surface,top:number){
   if(d){
     if(d.view==='local')local(c,d,t)
     else if(d.view==='attachment')attachment(s,d,top)
-    else phone(c,d,t)
+    else phone(c,d,t,!!v.story.options.length||v.frame.actors.length>0)
   }
   if(v.frame.shot.screen)drawForegroundScreen(s,top)
   if(!action||!v.full||v.hidden||v.story.options.length)return

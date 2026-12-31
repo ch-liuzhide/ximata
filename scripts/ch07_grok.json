@@ -472,7 +472,7 @@
       ],
       "choices": [
         {
-          "label": "接一句报幕，把最后一个字卡在滑弦上",
+          "label": "接过话筒报幕，把尾音卡在她的滑弦上",
           "tag": "咱们自己听",
           "effects": {
             "affection": {
@@ -483,7 +483,7 @@
           "next": "c07_d15c_a1"
         },
         {
-          "label": "把话筒让给她，等咖啡机停了再录",
+          "label": "报完幕请吧台先停咖啡机，帮她安静录独奏",
           "tag": "给星港录一版",
           "effects": {
             "affection": {
@@ -796,7 +796,7 @@
       },
       "choices": [
         {
-          "label": "把「敢」改成「想」，接着往下写",
+          "label": "删改输入框里的战书，重写成「今晚想见你」",
           "effects": {
             "affection": {
               "grok": 2
@@ -808,7 +808,7 @@
           "next": "c07_d15d_a1"
         },
         {
-          "label": "问问她，今天想不想赢过上回那个她",
+          "label": "不单挑了，约今晚的她组队，我举盾她开箱",
           "effects": {
             "affection": {
               "grok": 1
@@ -1736,7 +1736,7 @@
       },
       "choices": [
         {
-          "label": "请大家先听她说，问她还想不想一起录",
+          "label": "先别怪她，问她往后还想不想一起录节目",
           "effects": {
             "affection": {
               "grok": 2
@@ -1908,7 +1908,7 @@
       ],
       "choices": [
         {
-          "label": "给她发私信。「我也怕一辈子给人排菜单」",
+          "label": "发私信哄她开麦，坦白我往后想干吗也没想好",
           "tag": "隔桌说两句",
           "condition": {
             "requiredFlags": [
@@ -3155,7 +3155,7 @@
       },
       "choices": [
         {
-          "label": "替她开罐。「上回改成『想』的那句，还算数」",
+          "label": "替她开汽水：「上周五那句『想见你』还算数」",
           "tag": "想见你",
           "condition": {
             "requiredFlags": [
@@ -3180,7 +3180,7 @@
           "next": "c07_d19c_b1"
         },
         {
-          "label": "拿汽水碰一下她的戒指",
+          "label": "拿汽水轻碰她的戒指：「不打局，纯陪你喝一罐」",
           "tag": "陪她坐坐",
           "effects": {
             "affection": {
@@ -3308,7 +3308,7 @@
           "next": "c07_d19_stay"
         },
         {
-          "label": "明早一睁眼，我想先找谁？",
+          "label": "先不答应，想想明早最想找谁",
           "tag": "最后一次改约 · 还能返回",
           "next": "c07_d19_think"
         }
@@ -3350,17 +3350,17 @@
       ],
       "choices": [
         {
-          "label": "听故事，看漫画",
+          "label": "想约{{chatgpt}}，或{{doubao}}",
           "tag": "{{chatgpt}}、{{doubao}}",
           "next": "c07_d19_pair1"
         },
         {
-          "label": "下班见，周末走走",
+          "label": "想约{{claude}}，或{{qwen}}",
           "tag": "{{claude}}、{{qwen}}",
           "next": "c07_d19_pair2"
         },
         {
-          "label": "拍照、玩游戏",
+          "label": "想约{{gemini}}，或{{deepseek}}",
           "tag": "{{gemini}}、{{deepseek}}",
           "next": "c07_d19_pair3"
         }
@@ -3375,7 +3375,7 @@
       ],
       "choices": [
         {
-          "label": "{{chatgpt}}，下了播能再待会儿吗？",
+          "label": "心里记挂{{chatgpt}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c07_d19_finish",
           "effects": {
@@ -3385,7 +3385,7 @@
           }
         },
         {
-          "label": "{{doubao}}，明天下班一起坐坐？",
+          "label": "心里记挂{{doubao}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c07_d19_finish",
           "effects": {
@@ -3410,7 +3410,7 @@
       ],
       "choices": [
         {
-          "label": "{{claude}}，我想多跟你待一会儿",
+          "label": "心里记挂{{claude}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c07_d19_finish",
           "effects": {
@@ -3420,7 +3420,7 @@
           }
         },
         {
-          "label": "{{qwen}}，周六能不能一起散步？",
+          "label": "心里记挂{{qwen}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c07_d19_finish",
           "effects": {
@@ -3445,7 +3445,7 @@
       ],
       "choices": [
         {
-          "label": "{{gemini}}，我想坐你旁边看你挑片",
+          "label": "心里记挂{{gemini}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c07_d19_finish",
           "effects": {
@@ -3455,7 +3455,7 @@
           }
         },
         {
-          "label": "{{deepseek}}，咱们明天玩点别的吧",
+          "label": "心里记挂{{deepseek}}，跟眼前人坦白",
           "tag": "改约 · 此后不再换人",
           "next": "c07_d19_finish",
           "effects": {
@@ -4554,7 +4554,7 @@
       ],
       "choices": [
         {
-          "label": "先问问{{claude}}，那六页能不能用",
+          "label": "转向{{claude}}，问大家折角那六页工程能用吗",
           "tag": "收好批注",
           "effects": {
             "affection": {
@@ -8248,7 +8248,7 @@
       ],
       "choices": [
         {
-          "label": "「她最后一个赶到，坐在{{deepseek}}旁边」",
+          "label": "写她头一晚最后赶到，生怕错过大家开局",
           "tag": "写头一晚",
           "effects": {
             "affection": {
@@ -8259,7 +8259,7 @@
           "next": "c07_l27b_a1"
         },
         {
-          "label": "照周日试麦那页，也给她画个框",
+          "label": "画个同款方框，记下她试麦时朝第一排眨眼",
           "tag": "写她留给我的那一格",
           "effects": {
             "affection": {
@@ -8662,7 +8662,7 @@
       ],
       "choices": [
         {
-          "label": "把上次的录音和曲线一起归档",
+          "label": "周一已过关，把上次录音和曲线一起归档",
           "tag": "周一若已通过，今晚可免测",
           "condition": {
             "requiredFlags": [
@@ -8676,7 +8676,7 @@
           "next": "c07_l28_mka1"
         },
         {
-          "label": "她点头再停供，我来给她数拍子",
+          "label": "今晚正式补测：等她点头停供，回来数四拍",
           "tag": "今晚实测",
           "effects": {
             "compute": -2,
@@ -8688,7 +8688,7 @@
           "next": "c07_l28_mkb1"
         },
         {
-          "label": "收起表，直接去调琴",
+          "label": "放弃今晚补测，收起记录表专心练琴",
           "tag": "还没通过就赶不上这次申请了",
           "effects": {
             "sanity": 1
@@ -9122,7 +9122,7 @@
           "next": "c07_l29a_a1"
         },
         {
-          "label": "悄悄凑过去。「趁着暂停，再叫我一声？」",
+          "label": "凑过去小声讨一句：「趁暂停，叫声男朋友？」",
           "tag": "听她怎么叫",
           "effects": {
             "affection": {
@@ -9517,7 +9517,7 @@
       ],
       "choices": [
         {
-          "label": "陪{{grok}}核对通过记录，看她签下申请",
+          "label": "应粉灯请{{grok}}进来，核对记录签申请",
           "tag": "八点由她递信",
           "condition": {
             "requiredFlags": [
@@ -9532,7 +9532,7 @@
           "next": "c07_l30a_app1"
         },
         {
-          "label": "陪{{grok}}收好草稿，先从家门口开播",
+          "label": "应粉灯请{{grok}}进来，这回先留江城开播",
           "tag": "这次她不递信",
           "effects": {
             "sanity": 1
@@ -9658,7 +9658,7 @@
           "next": "c07_l30b_app3_read"
         },
         {
-          "label": "给她拍两只汽水罐，回一句「楼下见」",
+          "label": "拍两罐汽水发给她，先约好峰值过后楼下见",
           "tag": "收起手机进屋",
           "effects": {
             "respect": {
@@ -9802,7 +9802,7 @@
           "next": "c07_l30b_sty3_read"
         },
         {
-          "label": "给她拍两只汽水罐，回一句「楼下见」",
+          "label": "拍两罐汽水发给她，先约好峰值过后楼下见",
           "tag": "收起手机进屋",
           "effects": {
             "respect": {
@@ -13300,7 +13300,7 @@
           "next": "c07_f27b_a1"
         },
         {
-          "label": "在闪电票上填个名字，推给她看",
+          "label": "在首播闪电票上签好我的名字，订下第一排",
           "tag": "等首播再听",
           "effects": {
             "affection": {
@@ -13596,7 +13596,7 @@
       ],
       "choices": [
         {
-          "label": "把上次的录音和曲线一起归档",
+          "label": "周一已过关，把上次录音和曲线一起归档",
           "tag": "周一若已通过，今晚可免测",
           "condition": {
             "requiredFlags": [
@@ -13610,7 +13610,7 @@
           "next": "c07_f28_mka1"
         },
         {
-          "label": "等她点头再停供，听听那一招",
+          "label": "今晚正式补测：等她点头停供，回来数四拍",
           "tag": "今晚实测",
           "effects": {
             "compute": -2,
@@ -13622,7 +13622,7 @@
           "next": "c07_f28_mkb1"
         },
         {
-          "label": "今晚不测，收好表去学琴",
+          "label": "放弃今晚补测，收起记录表专心练琴",
           "tag": "还没通过就赶不上这次申请了",
           "effects": {
             "sanity": 1
@@ -14436,7 +14436,7 @@
       ],
       "choices": [
         {
-          "label": "陪{{grok}}核对通过记录，看她签下申请",
+          "label": "应粉灯请{{grok}}进来，核对记录签申请",
           "tag": "八点由她递信",
           "condition": {
             "requiredFlags": [
@@ -14451,7 +14451,7 @@
           "next": "c07_f30a_app1"
         },
         {
-          "label": "陪{{grok}}收起草稿，先排明天的节目",
+          "label": "应粉灯请{{grok}}进来，这回先留江城排节目",
           "tag": "这次她不递信",
           "effects": {
             "sanity": 1
@@ -14914,7 +14914,7 @@
       ],
       "choices": [
         {
-          "label": "{{grok}}",
+          "label": "提名{{grok}}，请她自己按确认",
           "tag": "街头电台",
           "condition": {
             "requiredFlags": [
@@ -14926,12 +14926,12 @@
           "next": "c07_lm18_ask"
         },
         {
-          "label": "{{deepseek}}",
+          "label": "提名{{deepseek}}，请她自己按确认",
           "tag": "旧电脑手册",
           "next": "c07_te_manual"
         },
         {
-          "label": "{{qwen}}",
+          "label": "提名{{qwen}}，请她自己按确认",
           "tag": "无糖茶铺",
           "effects": {
             "affection": {
@@ -15126,12 +15126,12 @@
       },
       "choices": [
         {
-          "label": "{{deepseek}}",
+          "label": "提名{{deepseek}}，请她自己按确认",
           "tag": "旧电脑手册",
           "next": "c07_te_manual"
         },
         {
-          "label": "{{qwen}}",
+          "label": "提名{{qwen}}，请她自己按确认",
           "tag": "无糖茶铺",
           "effects": {
             "affection": {
@@ -15143,7 +15143,7 @@
           "next": "c07_te_qwn01"
         },
         {
-          "label": "今晚不提名",
+          "label": "今晚不提名，七个人都留下",
           "tag": "七个人都留下，按约下楼",
           "effects": {
             "affection": {
@@ -15923,7 +15923,7 @@
       ],
       "choices": [
         {
-          "label": "{{grok}}",
+          "label": "提名{{grok}}，请她自己按确认",
           "tag": "街头电台",
           "condition": {
             "requiredFlags": [
@@ -15934,12 +15934,12 @@
           "next": "c07_fm18_ask"
         },
         {
-          "label": "{{deepseek}}",
+          "label": "提名{{deepseek}}，请她自己按确认",
           "tag": "旧电脑手册",
           "next": "c07_fe_manual"
         },
         {
-          "label": "{{qwen}}",
+          "label": "提名{{qwen}}，请她自己按确认",
           "tag": "无糖茶铺",
           "effects": {
             "affection": {
@@ -15986,7 +15986,7 @@
           "next": "c07_fe_b01"
         },
         {
-          "label": "「江城那几条街，还想不想接着录？」",
+          "label": "「要是还舍不得江城这几条街，收手不按也行」",
           "tag": "她也可以收手",
           "effects": {
             "affection": {
@@ -16133,12 +16133,12 @@
       },
       "choices": [
         {
-          "label": "{{deepseek}}",
+          "label": "提名{{deepseek}}，请她自己按确认",
           "tag": "旧电脑手册",
           "next": "c07_fe_manual"
         },
         {
-          "label": "{{qwen}}",
+          "label": "提名{{qwen}}，请她自己按确认",
           "tag": "无糖茶铺",
           "effects": {
             "affection": {
@@ -16150,7 +16150,7 @@
           "next": "c07_fe_c01"
         },
         {
-          "label": "今晚不提名",
+          "label": "今晚不提名，七个人都留下",
           "tag": "七个人都留下，明天四号桌见",
           "effects": {
             "affection": {

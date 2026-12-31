@@ -40,7 +40,7 @@ export interface Device {
   entries:[number,string,string][]
 }
 export interface ScreenOverlay {
-  kind:'audit'|'interference'|'crt'|'starport'|'hangzhou'|'desk_left'|'desk_main'|'declaration'|'recommend'
+  kind:'audit'|'interference'|'crt'|'starport'|'hangzhou'|'desk_left'|'desk_main'|'declaration'|'recommend'|'tablet'|'card'
   stage?:number
   title?:string
   badge?:string

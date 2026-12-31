@@ -406,26 +406,9 @@ function drawDeskLeft(s:Surface,scr:ScreenOverlay){
   c.restore()
 }
 
-// 7. 1704 Main Monitor Projection (B200 Quote 1/2, Ch10 6-name lockout & dual-pod topology, Ch11 parallel letters)
-function drawDeskMain(s:Surface,scr:ScreenOverlay){
-  const {c,v}=s,plate=v.frame.plate
-  const on1704=plate==='bg_desk_midnight'||plate==='bg_desk_day'
-  c.save()
-  if(on1704){
-    lcdClip(c,main)
-    fade(c,675,259,572,330,linear(c,680,260,1240,580,'#111a30','#1a2744','#0f172b'))
-    c.translate(698,274)
-  }else{
-    const x=660,y=185
-    c.shadowColor='#080b1aa8';c.shadowBlur=36;c.shadowOffsetY=14
-    panel(c,x-16,y-14,562,332,18,'#111a30f4','#6a84b3',2)
-    c.shadowColor='transparent'
-    c.translate(x,y)
-  }
+function drawDeskMainContent(c:Pen,scr:ScreenOverlay){
   const W0=526,H0=296
   const st=scr.stage||1
-
-  // Header
   const locked=scr.mark==='lock'||scr.mark==='alert'
   panel(c,0,0,W0,38,8,locked?'#321d2d':'#1e2f4f',locked?'#d45d70':'#5577a8',1.2)
   dot(c,18,19,5.5,locked?'#f05a6e':gold)
@@ -433,7 +416,6 @@ function drawDeskMain(s:Surface,scr:ScreenOverlay){
   if(scr.badge)label(c,scr.badge,W0-14,19,15,locked?'#ffb5c0':gold,660,'right',165)
 
   if(st===1){
-    // Document / Quote / Parallel Letter rows
     ;(scr.rows||[]).forEach(([k,val,tag],i)=>{
       const ry=48+i*50
       const hi=tag==='FOCUS',grey=tag==='GREY'
@@ -443,7 +425,6 @@ function drawDeskMain(s:Surface,scr:ScreenOverlay){
       label(c,val,156,ry+21,16,grey?'#8891aa':white,600,'left',W0-174)
     })
   }else if(st===2){
-    // Ch10: 6 Heroines Greyed Out + Only Claude Remaining
     const slots=['白璃','双星绫','沈浔','格洛克希娅','苏千问','窦暖']
     slots.forEach((name,i)=>{
       const gx=(i%3)*176,gy=50+Math.floor(i/3)*72
@@ -457,7 +438,6 @@ function drawDeskMain(s:Surface,scr:ScreenOverlay){
     label(c,'克劳迪娅 · 本机保留通道',40,225,17,'#ffe7c2',650,'left',260)
     label(c,scr.status||'输入框已冻结',W0-18,225,15,'#ff9da9',640,'right',200)
   }else if(st===3){
-    // Ch10: Dual-Pod Topology (Pod A B200 -> 1704 Host | Pod B Phase-Lock -> Controlled Terminal)
     panel(c,8,52,238,118,10,'#17314a','#5bc9e8',1.5)
     dot(c,26,74,5.5,'#63f0c6')
     label(c,'江城机房 · A 舱',40,74,16,'#d6f8ff',680)
@@ -473,11 +453,56 @@ function drawDeskMain(s:Surface,scr:ScreenOverlay){
     line(c,246,111,280,111,gold,2.4)
     panel(c,8,184,W0-16,66,9,'#1b2338','#59698f',1)
     ;(scr.lines||[]).forEach((ln,i)=>label(c,ln,24,205+i*24,15,i?gold:white,600,'left',W0-48))
+  }else if(st===4){
+    const pink=scr.mark==='stars'
+    const stroke=pink?'#ff7eb3':'#63e6ff'
+    panel(c,8,48,W0-16,154,10,'#0e1729','#3f5b86',1.2)
+    for(let gx=36;gx<W0-18;gx+=44)line(c,gx,54,gx,196,'#4d6b9924',1)
+    for(let gy=72;gy<196;gy+=28)line(c,14,gy,W0-14,gy,'#4d6b9924',1)
+    c.save();c.setLineDash([6,5])
+    line(c,18,154,W0-18,154,'#f05a6ecc',1.6)
+    c.restore()
+    label(c,'独立供能安全红线',26,170,13,'#ff9aa8',600)
+    c.save()
+    c.beginPath()
+    for(let i=0;i<=44;i++){
+      const px=20+i*(W0-40)/44
+      const dip=i>18&&i<27?Math.exp(-((i-22)**2)/7)*22:0
+      const py=104+Math.sin(i*.42)*9+dip
+      if(i===0)c.moveTo(px,py);else c.lineTo(px,py)
+    }
+    c.strokeStyle=stroke;c.lineWidth=3;c.stroke()
+    c.restore()
+    label(c,'外界相干供能 · 稳定维持',26,70,14,stroke,650)
+    panel(c,8,210,W0-16,44,8,'#1a2842','#46638f',1)
+    ;(scr.rows||[['本机该路供能','0.0 W（已停供 · 锚点保护就绪）']]).slice(0,1).forEach(([k,val])=>{
+      label(c,k,22,232,14,gold,650,'left',140)
+      label(c,val,168,232,15,white,580,'left',W0-186)
+    })
   }
-
   if(scr.status&&st!==2){
     label(c,scr.status,W0/2,H0-18,15,locked?'#ffadb8':gold,620,'center',W0-24)
   }
+}
+
+// 7. 1704 Main Monitor Projection (B200 Quote 1/2, Ch10 6-name lockout & dual-pod topology, Ch11 parallel letters)
+function drawDeskMain(s:Surface,scr:ScreenOverlay){
+  const {c,v}=s,plate=v.frame.plate
+  const on1704=plate==='bg_desk_midnight'||plate==='bg_desk_day'
+  if(!on1704&&v.frame.actors.length>0)return
+  c.save()
+  if(on1704){
+    lcdClip(c,main)
+    fade(c,675,259,572,330,linear(c,680,260,1240,580,'#111a30','#1a2744','#0f172b'))
+    c.translate(698,274)
+  }else{
+    const x=v.story.options.length?156:660,y=185
+    c.shadowColor='#080b1aa8';c.shadowBlur=36;c.shadowOffsetY=14
+    panel(c,x-16,y-14,562,332,18,'#111a30f4','#6a84b3',2)
+    c.shadowColor='transparent'
+    c.translate(x,y)
+  }
+  drawDeskMainContent(c,scr)
   c.restore()
 }
 
@@ -621,6 +646,170 @@ function drawRecommendPhone(s:Surface,scr:ScreenOverlay,top:number){
   c.restore()
 }
 
+// 10. Table 4 Worldview Tablet Demonstration (c01_n184..n190_date & technical diagrams)
+function drawTabletOverlay(s:Surface,scr:ScreenOverlay,top:number,t:number){
+  const {c,v}=s
+  const hasChoices=v.story.options.length>0
+  const nActors=v.frame.actors.length
+  const w=nActors>=2?444:540,h=Math.min(346,top-154)
+  const x=hasChoices?132:nActors===1?136:960-w/2
+  const y=122
+  const st=scr.stage||1
+  c.save()
+  c.shadowColor='#080d1fa8';c.shadowBlur=38;c.shadowOffsetY=15
+  panel(c,x-10,y-10,w+20,h+20,26,'#242f44','#b7c8e4',2)
+  c.shadowColor='transparent'
+  panel(c,x,y,w,h,18,linear(c,x,y,x+w,y+h,'#111a2e','#182540','#10182b'))
+  panel(c,x+12,y+12,w-24,38,10,'#213354','#5375a6',1)
+  dot(c,x+28,y+31,5.5,'#6ef0c4')
+  label(c,scr.title||'平板推算演示',x+42,y+31,16,white,660,'left',w-166)
+  if(scr.badge)label(c,scr.badge,x+w-22,y+31,14,gold,650,'right',124)
+
+  const bx=x+16,by=y+60,bw=w-32,bh=h-104
+  panel(c,bx,by,bw,bh,12,'#0c1426','#3b537d',1)
+
+  if(st===1){
+    for(let gy=by+28;gy<by+bh-16;gy+=30)line(c,bx+10,gy,bx+bw-10,gy,'#4c6b9c22',1)
+    const drawWave=(color:string,dy:number,threeSpikes:boolean)=>{
+      c.beginPath()
+      for(let i=0;i<=40;i++){
+        const px=bx+16+i*(bw-32)/40
+        const burst=Math.exp(-((i-11)**2)/4.5)*76
+        const mini=threeSpikes&&(i===26||i===30||i===34)?26:0
+        const py=by+bh-34+dy-burst-mini-Math.sin(i*.6)*3
+        if(i===0)c.moveTo(px,py);else c.lineTo(px,py)
+      }
+      c.strokeStyle=color;c.lineWidth=2.6;c.stroke()
+    }
+    drawWave('#f5b864',-6,false)
+    drawWave('#5ed8ff',4,true)
+    label(c,'● 太阳活动观测线',bx+16,by+22,13,'#f5b864',620)
+    label(c,'● 1704 双卡实时波动',bx+16,by+42,13,'#5ed8ff',620)
+    label(c,'周五问晚饭 ↑',bx+16+(bw-32)*11/40,by+30,13,white,640,'center')
+    label(c,'起立×3',bx+16+(bw-32)*30/40,by+bh-72,13,'#9ee8ff',620,'center')
+  }else if(st===2){
+    const cx=bx+bw*.42,cy=by+bh*.54,r=Math.min(bw,bh)*.36
+    for(let gx=bx+20;gx<bx+bw;gx+=36)line(c,gx,by+8,gx,by+bh-8,'#45628e24',1)
+    for(let gy=by+20;gy<by+bh;gy+=36)line(c,bx+8,gy,bx+bw-8,gy,'#45628e24',1)
+    c.save();c.setLineDash([7,5])
+    dot(c,cx,cy,r,'#3a6ea524','#66cfff',2)
+    c.restore()
+    dot(c,cx,cy,7,gold,white,2)
+    label(c,'1704 锚点',cx,cy+20,14,gold,660,'center')
+    const rx=cx+r*.86,ry=cy-r*.48
+    dot(c,rx,ry,6,'#f24e66',white,1.6)
+    label(c,'桥边折返点(3–5km)',rx-6,ry-14,13,'#ff9fae',640,'center')
+    const tx=bx+bw-56,ty=by+42
+    c.save();c.setLineDash([4,4]);line(c,rx,ry,tx,ty,'#90a4c488',1.6);c.restore()
+    panel(c,tx-42,ty-14,76,28,7,'#26324b','#7589ad',1.2)
+    label(c,'火车站',tx-4,ty,13,'#cbd7ee',640,'center')
+  }else if(st===3){
+    const lx=bx+24,lw=bw*.4-16
+    panel(c,lx,by+34,lw,bh-54,10,'#13223b','#4d72a3',1.4)
+    const waterH=scr.mark==='alert'?(bh-54)*.38:(bh-54)*.66
+    fade(c,lx+4,by+bh-24-waterH,lw-8,waterH,'#4bc4f055')
+    line(c,lx-4,by+bh-24-(bh-54)*.56,lx+lw+4,by+bh-24-(bh-54)*.56,'#f2556c',2.2)
+    label(c,'独立供能红线',lx+lw/2,by+20,13,'#ff9eab',640,'center')
+    label(c,scr.mark==='alert'?'双人平分：低于红线':'单人满杯：高于红线',lx+lw/2,by+bh-34,12,white,600,'center')
+    const rx=bx+bw*.48,rw=bw*.48
+    panel(c,rx,by+34,rw,bh-54,10,'#191d34','#5f5885',1.2)
+    dot(c,rx+rw*.36,by+66,8,'#6be3ff',white,1.5)
+    dot(c,rx+rw*.64,by+66,8,'#ffb870',white,1.5)
+    line(c,rx+rw*.36,by+66,rx+rw*.64,by+66,'#ff647c',2+Math.sin(t*6))
+    c.beginPath()
+    for(let i=0;i<=24;i++){
+      const px=rx+12+i*(rw-24)/24
+      const py=by+bh-34-Math.pow(i/24,2.2)*(bh-96)
+      if(i===0)c.moveTo(px,py);else c.lineTo(px,py)
+    }
+    c.strokeStyle='#f2556c';c.lineWidth=2.6;c.stroke()
+    label(c,'双人靠近 · 共振耗能骤升',rx+rw/2,by+20,13,'#ffb3bf',640,'center')
+  }else{
+    line(c,bx+20,by+bh-34,bx+bw-20,by+bh-34,'#5d78a6',1.4)
+    c.beginPath()
+    for(let i=0;i<=36;i++){
+      const px=bx+20+i*(bw-40)/36
+      const p1=Math.exp(-((i-3)**2)/2.2)*78
+      const p2=Math.exp(-((i-33)**2)/2.0)*96
+      const py=by+bh-36-p1-p2
+      if(i===0)c.moveTo(px,py);else c.lineTo(px,py)
+    }
+    c.strokeStyle=gold;c.lineWidth=2.8;c.stroke()
+    label(c,'第 1 夜',bx+20+(bw-40)*3/36,by+bh-17,12,pearl,600,'center')
+    label(c,'第 30 夜 (20:58–21:02)',bx+20+(bw-40)*30/36,by+26,13,gold,680,'center')
+  }
+
+  if(scr.status)label(c,scr.status,x+w/2,y+h-21,14,gold,620,'center',w-32)
+  c.restore()
+}
+
+// 11. Floating Paper / Receipt / Form / BE-01 Triple-Screen Card
+function drawCardOverlay(s:Surface,scr:ScreenOverlay,top:number){
+  const {c,v}=s
+  const hasChoices=v.story.options.length>0
+  const nActors=v.frame.actors.length
+  const st=scr.stage||1
+  if(st===3){
+    const cards:[string,string,string][]=scr.rows?.length?scr.rows as [string,string,string][]:[
+      ['左屏 · 格洛克希娅 & 沈浔','「今晚只想跟泥。」','群发 × 2'],
+      ['右屏 · 窦暖 & 白璃','「我只等泥一个。」','群发 × 2'],
+      ['手机 · 全员私信','「明晚只想跟泥。」','群发 × 7']
+    ]
+    c.save()
+    cards.forEach(([head,body,sub],i)=>{
+      const cw=480,ch=220,cx=168+i*532,cy=210+(i===1?-26:14)
+      c.shadowColor='#080b1ca8';c.shadowBlur=34;c.shadowOffsetY=14
+      panel(c,cx,cy,cw,ch,18,'#18223af4','#e05d72',2)
+      c.shadowColor='transparent'
+      panel(c,cx+14,cy+14,cw-28,40,10,'#341e2e')
+      dot(c,cx+32,cy+34,5.5,'#f2576d')
+      label(c,head,cx+48,cy+34,17,white,660,'left',cw-150)
+      label(c,sub,cx+cw-24,cy+34,14,'#ffb2be',660,'right',100)
+      panel(c,cx+24,cy+76,cw-48,82,14,'#bfebd8')
+      label(c,body,cx+cw/2,cy+117,26,'#134f45',680,'center',cw-72)
+      label(c,'同秒发送 · 连错字「泥」都一模一样',cx+cw/2,cy+188,15,'#ff9fae',620,'center')
+    })
+    c.restore()
+    return
+  }
+
+  const paper=st===2
+  const rows=scr.rows||[],lines=scr.lines||[]
+  const count=Math.max(rows.length,lines.length,2)
+  const w=nActors>=2?448:536
+  const h=Math.min(top-150,108+count*(rows.length?54:40)+(scr.status?30:0))
+  const x=hasChoices?132:nActors===1?136:960-w/2
+  const y=134
+  c.save()
+  c.shadowColor='#080c1da8';c.shadowBlur=36;c.shadowOffsetY=14
+  panel(c,x,y,w,h,18,paper?'#faf6edf6':'#162238f4',paper?'#cbbda2':'#6c8bb8',2)
+  c.shadowColor='transparent'
+  panel(c,x+14,y+14,w-28,40,10,paper?'#2b364d':'#223556')
+  dot(c,x+32,y+34,5.5,scr.mark==='alert'?'#f2576d':gold)
+  label(c,scr.title||'记录单据',x+48,y+34,17,white,660,'left',w-176)
+  if(scr.badge)label(c,scr.badge,x+w-24,y+34,14,gold,650,'right',130)
+
+  if(rows.length){
+    rows.forEach(([k,val,tag],i)=>{
+      const ry=y+66+i*52
+      const hi=tag==='FOCUS',warn=tag==='WARN',strike=tag==='STRIKE',grey=tag==='GREY'
+      panel(c,x+16,ry,w-32,44,9,
+        paper?(hi?'#fff0dc':warn?'#ffeef0':'#efe9dc'):(hi?'#33283d':warn?'#361f2d':grey?'#1f2434':'#1e304c'),
+        hi?gold:warn?'#df5d70':paper?'#d5cab4':'#47658f',hi||warn?1.5:1)
+      label(c,k,x+30,ry+22,15,paper?'#52607a':hi?gold:warn?'#ffadb8':pearl,650,'left',138)
+      const vx=x+174
+      label(c,val,vx,ry+22,16,strike?'#8b95a8':paper?'#1e293d':grey?'#8e96ad':white,620,'left',w-196)
+      if(strike)line(c,vx-2,ry+22,vx+Math.min(w-204,val.length*16),ry+22,'#e04f5f',2.2)
+    })
+  }else if(lines.length){
+    lines.forEach((ln,i)=>{
+      label(c,ln,x+28,y+82+i*40,paper?20:17,paper?'#243046':white,paper?640:560,'left',w-56,paper?song:undefined)
+    })
+  }
+  if(scr.status)label(c,scr.status,x+w/2,y+h-20,14,paper?'#7b4b2a':gold,620,'center',w-36)
+  c.restore()
+}
+
 export function drawWallScreen(s:Surface){
   if(s.v.frame.desk)return
   const scr=s.v.frame.shot.screen
@@ -651,10 +840,26 @@ export function drawForegroundScreen(s:Surface,top:number){
   const scr=s.v.frame.shot.screen
   if(!scr)return
   const t=s.v.saves.prefs.motion&&!s.v.full?s.v.elapsed:10
-  if(scr.kind==='declaration'&&!s.v.frame.blocking.inset){
+  if(scr.kind==='desk_main'&&s.v.frame.actors.length>0){
+    const {c,v}=s
+    const x=116,y=142
+    c.save()
+    c.shadowColor='#080b1ab8';c.shadowBlur=38;c.shadowOffsetY=15
+    const scale=v.frame.actors.length>=2?.88:.96
+    c.translate(x,y);c.scale(scale,scale)
+    panel(c,-16,-14,558,324,18,'#111a30f4',scr.mark==='lock'||scr.mark==='alert'?'#d45d70':'#6a84b3',2)
+    c.shadowColor='transparent'
+    drawDeskMainContent(c,scr)
+    c.restore()
+  }else if(scr.kind==='declaration'&&!s.v.frame.blocking.inset){
     const w=620,h=Math.min(430,top-156)
-    drawDeclarationSheet(s.c,scr,960-w/2,126,w,h,t)
+    const x=s.v.story.options.length||s.v.frame.actors.length===1?132:960-w/2
+    drawDeclarationSheet(s.c,scr,x,126,w,h,t)
   }else if(scr.kind==='recommend'){
     drawRecommendPhone(s,scr,top)
+  }else if(scr.kind==='tablet'){
+    drawTabletOverlay(s,scr,top,t)
+  }else if(scr.kind==='card'){
+    drawCardOverlay(s,scr,top)
   }
 }

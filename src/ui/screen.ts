@@ -66,8 +66,11 @@ export function character(v:Screen,id=v.frame.speaker,node=v.frame.node.id){
 // Keep the scene name in the manuscript. Do not print a production code,
 // camera distance or a second cutaway label in the player's location badge.
 export function displayPlace(place:string){
-  return place.replace(/^过场\s*·\s*/,'').replace(/（(?:过场|[A-Z]\d+续?)）$/,'')
+  return place.replace(/^过场\s*·\s*/,'')
+    .replace(/（(?:过场|空手私约|午休群聊|[A-Z]\d+续?)）/g,'')
     .replace(/(?:双人|独处)?近景(?:独处)?$/,'').replace(/与两人$/,'')
+    .replace(/\s*·\s*(?:左耳|右耳|耳机|左屏原版|主屏|镜头前|桌麦)$/,'')
+    .trim()
 }
 export function colorOf(v:Screen,id=v.frame.speaker) {
   const hex=character(v,id)?.color||'#ffbcab'

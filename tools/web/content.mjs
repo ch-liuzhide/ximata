@@ -118,7 +118,7 @@ export function getContent({dev=false}={}) {
     if(album&&(!shots.photoSets?.[album]||device||n.anchors?.cg||n.desk||n.omni))
       throw new Error('Check photo overlay '+id)
     const {reflection,cards,page,record,leave,detail,screen}=shots.nodes[id]
-    if(screen&&!['audit','interference','crt','starport','hangzhou','desk_left','desk_main','declaration','recommend'].includes(screen.kind))
+    if(screen&&!['audit','interference','crt','starport','hangzhou','desk_left','desk_main','declaration','recommend','tablet','card'].includes(screen.kind))
       throw new Error('Invalid screen overlay '+id)
     if(record){
       const deck=data.manifest.cutaways[record.key]?.recording

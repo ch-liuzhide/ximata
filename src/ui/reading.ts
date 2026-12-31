@@ -11,7 +11,7 @@ export function topBar(s:Surface){
   const pictured=f.cg||(f.shot.reveal?.from.startsWith('cg_')&&revealPending(v))
   if(!pictured||f.cutaway){
     const place=displayPlace(f.location)
-    const date=f.cutaway?'仅玩家可见':f.date
+    const date=f.cutaway?'故事另一边':f.date
     font(c,27,600)
     const dw=Math.min(328,c.measureText(date).width)
     font(c,26,500)
@@ -69,7 +69,140 @@ export function topBar(s:Surface){
   }
 }
 
-export interface TextBox {size:number;rows:string[];offsets:number[];step:number;top:number}
+export interface CueBadge {
+  kind:'thought'|'channel'|'action'
+  label:string
+  rawText:string
+  rawStart:number
+  typed:boolean
+}
+export interface RichRun {
+  kind:'speech'|'thought'|'action'
+  chip:boolean
+  text:string
+  rawStart:number
+  textWidth:number
+  padX:number
+  gapLeft:number
+}
+export interface RichRow {
+  block?:'action'|'thought'
+  runs:RichRun[]
+  width:number
+}
+export interface TextBox {
+  size:number
+  rows:string[]
+  offsets:number[]
+  step:number
+  top:number
+  badge?:CueBadge
+  richRows:RichRow[]
+}
+interface Atom {ch:string;raw:number;chip:boolean;kind:'speech'|'thought'|'action'}
+type ParsedParagraph =
+  | {kind:'plain';text:string;rawStart:number}
+  | {kind:'block';blockKind:'action'|'thought';text:string;rawStart:number}
+  | {kind:'mixed';atoms:Atom[]}
+interface ParsedDialogue {
+  badge?:CueBadge
+  tone:'speech'|'thought'|'action'
+  paragraphs:ParsedParagraph[]
+}
+
+const openPunct=/[（「『【《〈“‘(【\[]$/u
+const closePunct=/^[，。！？、；：”’）】』」》〉…～,.!?:;)\]]/u
+const thoughtTagRe=/^(?:心里|独白|内心|心想|暗想|自言自语)$/u
+const channelTagRe=/^(?:(?:左|右|双)?耳(?:机)?(?:里|中)?(?:，群语音)?|电话里?|手机(?:上|里)?|回信|私信|语音(?:条|消息)?|群语音|群消息|发消息|消息|回复|邮件|录音里?|重播|(?:对着|凑近|打开)?桌麦|隔着屏幕|通话中?|免提|扬声器|(?:主|副)?屏幕?里?)$/u
+
+export function parseDialogue(text:string,speaker='',limit=1642):ParsedDialogue|null{
+  if(!text.includes('（'))return null
+  const chars=[...text]
+  let endIdx=chars.length-1
+  while(endIdx>0&&/\s/u.test(chars[endIdx]))endIdx--
+  const closeIdx=chars.indexOf('）')
+  let badge:CueBadge|undefined
+  let tone:'speech'|'thought'|'action'='speech'
+  let bodyStart=0,bodyEnd=chars.length
+  if(chars[0]==='（'&&closeIdx===endIdx){
+    const nonPlayer=!!speaker&&speaker!=='player'
+    badge=nonPlayer?{kind:'action',label:'无声动作',rawText:'',rawStart:0,typed:false}:
+      {kind:'thought',label:'心声',rawText:'',rawStart:0,typed:false}
+    tone=nonPlayer?'action':'thought'
+    bodyStart=1;bodyEnd=closeIdx
+  }else if(chars[0]==='（'&&closeIdx>1&&closeIdx<=15&&(limit>=900||closeIdx<=7)){
+    const tag=chars.slice(1,closeIdx).join('')
+    if(!/[。！？\n]/u.test(tag)){
+      let next=closeIdx+1
+      while(next<chars.length&&(chars[next]===' '||chars[next]==='\t'))next++
+      if(chars[next]==='\n')next++
+      if(next<chars.length&&chars.slice(next).some(ch=>!/\s/u.test(ch))){
+        if(thoughtTagRe.test(tag)){
+          badge={kind:'thought',label:tag==='自言自语'?'低语':'心声',rawText:tag,rawStart:1,typed:false}
+          tone=tag==='自言自语'?'speech':'thought'
+        }else if(closeIdx<=11&&channelTagRe.test(tag)){
+          badge={kind:'channel',label:tag,rawText:tag,rawStart:1,typed:false}
+        }else{
+          badge={kind:'action',label:tag,rawText:tag,rawStart:1,typed:true}
+        }
+        bodyStart=next
+      }
+    }
+  }
+  const paragraphs:ParsedParagraph[]=[]
+  let pStart=bodyStart,inParen=false
+  for(let idx=bodyStart;idx<=bodyEnd;idx++){
+    if(idx<bodyEnd&&chars[idx]!=='\n')continue
+    const pEnd=idx
+    const slice=chars.slice(pStart,pEnd)
+    let ts=pStart,te=pEnd
+    while(ts<te&&chars[ts]===' ')ts++
+    while(te>ts&&chars[te-1]===' ')te--
+    const trimmed=chars.slice(ts,te)
+    if(!inParen&&trimmed.length>=2&&trimmed[0]==='（'&&trimmed.at(-1)==='）'&&trimmed.indexOf('）')===trimmed.length-1){
+      paragraphs.push({kind:'block',blockKind:'action',text:trimmed.slice(1,-1).join(''),rawStart:ts+1})
+    }else if(!inParen&&!slice.includes('（')&&!slice.includes('）')){
+      const sliceText=slice.join('')
+      if(tone==='thought'||tone==='action')paragraphs.push({kind:'block',blockKind:tone,text:sliceText,rawStart:pStart})
+      else paragraphs.push({kind:'plain',text:sliceText,rawStart:pStart})
+    }else{
+      const atoms:Atom[]=[]
+      for(let k=pStart;k<pEnd;k++){
+        const ch=chars[k]
+        if(ch==='（'){inParen=true;continue}
+        if(ch==='）'){inParen=false;continue}
+        atoms.push({ch,raw:k,chip:inParen,kind:inParen?'action':tone==='thought'?'thought':'speech'})
+      }
+      if(atoms.length&&atoms.every(a=>a.chip)){
+        paragraphs.push({kind:'block',blockKind:'action',text:atoms.map(a=>a.ch).join(''),rawStart:atoms[0].raw})
+      }else paragraphs.push({kind:'mixed',atoms})
+    }
+    pStart=idx+1
+  }
+  return {badge,tone,paragraphs}
+}
+
+export function formatHistoryText(text:string,speaker=''):{
+  badge?:CueBadge
+  clean:string
+  kinds:('speech'|'thought'|'action')[]
+}{
+  const parsed=parseDialogue(text,speaker,1137)
+  if(!parsed)return {clean:text,kinds:[...text].map(()=>'speech')}
+  const out:string[]=[],kinds:('speech'|'thought'|'action')[]=[]
+  parsed.paragraphs.forEach((p,pi)=>{
+    if(pi>0){out.push('\n');kinds.push('speech')}
+    if(p.kind==='plain'){
+      for(const ch of p.text){out.push(ch);kinds.push('speech')}
+    }else if(p.kind==='block'){
+      for(const ch of p.text){out.push(ch);kinds.push(p.blockKind)}
+    }else{
+      for(const a of p.atoms){out.push(a.ch);kinds.push(a.kind)}
+    }
+  })
+  return {badge:parsed.badge,clean:out.join(''),kinds}
+}
+
 const textCache=new Map<string,TextBox>()
 function dialogueLines(c:Pen,text:string,limit:number){
   return text.split('\n').flatMap(paragraph=>{
@@ -95,30 +228,132 @@ function dialogueLines(c:Pen,text:string,limit:number){
     return parts.length===2?[...rows.slice(0,-2),...parts]:rows
   })
 }
-export function textLayout(c:Pen,text:string,fontSize:number,small:boolean,illustration=false,limit=1642):TextBox{
-  const key=fontSize+'-'+small+'-'+illustration+'-'+limit+'-'+text
+
+function wrapMixedAtoms(c:Pen,atoms:Atom[],size:number,limit:number):RichRow[]{
+  if(!atoms.length)return [{runs:[],width:0}]
+  const chipSize=Math.max(26,size-3)
+  const buildRow=(start:number,stop:number):RichRow=>{
+    let end=stop
+    while(end>start&&atoms[end-1].ch===' ')end--
+    const runs:RichRun[]=[]
+    let i=start
+    while(i<end){
+      let j=i+1
+      while(j<end&&atoms[j].chip===atoms[i].chip&&atoms[j].kind===atoms[i].kind)j++
+      const slice=atoms.slice(i,j)
+      const text=slice.map(a=>a.ch).join('')
+      if(atoms[i].chip)font(c,chipSize,500);else font(c,size,500)
+      const textWidth=c.measureText(text).width
+      const padX=atoms[i].chip?10:0
+      const gapLeft=runs.length>0&&(atoms[i].chip||runs.at(-1)!.chip)?5:0
+      runs.push({kind:atoms[i].kind,chip:atoms[i].chip,text,rawStart:atoms[i].raw,textWidth,padX,gapLeft})
+      i=j
+    }
+    const width=runs.reduce((sum,r)=>sum+r.gapLeft+r.padX*2+r.textWidth,0)
+    return {runs,width}
+  }
+  const rows:RichRow[]=[]
+  let start=0
+  while(start<atoms.length){
+    let left=start+1,right=atoms.length
+    while(left<right){
+      const mid=Math.ceil((left+right)/2)
+      if(buildRow(start,mid).width>limit)right=mid-1
+      else left=mid
+    }
+    let stop=left
+    if(stop<atoms.length){
+      if(/[a-zA-Z0-9]/.test(atoms[stop].ch)&&/[a-zA-Z0-9]/.test(atoms[stop-1].ch)){
+        let end=stop
+        while(end>start&&/[a-zA-Z0-9]/.test(atoms[end-1].ch))end--
+        if(end>start+2)stop=end
+      }
+      while(stop>start+1&&(openPunct.test(atoms[stop-1].ch)||closePunct.test(atoms[stop].ch)))stop--
+    }
+    rows.push(buildRow(start,stop))
+    start=stop
+    while(start<atoms.length&&atoms[start].ch===' ')start++
+  }
+  return rows
+}
+
+function layoutParsed(c:Pen,parsed:ParsedDialogue,size:number,limit:number):RichRow[]{
+  const out:RichRow[]=[]
+  const indent=20
+  for(const p of parsed.paragraphs){
+    if(p.kind==='plain'){
+      font(c,size,500)
+      const lines=dialogueLines(c,p.text,limit)
+      let cursor=0
+      for(const rowText of lines){
+        const idx=Math.max(cursor,p.text.indexOf(rowText,cursor))
+        cursor=idx+rowText.length
+        const rawStart=p.rawStart+[...p.text.slice(0,idx)].length
+        const w=c.measureText(rowText).width
+        out.push({runs:rowText?[{kind:'speech',chip:false,text:rowText,rawStart,textWidth:w,padX:0,gapLeft:0}]:[],width:w})
+      }
+    }else if(p.kind==='block'){
+      const bSize=p.blockKind==='action'?Math.max(27,size-2):Math.max(28,size-1)
+      font(c,bSize,480)
+      const lines=dialogueLines(c,p.text,limit-indent)
+      let cursor=0
+      for(const rowText of lines){
+        const idx=Math.max(cursor,p.text.indexOf(rowText,cursor))
+        cursor=idx+rowText.length
+        const rawStart=p.rawStart+[...p.text.slice(0,idx)].length
+        const w=c.measureText(rowText).width
+        out.push({block:p.blockKind,
+          runs:rowText?[{kind:p.blockKind,chip:false,text:rowText,rawStart,textWidth:w,padX:0,gapLeft:0}]:[],
+          width:indent+w})
+      }
+    }else{
+      out.push(...wrapMixedAtoms(c,p.atoms,size,limit))
+    }
+  }
+  return out
+}
+
+export function textLayout(c:Pen,text:string,fontSize:number,small:boolean,illustration=false,limit=1642,speaker=''):TextBox{
+  const key=fontSize+'-'+small+'-'+illustration+'-'+limit+'-'+speaker+'-'+text
   const known=textCache.get(key)
   if(known)return known
+  const parsed=parseDialogue(text,speaker,limit)
   let size=[34,39,46][fontSize]+(small?4:0)
-  let rows:string[]=[]
-  for(;size>=30;size--){
+  if(!parsed){
+    let rows:string[]=[]
+    for(;size>=30;size--){
+      font(c,size,500)
+      rows=dialogueLines(c,text,limit)
+      if(rows.length<=4&&rows.length*size<168)break
+    }
+    const step=Math.min(64,Math.round(size*1.4))
+    const top=illustration?967-step*rows.length:Math.min(842,996-step*rows.length)
+    let cursor=0
+    const offsets=rows.map(row=>{
+      const start=Math.max(cursor,text.indexOf(row,cursor))
+      cursor=start+row.length
+      return [...text.slice(0,start)].length
+    })
     font(c,size,500)
-    rows=dialogueLines(c,text,limit)
-    if(rows.length<=4&&rows.length*size<168)break
+    const richRows:RichRow[]=rows.map((row,i)=>{
+      const w=c.measureText(row).width
+      return {runs:row?[{kind:'speech',chip:false,text:row,rawStart:offsets[i],textWidth:w,padX:0,gapLeft:0}]:[],width:w}
+    })
+    const item:TextBox={size,rows,offsets,step,top,richRows}
+    if(textCache.size>512)textCache.clear()
+    textCache.set(key,item)
+    return item
+  }
+  let richRows:RichRow[]=[]
+  for(;size>=30;size--){
+    richRows=layoutParsed(c,parsed,size,limit)
+    if(richRows.length<=4&&richRows.length*size<168)break
   }
   const step=Math.min(64,Math.round(size*1.4))
-  // Keep the bottom of the line block fixed on full illustrations. This
-  // leaves the book, interlocked fingers and invitation above the subtitle.
-  const top=illustration?967-step*rows.length:Math.min(842,996-step*rows.length)
-  // Each row starts at its position in the manuscript. Do not let a hidden
-  // newline or a space trimmed by wrapping show the next phrase too early.
-  let cursor=0
-  const offsets=rows.map(row=>{
-    const start=Math.max(cursor,text.indexOf(row,cursor))
-    cursor=start+row.length
-    return [...text.slice(0,start)].length
-  })
-  const item={size,rows,offsets,step,top}
+  const top=illustration?967-step*richRows.length:Math.min(842,996-step*richRows.length)
+  const rows=richRows.map(r=>r.runs.map(u=>u.text).join(''))
+  const offsets=richRows.map(r=>r.runs[0]?.rawStart??0)
+  const item:TextBox={size,rows,offsets,step,top,badge:parsed.badge,richRows}
   if(textCache.size>512)textCache.clear()
   textCache.set(key,item)
   return item
@@ -126,7 +361,7 @@ export function textLayout(c:Pen,text:string,fontSize:number,small:boolean,illus
 
 function words(s:Surface,box:TextBox){
   const {c,v}=s,{frame:f}=v
-  const {size,step,rows,top}=box
+  const {size,step,richRows,top,badge}=box
   const name=character(v)?.displayName||''
   const showName=f.speaker!=='narrator'
   const tint=showName?colorOf(v):gold
@@ -135,7 +370,7 @@ function words(s:Surface,box:TextBox){
   const depth=.5+p.panel*.0048
   const shade=(alpha:number)=>'rgba(12,16,38,'+clamp(depth*alpha)+')'
   const hasVoice=!!f.voice||!!f.sound.replay
-  const captionOnly=f.cg&&!showName&&!hasVoice&&!thought(v)
+  const captionOnly=f.cg&&!showName&&!hasVoice&&!thought(v)&&!badge
   const startY=top-(captionOnly?61:f.cg?117:143)
   const anchor=(top-(captionOnly?-6:28)-startY)/(H-startY)
   const aside=f.shot.captionWidth
@@ -193,28 +428,75 @@ function words(s:Surface,box:TextBox){
   }
   const heart=!!thought(v)
   const u=aside?l+aside:heart?1573:1808
-  if(!captionOnly)line(c,end,top-15,u,top-15,linear(c,end,0,u,0,tint+'bf',tint+'21','#ffd8cc4f'),1.35)
+  if(badge){
+    font(c,22,560)
+    const bw=Math.ceil(c.measureText(badge.label).width)+46,bh=36,bx=end+2,by=top-15
+    if(bx+bw<=u-20){
+      const [bg,edge,fg,mark]=badge.kind==='thought'?['#20264ae3','#aebef08c','#dce6ff','#c5d4ff']:
+        badge.kind==='channel'?['#152d3be3','#7be0c38c','#cdfaf0','#7ef2c9']:
+        ['#26223ee3','#f0c48a88','#f4e4cd','#f3c68b']
+      panel(c,bx,by-bh/2,bw,bh,18,bg,edge,1.25)
+      if(badge.kind==='thought')star(c,bx+18,by,6.5,mark)
+      else dot(c,bx+18,by,4.5,mark)
+      const letters=[...badge.label]
+      const shown=badge.typed&&!v.full?letters.slice(0,clamp(Math.floor(v.visible-badge.rawStart),0,letters.length)).join(''):badge.label
+      label(c,shown,bx+31,by+1,22,fg,560)
+      end=bx+bw+14
+    }
+  }
+  if(!captionOnly&&end<u-8)line(c,end,top-15,u,top-15,linear(c,end,0,u,0,tint+'bf',tint+'21','#ffd8cc4f'),1.35)
   if(heart){
     const hot=s.hot.add('heart','倾听心声',1597,top-48,205,67)
     panel(c,1599,top-42,200,54,28,hot?'#fff6ed':'#29243fca',tint,1.5)
     icon(c,'heart',1634,top-15,25,hot?ink:tint)
     label(c,'倾听心声',1717,top-14,25,hot?ink:tint,600,'center')
   }else if(!captionOnly)star(c,u+3,top-15,6,tint)
-  c.shadowColor='#06081bba';c.shadowBlur=4;c.shadowOffsetY=2
-  for(const [i,row] of rows.entries()){
-    const letters=[...row]
-    const left=v.visible-box.offsets[i]
-    const copy=letters.slice(0,Math.max(0,Math.floor(left))).join('')
-    label(c,copy,l,top+step*(.5+i)+7,size,'#fffcfb',500)
+  const visible=v.full?Infinity:v.visible
+  for(const [i,row] of richRows.entries()){
+    const firstRaw=row.runs[0]?.rawStart
+    if(firstRaw===undefined||visible<=firstRaw)continue
+    const cy=top+step*(.5+i)+7
+    let curX=l
+    if(row.block){
+      const barH=Math.round(size*.86)
+      c.shadowColor='transparent'
+      panel(c,l+1,cy-barH/2-1,3.6,barH,2,row.block==='action'?'#f0c48ab8':'#b4c5f6b8')
+      curX=l+20
+    }
+    for(const run of row.runs){
+      const letters=[...run.text]
+      const count=visible===Infinity?letters.length:clamp(Math.floor(visible-run.rawStart),0,letters.length)
+      if(count<=0)break
+      curX+=run.gapLeft
+      const copy=count===letters.length?run.text:letters.slice(0,count).join('')
+      if(run.chip){
+        const chipSize=Math.max(26,size-3)
+        font(c,chipSize,500)
+        const copyW=count===letters.length?run.textWidth:c.measureText(copy).width
+        const boxW=copyW+run.padX*2,boxH=Math.round(size*.96)
+        c.shadowColor='transparent'
+        panel(c,curX,cy-boxH/2-1,boxW,boxH,10,'#1d2648de','#e8c48e66',1.2)
+        c.shadowColor='#06081b99';c.shadowBlur=3;c.shadowOffsetY=1
+        label(c,copy,curX+run.padX,cy,chipSize,'#eadcc7',500)
+        curX+=run.padX*2+run.textWidth
+      }else{
+        const runSize=row.block==='action'?Math.max(27,size-2):row.block==='thought'?Math.max(28,size-1):size
+        const runWeight=row.block?480:500
+        const runColor=run.kind==='action'?'#cfd9f0':run.kind==='thought'?'#d8e4fb':'#fffcfb'
+        c.shadowColor='#06081bba';c.shadowBlur=4;c.shadowOffsetY=2
+        label(c,copy,curX,cy,runSize,runColor,runWeight)
+        curX+=run.textWidth
+      }
+    }
   }
   c.restore()
   if(v.auto||v.skip){
-    const badge=v.auto?'自动阅读中':'快进已读中'
+    const badgeText=v.auto?'自动阅读中':'快进已读中'
     star(c,1702,1028,7,peach)
-    label(c,badge,1720,1029,23,peach,560)
+    label(c,badgeText,1720,1029,23,peach,560)
   }else if(v.full&&!v.story.options.length){
     const dy=p.motion?Math.sin(v.time*3.72)*4:0
-    icon(c,'next',1833,top+step*rows.length+10+dy,32,tint)
+    icon(c,'next',1833,top+step*richRows.length+10+dy,32,tint)
   }
 }
 
@@ -308,7 +590,7 @@ export function reading(s:Surface) {
     return
   }
   if(!v.full||!v.story.options.length)s.hot.add('advance',v.full?'继续阅读':'显示完整台词',0,0,W,H)
-  const box=textLayout(c,v.frame.text,v.saves.prefs.font,v.small,!!v.frame.cg,v.frame.shot.captionWidth)
+  const box=textLayout(c,v.frame.text,v.saves.prefs.font,v.small,!!v.frame.cg,v.frame.shot.captionWidth,v.frame.speaker)
   if(v.frame.shot.photos)thumbnails(s,box.top)
   props(s,box.top)
   topBar(s)

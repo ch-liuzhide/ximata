@@ -296,7 +296,7 @@
       ],
       "choices": [
         {
-          "label": "「我想先告诉你，我也舍不得。」",
+          "label": "「实话跟你说，这套房我也舍不得卖。」",
           "next": "c02_n019_key",
           "effects": {
             "flags": [
@@ -305,7 +305,7 @@
           }
         },
         {
-          "label": "「那咱们现在就试试吵一架。」",
+          "label": "「那咱们现在就先演习吵一架试试。」",
           "next": "c02_n019_argue"
         }
       ]
@@ -531,7 +531,7 @@
       },
       "choices": [
         {
-          "label": "只换明早一班，让{{qwen}}叫我",
+          "label": "只换明早一班，让{{qwen}}先接麦叫我起床",
           "tag": "换{{qwen}}接早班 · 算力 −3",
           "effects": {
             "affection": {
@@ -546,7 +546,7 @@
           "next": "c02_n025"
         },
         {
-          "label": "还让{{chatgpt}}先接，九点跟{{qwen}}喝茶",
+          "label": "还让{{chatgpt}}先接麦，九点再跟{{qwen}}喝茶",
           "tag": "早饭照约 · 算力 +2",
           "effects": {
             "affection": {
@@ -626,7 +626,7 @@
       ],
       "choices": [
         {
-          "label": "试挂十九张。周日看房，签字前能撤",
+          "label": "先试挂房源约周日看房，签字前随时能撤",
           "effects": {
             "affection": {
               "claude": 2,
@@ -642,7 +642,7 @@
           "tag": "算力 −3"
         },
         {
-          "label": "不挂了。今晚就试着拆开来读",
+          "label": "不挂牌卖房了，按{{deepseek}}的法子把工程拆开读",
           "effects": {
             "affection": {
               "claude": 1,
@@ -1369,7 +1369,7 @@
           "next": "c02_n068"
         },
         {
-          "label": "先理笔记，商量八点半看画、九点半听广播",
+          "label": "实说八点要先理笔记，跟她俩商量各顺延半小时",
           "tag": "坦诚说明安排 · 本人愿意才占下钟点 · 算力不变",
           "effects": {
             "affection": {
@@ -1545,7 +1545,7 @@
           "next": "c02_n075_reply"
         },
         {
-          "label": "先划掉两个八点，再好好道歉",
+          "label": "先划掉日历上两条八点的约，把决定权还给她们",
           "next": "c02_n075_cancel"
         }
       ]
@@ -3882,7 +3882,7 @@
       },
       "choices": [
         {
-          "label": "写五行查询，自己核完两份表",
+          "label": "敲五行去重代码快速核完表，准点去见{{doubao}}",
           "tag": "批量核对需算力 68",
           "condition": {
             "minCompute": 68
@@ -3898,7 +3898,7 @@
           "next": "c02_n120"
         },
         {
-          "label": "告诉{{doubao}}晚二十分钟，陪同事查完",
+          "label": "跟{{doubao}}说晚到二十分钟，留下陪同事逐行查完",
           "effects": {
             "affection": {
               "doubao": 2
@@ -3907,7 +3907,7 @@
           "next": "c02_n123"
         },
         {
-          "label": "拿这三秒教他一招，剩下的交给他",
+          "label": "拿跨端重复那行教会同事，剩下的交给他自己查",
           "effects": {
             "affection": {
               "doubao": 2
@@ -4546,11 +4546,11 @@
       ],
       "choices": [
         {
-          "label": "我先讲，有问题就打断我",
+          "label": "我先从合单规则讲起，有跳步你就打断我",
           "next": "c02_n151_demo"
         },
         {
-          "label": "请她挑最难懂的一句，现场改",
+          "label": "请她挑点单页上最含糊的一句提示，现场改",
           "next": "c02_n151_pick",
           "effects": {
             "flags": [
@@ -4972,7 +4972,7 @@
           "next": "c02_n163"
         },
         {
-          "label": "「旧电脑还能用吗？」我替他掐表试读",
+          "label": "写「旧电脑还能用吗？」，并约好帮她掐表试读",
           "tag": "周四午休，掐表试读改过的第一页",
           "effects": {
             "affection": {
@@ -5836,7 +5836,7 @@
       ],
       "choices": [
         {
-          "label": "先看那封回信",
+          "label": "先点开{{alec}}那封未读回信看看",
           "effects": {
             "affection": {
               "chatgpt": 2
@@ -5845,7 +5845,7 @@
           "next": "c02_n200"
         },
         {
-          "label": "先看画。怎么像只有角的小鸭子？",
+          "label": "先不急着看信，把练习册转过来让我验验画",
           "effects": {
             "affection": {
               "chatgpt": 2
@@ -6140,7 +6140,7 @@
       },
       "choices": [
         {
-          "label": "把桌钟转过去，给她添点热水",
+          "label": "把桌钟转向墙不看时间，给她兑点热水多坐会儿",
           "tag": "兑半杯热水 · 需心态 ≥ 66",
           "condition": {
             "minSanity": 66
@@ -6155,7 +6155,7 @@
           "next": "c02_n216"
         },
         {
-          "label": "把杯子放回去，问她凉不凉",
+          "label": "松手把杯子放回她面前，问水凉没凉、再去烧点",
           "tag": "另烧一壶",
           "effects": {
             "affection": {
@@ -6457,8 +6457,8 @@
       ],
       "choices": [
         {
-          "label": "听故事、读一页、花点闲钱",
-          "tag": "{{chatgpt}}、{{claude}}、{{deepseek}}",
+          "label": "先看{{chatgpt}}、{{claude}}或{{deepseek}}这边",
+          "tag": "讲故事 · 念一页书 · 花点闲钱（下一步单选一人）",
           "effects": {
             "affection": {
               "chatgpt": 2,
@@ -6469,8 +6469,8 @@
           "next": "c02_n228"
         },
         {
-          "label": "拍合照、录广播、看漫画",
-          "tag": "{{gemini}}、{{grok}}、{{doubao}}",
+          "label": "先看{{gemini}}、{{grok}}或{{doubao}}这边",
+          "tag": "拍合照 · 录广播 · 看漫画（下一步单选一人）",
           "effects": {
             "affection": {
               "gemini": 2,
@@ -6481,8 +6481,8 @@
           "next": "c02_n229"
         },
         {
-          "label": "喝茶、翻工程笔记",
-          "tag": "{{qwen}}、{{claude}}",
+          "label": "先看{{qwen}}，或还在喝水的{{claude}}",
+          "tag": "四号桌喝茶 · 念工程笔记（下一步单选一人）",
           "effects": {
             "affection": {
               "qwen": 3,
@@ -6699,7 +6699,7 @@
           "next": "c02_invite_photo_name"
         },
         {
-          "label": "{{grok}}，明晚一起录广播，录完别走",
+          "label": "约{{grok}}明晚录完群播后，散场留下独处",
           "tag": "确认单独邀约",
           "effects": {
             "affection": {
@@ -6873,7 +6873,7 @@
       ],
       "choices": [
         {
-          "label": "{{qwen}}，明晚四号桌，咱俩只点自己想喝的茶",
+          "label": "填上{{qwen}}早上留的空位，约她明晚散场喝茶",
           "tag": "确认单独邀约",
           "effects": {
             "affection": {

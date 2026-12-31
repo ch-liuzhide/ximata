@@ -6,6 +6,7 @@ import {icon,type Icon} from './icons'
 import {clamp,dot,ellipsis,face,fade,fit,font,glow,gold,H,ink,label,line,linear,panel,peach,
   pearl,rectangle,song,star,tracked,W,white,wrap,type Pen} from './ink'
 import {character,colorOf,dateString,displayPlace,latestChoice,pad,pageSize,thought,type Screen,type Surface} from './screen'
+import {formatHistoryText,type CueBadge} from './reading'
 import {artwork,drawBackdrop,drawCast} from './stage'
 
 function heading(s:Surface,title:string,meta=''){
@@ -181,20 +182,41 @@ function album(s:Surface) {
   pages(s,Math.ceil(keys.length/pageSize(v)),tab==='music'?'在故事里听过的音乐，可以在这里循环播放。':tab==='endings'?'打开已收集的结局，可以重读最后一幕。':'看过的插画会自动收进手册。打开后轻触画面即可隐藏按钮。')
 }
 
+export interface HistoryRowSpan {text:string;kind:'speech'|'thought'|'action'}
 export function historyRows(c:Pen,v:Screen,index=v.index) {
-  const result:{i:number;lines:string[];decision?:string[];y:number;h:number}[]=[]
+  const result:{i:number;lines:string[];spans:HistoryRowSpan[][];badge?:CueBadge;decision?:string[];y:number;h:number}[]=[]
   let y=910
   for(let i=v.story.pages.length-index-1;i>=0;i--){
     const page=v.story.pages[i]
     font(c,30,510)
     const onScreen=deviceCopy(v.game.shots.nodes[page.key]?.device)
-    const lines=wrap(c,onScreen?onScreen+'\n'+page.text:page.text,1137)
+    const formatted=formatHistoryText(page.text,page.speaker)
+    const fullClean=onScreen?onScreen+'\n'+formatted.clean:formatted.clean
+    const fullKinds:('speech'|'thought'|'action')[]=onScreen?[...[...onScreen].map(()=>'action' as const),'speech' as const,...formatted.kinds]:formatted.kinds
+    const lines=wrap(c,fullClean,1137)
+    const fullChars=[...fullClean]
+    let cursor=0
+    const spans:HistoryRowSpan[][]=lines.map(row=>{
+      const rowChars=[...row]
+      while(cursor<fullChars.length&&(fullChars[cursor]===' '||fullChars[cursor]==='\n')&&rowChars[0]!==fullChars[cursor])cursor++
+      const rowSpans:HistoryRowSpan[]=[]
+      let j=0
+      while(j<rowChars.length){
+        const kind=fullKinds[cursor+j]||'speech'
+        let k=j+1
+        while(k<rowChars.length&&(fullKinds[cursor+k]||'speech')===kind)k++
+        rowSpans.push({text:rowChars.slice(j,k).join(''),kind})
+        j=k
+      }
+      cursor+=rowChars.length
+      return rowSpans
+    })
     font(c,26,550)
     const decision=page.selection?wrap(c,'已选  '+page.selection,1100):undefined
     const h=Math.max(122,54+lines.length*43+(decision?decision.length*36+15:0))
     y-=h
     if(y<190)break
-    result.unshift({i,lines,decision,y,h})
+    result.unshift({i,lines,spans,badge:formatted.badge,decision,y,h})
   }
   return result
 }
@@ -202,11 +224,35 @@ function history(s:Surface){
   const {v,c}=s
   heading(s,'对话回顾','回到先前的选择时，进度和数值会一起回到当时')
   const rows=historyRows(c,v)
-  for(const {i,lines,decision,y,h} of rows){
+  for(const {i,lines,spans,badge,decision,y,h} of rows){
     const p=v.story.pages[i],speaker=character(v,p.speaker,p.node)
     line(c,122,y+h,1787,y+h,'#a0b0d530')
     label(c,speaker?.displayName||'',120,y+48,30,colorOf(v,p.speaker),600,'left',190)
-    lines.forEach((t,k)=>label(c,t,326,y+48+k*43,30,white,510))
+    if(badge){
+      font(c,19,540)
+      const tag=ellipsis(c,badge.label,158)
+      const bw=Math.ceil(c.measureText(tag).width)+24
+      const [bg,edge,fg]=badge.kind==='thought'?['#202648d8','#aebef070','#d8e4ff']:
+        badge.kind==='channel'?['#152d3bd8','#7be0c370','#c8faf0']:
+        ['#26223ed8','#f0c48a70','#f2e2ca']
+      panel(c,120,y+72,bw,28,14,bg,edge,1)
+      label(c,tag,120+bw/2,y+87,19,fg,540,'center')
+    }
+    spans.forEach((rowSpans,k)=>{
+      let cx=326
+      const ry=y+48+k*43
+      const pureBlock=rowSpans.length===1&&rowSpans[0].kind!=='speech'
+      if(pureBlock){
+        panel(c,326,ry-13,3,26,1.5,rowSpans[0].kind==='action'?'#f0c48aa8':'#b4c5f6a8')
+        cx=340
+      }
+      for(const sp of rowSpans){
+        const color=sp.kind==='action'?'#e7d3b4':sp.kind==='thought'?'#d4e1fb':white
+        label(c,sp.text,cx,ry,30,color,sp.kind==='speech'?510:480)
+        font(c,30,sp.kind==='speech'?510:480)
+        cx+=c.measureText(sp.text).width
+      }
+    })
     if(decision)decision.forEach((t,k)=>label(c,t,326,y+61+lines.length*43+k*36,26,gold,550))
     if(v.game.voice[p.key]||v.game.score.nodes[p.key]?.replay)circleButton(s,'again-'+i,'重听 '+p.text,'replay',1530,y+h/2,59)
     if(i<v.story.pages.length-1)button(s,'jump-'+i,'回到这里',1604,y+h/2-31,171,62,undefined,false,false,26)
@@ -270,7 +316,7 @@ function thoughts(s:Surface){
     }
     y+=12
   }
-  label(c,'仅玩家可见',959,850,25,pearl,500,'center')
+  label(c,'未说出口的心里话',959,850,25,pearl,500,'center')
 }
 
 function help(s:Surface){

@@ -72,10 +72,10 @@ const required = list('bg_office_canteen_day bg_noodle_shop_night bg_metro_car_d
   'bg_1704_pillow_day bg_1704_basin_day bg_metro_car_rain bg_corner_store_rain bg_storefront_night',
   'bg_home_corridor_rain bg_home_delivery_night bg_1704_counter_night',
   'bg_sandbox_deepseek_pantry bg_sandbox_doubao_hearth bg_1704_counter_day bg_home_landing_night',
-  'bg_1704_mirror_day bg_rental_desk_day bg_rental_desk_night bg_private_moment_day',
+  'bg_1704_mirror_day bg_rental_desk_day bg_rental_desk_night',
   'bg_1704_foyer_day bg_1704_foyer_night bg_1704_lounge_night bg_1704_table_day bg_1704_table_night',
   'bg_rental_desk_powered_day bg_rental_desk_powered_night',
-  'bg_private_moment_rain bg_1704_lamplight_night bg_east_bay_afternoon bg_east_bay_beach',
+  'bg_1704_lamplight_night bg_east_bay_afternoon bg_east_bay_beach',
   'bg_rooftop_dusk bg_rooftop_cloudy bg_cafe_glazing_dusk bg_cafe_corner_day bg_cafe_night',
   'bg_audit_room_night bg_edge_room_night bg_hangzhou_desk_night bg_garage_study_dusk bg_starport_radio_dusk')
 for(const id of all) {
@@ -191,8 +191,7 @@ for(const id of all) {
     }
     const attachment=shot.device?.photo?.plate
     if(attachment){
-      assert.equal(id,'c01_n145')
-      assert.equal(frame.plate,'bg_overpass_dusk')
+      assert(game.backgrounds[attachment],id+' invalid attachment '+attachment)
       assert(images.includes(game.backgrounds[attachment]),id+' attachment not prefetched')
     }
     const detail=shot.lcd
