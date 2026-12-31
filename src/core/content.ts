@@ -39,8 +39,19 @@ export interface Device {
   detail:string
   entries:[number,string,string][]
 }
+export interface ScreenOverlay {
+  kind:'audit'|'interference'|'crt'|'starport'|'hangzhou'|'desk_left'|'desk_main'|'declaration'|'recommend'
+  stage?:number
+  title?:string
+  badge?:string
+  status?:string
+  rows?:[string,string,string?][]
+  lines?:string[]
+  mark?:'alert'|'cross'|'shatter'|'paused'|'lock'|'stars'
+}
 export interface Shot {
   photos?:string
+  screen?:ScreenOverlay
   // A detail enlarged by the simulated monitor. Ranges use source pixels.
   lcd?:{sprite:string;box:[number,number,number,number];shake?:boolean;crown?:[number,number,number,string]}
   scale?:number

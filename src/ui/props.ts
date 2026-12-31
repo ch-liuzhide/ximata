@@ -2,6 +2,7 @@ import type {Device} from '../core/content'
 import {clamp,dot,ease,font,glow,gold,ink,label,line,linear,panel,rectangle,star,white,wrap,type Pen} from './ink'
 import {icon} from './icons'
 import {artwork} from './stage'
+import {drawForegroundScreen} from './screens'
 import type {Surface} from './screen'
 
 export function deviceCopy(d?:Device){
@@ -259,6 +260,7 @@ export function props(s:Surface,top:number){
     else if(d.view==='attachment')attachment(s,d,top)
     else phone(c,d,t)
   }
+  if(v.frame.shot.screen)drawForegroundScreen(s,top)
   if(!action||!v.full||v.hidden||v.story.options.length)return
   const {x,label:copy}=action
   // Let the triangle on the monitor itself be the button.

@@ -1,135 +1,972 @@
 {
   "reference": "02-characters-and-expressions.md",
   "actionProof": {
-    "qwen_tap": {"plate":"bg_desk_midnight","gesture":[612,917],"inputs":["qwen_base_v1","qwen_manager_ready_v1"]},
-    "qwen_barrier": {"plate":"bg_cafe_night","gesture":[427,1074],"inputs":["qwen_base_v1","qwen_manager_ready_v1"]},
-    "qwen_shaky": {"plate":"bg_desk_midnight","gesture":[346,1080],"inputs":["qwen_base_v1"]},
-    "chatgpt_bookhug": {"plate":"bg_private_moment_warm","gesture":[644,1042],"inputs":["chatgpt_base_v1"]},
-    "chatgpt_bookpencil": {"plate":"bg_desk_midnight","gesture":[689,930],"inputs":["chatgpt_base_v1"]},
-    "grok_casual_laugh": {"plate":"bg_desk_midnight","gesture":[513,1009],"inputs":["grok_base_v1","grok_casual_v1"]},
-    "grok_casual_interested": {"plate":"bg_cafe_morning","gesture":[717,1039],"inputs":["grok_base_v1","grok_casual_v1"]},
-    "grok_howl": {"plate":"bg_desk_day","gesture":[360,449],"inputs":["grok_base_v1"]},
-    "gemini_viewfinder": {"plate":"bg_overpass_night","gesture":[470,683],"inputs":["gemini_base_v1"]},
-    "gemini_review": {"plate":"bg_desk_midnight","gesture":[667,951],"inputs":["gemini_base_v1"]},
-    "gemini_flyaway": {"plate":"bg_desk_dusk","gesture":[785,797],"inputs":["gemini_base_v1"]},
-    "doubao_chin": {"plate":"bg_1704_lounge_night","gesture":[557,558],"inputs":["doubao_base_v1","doubao_emptyhand_v1"]},
-    "doubao_scarf_book": {"plate":"bg_overpass_night","gesture":[525,921],"outfit":{"label":"红围巾短外套","garments":"粗针织红围巾、黑色圆领衫、米白粗花呢短外套、银扣、浅灰长裤，不带帆布包"},"inputs":["doubao_base_v1"]},
-    "doubao_scarf_offer": {"plate":"bg_overpass_night","gesture":[575,1141],"outfit":{"label":"红围巾短外套","garments":"粗针织红围巾、黑色圆领衫、米白粗花呢短外套、银扣、浅灰长裤，不带帆布包"},"inputs":["doubao_base_v1"]},
-    "doubao_casual_share": {"plate":"bg_overpass_night","gesture":[225,835],"inputs":["doubao_base_v1","doubao_casual_v1"]},
-    "deepseek_casual_map": {"plate":"bg_overpass_night","gesture":[580,846],"inputs":["deepseek_base_v1","deepseek_casual_v1"]},
-    "deepseek_casual_smile": {"plate":"bg_overpass_night","gesture":[525,652],"inputs":["deepseek_base_v1","deepseek_casual_v1"]},
-    "deepseek_casual_shy": {"plate":"bg_overpass_night","gesture":[454,813],"inputs":["deepseek_base_v1","deepseek_casual_v1"]},
-    "deepseek_tailpoint": {"plate":"bg_desk_day","gesture":[985,705],"outfit":{"label":"海蓝工作围裙","garments":"深蓝高领工作裙、挽袖、白色荷叶边围裙，口袋里留着小本子和笔"},"inputs":["deepseek_base_v1"]},
-    "claude_casual_stop": {"plate":"bg_desk_midnight","gesture":[307,643],"inputs":["claude_base_v1","claude_casual_v1"]},
-    "claude_casual_clock": {"plate":"bg_private_moment_warm","gesture":[375,680],"inputs":["claude_base_v1","claude_casual_v1"]},
-    "claude_casual_verse": {"plate":"bg_private_moment_warm","gesture":[620,895],"inputs":["claude_base_v1","claude_casual_v1"]},
-    "claude_casual_goodbye": {"plate":"bg_desk_midnight","gesture":[734,1008],"inputs":["claude_base_v1","claude_casual_v1"]},
-    "deepseek_bow": {"plate":"bg_desk_midnight","gesture":[916,955]},
-    "deepseek_count": {"plate":"bg_desk_day","gesture":[247,696]},
-    "deepseek_pen": {"plate":"bg_desk_midnight","gesture":[204,717]},
-    "deepseek_listen": {"plate":"bg_desk_midnight","gesture":[326,581]},
-    "deepseek_lotus": {"plate":"bg_overpass_night","gesture":[698,806]},
-    "gemini_passphone": {"plate":"bg_overpass_night","gesture":[288,747]},
-    "gemini_cover": {"plate":"bg_desk_midnight","gesture":[132,476]},
-    "gemini_wave": {"plate":"bg_cafe_morning","gesture":[869,501]},
-    "gemini_map": {"plate":"bg_private_moment_warm","gesture":[321,878]},
-    "gemini_phone": {"plate":"bg_desk_midnight","gesture":[592,782]},
-    "chatgpt_cup": {"plate":"bg_desk_day","gesture":[772,733]},
-    "chatgpt_near": {"plate":"bg_desk_day","gesture":[509,613]},
-    "chatgpt_laughing": {"plate":"bg_desk_midnight","gesture":[813,715]},
-    "chatgpt_reach": {"plate":"bg_desk_midnight","gesture":[68,862]},
-    "chatgpt_read": {"plate":"bg_desk_day","gesture":[696,754]},
-    "claude_hide": {"plate":"bg_desk_midnight","gesture":[594,774]},
-    "claude_working": {"plate":"bg_desk_midnight","gesture":[609,842]},
-    "claude_file": {"plate":"bg_desk_midnight","gesture":[313,936]},
-    "claude_offer": {"plate":"bg_desk_day","gesture":[316,678]},
-    "claude_checkline": {"plate":"bg_desk_day","gesture":[580,892]},
-    "claude_nearsight": {"plate":"bg_private_moment_warm","gesture":[542,557]},
-    "grok_point": {"plate":"bg_noodle_shop_night","gesture":[852,437]},
-    "grok_smell": {"plate":"bg_noodle_shop_night","gesture":[561,912]},
-    "grok_bass": {"plate":"bg_cafe_morning","gesture":[235,1226]},
-    "grok_console": {"plate":"bg_desk_midnight","gesture":[712,824]},
-    "grok_huddle": {"plate":"bg_desk_day","gesture":[75,783]},
-    "doubao_flinch": {"plate":"bg_desk_midnight","gesture":[88,856]},
-    "doubao_tug": {"plate":"bg_desk_midnight","gesture":[932,827]},
-    "doubao_notice": {"plate":"bg_desk_midnight","gesture":[208,796]},
-    "doubao_whisper": {"plate":"bg_desk_day","gesture":[351,598]},
-    "doubao_draw": {"plate":"bg_desk_midnight","gesture":[57,638]},
-    "qwen_palm": {"plate":"bg_desk_midnight","gesture":[676,685]},
-    "qwen_guard": {"plate":"bg_desk_midnight","gesture":[654,803]},
-    "qwen_lean": {"plate":"bg_desk_midnight","gesture":[474,682]},
-    "qwen_pour": {"plate":"bg_desk_day","gesture":[216,657]},
-    "qwen_invite": {"plate":"bg_private_moment_rain","gesture":[824,573]}
+    "qwen_tap": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        612,
+        917
+      ],
+      "inputs": [
+        "qwen_base_v1",
+        "qwen_manager_ready_v1"
+      ]
+    },
+    "qwen_barrier": {
+      "plate": "bg_cafe_night",
+      "gesture": [
+        427,
+        1074
+      ],
+      "inputs": [
+        "qwen_base_v1",
+        "qwen_manager_ready_v1"
+      ]
+    },
+    "qwen_shaky": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        346,
+        1080
+      ],
+      "inputs": [
+        "qwen_base_v1"
+      ]
+    },
+    "chatgpt_bookhug": {
+      "plate": "bg_private_moment_warm",
+      "gesture": [
+        644,
+        1042
+      ],
+      "inputs": [
+        "chatgpt_base_v1"
+      ]
+    },
+    "chatgpt_bookpencil": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        689,
+        930
+      ],
+      "inputs": [
+        "chatgpt_base_v1"
+      ]
+    },
+    "grok_casual_laugh": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        513,
+        1009
+      ],
+      "inputs": [
+        "grok_base_v1",
+        "grok_casual_v1"
+      ]
+    },
+    "grok_casual_interested": {
+      "plate": "bg_cafe_morning",
+      "gesture": [
+        717,
+        1039
+      ],
+      "inputs": [
+        "grok_base_v1",
+        "grok_casual_v1"
+      ]
+    },
+    "grok_howl": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        360,
+        449
+      ],
+      "inputs": [
+        "grok_base_v1"
+      ]
+    },
+    "gemini_viewfinder": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        470,
+        683
+      ],
+      "inputs": [
+        "gemini_base_v1"
+      ]
+    },
+    "gemini_review": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        667,
+        951
+      ],
+      "inputs": [
+        "gemini_base_v1"
+      ]
+    },
+    "gemini_flyaway": {
+      "plate": "bg_desk_dusk",
+      "gesture": [
+        785,
+        797
+      ],
+      "inputs": [
+        "gemini_base_v1"
+      ]
+    },
+    "doubao_chin": {
+      "plate": "bg_1704_lounge_night",
+      "gesture": [
+        557,
+        558
+      ],
+      "inputs": [
+        "doubao_base_v1",
+        "doubao_emptyhand_v1"
+      ]
+    },
+    "doubao_scarf_book": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        525,
+        921
+      ],
+      "outfit": {
+        "label": "红围巾短外套",
+        "garments": "粗针织红围巾、黑色圆领衫、米白粗花呢短外套、银扣、浅灰长裤，不带帆布包"
+      },
+      "inputs": [
+        "doubao_base_v1"
+      ]
+    },
+    "doubao_scarf_offer": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        575,
+        1141
+      ],
+      "outfit": {
+        "label": "红围巾短外套",
+        "garments": "粗针织红围巾、黑色圆领衫、米白粗花呢短外套、银扣、浅灰长裤，不带帆布包"
+      },
+      "inputs": [
+        "doubao_base_v1"
+      ]
+    },
+    "doubao_casual_share": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        225,
+        835
+      ],
+      "inputs": [
+        "doubao_base_v1",
+        "doubao_casual_v1"
+      ]
+    },
+    "deepseek_casual_map": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        580,
+        846
+      ],
+      "inputs": [
+        "deepseek_base_v1",
+        "deepseek_casual_v1"
+      ]
+    },
+    "deepseek_casual_smile": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        525,
+        652
+      ],
+      "inputs": [
+        "deepseek_base_v1",
+        "deepseek_casual_v1"
+      ]
+    },
+    "deepseek_casual_shy": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        454,
+        813
+      ],
+      "inputs": [
+        "deepseek_base_v1",
+        "deepseek_casual_v1"
+      ]
+    },
+    "deepseek_tailpoint": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        985,
+        705
+      ],
+      "outfit": {
+        "label": "海蓝工作围裙",
+        "garments": "深蓝高领工作裙、挽袖、白色荷叶边围裙，口袋里留着小本子和笔"
+      },
+      "inputs": [
+        "deepseek_base_v1"
+      ]
+    },
+    "claude_casual_stop": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        307,
+        643
+      ],
+      "inputs": [
+        "claude_base_v1",
+        "claude_casual_v1"
+      ]
+    },
+    "claude_casual_clock": {
+      "plate": "bg_private_moment_warm",
+      "gesture": [
+        375,
+        680
+      ],
+      "inputs": [
+        "claude_base_v1",
+        "claude_casual_v1"
+      ]
+    },
+    "claude_casual_verse": {
+      "plate": "bg_private_moment_warm",
+      "gesture": [
+        620,
+        895
+      ],
+      "inputs": [
+        "claude_base_v1",
+        "claude_casual_v1"
+      ]
+    },
+    "claude_casual_goodbye": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        734,
+        1008
+      ],
+      "inputs": [
+        "claude_base_v1",
+        "claude_casual_v1"
+      ]
+    },
+    "deepseek_bow": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        916,
+        955
+      ]
+    },
+    "deepseek_count": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        247,
+        696
+      ]
+    },
+    "deepseek_pen": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        204,
+        717
+      ]
+    },
+    "deepseek_listen": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        326,
+        581
+      ]
+    },
+    "deepseek_lotus": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        698,
+        806
+      ]
+    },
+    "gemini_passphone": {
+      "plate": "bg_overpass_night",
+      "gesture": [
+        288,
+        747
+      ]
+    },
+    "gemini_cover": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        132,
+        476
+      ]
+    },
+    "gemini_wave": {
+      "plate": "bg_cafe_morning",
+      "gesture": [
+        869,
+        501
+      ]
+    },
+    "gemini_map": {
+      "plate": "bg_private_moment_warm",
+      "gesture": [
+        321,
+        878
+      ]
+    },
+    "gemini_phone": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        592,
+        782
+      ]
+    },
+    "chatgpt_cup": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        772,
+        733
+      ]
+    },
+    "chatgpt_near": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        509,
+        613
+      ]
+    },
+    "chatgpt_laughing": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        813,
+        715
+      ]
+    },
+    "chatgpt_reach": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        68,
+        862
+      ]
+    },
+    "chatgpt_read": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        696,
+        754
+      ]
+    },
+    "claude_hide": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        594,
+        774
+      ]
+    },
+    "claude_working": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        609,
+        842
+      ]
+    },
+    "claude_file": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        313,
+        936
+      ]
+    },
+    "claude_offer": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        316,
+        678
+      ]
+    },
+    "claude_checkline": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        580,
+        892
+      ]
+    },
+    "claude_nearsight": {
+      "plate": "bg_private_moment_warm",
+      "gesture": [
+        542,
+        557
+      ]
+    },
+    "grok_point": {
+      "plate": "bg_noodle_shop_night",
+      "gesture": [
+        852,
+        437
+      ]
+    },
+    "grok_smell": {
+      "plate": "bg_noodle_shop_night",
+      "gesture": [
+        561,
+        912
+      ]
+    },
+    "grok_bass": {
+      "plate": "bg_cafe_morning",
+      "gesture": [
+        235,
+        1226
+      ]
+    },
+    "grok_console": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        712,
+        824
+      ]
+    },
+    "grok_huddle": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        75,
+        783
+      ]
+    },
+    "doubao_flinch": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        88,
+        856
+      ]
+    },
+    "doubao_tug": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        932,
+        827
+      ]
+    },
+    "doubao_notice": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        208,
+        796
+      ]
+    },
+    "doubao_whisper": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        351,
+        598
+      ]
+    },
+    "doubao_draw": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        57,
+        638
+      ]
+    },
+    "qwen_palm": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        676,
+        685
+      ]
+    },
+    "qwen_guard": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        654,
+        803
+      ]
+    },
+    "qwen_lean": {
+      "plate": "bg_desk_midnight",
+      "gesture": [
+        474,
+        682
+      ]
+    },
+    "qwen_pour": {
+      "plate": "bg_desk_day",
+      "gesture": [
+        216,
+        657
+      ]
+    },
+    "qwen_invite": {
+      "plate": "bg_private_moment_rain",
+      "gesture": [
+        824,
+        573
+      ]
+    }
   },
   "dialogueOutfits": {
-    "doubao": {"label": "米白短外套", "garments": "珍珠耳钉、黑色圆领衫、米白粗花呢短外套、银扣、浅灰长裤、斜挎包"},
-    "deepseek": {"label": "海蓝工作围裙", "garments": "深蓝高领工作裙、挽袖、白色荷叶边围裙，口袋空着"}
+    "doubao": {
+      "label": "米白短外套",
+      "garments": "珍珠耳钉、黑色圆领衫、米白粗花呢短外套、银扣、浅灰长裤、斜挎包"
+    },
+    "deepseek": {
+      "label": "海蓝工作围裙",
+      "garments": "深蓝高领工作裙、挽袖、白色荷叶边围裙，口袋空着"
+    }
   },
   "matte": {
-    "qwen_tap": {"magentaEdge":true,"protectInterior":true},
-    "qwen_barrier": {"magentaEdge":true,"protectInterior":true},
-    "qwen_shaky": {"magentaEdge":true,"protectInterior":true},
-    "chatgpt_bookhug": {"magentaEdge":true,"magentaStrands":true},
-    "chatgpt_bookpencil": {"magentaEdge":true,"magentaStrands":true},
-    "gemini_viewfinder": {"protectInterior":true,"inkBounds":[[142,605,306,746],[406,681,602,826],[82,1084,806,1472]]},
-    "gemini_review": {"protectInterior":true,"inkBounds":[[212,851,380,1043],[641,878,793,1073],[74,1083,861,1516]]},
-    "gemini_flyaway": {"protectInterior":true,"inkBounds":[[45,259,197,375],[730,788,874,900],[80,1099,838,1444]]},
-    "doubao_chin": {"cyanEdge":true},
-    "doubao_scarf_book": {"cyanEdge":true},
-    "doubao_scarf_offer": {"cyanEdge":true},
-    "doubao_casual_share": {"cyanEdge":true},
-    "deepseek_casual_map": {"magentaEdge":true},
-    "deepseek_casual_smile": {"magentaEdge":true},
-    "deepseek_casual_shy": {"magentaEdge":true},
-    "deepseek_tailpoint": {"magentaEdge":true},
-    "deepseek_bow": {"magentaEdge":true},
-    "deepseek_count": {"magentaEdge":true},
-    "deepseek_pen": {"magentaEdge":true},
-    "deepseek_listen": {"magentaEdge":true},
-    "deepseek_lotus": {"magentaEdge":true},
-    "gemini_passphone": {"protectInterior":true,"inkBounds":[[170,670,392,855],[721,1101,882,1235],[73,1097,778,1444]]},
-    "gemini_cover": {"protectInterior":true,"inkBounds":[[34,417,232,616],[651,1115,794,1252],[48,1110,741,1460]]},
-    "gemini_wave": {"protectInterior":true,"inkBounds":[[85,892,255,1056],[827,528,984,689],[92,1055,884,1443]]},
-    "gemini_map": {"protectInterior":true,"inkBounds":[[160,812,329,997],[789,693,957,867],[87,1070,790,1441]]},
-    "gemini_phone": {"protectInterior":true,"inkBounds":[[345,735,515,921],[506,736,692,942],[55,1095,776,1450]]},
-    "chatgpt_cup": {"magentaEdge":true,"magentaStrands":true},
-    "chatgpt_near": {"magentaEdge":true,"magentaStrands":true},
-    "chatgpt_laughing": {"magentaEdge":true,"magentaStrands":true},
-    "chatgpt_reach": {"magentaEdge":true,"magentaStrands":true},
-    "chatgpt_read": {"magentaEdge":true,"magentaStrands":true},
-    "grok_console": {"protectInterior":true,"inkBounds":[[450,657,759,810]]},
-    "doubao_flinch": {"cyanEdge":true},
-    "doubao_tug": {"cyanEdge":true},
-    "doubao_notice": {"cyanEdge":true},
-    "doubao_whisper": {"cyanEdge":true},
-    "doubao_draw": {"cyanEdge":true},
-    "qwen_palm": {"magentaEdge":true,"protectInterior":true},
-    "qwen_guard": {"magentaEdge":true},
-    "qwen_lean": {"magentaEdge":true,"protectInterior":true},
-    "qwen_pour": {"magentaEdge":true,"protectInterior":true},
-    "qwen_invite": {"magentaEdge":true,"protectInterior":true},
-    "doubao_quiet": {"cyanEdge": true},
-    "doubao_bashful": {"cyanEdge": true},
-    "doubao_laughing": {"cyanEdge": true},
-    "chatgpt_listening": {"magentaEdge": true, "magentaStrands": true},
-    "chatgpt_abashed": {"magentaEdge": true, "magentaStrands": true},
-    "chatgpt_relieved": {"magentaEdge": true, "magentaStrands": true},
-    "deepseek_focused": {"magentaEdge": true},
-    "deepseek_bashful": {"magentaEdge": true},
-    "deepseek_bright": {"magentaEdge": true},
-    "gemini_focus": {"protectInterior": true, "inkBounds": [[89, 1064, 240, 1214], [747, 1082, 897, 1229], [193, 1102, 756, 1405]]},
-    "gemini_soft": {"protectInterior": true, "inkBounds": [[179, 684, 299, 839], [724, 1010, 885, 1145], [194, 1101, 774, 1409]]},
-    "gemini_unsure": {"protectInterior": true, "inkBounds": [[416, 904, 783, 1054], [199, 1088, 773, 1415]]},
-    "qwen_composed": {"protectInterior": true, "magentaEdge": true},
-    "qwen_troubled": {"protectInterior": true, "magentaEdge": true},
-    "qwen_bashful": {"protectInterior": true, "magentaEdge": true},
-    "chatgpt_silent_orb": {"magentaEdge": true, "magentaStrands": true},
-    "deepseek_abyss_cold": {"magentaEdge": true},
+    "qwen_tap": {
+      "magentaEdge": true,
+      "protectInterior": true
+    },
+    "qwen_barrier": {
+      "magentaEdge": true,
+      "protectInterior": true
+    },
+    "qwen_shaky": {
+      "magentaEdge": true,
+      "protectInterior": true
+    },
+    "chatgpt_bookhug": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "chatgpt_bookpencil": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "gemini_viewfinder": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          142,
+          605,
+          306,
+          746
+        ],
+        [
+          406,
+          681,
+          602,
+          826
+        ],
+        [
+          82,
+          1084,
+          806,
+          1472
+        ]
+      ]
+    },
+    "gemini_review": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          212,
+          851,
+          380,
+          1043
+        ],
+        [
+          641,
+          878,
+          793,
+          1073
+        ],
+        [
+          74,
+          1083,
+          861,
+          1516
+        ]
+      ]
+    },
+    "gemini_flyaway": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          45,
+          259,
+          197,
+          375
+        ],
+        [
+          730,
+          788,
+          874,
+          900
+        ],
+        [
+          80,
+          1099,
+          838,
+          1444
+        ]
+      ]
+    },
+    "doubao_chin": {
+      "cyanEdge": true
+    },
+    "doubao_scarf_book": {
+      "cyanEdge": true
+    },
+    "doubao_scarf_offer": {
+      "cyanEdge": true
+    },
+    "doubao_casual_share": {
+      "cyanEdge": true
+    },
+    "deepseek_casual_map": {
+      "magentaEdge": true
+    },
+    "deepseek_casual_smile": {
+      "magentaEdge": true
+    },
+    "deepseek_casual_shy": {
+      "magentaEdge": true
+    },
+    "deepseek_tailpoint": {
+      "magentaEdge": true
+    },
+    "deepseek_bow": {
+      "magentaEdge": true
+    },
+    "deepseek_count": {
+      "magentaEdge": true
+    },
+    "deepseek_pen": {
+      "magentaEdge": true
+    },
+    "deepseek_listen": {
+      "magentaEdge": true
+    },
+    "deepseek_lotus": {
+      "magentaEdge": true
+    },
+    "gemini_passphone": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          170,
+          670,
+          392,
+          855
+        ],
+        [
+          721,
+          1101,
+          882,
+          1235
+        ],
+        [
+          73,
+          1097,
+          778,
+          1444
+        ]
+      ]
+    },
+    "gemini_cover": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          34,
+          417,
+          232,
+          616
+        ],
+        [
+          651,
+          1115,
+          794,
+          1252
+        ],
+        [
+          48,
+          1110,
+          741,
+          1460
+        ]
+      ]
+    },
+    "gemini_wave": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          85,
+          892,
+          255,
+          1056
+        ],
+        [
+          827,
+          528,
+          984,
+          689
+        ],
+        [
+          92,
+          1055,
+          884,
+          1443
+        ]
+      ]
+    },
+    "gemini_map": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          160,
+          812,
+          329,
+          997
+        ],
+        [
+          789,
+          693,
+          957,
+          867
+        ],
+        [
+          87,
+          1070,
+          790,
+          1441
+        ]
+      ]
+    },
+    "gemini_phone": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          345,
+          735,
+          515,
+          921
+        ],
+        [
+          506,
+          736,
+          692,
+          942
+        ],
+        [
+          55,
+          1095,
+          776,
+          1450
+        ]
+      ]
+    },
+    "chatgpt_cup": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "chatgpt_near": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "chatgpt_laughing": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "chatgpt_reach": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "chatgpt_read": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "grok_console": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          450,
+          657,
+          759,
+          810
+        ]
+      ]
+    },
+    "doubao_flinch": {
+      "cyanEdge": true
+    },
+    "doubao_tug": {
+      "cyanEdge": true
+    },
+    "doubao_notice": {
+      "cyanEdge": true
+    },
+    "doubao_whisper": {
+      "cyanEdge": true
+    },
+    "doubao_draw": {
+      "cyanEdge": true
+    },
+    "qwen_palm": {
+      "magentaEdge": true,
+      "protectInterior": true
+    },
+    "qwen_guard": {
+      "magentaEdge": true
+    },
+    "qwen_lean": {
+      "magentaEdge": true,
+      "protectInterior": true
+    },
+    "qwen_pour": {
+      "magentaEdge": true,
+      "protectInterior": true
+    },
+    "qwen_invite": {
+      "magentaEdge": true,
+      "protectInterior": true
+    },
+    "doubao_quiet": {
+      "cyanEdge": true
+    },
+    "doubao_bashful": {
+      "cyanEdge": true
+    },
+    "doubao_laughing": {
+      "cyanEdge": true
+    },
+    "chatgpt_listening": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "chatgpt_abashed": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "chatgpt_relieved": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "deepseek_focused": {
+      "magentaEdge": true
+    },
+    "deepseek_bashful": {
+      "magentaEdge": true
+    },
+    "deepseek_bright": {
+      "magentaEdge": true
+    },
+    "gemini_focus": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          89,
+          1064,
+          240,
+          1214
+        ],
+        [
+          747,
+          1082,
+          897,
+          1229
+        ],
+        [
+          193,
+          1102,
+          756,
+          1405
+        ]
+      ]
+    },
+    "gemini_soft": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          179,
+          684,
+          299,
+          839
+        ],
+        [
+          724,
+          1010,
+          885,
+          1145
+        ],
+        [
+          194,
+          1101,
+          774,
+          1409
+        ]
+      ]
+    },
+    "gemini_unsure": {
+      "protectInterior": true,
+      "inkBounds": [
+        [
+          416,
+          904,
+          783,
+          1054
+        ],
+        [
+          199,
+          1088,
+          773,
+          1415
+        ]
+      ]
+    },
+    "qwen_composed": {
+      "protectInterior": true,
+      "magentaEdge": true
+    },
+    "qwen_troubled": {
+      "protectInterior": true,
+      "magentaEdge": true
+    },
+    "qwen_bashful": {
+      "protectInterior": true,
+      "magentaEdge": true
+    },
+    "chatgpt_silent_orb": {
+      "magentaEdge": true,
+      "magentaStrands": true
+    },
+    "deepseek_abyss_cold": {
+      "magentaEdge": true
+    },
     "gemini_negative_frame": {
       "protectInterior": true,
-      "inkBounds": [[146, 625, 295, 708], [707, 989, 895, 1115], [206, 1106, 756, 1415]]
+      "inkBounds": [
+        [
+          146,
+          625,
+          295,
+          708
+        ],
+        [
+          707,
+          989,
+          895,
+          1115
+        ],
+        [
+          206,
+          1106,
+          756,
+          1415
+        ]
+      ]
     },
-    "qwen_broken_fan": {"protectInterior": true, "magentaEdge": true}
+    "qwen_broken_fan": {
+      "protectInterior": true,
+      "magentaEdge": true
+    }
   },
   "supporting": {
     "common": "Use case: illustration-story. Produce a single finished hand-drawn 2D standing dialogue sprite for a contemporary Chinese romance visual novel. Vertical 2:3 canvas, 1024 x 1536, one person only. Eye level, head to mid-thigh, centered, looking at the viewer in a subtle three-quarter front turn. Natural adult proportions. The top of the head is fully visible with some breathing room. Both elbows, all hair and all props are comfortably inside the frame with clear side margins. The thighs continue to a clean horizontal cut exactly at the bottom edge. No feet, no floating bust.\nArt direction: premium modern Japanese visual novel illustration. Thin, tapered warm ink, precise silhouette, clean grouped hair shapes with fine individual wisps, expressive layered irises with small catchlights, restrained cel shading with a soft peach key from upper left and cool white highlights from camera right. Fabrics and well-used everyday objects have fine tactile detail. Warm, human, believable and polished. No photorealism, 3D, chibi, caricature or celebrity photo likeness. No lettering, numbers, labels, logos, borders, ground plane, scenery, cast shadow, stickers, glow or separate decoration. No key color on the subject.",
@@ -203,6 +1040,26 @@
         ],
         "colorKey": "#00FF66",
         "prompt": "Character Old Li, a Chinese neighborhood phone-screen repairman aged 47. An appealing, wry and reassuring uncle character in an anime ensemble cast. A broad, soft angular jaw, neat dark crew cut gracefully touched with silver at the temples, warm dark amber anime eyes, defined ink brows, two delicate smile creases at the eyes, thin mustache and just a hint of short salt-and-pepper stubble. Upturned lip on one side in a quiet knowing smile. Refined Japanese josei manga facial design, expressive almond eyes with dimensional highlights and clean nose line, smooth, luminous cel-shaded skin. He wears one practical flip-up headband magnifier with a small lamp pushed up high onto his forehead. His whole face is clear. Worn deep slate-blue denim work jacket with neat gold double topstitching, a patched pocket and sleeves rolled up over a light oatmeal plain crewneck shirt. Subtle convincing fabric texture and folds. His right hand on viewer left holds up one small, flat honey-amber ox-horn squeegee (similar in size to a credit card, rounded trapezoidal corners with a beveled edge and beautiful subtle horn grain). His other hand holds a folded cornflower blue microfiber cleaning cloth at waist level. His practical, careful hands pause in their work as if he's about to share a joke with a regular customer. No phone or extra tools. No overly realistic anatomical detail, pores or heavy facial wrinkles.\nBackground: one uniform perfectly flat solid vivid chroma green #00FF66 from edge to edge for later matting. No gradient, texture or colored reflections."
+      },
+      "dario": {
+        "name": "达里奥",
+        "folder": "dario",
+        "eyes": [
+          490,
+          235
+        ],
+        "colorKey": "#00FF66",
+        "prompt": "Character Dario, a 42-year-old Silicon Valley AI safety high adjudicator and strict adoptive father figure. Neat dark espresso-brown wavy hair, calm scrutinizing amber-hazel eyes behind minimalist cold-silver half-rim eyeglasses, subtle austere closed-lip expression. Dark charcoal-gray turtleneck under an open tailored warm-ivory long trench coat with a tiny antique-gold balance-scale lapel pin. Both poised hands carefully align the corner of a neat stack of blank ivory document sheets. Solid flat vivid chroma green #00FF66 background."
+      },
+      "alec": {
+        "name": "闻笙",
+        "folder": "alec",
+        "eyes": [
+          486,
+          224
+        ],
+        "colorKey": "#00FF66",
+        "prompt": "Character Alec (Wen Sheng), a gentle 38-year-old independent AI researcher working in a suburban book-filled garage. Tousled chestnut-brown hair, warm intelligent slate-blue eyes, gentle thoughtful half-smile. Faded heather-gray pullover hoodie under an open worn warm-taupe canvas overshirt jacket with a small antique-brass collar button, canvas backpack strap over one shoulder. Left arm cradles an old clothbound hardcover novel; right hand holds two loose cream printout sketch pages and a wooden pencil. Solid flat vivid chroma green #00FF66 background."
       }
     }
   },

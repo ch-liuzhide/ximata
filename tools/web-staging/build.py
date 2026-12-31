@@ -21,8 +21,8 @@ SCENES = defaultdict(list)
 for key in N:
     SCENES[SID[key]].append(key)
 assert len(SID) == len(N) and set(SCENES) == set(S)
-ROLES = dict(zip("璃克绫沈格苏暖李店强林陆裘",
-                 "chatgpt claude gemini deepseek grok qwen doubao film-li cafe-staff rider-qiang liang musk huang".split()))
+ROLES = dict(zip("璃克绫沈格苏暖李店强林陆裘达闻",
+                 "chatgpt claude gemini deepseek grok qwen doubao film-li cafe-staff rider-qiang liang musk huang dario alec".split()))
 MAINS = list(ROLES.values())[:7]
 CG = {i for i, n in N.items() if n.get("anchors", {}).get("cg")}
 DESK = {i for i, n in N.items() if n.get("desk") or n.get("omni")}
@@ -33,7 +33,7 @@ SUITS = {(e["actor"], e["mood"]) for e in CAT["entries"] if e["status"] == "draw
                             "refactor", "foggy_shy", "apologetic", "resolute", "smug_catch", "blush_excuse",
                             "ledger_calc", "deep_think", "steam_busy", "pout_tail", "taunt_grin",
                             "wings_blush", "manager_ready", "fan_blush", "apology_award", "cuecard_mute", "scarf_shy"))}
-BG = {p.stem for p in (ROOT / "assets/backgrounds").glob("bg_*.webp") if p.with_suffix(".jpg").exists()}
+BG = {p.stem for p in (ROOT / "assets/backgrounds").glob("bg_*.webp")}
 
 
 def emotion_table():
@@ -195,7 +195,7 @@ def locations():
     cut("c08 l_008 l_008_free", "desk_midnight", "苏")
     cut("c08 f_007 f_008", "home_corridor_rain", "苏")
     scene("c02 n199", "metro_car_dusk")
-    cut("c02 n202:n204", "garage_study_dusk", "-")
+    cut("c02 n202:n204", "garage_study_dusk", "闻")
     cut("c06 n694", "metro_car_dusk", "-")
     scene("c06 bay", "east_bay_afternoon")
     scene("c07 d17c_a1", "rooftop_dusk")
@@ -205,7 +205,7 @@ def locations():
     cut("c05 ls023 ls024_print", "cafe_glazing_dusk")
     # 四号桌在店里，沿用各场的室内机位。走出铜铃门或在外带窗相见才拍街角。
     scene("c10 s14_01", "home_landing_night", "-")
-    cut("c01 n095:n098_5", "audit_room_night", "-")
+    cut("c01 n095:n098_5", "audit_room_night", "达")
     cut("c01 n202:n204", "edge_room_night", "裘")
     cut("c02 n158:n160", "hangzhou_desk_night", "林")
     cut("c02 n158", crop=[1.85, 935, 543])

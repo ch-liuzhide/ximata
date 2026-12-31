@@ -5,6 +5,7 @@ import {dot, ease, face, fade, fit, glow, gold, H, label, line, linear, panel, r
 import {colorOf, revealPending, type Surface} from './screen'
 import {lcdClip,main,side,sideMask} from './lcd'
 import {folio,paper,tableEdge,wishCards} from './paper'
+import {drawSandboxScreen,drawWallScreen} from './screens'
 
 function lettering(c:Pen,print:Lettering,copy:string){
   c.save()
@@ -334,6 +335,7 @@ export function drawBackdrop(s:Surface) {
   }
   if(!reveal)reflection(s)
   if(f.shot.record)archive(s)
+  if(f.shot.screen)drawWallScreen(s)
   if(f.shot.cards)wishCards(c,f.shot.cards,v.saves.prefs.motion&&!v.full?v.elapsed:Infinity)
   const lights=f.shot.signal
   if(lights&&passed(s,lights.after)&&(!f.shot.enter||!passed(s,f.shot.enter.after))){
@@ -679,6 +681,7 @@ function distant(s:Surface,actors:Actor[],t:number,waiting?:readonly Actor['id']
     const eyeY=Math.min(eye,Math.max(eyeLine+34,22+(a.art.eyes[1]-a.art.top)*k))
     bust(s,a,x+(leaf?w*.804:pitch*(i+.5))+shift,y+eyeY,k,active,eyeY+(a.art.bottom-a.art.eyes[1])*k>=h)
   }
+  if(inset)drawSandboxScreen(s,x,y,w,h,t)
   fade(c,x,y+h-172,w,172,linear(c,0,y+h-172,0,y+h,'#0b122400','#121431bf'))
   const info=inset?'共鸣沙盒':f.cutaway?'过场':'另一端'
   panel(c,x+19,y+17,168,48,20,'#11152fac')
@@ -722,7 +725,13 @@ export function drawCast(s:Surface) {
     face(c,get(a.art.file),a.art.eyes,cx,cy,r,183)
     return
   }
-  const core=f.desk?1541:choice?538:f.shot.photos?1445:960
+  const rightStage=!f.desk&&!choice&&!f.blocking.crop&&n===1&&(
+    f.plate==='bg_audit_room_night'?1410:
+    f.plate==='bg_garage_study_dusk'?1390:
+    f.plate==='bg_hangzhou_desk_night'?1390:
+    f.plate==='bg_edge_room_night'?1350:
+    f.plate==='bg_starport_radio_dusk'?1245:0)
+  const core=rightStage||(f.desk?1541:choice?538:f.shot.photos?1445:960)
   const span=f.desk?690:choice?986:1820
   const pitch=n<2?0:Math.min(choice?[0,0,500,324,237][n]||266:n===2?710:n===3?582:470,(span-312)/(n-1))
   const frequent=n>3

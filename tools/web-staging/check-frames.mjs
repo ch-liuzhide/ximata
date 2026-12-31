@@ -76,7 +76,8 @@ const required = list('bg_office_canteen_day bg_noodle_shop_night bg_metro_car_d
   'bg_1704_foyer_day bg_1704_foyer_night bg_1704_lounge_night bg_1704_table_day bg_1704_table_night',
   'bg_rental_desk_powered_day bg_rental_desk_powered_night',
   'bg_private_moment_rain bg_1704_lamplight_night bg_east_bay_afternoon bg_east_bay_beach',
-  'bg_rooftop_dusk bg_rooftop_cloudy bg_cafe_glazing_dusk bg_cafe_corner_day bg_cafe_night')
+  'bg_rooftop_dusk bg_rooftop_cloudy bg_cafe_glazing_dusk bg_cafe_corner_day bg_cafe_night',
+  'bg_audit_room_night bg_edge_room_night bg_hangzhou_desk_night bg_garage_study_dusk bg_starport_radio_dusk')
 for(const id of all) {
   const n=fetch(id)
   const f=resolveFrame(game,n,[])
@@ -124,6 +125,8 @@ for(const id of all) {
   }
   if(cast.includes('liang')&&b.mode!=='remote')assert(cutaway&&plate==='bg_hangzhou_desk_night',id)
   if(cast.includes('huang')&&b.mode!=='remote')assert(cutaway&&plate==='bg_edge_room_night',id)
+  if(cast.includes('dario'))assert(cutaway&&plate==='bg_audit_room_night'&&cast.length===1,id)
+  if(cast.includes('alec'))assert(cutaway&&plate==='bg_garage_study_dusk'&&cast.length===1,id)
   if(cast.includes('cafe-staff')){
     const mood=b.moods?.['cafe-staff']
     assert(/^(lin|zhou)(_|$)/.test(mood),id)
@@ -197,7 +200,7 @@ for(const id of all) {
       assert.equal(frame.plate,'bg_desk_day')
       assert(!desk&&!cg&&!b.inset&&actors.length<2)
       assert(images.includes(sprites[detail.sprite].file))
-      asset(sprites[detail.sprite].file.replace(/\.webp$/,'.png'))
+      asset(sprites[detail.sprite].file)
       if(!used.has(detail.sprite))used.set(detail.sprite,[])
       if(frame===f)used.get(detail.sprite).push(id)
     }
@@ -211,7 +214,7 @@ for(const id of all) {
       if(n.choices)assert.equal(actors.length,0)
       for(const [still] of photos){
         assert(images.includes(game.backgrounds[still]),id+' photo not preloaded')
-        asset('assets/cg/'+still+'.jpg')
+        asset('assets/cg/'+still+'.webp')
       }
     }
     assert.equal(images.length,1+actors.length+photos.length+(shot.foreground?1:0)+(b.inset?1:0)+(shot.reveal?1:0)+(attachment?1:0)+(detail?1:0)+(shot.reflection?1:0)+(page?1:0),id)
@@ -220,7 +223,7 @@ for(const id of all) {
       sets.add(bg)
       if(game.backgrounds[bg].startsWith('assets/backgrounds/')){
         roomSets.add(bg)
-        asset('assets/backgrounds/'+bg+'.jpg')
+        asset('assets/backgrounds/'+bg+'.webp')
       }
     }
   }
@@ -234,7 +237,7 @@ for(const id of all) {
       const hint=b.moods?.[role] || (actor.active?n.anchors?.emotion:undefined)
       if(hint)assert.equal(key,role+'_'+(direction.emotions[role][hint]||hint),id+' unexpected sprite fallback')
     }
-    asset(actor.art.file.replace(/\.webp$/,'.png'))
+    asset(actor.art.file)
     const row=used.get(key)||[]
     row.push(id)
     used.set(key,row)
