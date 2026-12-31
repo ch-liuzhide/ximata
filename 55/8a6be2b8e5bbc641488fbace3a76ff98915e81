@@ -1,0 +1,37 @@
+src/ui/reading.ts
+  s_acb1ed2f8bed5f::t_06811253cc2677 249-250,253-254,257,271-275,279,281-282,288
+src/ui/panels.ts
+  s_acb1ed2f8bed5f::t_28d5011f0e4451 281
+tools/web/browser.mjs
+  s_acb1ed2f8bed5f::t_4ab8df1caa89bc 259-261,263-264
+docs/plans/57-hud-simplification.md
+  s_acb1ed2f8bed5f::t_88279c70e3918a 34-37
+tools/web/layout.mjs
+  s_acb1ed2f8bed5f::t_dcf769aff2f163 20-21
+src/platform/web-game.ts
+  s_acb1ed2f8bed5f::t_300427a6b1e7dc 8,657-660,834
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "558a6be2b8e5bbc641488fbace3a76ff98915e81",
+  "prompts": {},
+  "sessions": {
+    "s_acb1ed2f8bed5f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47f0c840-8f40-463e-b9f7-400cd0ca54d3",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06811253cc2677": 6,
+    "t_28d5011f0e4451": 6,
+    "t_300427a6b1e7dc": 6,
+    "t_4ab8df1caa89bc": 6,
+    "t_88279c70e3918a": 6,
+    "t_dcf769aff2f163": 6
+  }
+}
