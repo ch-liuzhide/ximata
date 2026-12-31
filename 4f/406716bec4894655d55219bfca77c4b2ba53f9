@@ -1,0 +1,53 @@
+tools/web-staging/check-frames.mjs
+  s_acb1ed2f8bed5f::t_8bdee4597967aa 79-80,128-129,203,217,226,240
+src/ui/props.ts
+  s_acb1ed2f8bed5f::t_7d9f67120b1d10 5,263
+src/core/content.ts
+  s_acb1ed2f8bed5f::t_17bfd3f3fbaac4 42-51,54
+docs/plans/58-missing-visuals-completion.md
+  s_acb1ed2f8bed5f::t_4265fa68703eae 1-71
+tools/web/content.mjs
+  s_acb1ed2f8bed5f::t_e39e6a723f9028 120-122
+src/ui/stage.ts
+  s_acb1ed2f8bed5f::t_78efc8e5b8d5a4 8,338,728-734
+  s_acb1ed2f8bed5f::t_68c25baf2a8e1f 684
+src/ui/screens.ts
+  s_acb1ed2f8bed5f::t_799c632221a985 1-33,39-72,74,78-624,626-642,648-660
+  s_acb1ed2f8bed5f::t_4b5491226de857 34-38,73,75-77,625,643-647
+tools/web-staging/build.py
+  s_acb1ed2f8bed5f::t_39c745bc1dcc1f 24-25,36,198,208
+docs/prompts/cast-editions.json
+  s_acb1ed2f8bed5f::t_38255079747ce5 4-510,513-520,523-942,945-964,966-969,1043-1062
+scripts/performance/shots.json
+  s_acb1ed2f8bed5f::t_43f88d3dfbe9e5 5173-8358
+scripts/performance/staging.json
+  s_acb1ed2f8bed5f::t_149663067bf1b2 818-832,1371-1373
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "4f406716bec4894655d55219bfca77c4b2ba53f9",
+  "prompts": {},
+  "sessions": {
+    "s_acb1ed2f8bed5f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47f0c840-8f40-463e-b9f7-400cd0ca54d3",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_17bfd3f3fbaac4": 7,
+    "t_39c745bc1dcc1f": 7,
+    "t_4265fa68703eae": 7,
+    "t_4b5491226de857": 7,
+    "t_68c25baf2a8e1f": 7,
+    "t_78efc8e5b8d5a4": 7,
+    "t_799c632221a985": 7,
+    "t_7d9f67120b1d10": 7,
+    "t_8bdee4597967aa": 7,
+    "t_e39e6a723f9028": 7
+  }
+}
