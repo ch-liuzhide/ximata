@@ -1,11 +1,10 @@
 // Measure actual CJK wrapping in Chromium using exactly the same reader code,
 // including blocked alternatives and prompt-tag replies.
-import {createRequire} from 'node:module'
 import {buildSync} from 'esbuild'
 import {root,getContent} from './content.mjs'
 import {fixtures,explore} from './paths.mjs'
 import assert from 'node:assert/strict'
-const {chromium}=createRequire(new URL('../room1704/package.json',import.meta.url))('playwright-core')
+import {chromium} from 'playwright-core'
 const {game}=getContent()
 const suite=fixtures(game)
 explore(game,suite,700)
@@ -43,7 +42,7 @@ const script=buildSync({stdin:{resolveDir:root,contents:`
           font(c,r.size,500)
           const width=sizeOf(r.rows)
           check(id,r.rows.length>4||r.size<30,'line count or size',[r.rows.length,r.size])
-          check(id,width>limit+1||bottom>989||r.top<630,'outside text box',[Math.round(width),bottom,r.top])
+          check(id,width>limit+1||bottom>1015||r.top<630,'outside text box',[Math.round(width),bottom,r.top])
           // Ignore whitespace only at a line break. A space lost inside an
           // English word pair, or any non-space dropped in wrapping, fails.
           let rest=text

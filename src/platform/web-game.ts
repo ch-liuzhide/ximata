@@ -515,9 +515,17 @@ export class WebGame {
     else if(id==='album-end')this.ui('album','endings')
     else if(id==='full'){
       void this.bridge.expand().catch(()=>this.toast('系统未能切换全屏，可使用浏览器菜单'))
-    }else if(id==='auto')this.toggleAuto()
-    else if(id==='skip')this.toggleSkip()
-    else if(id==='hide'){v.hidden=!v.hidden;v.auto=v.skip=false}
+    }else if(id==='auto'){
+      if(v.layer==='pause'){v.layer=null;this.pauseLayer=false}
+      this.toggleAuto()
+    }else if(id==='skip'){
+      this.toggleSkip()
+      if(v.skip&&v.layer==='pause'){v.layer=null;this.pauseLayer=false}
+    }else if(id==='hide'){
+      if(v.layer==='pause'){v.layer=null;this.pauseLayer=false;v.hidden=true}
+      else v.hidden=!v.hidden
+      v.auto=v.skip=false
+    }
     else if(id==='voice'){this.replay(v.frame.lineId);v.auto=false;v.skip=false}
     else if(id.startsWith('again-'))this.replay(v.story.pages[numeric(id)].key)
     else if(id==='mute'||id==='motion'){

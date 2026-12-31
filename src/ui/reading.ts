@@ -1,14 +1,13 @@
 import {props} from './props'
 import {enlarged,thumbnails} from './photos'
-import {circleButton,plainButton} from './buttons'
-import {icon} from './icons'
+import {icon,type Icon} from './icons'
 import {clamp, dot, fade, font, gold, H, ink, label, line, linear, panel, peach, pearl, star, W, white,
   wrap, type Pen} from './ink'
 import {character,colorOf,displayPlace,revealPending,thought,type Surface} from './screen'
 import type {Option} from '../core/story'
 
 export function topBar(s:Surface){
-  const {v,c}=s,{frame:f}=v
+  const {v,c,hot}=s,{frame:f}=v
   const pictured=f.cg||(f.shot.reveal?.from.startsWith('cg_')&&revealPending(v))
   if(!pictured||f.cutaway){
     const place=displayPlace(f.location)
@@ -26,10 +25,37 @@ export function topBar(s:Surface){
       label(c,place,153+dw,66,26,white,500,'left',pw)
     }
   }
-  circleButton(s,'status','当前状态','heart',1550,65,66)
-  circleButton(s,'hide','隐藏界面','eye',1648,65,66)
-  circleButton(s,'mute',v.saves.prefs.muted?'打开声音':'静音',v.saves.prefs.muted?'mute':'sound',1746,65,66)
-  circleButton(s,'pause','游戏菜单','menu',1844,65,66)
+  const canSkip=(v.prevPageRead||v.skip)&&!v.story.options.length&&!f.node.endingId
+  const actions:[string,string,string,Icon,boolean][]=[
+    ['history','对话回顾','回顾  L','history',false],
+    ['auto',v.auto?'停止自动阅读':'自动阅读',v.auto?'停止自动  A':'自动阅读  A',v.auto?'pause':'play',v.auto],
+    ...(canSkip?[['skip',v.skip?'停止快进':'快进已读',v.skip?'停止快进  S':'快进已读  S','skip',v.skip] as [string,string,string,Icon,boolean]]:[]),
+    ['pause','游戏菜单','菜单  Esc','menu',false]
+  ]
+  const slotW=v.small?78:62,pillH=v.small?74:62,padX=10
+  const pillW=actions.length*slotW+padX*2
+  const pillX=1877-pillW,pillY=v.small?27:33,cy=pillY+pillH/2
+  panel(c,pillX,pillY,pillW,pillH,pillH/2,'#10172ec9','#e8deee54',1.15)
+  let tip:[string,number]|undefined
+  actions.forEach(([id,aria,hint,kind,active],i)=>{
+    const sx=pillX+padX+i*slotW,cx=sx+slotW/2
+    if(i===actions.length-1)line(c,sx,cy-14,sx,cy+14,'#ffffff38',1)
+    const over=hot.add(id,aria,sx,pillY-4,slotW,pillH+8)
+    if(over||active){
+      dot(c,cx,cy,pillH*.39,over?'#fff3e8':active?'#ff9ca42b':'transparent',
+        over?'#fff9f5':active?peach:'transparent',1.4)
+    }
+    icon(c,kind,cx,cy,v.small?34:28,over?ink:active?peach:white)
+    if(over&&!v.small)tip=[hint,cx]
+  })
+  if(tip){
+    const [text,cx]=tip
+    font(c,22,560)
+    const tw=c.measureText(text).width+34
+    const tx=clamp(cx-tw/2,1200,1877-tw)
+    panel(c,tx,pillY+pillH+10,tw,40,20,'#10152eeb','#ffe6cf59',1)
+    label(c,text,tx+tw/2,pillY+pillH+31,22,pearl,560,'center')
+  }
   if(f.node.metaEffect){
     const message=v.game.manifest.banners[f.node.metaEffect]
     if(message){
@@ -83,7 +109,7 @@ export function textLayout(c:Pen,text:string,fontSize:number,small:boolean,illus
   const step=Math.min(64,Math.round(size*1.4))
   // Keep the bottom of the line block fixed on full illustrations. This
   // leaves the book, interlocked fingers and invitation above the subtitle.
-  const top=illustration?967-step*rows.length:Math.min(815,982-step*rows.length-47)
+  const top=illustration?967-step*rows.length:Math.min(842,996-step*rows.length)
   // Each row starts at its position in the manuscript. Do not let a hidden
   // newline or a space trimmed by wrapping show the next phrase too early.
   let cursor=0
@@ -182,24 +208,14 @@ function words(s:Surface,box:TextBox){
     label(c,copy,l,top+step*(.5+i)+7,size,'#fffcfb',500)
   }
   c.restore()
-  if(v.full&&!v.story.options.length){
+  if(v.auto||v.skip){
+    const badge=v.auto?'自动阅读中':'快进已读中'
+    star(c,1702,1028,7,peach)
+    label(c,badge,1720,1029,23,peach,560)
+  }else if(v.full&&!v.story.options.length){
     const dy=p.motion?Math.sin(v.time*3.72)*4:0
-    icon(c,'next',1833,953+dy,34,tint)
+    icon(c,'next',1833,top+step*rows.length+10+dy,32,tint)
   }
-  line(c,106,992,1814,992,linear(c,106,0,1814,0,'#ffffff00','#ffffff4d','#ffffff08'))
-  const controls:[string,string,Parameters<typeof plainButton>[3],boolean?,boolean?][]=[
-    ['history','回顾','history'],['auto','自动',v.auto?'pause':'play',v.auto],['skip','快进','skip',v.skip],
-    ['save','存档','save'],['load','读档','load'],['settings','设置','settings']
-  ]
-  for(let i=0;i<controls.length;i++){
-    const [id,name,ico,chosen,locked]=controls[i]
-    plainButton(s,id,name,ico,v.small?629+i*204:848+i*164,998,v.small?201:159,chosen,locked)
-  }
-  const chapter=v.game.chapters.findIndex(ch=>ch.chapterId===v.story.state.currentChapterId)
-  const chapterName=v.game.manifest.chapters[chapter]?.title.split(' · ')[0]||''
-  const side=v.auto?'自动阅读中':v.skip?'正在跳过已读':v.story.options.length?'请选择':f.node.endingId?'点击收录结局':!v.saves.slots[0]||v.story.pages.length<4?'轻触或按空格继续':chapterName
-  star(c,134,1033,9,v.auto||v.skip?peach:gold)
-  label(c,side,159,1035,v.small?30:25,v.auto||v.skip?peach:pearl,500,'left',v.small?445:655)
 }
 
 export function optionLayout(c:Pen,options:Option[],compact:boolean,small:boolean,portrait=false,artBand?:'lower'|'upper'){

@@ -297,12 +297,32 @@ function help(s:Surface){
 }
 
 function pause(s:Surface){
-  const {c}=s
-  central(s,595,92,730,896)
-  label(c,'游戏菜单',960,193,48,white,600,'center',530,song)
-  const menu:[string,string,Icon][]=[['back','继续阅读','play'],['save','保存进度','save'],['load','读取存档','load'],
-    ['settings','游戏设置','settings'],['status','当前状态','heart'],['help','操作说明','help'],['full','切换全屏','expand'],['home','返回标题','home']]
-  menu.forEach(([id,name,kind],i)=>button(s,id,name,701,254+i*87,518,70,kind,i===0))
+  const {c,v}=s,p=v.saves.prefs
+  central(s,520,148,880,784)
+  label(c,'游戏菜单',960,224,46,white,600,'center',530,song)
+  circleButton(s,'back-done','关闭菜单','close',1332,220,60)
+  const canSkip=(v.prevPageRead||v.skip)&&!v.story.options.length&&!v.frame.node.endingId
+  const quick:[string,string,Icon,boolean?,boolean?][]=[
+    ['hide','隐藏界面','eye'],
+    ['mute',p.muted?'打开声音':'全部静音',p.muted?'mute':'sound',p.muted],
+    ['skip','快进已读','skip',v.skip,!canSkip],
+    ['full',v.fullscreen?'退出全屏':'切换全屏',v.fullscreen?'collapse':'expand',v.fullscreen]
+  ]
+  quick.forEach(([id,name,kind,marked,locked],i)=>{
+    button(s,id,name,580+i*194,276,178,64,kind,marked,locked,25)
+  })
+  smallRule(c,580,364,760)
+  button(s,'back','继续阅读',580,388,760,72,'play',true)
+  const grid:[string,string,Icon][]=[
+    ['save','保存进度','save'],['load','读取存档','load'],
+    ['status','当前状态','heart'],['album','回忆手册','album'],
+    ['settings','游戏设置','settings'],['help','操作说明','help']
+  ]
+  grid.forEach(([id,name,kind],i)=>{
+    const col=i%2,row=Math.floor(i/2)
+    button(s,id,name,580+col*392,482+row*88,368,72,kind)
+  })
+  button(s,'home','返回标题画面',580,762,760,68,'home')
 }
 
 function confirmation(s:Surface) {
