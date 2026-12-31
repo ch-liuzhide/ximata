@@ -17,7 +17,8 @@ for(const ch of game.chapters)for(const node of ch.nodes){
 const nodes=new Map(game.chapters.flatMap(ch=>ch.nodes.map(n=>[n.id,n])))
 for(const {node:id,options} of suite.menus.values()){
   const node=nodes.get(id),frame=suite.frames.get(id)
-  menus.push([node.id,options,frame.desk,frame.desk&&!!frame.actors.length,
+  const visible=options.filter(o=>!o.lock)
+  menus.push([node.id,visible,frame.desk,frame.desk&&!!frame.actors.length,
     node.promptChallenge?.baseIntent||'',node.text,!!node.metaEffect,
     frame.cg&&game.manifest.cutaways?.[frame.cg],frame.shot.choiceBand])
 }

@@ -5,7 +5,7 @@ import {Story,type Bookmark} from '../core/story'
 import type {GameContent} from '../core/content'
 import {clamp,ease,fade,H,Hotspots,W,type Zone} from '../ui/ink'
 import {albumKeys,ending,historyRows,loadingBadge,overlays} from '../ui/panels'
-import {reading} from '../ui/reading'
+import {reading,unlockedOptions} from '../ui/reading'
 import {photoSet} from '../ui/photos'
 import {character,displayPlace,pageSize,thought,type AlbumTab,type Layer,type Screen,type Surface} from '../ui/screen'
 import {drawBackdrop,drawCast,pendingSeats} from '../ui/stage'
@@ -654,7 +654,10 @@ export class WebGame {
     if(v.mode!=='story'||e.repeat||v.clip)return
     if(code==='h'){this.invoke('hide');return}
     if(v.hidden)return
-    if(['1','2','3'].includes(code))this.select(Number(code)-1)
+    if(['1','2','3'].includes(code)){
+      const pick=unlockedOptions(v.story.options)[Number(code)-1]
+      if(pick)this.select(pick.index)
+    }
     else if(code==='s')this.invoke('skip')
     else if(code==='a')this.invoke('auto')
     else if(code==='l'||code==='pageup')this.invoke('history')
@@ -721,7 +724,6 @@ export class WebGame {
         v.auto=v.skip=false;this.clearButtons();return
       }
       if(a&&!a.locked)this.invoke(a.id)
-      else if(a?.locked&&a.id.startsWith('choice-'))this.select(numeric(a.id))
     })
     canvas.addEventListener('pointercancel',()=>{this.finger=undefined;hot.pressed='';this.force=true})
     canvas.addEventListener('pointerleave',()=>{hot.hover='';this.force=true})
@@ -829,7 +831,7 @@ export class WebGame {
         this.desk.draw(c,v.frame.node,v.elapsed,v.saves.prefs.motion,image?{key:v.frame.plate,image}:undefined,pendingSeats(s))
         const target=this.desk.choiceTarget
         if(target){
-          const i=v.story.options.findIndex(o=>o.next===target)
+          const i=v.story.options.findIndex(o=>!o.lock&&o.next===target)
           if(i>=0)hot.suggested='choice-'+i
         }
       }

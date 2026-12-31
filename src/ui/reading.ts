@@ -246,13 +246,15 @@ export function optionLayout(c:Pen,options:Option[],compact:boolean,small:boolea
   const bandY=artBand==='upper'?Math.min(111,250-h):680-h
   return {x:pair?(W-w*2-26)/2:x,y:pair?bandY:y,w,size,items,h,stride:pair?w+26:0}
 }
+export const unlockedOptions=(options:Option[])=>options.map((o,index)=>({o,index})).filter(x=>!x.o.lock)
+
 function branches(s:Surface){
   const {v,c,hot}=s
-  const options=v.story.options
-  if(!options.length)return
+  const visible=unlockedOptions(v.story.options)
+  if(!visible.length)return
   const portrait=v.frame.desk&&v.frame.actors.length>0
   const artBand=v.frame.shot.choiceBand||(v.frame.cg?'lower':undefined)
-  const {x:origin,y,w,items,size,stride}=optionLayout(c,options,v.frame.desk,v.small,portrait,artBand)
+  const {x:origin,y,w,items,size,stride}=optionLayout(c,visible.map(x=>x.o),v.frame.desk,v.small,portrait,artBand)
   const prompt=v.frame.node.promptChallenge
   if(!stride)fade(c,origin-170,105,W-origin+170,690,linear(c,origin-170,105,W,105,'#12133000','#13153630'))
   let top=y
@@ -266,28 +268,24 @@ function branches(s:Surface){
   }
   for(const [i,{o,rows,details,h}] of items.entries()){
     const x=origin+i*stride
-    const id='choice-'+i
-    const locked=!!o.lock
-    const over=hot.add(id,[o.label,o.lock||o.preview||o.hint].filter(Boolean).join(' '),x,top,w,h,locked)
-    const p=over?ink:locked?'#c3c7da':white
-    const warn=!locked&&/⚠|不可逆|提前结束/.test(o.hint||'')
-    const accent=over?'#934854':locked?'#bbc5da':warn?peach:gold
+    const id='choice-'+visible[i].index
+    const over=hot.add(id,[o.label,o.preview||o.hint].filter(Boolean).join(' '),x,top,w,h,false)
+    const p=over?ink:white
+    const warn=/⚠|不可逆|提前结束/.test(o.hint||'')
+    const accent=over?'#934854':warn?peach:gold
     c.save()
     c.shadowColor='#04092466';c.shadowBlur=22;c.shadowOffsetY=7
     panel(c,x,top,w,h,20,over?linear(c,x,top,x+w,top+h,'#fff8ef','#ffd5c6'):
-      locked?'#14182be8':linear(c,x,top,x+w,top+h,'#1a2143f0','#2c2d53f0'),over?white:locked?'#d1d6fa68':'#ffedcfce',2)
+      linear(c,x,top,x+w,top+h,'#1a2143f0','#2c2d53f0'),over?white:'#ffedcfce',2)
     c.shadowColor='transparent'
-    if(locked)icon(c,'lock',x+48,top+h/2,31,accent)
-    else{
-      dot(c,x+48,top+h/2,24,over?'#ffcfb4':'#ffdec811',accent,1.5)
-      label(c,String(i+1),x+48,top+h/2+2,27,accent,520,'center')
-    }
+    dot(c,x+48,top+h/2,24,over?'#ffcfb4':'#ffdec811',accent,1.5)
+    label(c,String(i+1),x+48,top+h/2+2,27,accent,520,'center')
     const heading=rows.length*(size+11)
     const sum=heading+details.length*(size+4)+(details.length?9:0)
     const start=top+(h-sum)*.5
     rows.forEach((t,j)=>label(c,t,x+93,start+(j+.5)*(size+11)+1,size,p,600))
     details.forEach((t,j)=>label(c,t,x+93,start+heading+10+(j+.5)*(size+4),Math.max(23,size-5),
-      over?'#613844':warn?'#ffb59f':locked?'#ffc8ae':'#cbd6ed',warn?600:500))
+      over?'#613844':warn?'#ffb59f':'#cbd6ed',warn?600:500))
     if(over)star(c,x+w-24,top+h/2,9,'#be6871')
     c.restore()
     if(!stride)top+=h+18
