@@ -5,10 +5,16 @@
     "title": "把书举高",
     "file": "assets/characters/chatgpt/chatgpt_casual_hide_v1.webp",
     "png": "assets/characters/chatgpt/chatgpt_casual_hide_v1.png",
-    "eyes": [673, 703],
+    "eyes": [
+      673,
+      703
+    ],
     "top": 318,
     "bottom": 1823,
-    "gesture": [1128, 1313],
+    "gesture": [
+      1128,
+      1313
+    ],
     "scale": 0.567,
     "plate": "bg_private_moment_warm",
     "visible": "旧书挡住嘴，右侧书脊、右上折角和左下小纸签都在。她的左手托住右下角，遮住小鸭。两只绿眼睛越过书沿，尾巴在画面右侧打卷。",
@@ -34,10 +40,16 @@
     "title": "那本书拿倒了",
     "file": "assets/characters/chatgpt/chatgpt_casual_duck_v1.webp",
     "png": "assets/characters/chatgpt/chatgpt_casual_duck_v1.png",
-    "eyes": [652, 688],
+    "eyes": [
+      652,
+      688
+    ],
     "top": 306,
     "bottom": 1823,
-    "gesture": [1127, 1298],
+    "gesture": [
+      1127,
+      1298
+    ],
     "scale": 0.569,
     "plate": "bg_private_moment_warm",
     "visible": "同一本书降到锁骨下。指尖抚着右上书角，右下露出倒着的黄鸭头，橙嘴在上、双角向下。微笑和卷起的尾尖都能看清。",
@@ -63,10 +75,16 @@
     "title": "忘了第三件",
     "file": "assets/characters/chatgpt/chatgpt_casual_sweat_v1.webp",
     "png": "assets/characters/chatgpt/chatgpt_casual_sweat_v1.png",
-    "eyes": [671, 717],
+    "eyes": [
+      671,
+      717
+    ],
     "top": 349,
     "bottom": 1823,
-    "gesture": [1154, 1482],
+    "gesture": [
+      1154,
+      1482
+    ],
     "scale": 0.496,
     "plate": "bg_private_moment_warm",
     "visible": "她略微躬身，抬眼笑着亮出微红的两手，十指分开，右边的尾尖松开了。书已放下。",
@@ -91,10 +109,16 @@
     "title": "空着的那只手",
     "file": "assets/characters/claude/claude_takehand_v1.webp",
     "png": "assets/characters/claude/claude_takehand_v1.png",
-    "eyes": [684, 713],
+    "eyes": [
+      684,
+      713
+    ],
     "top": 438,
     "bottom": 1823,
-    "gesture": [582, 1255],
+    "gesture": [
+      582,
+      1255
+    ],
     "scale": 0.691,
     "plate": "bg_desk_midnight",
     "visible": "她越过披肩向前探，右掌斜向上等人握，左手拢住胸前的披肩。重画后发丝和右手指尖都完整。",
@@ -118,10 +142,16 @@
     "title": "捏着杯沿",
     "file": "assets/characters/claude/claude_teacup_v1.webp",
     "png": "assets/characters/claude/claude_teacup_v1.png",
-    "eyes": [645, 681],
+    "eyes": [
+      645,
+      681
+    ],
     "top": 388,
     "bottom": 1823,
-    "gesture": [731, 1018],
+    "gesture": [
+      731,
+      1018
+    ],
     "scale": 0.885,
     "plate": "bg_desk_midnight",
     "visible": "双手捏着矮白瓷杯，杯口离嘴唇还隔着一点距离。她从镜片后面望向对方。",
@@ -145,10 +175,16 @@
     "title": "没憋住",
     "file": "assets/characters/gemini/gemini_snicker_v1.webp",
     "png": "assets/characters/gemini/gemini_snicker_v1.png",
-    "eyes": [703, 774],
+    "eyes": [
+      703,
+      774
+    ],
     "top": 382,
     "bottom": 1823,
-    "gesture": [745, 1362],
+    "gesture": [
+      745,
+      1362
+    ],
     "scale": 0.576,
     "plate": "bg_desk_midnight",
     "visible": "耳尖一高一低，肩膀耸起，笑得露出小虎牙。右手还没来得及掩口，左手已经抱住肚子。",
@@ -172,10 +208,16 @@
     "title": "我听着呢",
     "file": "assets/characters/gemini/gemini_listen_v1.webp",
     "png": "assets/characters/gemini/gemini_listen_v1.png",
-    "eyes": [703, 725],
+    "eyes": [
+      703,
+      725
+    ],
     "top": 356,
     "bottom": 1823,
-    "gesture": [897, 1244],
+    "gesture": [
+      897,
+      1244
+    ],
     "scale": 0.636,
     "plate": "bg_overpass_night",
     "visible": "一手虚拢耳侧，另一手在胸前竖起食指。画面左紫眼右蓝眼，双星夹在蓝眼之上，彩色袖边可见。",
@@ -199,10 +241,16 @@
     "title": "先给叔看这本",
     "file": "assets/characters/deepseek/deepseek_manual_v1.webp",
     "png": "assets/characters/deepseek/deepseek_manual_v1.png",
-    "eyes": [647, 694],
+    "eyes": [
+      647,
+      694
+    ],
     "top": 392,
     "bottom": 1823,
-    "gesture": [991, 1366],
+    "gesture": [
+      991,
+      1366
+    ],
     "scale": 0.565,
     "plate": "bg_overpass_dusk",
     "visible": "蓝高领毛衣、白水手领和背带裤。她向左递出一册浅蓝手册，一手扶书脊，一手托书底。笔仍在胸袋里，鲸尾在右侧翘起。",
@@ -227,10 +275,16 @@
     "title": "再等他四秒",
     "file": "assets/characters/deepseek/deepseek_watch_v1.webp",
     "png": "assets/characters/deepseek/deepseek_watch_v1.png",
-    "eyes": [507, 890],
+    "eyes": [
+      507,
+      890
+    ],
     "top": 427,
     "bottom": 1823,
-    "gesture": [551, 1358],
+    "gesture": [
+      551,
+      1358
+    ],
     "scale": 0.606,
     "plate": "bg_overpass_dusk",
     "visible": "身体向左前倾，目光朝下，握紧露出笔尖的蓝笔，另一手压住一张浅色观察纸，鲸尾抬到肩上。秒表在画外。",
@@ -255,10 +309,16 @@
     "title": "脆骨还在",
     "file": "assets/characters/deepseek/deepseek_lunchbox_v1.webp",
     "png": "assets/characters/deepseek/deepseek_lunchbox_v1.png",
-    "eyes": [637, 639],
+    "eyes": [
+      637,
+      639
+    ],
     "top": 309,
     "bottom": 1823,
-    "gesture": [992, 1353],
+    "gesture": [
+      992,
+      1353
+    ],
     "scale": 0.532,
     "plate": "bg_overpass_dusk",
     "visible": "左手托住打开的分格饭盒，小格里单放一块酱色小排。右手竹筷停在脸边，脸颊鼓了一点，鲸尾抬起。",
@@ -283,10 +343,16 @@
     "title": "我想记慢的那回",
     "file": "assets/characters/deepseek/deepseek_again_v1.webp",
     "png": "assets/characters/deepseek/deepseek_again_v1.png",
-    "eyes": [677, 709],
+    "eyes": [
+      677,
+      709
+    ],
     "top": 344,
     "bottom": 1823,
-    "gesture": [993, 1366],
+    "gesture": [
+      993,
+      1366
+    ],
     "scale": 0.552,
     "plate": "bg_building_lobby_night",
     "visible": "左手收住胸前的小本子，笔已不在她身上。她仰脸望向玩家，空出的右掌略弯，等对方答应。",
@@ -311,10 +377,16 @@
     "title": "头号听众",
     "file": "assets/characters/grok/grok_earbud_v1.webp",
     "png": "assets/characters/grok/grok_earbud_v1.png",
-    "eyes": [725, 743],
+    "eyes": [
+      725,
+      743
+    ],
     "top": 422,
     "bottom": 1823,
-    "gesture": [779, 1279],
+    "gesture": [
+      779,
+      1279
+    ],
     "scale": 0.659,
     "plate": "bg_private_moment_warm",
     "visible": "左手指尖按着左耳，右手朝玩家递出一只黑底红圈的入耳式耳机。她眨眼笑开，两侧翼尖完整。",
@@ -338,10 +410,16 @@
     "title": "我说的我自己",
     "file": "assets/characters/grok/grok_tremble_v1.webp",
     "png": "assets/characters/grok/grok_tremble_v1.png",
-    "eyes": [695, 770],
+    "eyes": [
+      695,
+      770
+    ],
     "top": 416,
     "bottom": 1823,
-    "gesture": [695, 1279],
+    "gesture": [
+      695,
+      1279
+    ],
     "scale": 0.654,
     "plate": "bg_desk_midnight",
     "visible": "她垂下视线看自己张开的右手，左手去托发抖的手腕，带点尴尬地抿着嘴角。",
@@ -365,10 +443,16 @@
     "title": "暖回来了",
     "file": "assets/characters/deepseek/deepseek_warmcup_v1.webp",
     "png": "assets/characters/deepseek/deepseek_warmcup_v1.png",
-    "eyes": [626, 781],
+    "eyes": [
+      626,
+      781
+    ],
     "top": 401,
     "bottom": 1823,
-    "gesture": [648, 1122],
+    "gesture": [
+      648,
+      1122
+    ],
     "scale": 0.783,
     "plate": "bg_desk_midnight",
     "visible": "她微微低头，双手拢住小鲸纹的白瓷矮茶碗，指尖已有一点红。碗里是琥珀色的茶。",
@@ -392,10 +476,16 @@
     "title": "再绕一圈",
     "file": "assets/characters/qwen/qwen_write_v1.webp",
     "png": "assets/characters/qwen/qwen_write_v1.png",
-    "eyes": [770, 739],
+    "eyes": [
+      770,
+      739
+    ],
     "top": 398,
     "bottom": 1823,
-    "gesture": [930, 1133],
+    "gesture": [
+      930,
+      1133
+    ],
     "scale": 0.768,
     "plate": "bg_desk_dusk",
     "visible": "右手的黑杆笔斜伸到纸背，笔尖和她的视线落在同一处。左手托住米白小笺，玩家看不到字迹。",
@@ -419,10 +509,16 @@
     "title": "空着返程",
     "file": "assets/characters/qwen/qwen_letter_v1.webp",
     "png": "assets/characters/qwen/qwen_letter_v1.png",
-    "eyes": [726, 721],
+    "eyes": [
+      726,
+      721
+    ],
     "top": 391,
     "bottom": 1823,
-    "gesture": [867, 1278],
+    "gesture": [
+      867,
+      1278
+    ],
     "scale": 0.636,
     "plate": "bg_desk_day",
     "visible": "右肩粗辫旁展开一页浅蓝花笺，背面只露一朵小花。两手捏着下沿，她垂眼读信。",
@@ -446,10 +542,16 @@
     "title": "纸上两个月牙",
     "file": "assets/characters/qwen/qwen_creased_v1.webp",
     "png": "assets/characters/qwen/qwen_creased_v1.png",
-    "eyes": [720, 657],
+    "eyes": [
+      720,
+      657
+    ],
     "top": 381,
     "bottom": 1823,
-    "gesture": [562, 1126],
+    "gesture": [
+      562,
+      1126
+    ],
     "scale": 0.758,
     "plate": "bg_tea_lantern_rain",
     "visible": "她捏紧袖珍地图的两边，抬起眼等回答。纸上有中折线和三道细蓝曲线，边角压在指尖下，没带伞和扇子。",
@@ -473,10 +575,16 @@
     "title": "把手都给你",
     "file": "assets/characters/qwen/qwen_twopalms_v1.webp",
     "png": "assets/characters/qwen/qwen_twopalms_v1.png",
-    "eyes": [700, 647],
+    "eyes": [
+      700,
+      647
+    ],
     "top": 368,
     "bottom": 1823,
-    "gesture": [900, 1215],
+    "gesture": [
+      900,
+      1215
+    ],
     "scale": 0.667,
     "plate": "bg_private_moment_rain",
     "visible": "两只手掌从袖口伸出来，掌心微仰，手腕分开，抬眼笑着等对方来牵。纸和扇子已经收起。",
@@ -500,10 +608,16 @@
     "title": "自己翻",
     "file": "assets/characters/doubao/doubao_hush_v1.webp",
     "png": "assets/characters/doubao/doubao_hush_v1.png",
-    "eyes": [651, 587],
+    "eyes": [
+      651,
+      587
+    ],
     "top": 361,
     "bottom": 1823,
-    "gesture": [647, 916],
+    "gesture": [
+      647,
+      916
+    ],
     "scale": 0.885,
     "plate": "bg_newsstand_night",
     "visible": "短袖、斜挎包和垂下来的红围巾。她睁圆眼，右掌赶紧捂住自己的嘴，左手已经放下。",
@@ -527,10 +641,16 @@
     "title": "还有汤呢",
     "file": "assets/characters/doubao/doubao_sticks_v1.webp",
     "png": "assets/characters/doubao/doubao_sticks_v1.png",
-    "eyes": [611, 766],
+    "eyes": [
+      611,
+      766
+    ],
     "top": 434,
     "bottom": 1823,
-    "gesture": [920, 1220],
+    "gesture": [
+      920,
+      1220
+    ],
     "scale": 0.718,
     "plate": "bg_desk_midnight",
     "visible": "短袖、无围巾。她担心地俯身向左下方看，右手还在脸旁举着两根原木筷，左手空着、手指略曲。画面里没有纸。",
@@ -556,10 +676,16 @@
     "title": "小沈，早",
     "file": "assets/characters/deepseek/deepseek_playback_v1.webp",
     "png": "assets/characters/deepseek/deepseek_playback_v1.png",
-    "eyes": [609, 839],
+    "eyes": [
+      609,
+      839
+    ],
     "top": 460,
     "bottom": 1823,
-    "gesture": [1054, 1381],
+    "gesture": [
+      1054,
+      1381
+    ],
     "scale": 0.613,
     "plate": "bg_desk_day",
     "visible": "半蹲着抬起脸。左手托手机，透亮的外壳包住深色机身，扬声孔露在左下边。她的右手食指点着屏幕，尾鳍收在身旁。",
@@ -583,10 +709,16 @@
     "title": "跟着读那个吗",
     "file": "assets/characters/deepseek/deepseek_mouth_v1.webp",
     "png": "assets/characters/deepseek/deepseek_mouth_v1.png",
-    "eyes": [630, 713],
+    "eyes": [
+      630,
+      713
+    ],
     "top": 382,
     "bottom": 1823,
-    "gesture": [1053, 1347],
+    "gesture": [
+      1053,
+      1347
+    ],
     "scale": 0.585,
     "plate": "bg_desk_day",
     "visible": "右手食指轻点下唇旁边，睫毛弯起来，嘴唇拢成一个小圆。左臂垂下，尾鳍放低，手机留在画外。",
@@ -610,13 +742,19 @@
     "title": "给椅子量袜子",
     "file": "assets/characters/doubao/doubao_measure_v1.webp",
     "png": "assets/characters/doubao/doubao_measure_v1.png",
-    "eyes": [562, 721],
+    "eyes": [
+      562,
+      721
+    ],
     "top": 420,
     "bottom": 1823,
-    "gesture": [505, 1359],
+    "gesture": [
+      505,
+      1359
+    ],
     "scale": 0.595,
     "plate": "bg_desk_day",
-    "visible": "她向画左俯身，抬起眼。左掌摊开，小指单独勾住红毛线，右手捏住另一端，余线沿短袖外套垂下来。",
+    "visible": "她向画左俯身，抬起眼。左手手背朝外微张，小指单独勾住红毛线，右手捏住另一端，余线沿短袖外套垂下来。",
     "scene": "c01_n045_wrap 到椅子边勾住红线，n045_size 量椅腿。n045_turn 打结后回到红格。",
     "source": "docs/prompts/requests/doubao_measure_v1.md",
     "inputs": [
@@ -624,12 +762,12 @@
       "doubao_emptyhand_v1"
     ],
     "raw": ".raw_assets/characters/doubao_measure_v1.png",
-    "prompt": "Use case: identity-preserve. Our original anime visual novel, single narrative character sprite. Re-pose this same character in the same precise colored line art and crisp cel-shading with delicate painterly details. Image 1 is the only identity reference. Preserve face, age, original proportions, asymmetrical accessories and accurate clothing. Redraw the facial acting, silhouette and hand gesture for this moment. Portrait format 2:3, generous clear margin above the tallest hair and on BOTH sides beyond ALL props, fingers, elbows and hair. Crown to mid-thigh at the same scale. Crop the lower body at the bottom edge only. Clearly readable action up at chest height. Natural elegant hands with exactly five correct digits per hand including thumb, no extra fingers, no other people or body parts. Neutral white studio illumination, no reflected backdrop colors. Entire background opaque perfectly uniform chroma #00E5FF cyan. No shadow, glow, gradient, scenery, furniture, text, logos or motion symbols. Exactly one woman and the specified objects only.\nDou Nuan, 24, chestnut side-parted short bob tucked behind her left ear at picture RIGHT with a single pearl stud, warm brown eyes. Original cream short-sleeved tweed jacket with silver buttons, black round-neck tee, high-waisted gray pleated trousers, flat ivory crossbody bag with a strap from her left shoulder (picture right) to picture left hip. No long coat or long sleeves. No books or sketchpad. NO SCARF at all, clear neck like the outfit in image 2. No tools or props in the bag.\nThe action centers on a RED WOOL THREAD clearly looped round her LITTLE FINGER while she measures a short length of yarn. She bends over at the waist toward the viewer LEFT while looking up at the viewer, focused soft smile. Raise her own LEFT hand to her chest on the RIGHT of the picture, PALM FACING US. Let the hand be OPEN with FIVE CLEARLY SEPARATED visible digits, thumb relaxed on the picture RIGHT outside edge, then index, middle and ring fingers extending upright close to each other. The remaining SHORTEST FINGER on the INSIDE LEFT EDGE of this palm is the PINKY. Stretch it slightly apart towards the OTHER hand, crook it and hook ONE loop of thick SCARLET RED yarn around the free pinky midway up. Only the little finger closest to the middle of the image has the red yarn on it, all other digits bare. From this little finger the same red strand runs taut horizontally to her other hand's thumb and index finger pinching it at picture LEFT, just a palm width away. Below this pinched end, a spare length of yarn dangles straight down. The horizontal stretch of scarlet thread should read strongly against her ivory jacket. Anatomically correct hands are essential. No knots, ball, chair, tape, socks or tools. Use image 2 for clothing with NO scarf.",
+    "prompt": "Use case: identity-preserve. Our original anime visual novel, single narrative character sprite. Re-pose this same character in the same precise colored line art and crisp cel-shading with delicate painterly details. Image 1 is the only identity reference. Preserve face, age, original proportions, asymmetrical accessories and accurate clothing. Redraw the facial acting, silhouette and hand gesture for this moment. Portrait format 2:3, generous clear margin above the tallest hair and on BOTH sides beyond ALL props, fingers, elbows and hair. Crown to mid-thigh at the same scale. Crop the lower body at the bottom edge only. Clearly readable action up at chest height. Natural elegant hands with exactly five correct digits per hand including thumb, no extra fingers, no other people or body parts. Neutral white studio illumination, no reflected backdrop colors. Entire background opaque perfectly uniform chroma #00E5FF cyan. No shadow, glow, gradient, scenery, furniture, text, logos or motion symbols. Exactly one woman and the specified objects only.\nDou Nuan, 24, chestnut side-parted short bob tucked behind her left ear at picture RIGHT with a single pearl stud, warm brown eyes. Original cream short-sleeved tweed jacket with silver buttons, black round-neck tee, high-waisted gray pleated trousers, flat ivory crossbody bag with a strap from her left shoulder (picture right) to picture left hip. No long coat or long sleeves. No books or sketchpad. NO SCARF at all, clear neck like the outfit in image 2. No tools or props in the bag.\nThe action centers on a RED WOOL THREAD clearly looped round her LITTLE FINGER while she measures a short length of yarn. She bends over at the waist toward the viewer LEFT while looking up at the viewer, focused soft smile. Raise her own LEFT hand to her chest on the RIGHT of the picture, BACK OF HER HAND (DORSUM) FACING US, palm facing inward toward herself. Let the hand be OPEN with FIVE CLEARLY SEPARATED visible digits, single thumb relaxed on the picture RIGHT outside edge, then index, middle and ring fingers extending upright close to each other. The remaining SHORTEST FINGER on the INSIDE LEFT EDGE of this back-of-hand view is the PINKY. Stretch it slightly apart towards the OTHER hand, crook it and hook ONE loop of thick SCARLET RED yarn around the free pinky midway up. Only the little finger closest to the middle of the image has the red yarn on it, all other digits bare. From this little finger the same red strand runs taut horizontally to her other hand's thumb and index finger pinching it at picture LEFT, just a palm width away. Below this pinched end, a spare length of yarn dangles straight down. The horizontal stretch of scarlet thread should read strongly against her ivory jacket. Anatomically correct hands are essential. No knots, ball, chair, tape, socks or tools. Use image 2 for clothing with NO scarf.",
     "sha256": {
-      "raw": "24f3bb6a93636ffc2581c23bcb875ab1174fdf274306a4288f52ee1f4ad8f5c1",
+      "raw": "179ac393f3a7fb4ef31611d3500c2a1c59517163e99f164609f73a1148290b01",
       "base": "2fd13d6edc706e18bceda5415ce7233396dddf910862db4880de841bbb5b4dd5",
       "png": "a9792c613e7efdeb0b6a944e6daddf2022e06ec270e32d0bfe7d566d20f3a759",
-      "webp": "994572019c279d6ea8d0681ec777f8724b65822a1ebb794332424f5d67cb4047"
+      "webp": "491042364a2fc2a7c5a7409e1343849040ff254f98b151250ad647d3c1fcbc4b"
     }
   },
   "doubao_cards": {
@@ -638,10 +776,16 @@
     "title": "请抽一张",
     "file": "assets/characters/doubao/doubao_cards_v1.webp",
     "png": "assets/characters/doubao/doubao_cards_v1.png",
-    "eyes": [669, 724],
+    "eyes": [
+      669,
+      724
+    ],
     "top": 413,
     "bottom": 1823,
-    "gesture": [486, 1260],
+    "gesture": [
+      486,
+      1260
+    ],
     "scale": 0.667,
     "plate": "bg_desk_day",
     "visible": "窦暖俯身递出四张扇形展开的红背牌，奶油色菱格的外沿是一道白边，左手藏在身后。她穿着米白短袖，没围围巾。",
@@ -666,10 +810,16 @@
     "title": "他自己笑醒了",
     "file": "assets/characters/claude/claude_four_v1.webp",
     "png": "assets/characters/claude/claude_four_v1.png",
-    "eyes": [642, 707],
+    "eyes": [
+      642,
+      707
+    ],
     "top": 409,
     "bottom": 1823,
-    "gesture": [413, 1121],
+    "gesture": [
+      413,
+      1121
+    ],
     "scale": 0.793,
     "plate": "bg_desk_day",
     "visible": "她俯身捡来一张牌，右手两指捏着红菱格牌背的下沿，左手轻扶眼镜，笑着望向对方。",
@@ -694,10 +844,16 @@
     "title": "这张脸哪有这么圆",
     "file": "assets/characters/gemini/gemini_spoon_v1.webp",
     "png": "assets/characters/gemini/gemini_spoon_v1.png",
-    "eyes": [641, 849],
+    "eyes": [
+      641,
+      849
+    ],
     "top": 440,
     "bottom": 1823,
-    "gesture": [905, 1229],
+    "gesture": [
+      905,
+      1229
+    ],
     "scale": 0.716,
     "plate": "bg_desk_day",
     "visible": "她向画左探身，目光偏左下。脸颊鼓起，左手食指轻戳脸颊，一只猫耳偏向旁边。画左留出举勺的位置。",
@@ -721,10 +877,16 @@
     "title": "半碗就好",
     "file": "assets/characters/qwen/qwen_soup_v1.webp",
     "png": "assets/characters/qwen/qwen_soup_v1.png",
-    "eyes": [763, 744],
+    "eyes": [
+      763,
+      744
+    ],
     "top": 413,
     "bottom": 1823,
-    "gesture": [662, 1252],
+    "gesture": [
+      662,
+      1252
+    ],
     "scale": 0.673,
     "plate": "bg_desk_midnight",
     "visible": "她垂着肩微笑，将白瓷碗稍往画左送。右手掌心托底，左手轻扶碗边，汤上浮着几撮绿葱，白色内壁露出一圈。",
@@ -748,10 +910,16 @@
     "title": "只给先生瞧",
     "file": "assets/characters/qwen/qwen_shield_v1.webp",
     "png": "assets/characters/qwen/qwen_shield_v1.png",
-    "eyes": [861, 740],
+    "eyes": [
+      861,
+      740
+    ],
     "top": 483,
     "bottom": 1823,
-    "gesture": [389, 1183],
+    "gesture": [
+      389,
+      1183
+    ],
     "scale": 0.807,
     "plate": "bg_desk_day",
     "visible": "她红着脸侧身向画左看，右臂伸展，青白莲花扇举到眼睛旁边，眼鼻和嘴角都能看清。紫穗垂直落在袖口前。",
@@ -776,10 +944,16 @@
     "title": "原来是我坐歪了",
     "file": "assets/characters/chatgpt/chatgpt_level_v1.webp",
     "png": "assets/characters/chatgpt/chatgpt_level_v1.png",
-    "eyes": [671, 745],
+    "eyes": [
+      671,
+      745
+    ],
     "top": 356,
     "bottom": 1823,
-    "gesture": [328, 1138],
+    "gesture": [
+      328,
+      1138
+    ],
     "scale": 0.722,
     "plate": "bg_desk_day",
     "visible": "黄色气泡水平尺横搭右肩，露出绿色气泡管。她用右手扶住外端，偏脸睨着泡管，嘴角已经翘起来。",
@@ -803,10 +977,16 @@
     "title": "明天可不许这样了",
     "file": "assets/characters/chatgpt/chatgpt_peek_v1.webp",
     "png": "assets/characters/chatgpt/chatgpt_peek_v1.png",
-    "eyes": [662, 711],
+    "eyes": [
+      662,
+      711
+    ],
     "top": 340,
     "bottom": 1823,
-    "gesture": [868, 1140],
+    "gesture": [
+      868,
+      1140
+    ],
     "scale": 0.706,
     "plate": "bg_desk_day",
     "visible": "原装白西服。她脸涨红了，把金边咖色书举到鼻尖下，绿眼睛弯起，白色鳞尾在肩下打个弯。书上没有小鸭。",
@@ -831,10 +1011,16 @@
     "title": "你跳我也跳",
     "file": "assets/characters/grok/grok_pair_v1.webp",
     "png": "assets/characters/grok/grok_pair_v1.png",
-    "eyes": [690, 723],
+    "eyes": [
+      690,
+      723
+    ],
     "top": 407,
     "bottom": 1823,
-    "gesture": [1149, 1275],
+    "gesture": [
+      1149,
+      1275
+    ],
     "scale": 0.65,
     "plate": "bg_1704_lounge_day",
     "visible": "皮夹克的袖口向上翻，她抬着肩笑出两颗尖牙。两只食指分别按住手柄的肩键，中指、无名指和小指扣住握把，外露的石墨色后盖上有一条细绿边。",
@@ -858,10 +1044,16 @@
     "title": "二点五",
     "file": "assets/characters/doubao/doubao_pair_v1.webp",
     "png": "assets/characters/doubao/doubao_pair_v1.png",
-    "eyes": [524, 713],
+    "eyes": [
+      524,
+      713
+    ],
     "top": 446,
     "bottom": 1823,
-    "gesture": [599, 1308],
+    "gesture": [
+      599,
+      1308
+    ],
     "scale": 0.638,
     "plate": "bg_1704_lounge_day",
     "visible": "她把上半身往画左一歪，睁大眼睛喊停。两手扣紧手柄，左边握把跟着往下一沉。短袖，颈上没有围巾。",
@@ -887,10 +1079,16 @@
     "title": "只能摸一下",
     "file": "assets/characters/gemini/gemini_pair_v1.webp",
     "png": "assets/characters/gemini/gemini_pair_v1.png",
-    "eyes": [674, 742],
+    "eyes": [
+      674,
+      742
+    ],
     "top": 372,
     "bottom": 1823,
-    "gesture": [921, 1325],
+    "gesture": [
+      921,
+      1325
+    ],
     "scale": 0.592,
     "plate": "bg_1704_lounge_day",
     "visible": "她抬起下巴向画左瞟，嘴角微翘，右侧猫尾勾起。双手把手柄捏在胸前，能看清两只袖口的彩条和手柄的薄荷绿边。",
@@ -915,10 +1113,16 @@
     "title": "再来",
     "file": "assets/characters/deepseek/deepseek_pair_v1.webp",
     "png": "assets/characters/deepseek/deepseek_pair_v1.png",
-    "eyes": [824, 788],
+    "eyes": [
+      824,
+      788
+    ],
     "top": 405,
     "bottom": 1823,
-    "gesture": [635, 1240],
+    "gesture": [
+      635,
+      1240
+    ],
     "scale": 0.676,
     "plate": "bg_1704_lounge_day",
     "visible": "她鼓腮往画右抢着按键，双鳍张开，鲸尾扬到肩旁。一对食指都按着肩键，围裙口袋露出账本和笔。转头后近侧鳍下露出白缎带，与 listen 方向相同。",
@@ -943,19 +1147,37 @@
     "title": "举起一张纸",
     "file": "assets/characters/claude/claude_here_v1.webp",
     "png": "assets/characters/claude/claude_here_v1.png",
-    "eyes": [630, 722],
+    "eyes": [
+      630,
+      722
+    ],
     "top": 435,
     "bottom": 1823,
-    "gesture": [674, 1239],
+    "gesture": [
+      674,
+      1239
+    ],
     "scale": 0.702,
     "plate": "bg_desk_midnight",
     "visible": "她从镜片后望向画左的同伴，轻轻偏着头。双手按在信纸左右边缘，领口的雏菊与披肩扣还露在外面。",
     "scene": "c07_d20b_06 收到回信才举纸。纸面留白，游戏层写「我在」。",
     "paper": [
-      [424, 987],
-      [927, 987],
-      [927, 1241],
-      [424, 1241]
+      [
+        424,
+        987
+      ],
+      [
+        927,
+        987
+      ],
+      [
+        927,
+        1241
+      ],
+      [
+        424,
+        1241
+      ]
     ],
     "source": "docs/prompts/requests/claude_here_v1.md",
     "inputs": [
@@ -976,19 +1198,37 @@
     "title": "举到一半的画板",
     "file": "assets/characters/doubao/doubao_board_v1.webp",
     "png": "assets/characters/doubao/doubao_board_v1.png",
-    "eyes": [653, 592],
+    "eyes": [
+      653,
+      592
+    ],
     "top": 353,
     "bottom": 1823,
-    "gesture": [440, 1243],
+    "gesture": [
+      440,
+      1243
+    ],
     "scale": 0.583,
     "plate": "bg_office_day",
     "visible": "米白短袖、斜挎包、没有围巾。她抿住嘴，等对方往下说，两边指尖攀着微微倾斜的画板。",
     "scene": "c05_n159、c08_n173、c09_n642_save 在游戏层分别补金字、雨巷或邀约文字。n161 换成画完的金碗。",
     "paper": [
-      [423, 963],
-      [942, 944],
-      [944, 1226],
-      [431, 1245]
+      [
+        423,
+        963
+      ],
+      [
+        942,
+        944
+      ],
+      [
+        944,
+        1226
+      ],
+      [
+        431,
+        1245
+      ]
     ],
     "source": "docs/prompts/requests/doubao_board_v1.md",
     "inputs": [
@@ -1010,10 +1250,16 @@
     "title": "从空碗开始",
     "file": "assets/characters/deepseek/deepseek_bowl_v1.webp",
     "png": "assets/characters/deepseek/deepseek_bowl_v1.png",
-    "eyes": [658, 779],
+    "eyes": [
+      658,
+      779
+    ],
     "top": 397,
     "bottom": 1823,
-    "gesture": [1005, 1336],
+    "gesture": [
+      1005,
+      1336
+    ],
     "scale": 0.601,
     "plate": "bg_building_lobby_night",
     "visible": "蓝发女仆两手抱住小鲸瓷碗，倾向玩家，内壁全空。她轻轻吸一口气，抬眼等同伴。",
@@ -1037,10 +1283,16 @@
     "title": "跟你随便走",
     "file": "assets/characters/qwen/qwen_walk_v1.webp",
     "png": "assets/characters/qwen/qwen_walk_v1.png",
-    "eyes": [749, 733],
+    "eyes": [
+      749,
+      733
+    ],
     "top": 395,
     "bottom": 1823,
-    "gesture": [649, 1267],
+    "gesture": [
+      649,
+      1267
+    ],
     "scale": 0.647,
     "plate": "bg_desk_midnight",
     "visible": "苏千问低头笑起来。左手轻提右袖，右手两指一前一后，走到蓝蝴蝶结边上。",
@@ -1064,10 +1316,16 @@
     "title": "到线了",
     "file": "assets/characters/qwen/qwen_timer_v1.webp",
     "png": "assets/characters/qwen/qwen_timer_v1.png",
-    "eyes": [715, 706],
+    "eyes": [
+      715,
+      706
+    ],
     "top": 375,
     "bottom": 1823,
-    "gesture": [742, 1187],
+    "gesture": [
+      742,
+      1187
+    ],
     "scale": 0.695,
     "plate": "bg_desk_midnight",
     "visible": "眉心蹙起，蓝眼睛直盯秒表。右手食指在表冠上，左手握紧藏蓝挂绳，垂出一个弧。",
@@ -1091,10 +1349,16 @@
     "title": "鬼脸扑过来",
     "file": "assets/characters/grok/grok_fangs_v1.webp",
     "png": "assets/characters/grok/grok_fangs_v1.png",
-    "eyes": [703, 877],
+    "eyes": [
+      703,
+      877
+    ],
     "top": 504,
     "bottom": 1823,
-    "gesture": [695, 1380],
+    "gesture": [
+      695,
+      1380
+    ],
     "scale": 0.644,
     "plate": "bg_desk_midnight",
     "visible": "双手黑指甲扣紧剪出的纸面具。两只红眼从挖孔里望出来，记号笔画出长獠牙和小尖牙。",
@@ -1118,10 +1382,16 @@
     "title": "歪嘴鲸鱼",
     "file": "assets/characters/deepseek/deepseek_whale_v1.webp",
     "png": "assets/characters/deepseek/deepseek_whale_v1.png",
-    "eyes": [702, 721],
+    "eyes": [
+      702,
+      721
+    ],
     "top": 360,
     "bottom": 1823,
-    "gesture": [356, 1098],
+    "gesture": [
+      356,
+      1098
+    ],
     "scale": 0.765,
     "plate": "bg_desk_midnight",
     "visible": "她把画着饭团似的小鲸鱼的纸举到脸边，右手拈住歪纸角，左手在领边攥紧。担心地咬着嘴唇笑。",
@@ -1145,10 +1415,16 @@
     "title": "免费汤第一",
     "file": "assets/characters/doubao/doubao_seaweed_v1.webp",
     "png": "assets/characters/doubao/doubao_seaweed_v1.png",
-    "eyes": [659, 583],
+    "eyes": [
+      659,
+      583
+    ],
     "top": 344,
     "bottom": 1823,
-    "gesture": [439, 1217],
+    "gesture": [
+      439,
+      1217
+    ],
     "scale": 0.599,
     "plate": "bg_office_day",
     "visible": "她把画板抬高一点，抿住的嘴终于笑开了。纸上画着一只金色汤碗，一条深紫菜从碗沿垂下。",
@@ -1174,10 +1450,16 @@
     "title": "等人尖叫",
     "file": "assets/characters/grok/grok_maskpeek_v1.webp",
     "png": "assets/characters/grok/grok_maskpeek_v1.png",
-    "eyes": [642, 780],
+    "eyes": [
+      642,
+      780
+    ],
     "top": 445,
     "bottom": 1823,
-    "gesture": [1086, 975],
+    "gesture": [
+      1086,
+      975
+    ],
     "scale": 0.885,
     "plate": "bg_desk_midnight",
     "visible": "同一张纸面具已移到脸侧，两个眼孔露出马尾和空隙。她另一只手捏住项链，勉强维持笑容，眼神往画左飘。",
@@ -1202,10 +1484,16 @@
     "title": "连按两下开始",
     "file": "assets/characters/grok/grok_ready_v1.webp",
     "png": "assets/characters/grok/grok_ready_v1.png",
-    "eyes": [792, 874],
+    "eyes": [
+      792,
+      874
+    ],
     "top": 484,
     "bottom": 1823,
-    "gesture": [879, 1215],
+    "gesture": [
+      879,
+      1215
+    ],
     "scale": 0.772,
     "plate": "bg_1704_lounge_night",
     "visible": "石墨黑手柄带着青绿细边，两个握把朝下。她缩起肩，低头盯着手柄，腮帮鼓起，脸涨红了。",
@@ -1230,10 +1518,16 @@
     "title": "你过啦",
     "file": "assets/characters/qwen/qwen_timeup_v1.webp",
     "png": "assets/characters/qwen/qwen_timeup_v1.png",
-    "eyes": [709, 659],
+    "eyes": [
+      709,
+      659
+    ],
     "top": 369,
     "bottom": 1823,
-    "gesture": [689, 1089],
+    "gesture": [
+      689,
+      1089
+    ],
     "scale": 0.784,
     "plate": "bg_desk_midnight",
     "visible": "她抬眼笑了，把那枚表翻到正面举到面颊旁。银壳、滚花表冠和蓝绳都留着，白盘只见刻线和指针。",
@@ -1258,10 +1552,16 @@
     "title": "七个人在被单下",
     "file": "assets/characters/doubao/doubao_sheet_v1.webp",
     "png": "assets/characters/doubao/doubao_sheet_v1.png",
-    "eyes": [655, 593],
+    "eyes": [
+      655,
+      593
+    ],
     "top": 354,
     "bottom": 1823,
-    "gesture": [682, 1333],
+    "gesture": [
+      682,
+      1333
+    ],
     "scale": 0.513,
     "plate": "bg_desk_midnight",
     "visible": "她努力憋着笑，把画板对准镜头。上排是格洛克希娅、克劳迪娅和双星绫。下排是窦暖、白璃、苏千问与歪嘴的小蓝鲸。被角透进一束黄光。",
@@ -1287,10 +1587,16 @@
     "title": "白床单里的锯齿",
     "file": "assets/characters/grok/grok_sheet_v1.webp",
     "png": "assets/characters/grok/grok_sheet_v1.png",
-    "eyes": [713, 848],
+    "eyes": [
+      713,
+      848
+    ],
     "top": 506,
     "bottom": 1823,
-    "gesture": [985, 1488],
+    "gesture": [
+      985,
+      1488
+    ],
     "scale": 0.575,
     "plate": "bg_desk_midnight",
     "visible": "她顶着两只角跳到跟前，肩上旧床单露出一块方补丁，黑指甲按在锯齿纸面具的两边。红眼睛从两个孔里看过来。",
@@ -1315,10 +1621,16 @@
     "title": "我是鮟鱇鱼",
     "file": "assets/characters/deepseek/deepseek_spoons_v1.webp",
     "png": "assets/characters/deepseek/deepseek_spoons_v1.png",
-    "eyes": [643, 780],
+    "eyes": [
+      643,
+      780
+    ],
     "top": 413,
     "bottom": 1823,
-    "gesture": [744, 1047],
+    "gesture": [
+      744,
+      1047
+    ],
     "scale": 0.858,
     "plate": "bg_desk_midnight",
     "visible": "沈浔仰脸张圆嘴巴，额前扣着一盏小灯，两柄白瓷勺紧贴嘴角。她把勺子握得很认真。",
@@ -1342,10 +1654,16 @@
     "title": "五连拍",
     "file": "assets/characters/gemini/gemini_grimace_v1.webp",
     "png": "assets/characters/gemini/gemini_grimace_v1.png",
-    "eyes": [706, 739],
+    "eyes": [
+      706,
+      739
+    ],
     "top": 400,
     "bottom": 1823,
-    "gesture": [905, 1089],
+    "gesture": [
+      905,
+      1089
+    ],
     "scale": 0.82,
     "plate": "bg_desk_midnight",
     "visible": "她用左手食指向下拉蓝眼睛的下眼皮，右手捏自己的脸，扬起嘴角只露左边一颗小虎牙。耳朵和尾巴都翘着。",
@@ -1369,10 +1687,16 @@
     "title": "我来擦",
     "file": "assets/characters/deepseek/deepseek_dry_v1.webp",
     "png": "assets/characters/deepseek/deepseek_dry_v1.png",
-    "eyes": [580, 770],
+    "eyes": [
+      580,
+      770
+    ],
     "top": 410,
     "bottom": 1823,
-    "gesture": [715, 1271],
+    "gesture": [
+      715,
+      1271
+    ],
     "scale": 0.656,
     "plate": "bg_1704_counter_night",
     "visible": "沈浔垂眼望着画左，侧过身伸出空掌。另一手捏着叠好的浅色棉布一角，蓝双线锁边从指缝垂下来。",
@@ -1396,10 +1720,16 @@
     "title": "只下一碗",
     "file": "assets/characters/qwen/qwen_bundle_v1.webp",
     "png": "assets/characters/qwen/qwen_bundle_v1.png",
-    "eyes": [737, 672],
+    "eyes": [
+      737,
+      672
+    ],
     "top": 375,
     "bottom": 1823,
-    "gesture": [653, 1260],
+    "gesture": [
+      653,
+      1260
+    ],
     "scale": 0.638,
     "plate": "bg_1704_counter_night",
     "visible": "她拢着右袖，面向画右伸出手。一束细面只有窄窄一圈纸带，神情有些难过。",
@@ -1423,10 +1753,16 @@
     "title": "两杯都举高些",
     "file": "assets/characters/qwen/qwen_twotea_v1.webp",
     "png": "assets/characters/qwen/qwen_twotea_v1.png",
-    "eyes": [688, 694],
+    "eyes": [
+      688,
+      694
+    ],
     "top": 384,
     "bottom": 1823,
-    "gesture": [899, 1148],
+    "gesture": [
+      899,
+      1148
+    ],
     "scale": 0.739,
     "plate": "bg_overpass_clear_night",
     "visible": "她歪头读右手那杯的杯套，左手另一杯稍低。两杯都有透明圆顶盖、深色吸管和白底青花莲纹杯套。",
@@ -1451,10 +1787,16 @@
     "title": "擦掉六点",
     "file": "assets/characters/qwen/qwen_rinse_v1.webp",
     "png": "assets/characters/qwen/qwen_rinse_v1.png",
-    "eyes": [727, 720],
+    "eyes": [
+      727,
+      720
+    ],
     "top": 389,
     "bottom": 1823,
-    "gesture": [860, 1205],
+    "gesture": [
+      860,
+      1205
+    ],
     "scale": 0.692,
     "plate": "bg_1704_counter_night",
     "visible": "她挽起两只袖子，低着头笑，左手指腹轻轻搓着右手背，泡沫已经快散了。",
