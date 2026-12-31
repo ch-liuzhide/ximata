@@ -1,0 +1,539 @@
+.codex/agents/ximata_first_draft.toml
+  s_acb1ed2f8bed5f::t_a7a17cbf50d626 1-6
+.codex/agents/ximata_first_read.toml
+  s_acb1ed2f8bed5f::t_d475f6f66bedfa 1-6
+.codex/agents/ximata_novel_editor.toml
+  s_acb1ed2f8bed5f::t_4fb70dd0682b0c 1-9
+.codex/agents/ximata_player_budget.toml
+  s_acb1ed2f8bed5f::t_0318d722bbaac8 1-10
+.codex/agents/ximata_player_friend.toml
+  s_acb1ed2f8bed5f::t_a2ff495898cadf 1-10
+.codex/agents/ximata_player_heart.toml
+  s_acb1ed2f8bed5f::t_fbc7c3007b98bb 1-10
+.codex/agents/ximata_player_home.toml
+  s_acb1ed2f8bed5f::t_9badfd44af9de9 1-10
+.codex/agents/ximata_player_lens.toml
+  s_acb1ed2f8bed5f::t_cd853571a7a8fb 1-10
+.codex/agents/ximata_player_mischief.toml
+  s_acb1ed2f8bed5f::t_4be41a9965f71d 1-10
+.codex/agents/ximata_player_random.toml
+  s_acb1ed2f8bed5f::t_802a89cbe2d856 1-10
+.codex/agents/ximata_player_risk.toml
+  s_acb1ed2f8bed5f::t_6e9bb76523238f 1-10
+.codex/agents/ximata_player_story.toml
+  s_acb1ed2f8bed5f::t_0f141816496573 1-10
+.codex/agents/ximata_reader_commute.toml
+  s_acb1ed2f8bed5f::t_fffaa0cbafd049 1-9
+.codex/agents/ximata_reader_ensemble.toml
+  s_acb1ed2f8bed5f::t_479ec8cbe54fb1 1-9
+.github/workflows/pages.yml
+  s_6574c17261a8dc::t_34713101ddf7bf 1-67
+agents/README.md
+  s_9e4d6152412ded::t_8ecfce6b0294f2 1-44
+agents/characters.toml
+  s_87e7e808152466::t_9af8ed482e9ee8 1-9
+agents/engineering.toml
+  s_87e7e808152466::t_b43e36921402c6 1-8
+agents/first-draft.toml
+  s_9e4d6152412ded::t_de1b477671fe02 1-7
+agents/first-pass.md
+  s_412278a2eebce0::t_3b796cd90f684a 1-33
+agents/first-read.toml
+  s_9e4d6152412ded::t_d31d4c4c2757f2 1-7
+agents/organizations.toml
+  s_87e7e808152466::t_8d7947ab43f847 1-7
+agents/player-review.md
+  s_b4153b2823ba31::t_b436cf55a136dc 1-41
+agents/players.md
+  s_9e4d6152412ded::t_c99b55cfb67a51 1-64
+agents/qa.toml
+  s_87e7e808152466::t_81d15592020cbb 1-10
+agents/routes.toml
+  s_412278a2eebce0::t_2956857a9d0136 1-8
+agents/scenes.toml
+  s_87e7e808152466::t_d95f5761a0ad5f 1-11
+agents/script-reading.md
+  s_412278a2eebce0::t_cd046e89b9e3e0 1-31
+index.html
+  s_083f8e9d8bc345::t_a7df86b7c18ad0 1-62
+package-lock.json
+  s_acb1ed2f8bed5f::t_f7e086273c092b 1-1135
+package.json
+  s_6574c17261a8dc::t_d9da5066141448 1-25
+play/index.html
+  s_acb1ed2f8bed5f::t_efcfdded23beb2 1-1095
+skills/agy-assets/SKILL.md
+  s_acb1ed2f8bed5f::t_9ff3b2e378fe75 1-66
+skills/agy-assets/agents/openai.yaml
+  s_ba1e635bc09669::t_6d66d641f3c693 1-4
+skills/agy-assets/references/flow-direct.md
+  s_b4153b2823ba31::t_dd5b58b66fecba 1-127
+skills/agy-assets/references/flow-shot.example.json
+  s_b4153b2823ba31::t_6c51072cf92ad1 1-12
+skills/agy-assets/references/video.md
+  s_b4153b2823ba31::t_7f6feb164766dd 1-52
+skills/agy-assets/references/ximata.md
+  s_acb1ed2f8bed5f::t_457571f216aa50 1-25
+skills/agy-assets/scripts/agy_assets.py
+  s_c453b79f68fa8f::t_eb25f4d5a2507c 1-248
+skills/agy-assets/scripts/flow_native.cjs
+  s_b4153b2823ba31::t_c9e3f30845604d 1-400
+skills/agy-assets/scripts/gflow_cdp.cjs
+  s_b4153b2823ba31::t_3aaaa06bd2abbf 1-272
+skills/agy-assets/scripts/gflow_chrome.py
+  s_b4153b2823ba31::t_7d2352dd65d50c 1-202
+skills/agy-assets/scripts/test_agy_assets.py
+  s_ba1e635bc09669::t_1de024b79b45c2 1-179
+skills/agy-assets/scripts/test_flow.cjs
+  s_b4153b2823ba31::t_7e2f6f51222f95 1-233
+skills/ximata-scenes/SKILL.md
+  s_acb1ed2f8bed5f::t_c4ae4313bd7925 1-36
+skills/ximata-scenes/agents/openai.yaml
+  s_3c16ec4d9eaa7f::t_9af9bae8c251e2 1-4
+skills/ximata-scenes/assets/library.html
+  s_0c39cff72f5a7d::t_72add136189e04 1-409
+skills/ximata-scenes/references/catalog.md
+  s_0c39cff72f5a7d::t_f9dff30956d414 1-58
+skills/ximata-scenes/references/new-scene.md
+  s_ba1e635bc09669::t_94bb4ed4890259 1-47
+skills/ximata-scenes/references/reuse.md
+  s_bfc93c24fcc10b::t_db7f3cc3eb803f 1-47
+skills/ximata-scenes/scripts/catalog.py
+  s_7230d1ebb25a4c::t_cee3d6e08fd2fe 1-382
+skills/ximata-scenes/scripts/scenes.py
+  s_0c39cff72f5a7d::t_915ba317fd4adb 1-227
+skills/ximata-scenes/scripts/test_catalog.py
+  s_0c39cff72f5a7d::t_aa62807df28d80 1-153
+skills/ximata-video-workflow/SKILL.md
+  s_acb1ed2f8bed5f::t_993066942206d2 1-33
+skills/ximata-video-workflow/agents/openai.yaml
+  s_87e7e808152466::t_5342d628433411 1-4
+skills/ximata-video-workflow/references/revision.md
+  s_87e7e808152466::t_135bdc30946eaf 1-64
+skills/ximata-video-workflow/scripts/impact.py
+  s_87e7e808152466::t_3e22fd5c2f6867 1-651
+skills/ximata-video-workflow/scripts/manuscript.py
+  s_87e7e808152466::t_3339777f014bc5 1-279
+skills/ximata-video-workflow/scripts/published.py
+  s_961193968d2fc5::t_dd426e7e40ec3d 1-102
+skills/ximata-video-workflow/scripts/test_impact.py
+  s_87e7e808152466::t_397b14aa46ac09 1-208
+src/core/constants.ts
+  s_7230d1ebb25a4c::t_d344b795ef757c 1-28
+src/core/content.ts
+  s_412278a2eebce0::t_67cb020ce67cf9 1-159
+src/core/frame.ts
+  s_412278a2eebce0::t_0a72c28aebb3ee 1-110
+src/core/story.ts
+  s_6574c17261a8dc::t_c581103094c232 1-201
+src/core/types.ts
+  s_412278a2eebce0::t_df73d3937e8544 1-176
+src/platform/desk/handset.ts
+  s_412278a2eebce0::t_1905393618d515 1-96
+src/platform/desk/inspector.ts
+  s_412278a2eebce0::t_0c0d9c9ff02502 1-205
+src/platform/desk/projection.ts
+  s_87e7e808152466::t_889688af73f2bf 1-153
+src/platform/desk/studio.d.ts
+  s_412278a2eebce0::t_8a88a74f009a88 1-89
+src/platform/desk/studio.js
+  s_412278a2eebce0::t_51d099cb4a38f4 1-10
+src/platform/desk/viewfinder.ts
+  s_412278a2eebce0::t_60dd7194fd8d2e 1-216
+src/platform/star.svg
+  s_412278a2eebce0::t_be2f1003c60661 1-6
+src/platform/web.ts
+  s_6574c17261a8dc::t_e41c48f8cf981a 1-279
+src/ui/buttons.ts
+  s_412278a2eebce0::t_8824e1268b0093 1-35
+src/ui/chibi-face.ts
+  s_ba1e635bc09669::t_bc969ae5bf2bcd 1-249
+src/ui/chibi-motion.ts
+  s_ba1e635bc09669::t_a11ef15a70e505 1-250
+src/ui/chibi.ts
+  s_ba1e635bc09669::t_8398ec62c9347e 1-159
+src/ui/icons.ts
+  s_412278a2eebce0::t_c19a966c232e55 1-107
+src/ui/ink.ts
+  s_412278a2eebce0::t_1ca596b13aef37 1-157
+src/ui/lcd.ts
+  s_87e7e808152466::t_c0870d2a6d8a39 1-34
+src/ui/props.ts
+  s_412278a2eebce0::t_9a1643f27d41ea 1-286
+src/ui/reading.ts
+  s_412278a2eebce0::t_3737aaf7670296 1-303
+src/ui/stage.ts
+  s_412278a2eebce0::t_ce85d82bea8672 1-774
+src/ui/title.ts
+  s_412278a2eebce0::t_1590238d1875ca 1-137
+studio/.env.example
+  s_4549eda8791589::t_cdbfd815103490 1-3
+studio/cast/catalog.json
+  s_412278a2eebce0::t_319c675a6dc169 1-7340
+studio/cast/eyelines.json
+  s_412278a2eebce0::t_2084d02a2485b6 1-135
+studio/server/asset_indexer.py
+  s_0c39cff72f5a7d::t_1919ec4efc452b 1-69
+studio/server/config.py
+  s_d6cbdcacee7070::t_9bdc35d081b099 1-32
+studio/server/design_loader.py
+  s_3c16ec4d9eaa7f::t_6685c93b7ee3d5 1-107
+studio/server/llm_agent.py
+  s_3c16ec4d9eaa7f::t_16fa33029c2305 1-70
+studio/server/shorts.py
+  s_3c16ec4d9eaa7f::t_89ed8b7634aaa6 1-52
+studio/server/story_rules.py
+  s_b4153b2823ba31::t_e8b55f412627fc 1-83
+studio/web/desk-drawing.js
+  s_083f8e9d8bc345::t_942c45da521275 1-80
+studio/web/desk-input.js
+  s_083f8e9d8bc345::t_4451bb25db48f8 1-190
+studio/web/desk-log.js
+  s_b4153b2823ba31::t_27229fed09c990 1-185
+studio/web/desk-stage.js
+  s_c453b79f68fa8f::t_5217da2d71f9b4 1-203
+studio/web/desk-windows.js
+  s_083f8e9d8bc345::t_9f0620c8d909f5 1-189
+studio/web/desktop-cues.json
+  s_acb1ed2f8bed5f::t_fb808b3e35996c 1-376
+studio/web/monitors.js
+  s_083f8e9d8bc345::t_7f97d45de626ca 1-173
+studio/web/omni-chibi.js
+  s_ba1e635bc09669::t_4cfb4b751eea7c 1-36
+studio/web/styles.css
+  s_ba1e635bc09669::t_d43003f5306bb7 1-300
+tools/check-weekend.py
+  s_ba1e635bc09669::t_0febbbcf239067 1-287
+tools/flow.cjs
+  s_b4153b2823ba31::t_9ef1bd4eaa674c 1-77
+tools/player-session.mjs
+  s_412278a2eebce0::t_7c3be96957f783 1-276
+tools/story-events/build.py
+  s_87e7e808152466::t_dd2d6e0ff459a9 1-310
+tools/story-events/outline.html
+  s_87e7e808152466::t_ad16bde7726c15 1-319
+tools/story-events/outline.py
+  s_0c39cff72f5a7d::t_e6bf24633d213f 1-254
+tools/story-events/template.html
+  s_87e7e808152466::t_8dc36150e769e5 1-166
+tools/story-events/test_pages.mjs
+  s_87e7e808152466::t_3d6f1339cf2b36 1-181
+tools/story-events/test_rehearsal.py
+  s_87e7e808152466::t_7eabadf0eca1d6 1-168
+tools/web-desk/check.mjs
+  s_412278a2eebce0::t_40fe8a02b697df 1-363
+tools/web-desk/fixture.html
+  s_412278a2eebce0::t_270677ebabd4d1 1-14
+tools/web-staging/build.py
+  s_412278a2eebce0::t_a06557144e4ad6 1-1971
+tools/web-staging/check-actions.mjs
+  s_412278a2eebce0::t_2377ab5cac4222 1-130
+tools/web-staging/check-camera.mjs
+  s_412278a2eebce0::t_47af62b7cbc63d 1-478
+tools/web-staging/check-expressions.mjs
+  s_412278a2eebce0::t_a6e88324fefb64 1-69
+tools/web-staging/check-frames.mjs
+  s_412278a2eebce0::t_4a7a93142a38ca 1-783
+tools/web-staging/check-neighbors.mjs
+  s_412278a2eebce0::t_5d3002129edaf4 1-122
+tools/web-staging/check-timing.mjs
+  s_412278a2eebce0::t_a25747a717bca7 1-194
+tools/web-staging/check-wardrobe.mjs
+  s_412278a2eebce0::t_f931bebf446e30 1-65
+tools/web-staging/moment-art.mjs
+  s_412278a2eebce0::t_d6ea34efb87a77 1-163
+tools/web-staging/moment-sheets.mjs
+  s_412278a2eebce0::t_049c79a1241816 1-157
+tools/web-staging/remote/chatgpt.json
+  s_412278a2eebce0::t_6e0d6005b43ca9 1-117
+tools/web-staging/remote/claude.json
+  s_412278a2eebce0::t_efd97c3b737a35 1-99
+tools/web-staging/remote/deepseek.json
+  s_412278a2eebce0::t_3dbbe525c6294e 1-194
+tools/web-staging/remote/doubao.json
+  s_412278a2eebce0::t_9715436d32de0f 1-192
+tools/web-staging/remote/gemini.json
+  s_412278a2eebce0::t_451a253ebb9d42 1-152
+tools/web-staging/remote/grok.json
+  s_412278a2eebce0::t_f65bb50e99925a 1-225
+tools/web-staging/remote/qwen.json
+  s_412278a2eebce0::t_b91fbc03de0341 1-61
+tools/web-staging/rental.mjs
+  s_412278a2eebce0::t_93e0d060f7078f 1-79
+tools/web-staging/wardrobe.html
+  s_412278a2eebce0::t_eff2dd30e173f8 1-89
+tools/web-voice/align.py
+  s_87e7e808152466::t_9d9c1d827c3593 1-170
+tools/web-voice/approved.json
+  s_412278a2eebce0::t_7a50e77b2ecbf8 1-12
+tools/web-voice/audio_qc.py
+  s_412278a2eebce0::t_012a8cfe8dbec6 1-90
+tools/web-voice/breaths.py
+  s_87e7e808152466::t_562f8b8a6777ec 1-156
+tools/web-voice/browser.mjs
+  s_412278a2eebce0::t_8cf281bf373985 1-301
+tools/web-voice/check.py
+  s_412278a2eebce0::t_ef09ae61cd450c 1-229
+tools/web-voice/chorus.py
+  s_412278a2eebce0::t_d5422df9510fe4 1-104
+tools/web-voice/compare.py
+  s_412278a2eebce0::t_e2145695d58dd4 1-65
+tools/web-voice/director.py
+  s_412278a2eebce0::t_73c08e913dab9d 1-162
+tools/web-voice/director/README.md
+  s_412278a2eebce0::t_12ad7c3e8d7e17 1-22
+tools/web-voice/director/cast-c01.json
+  s_9e4d6152412ded::t_16ea813dda1a75 1-424
+tools/web-voice/director/cast-c02.json
+  s_412278a2eebce0::t_75321bcb17a787 1-266
+tools/web-voice/director/cast-c03.json
+  s_412278a2eebce0::t_4bc1f62efae580 1-442
+tools/web-voice/director/cast-c04.json
+  s_412278a2eebce0::t_a24977a0cf04ef 1-316
+tools/web-voice/director/cast-c06.json
+  s_412278a2eebce0::t_d2e7d60bf285a6 1-531
+tools/web-voice/director/cast-c07.json
+  s_412278a2eebce0::t_2d15a3021f87a7 1-516
+tools/web-voice/director/cast-c08.json
+  s_412278a2eebce0::t_aa60240b982272 1-434
+tools/web-voice/director/cast-c09.json
+  s_412278a2eebce0::t_ea3fc57df96373 1-503
+tools/web-voice/director/cast-c10.json
+  s_412278a2eebce0::t_8024924c86f16d 1-72
+tools/web-voice/director/cast-c11.json
+  s_412278a2eebce0::t_aa057e1431bb11 1-46
+tools/web-voice/director/lead-c02.json
+  s_412278a2eebce0::t_131d569a380f3d 1-463
+tools/web-voice/director/lead-c03.json
+  s_87e7e808152466::t_cc7519c34f83aa 1-559
+tools/web-voice/director/lead-c04.json
+  s_412278a2eebce0::t_0524b7683839c2 1-317
+tools/web-voice/director/lead-c05.json
+  s_412278a2eebce0::t_d8980dd7a35b4e 1-501
+tools/web-voice/director/lead-c06.json
+  s_412278a2eebce0::t_8d261c08cc8dd6 1-304
+tools/web-voice/director/lead-c07.json
+  s_412278a2eebce0::t_c969a038ee4bb6 1-571
+tools/web-voice/director/lead-c08.json
+  s_412278a2eebce0::t_4d67584aac15ea 1-285
+tools/web-voice/director/lead-c09.json
+  s_412278a2eebce0::t_31e045c18d623a 1-316
+tools/web-voice/director/lead-c10.json
+  s_412278a2eebce0::t_5e9675ca005397 1-267
+tools/web-voice/director/lead-c11.json
+  s_083f8e9d8bc345::t_b37afa06d8f17f 1-167
+tools/web-voice/director/listen-c01.md
+  s_9e4d6152412ded::t_8291032e3fc64d 1-178
+tools/web-voice/director/listen-c02.md
+  s_412278a2eebce0::t_5755b076db9187 1-133
+tools/web-voice/director/listen-c03.md
+  s_412278a2eebce0::t_568dbf24307af3 1-385
+tools/web-voice/director/listen-c07.md
+  s_412278a2eebce0::t_7d190c98c47019 1-183
+tools/web-voice/director/listen-c08.md
+  s_412278a2eebce0::t_9826c81044f642 1-185
+tools/web-voice/director/listen-c09.md
+  s_412278a2eebce0::t_47d5526500db5b 1-246
+tools/web-voice/director/listen-c10.md
+  s_9e4d6152412ded::t_b40e1204546fdd 1-18
+tools/web-voice/director/listen-c11.md
+  s_87e7e808152466::t_e1d38368569767 1-14
+tools/web-voice/director/listen-pickups.md
+  s_412278a2eebce0::t_ad4081181b6f74 1-363
+tools/web-voice/entrances.py
+  s_412278a2eebce0::t_62fc415e1a426c 1-93
+tools/web-voice/gestures.json
+  s_412278a2eebce0::t_27fcf787cc693e 1-37
+tools/web-voice/impact.py
+  s_083f8e9d8bc345::t_9914519e3a564f 1-112
+tools/web-voice/lines.py
+  s_412278a2eebce0::t_f4a01f6c9e2f0b 1-425
+tools/web-voice/meter.py
+  s_412278a2eebce0::t_0117f2492b5607 1-57
+tools/web-voice/missing-cues.json
+  s_412278a2eebce0::t_563836c5c2bc49 1-234
+tools/web-voice/perform.py
+  s_87e7e808152466::t_f1a1b5eb97e52b 1-359
+tools/web-voice/publish.py
+  s_412278a2eebce0::t_d15aea50222dbd 1-1069
+tools/web-voice/readings.json
+  s_412278a2eebce0::t_a3ca3a34f5198b 1-829
+tools/web-voice/record.py
+  s_412278a2eebce0::t_6db28b37b8c22d 1-426
+tools/web-voice/reel.py
+  s_87e7e808152466::t_2faa59b5e4da54 1-55
+tools/web-voice/rehearse.py
+  s_412278a2eebce0::t_380b9deb523c84 1-145
+tools/web-voice/render.py
+  s_412278a2eebce0::t_5f388bb6fceaaa 1-187
+tools/web-voice/selection.json
+  s_412278a2eebce0::t_2506521b72ed87 1-1066
+tools/web-voice/speaker.py
+  s_412278a2eebce0::t_3c5d1a083a63f7 1-177
+tools/web-voice/spoken.json
+  s_87e7e808152466::t_1d5499317200d7 1-360
+tools/web-voice/stops.py
+  s_412278a2eebce0::t_281968901cd6c0 1-113
+tools/web-voice/transcribe.py
+  s_412278a2eebce0::t_dc6dfda14e750f 1-182
+tools/web/archive.mjs
+  s_412278a2eebce0::t_3aa27e925a41a9 1-43
+tools/web/editorial.mjs
+  s_412278a2eebce0::t_17f44d96848f86 1-45
+tools/web/first-day.mjs
+  s_412278a2eebce0::t_9e611571fb4805 1-138
+tools/web/layout.mjs
+  s_87e7e808152466::t_b4e0b26c4e582b 1-94
+tools/web/media.mjs
+  s_412278a2eebce0::t_5633b256dae249 1-74
+tools/web/parity.mjs
+  s_9e4d6152412ded::t_0cacb2ed7adcfd 1-126
+tools/web/paths.mjs
+  s_412278a2eebce0::t_0d24dff6a9ddee 1-382
+tools/web/plates.mjs
+  s_412278a2eebce0::t_c7ee657234be40 1-153
+tools/web/rows.mjs
+  s_412278a2eebce0::t_4d24899768a711 1-33
+tools/web/sound-receive.mjs
+  s_87e7e808152466::t_5f655459039832 1-42
+tools/web/sound.mjs
+  s_412278a2eebce0::t_2fa03b39c3a1e3 1-449
+tsconfig.json
+  s_4549eda8791589::t_a4299377910611 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "20c8dc5b286db19f3b0b4a981cf9af0fd83c3b17",
+  "prompts": {},
+  "sessions": {
+    "s_083f8e9d8bc345": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c149-222a-7391-abe9-4e02aa556ea5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_0c39cff72f5a7d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab32-9200-7801-9360-47366c58e657",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_3c16ec4d9eaa7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab9c-7eb5-7de3-99ef-91634c6c9e1b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_412278a2eebce0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c1b0-1a09-7b72-8a5d-a0ad377d3e94",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_4549eda8791589": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9f4708a6-8171-4ed7-83ea-9484f37386bb",
+        "model": "claude-opus-5-5-medium"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_6574c17261a8dc": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b1e2d44f-a523-4088-9da7-db729a84cfec",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_7230d1ebb25a4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2aba5-b10b-7000-af18-b46ede827020",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_87e7e808152466": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bbd5-7269-7341-a79f-e1c5e8e33db4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_961193968d2fc5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba2f-7143-7cf3-aa52-008a2e0070d1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_9e4d6152412ded": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c643-5b4c-7f21-8205-72d2b25e8acd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_acb1ed2f8bed5f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47f0c840-8f40-463e-b9f7-400cd0ca54d3",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_b4153b2823ba31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b588-22f9-7470-ac30-773d062549e3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_ba1e635bc09669": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "643b5589-9586-4fac-9d2d-9743b64455d6",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_bfc93c24fcc10b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b1b1-d81f-75b0-8f9a-1b11f451413f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_c453b79f68fa8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b559-ea32-7720-bbff-05f203310ddc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    },
+    "s_d6cbdcacee7070": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab2e-b0fc-7fb3-ab77-d8c88cfc21f0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    }
+  }
+}
