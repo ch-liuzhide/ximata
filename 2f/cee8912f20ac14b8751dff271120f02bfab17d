@@ -1,0 +1,22 @@
+README.md
+  s_acb1ed2f8bed5f::t_e264fbf2a620a0 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.4",
+  "base_commit_sha": "2fcee8912f20ac14b8751dff271120f02bfab17d",
+  "prompts": {},
+  "sessions": {
+    "s_acb1ed2f8bed5f": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "47f0c840-8f40-463e-b9f7-400cd0ca54d3",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "ch-liuzhide <44251801+ch-liuzhide@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e264fbf2a620a0": 18
+  }
+}
