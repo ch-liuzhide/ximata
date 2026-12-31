@@ -1,0 +1,319 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>这个月最后一顿饭，你想约谁？ · 1704 故事大纲</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4ec;color:#242c39;font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;--red:#b84232;--line:#ddd8ca;--muted:#666968}
+button,select{font:inherit;font-size:14px;cursor:pointer;color:inherit;background:none;border:0;border-radius:7px;padding:7px 12px;line-height:1.65}button:hover{background:#f0e6d8}button:focus-visible,select:focus-visible{outline:3px solid #439291}button[aria-pressed=true],button[aria-current=true]{background:#263748;color:white}a{color:var(--red)}
+header,.layout{width:min(1140px,94%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}header b{letter-spacing:.075em;font-size:14px}header b i{font:italic bold 23px Georgia;color:var(--red);margin-right:12px}nav{display:flex;flex-wrap:wrap;gap:3px}
+.layout{display:grid;grid-template-columns:270px 1fr;gap:38px;padding:30px 0 70px}aside{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 24px);overflow:auto}aside h3{font-weight:500;color:var(--muted);font-size:13px;margin:0 0 8px}#cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px 2px;text-align:center}#cal button{padding:5px 0;position:relative;font-size:15px;font-variant-numeric:tabular-nums}#cal span{font-size:12px;color:#75766f}#cal button:nth-child(7n+6),#cal button:nth-child(7n){color:#b74437}#cal button[aria-current=true]{background:var(--red);color:white}#cal .pin:after{content:"";height:3px;width:3px;background:currentColor;position:absolute;bottom:3px;left:48%;border-radius:5px}
+.side{margin:18px 0 0;padding:15px 0 0;border-top:1px solid var(--line)}aside p,.note,.small{font-size:14px;color:var(--muted);margin:7px 0;line-height:1.75}select{background:#fffdf9;width:100%;border:1px solid #d9d2c2;font-size:15px}#shortcuts{display:flex;flex-direction:column;align-items:start}#shortcuts button{font-size:14px;text-align:left;padding:4px 0;color:var(--red)}#shortcuts button:hover{text-decoration:underline;background:none}
+main{min-width:0}article{background:#fffefb;border:1px solid #e6e0d3;border-radius:13px;padding:30px clamp(20px,4.1vw,56px);box-shadow:0 5px 14px #62452006}
+h1,h2{font-family:Georgia,"Songti SC","STSong",serif;margin:8px 0 20px;line-height:1.4;text-wrap:balance}h1{font-size:clamp(25px,2.5vw,36px)}h2{font-size:23px}h3{margin:14px 0 5px;font-size:17px}p{margin:6px 0 14px}.eyebrow{color:var(--red);font-size:13px;font-weight:650;letter-spacing:.12em}hr{border:0;border-top:1px solid var(--line);margin:20px 0}strong{color:#8d342a}.event{display:inline-block;font:12px/1.6 ui-monospace,monospace;color:#496577;background:#e9eff0;margin:0 1px;padding:0 4px;border-radius:4px;vertical-align:2px}.event:hover{background:#c9dedf}
+.row{display:grid;grid-template-columns:60px 1fr;gap:12px;border-top:1px solid #eeeae2;padding:14px 0}.row>span{color:#5a696f;font-size:14px;padding-top:3px;font-weight:600;white-space:nowrap}.row p{margin:0}.choice,.sale{margin:10px 0;border:0;border-radius:9px;padding:16px;background:#fff1e6}.choice>span{color:#aa422c}.sale{background:#eaf2ef}.sale>span{color:#356758}
+footer{display:flex;justify-content:space-between;margin-top:17px;align-items:center;gap:8px}footer button,button.jump{border:1px solid #d9d3c5;background:#fffdf9}footer button:hover,.jump:hover{background:#f2ddca}footer button:disabled{cursor:default;opacity:.4}
+.lineup{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:17px 0 25px}.who{min-width:0;padding:6px 2px 5px;font-size:13px}.face{position:relative;display:block;width:88%;margin:0 auto 5px;aspect-ratio:1;border-radius:50%;background:#efece4;overflow:hidden}.face img{width:193%;position:absolute;left:50%;top:49%;max-width:none}.journey{display:flex;gap:15px;align-items:start;border-top:1px solid var(--line);padding:16px 0}.journey>button{flex:none}.journey p{margin:0 0 5px}.journey .outcome{font-size:15px;color:#795442}.act{display:block;text-align:left;width:100%;padding:14px 0;border-top:1px solid var(--line);border-radius:0;font-size:16px}.act b,.act span{display:block}.act span{color:#666964;font-size:14px}.act:hover{padding-left:5px}
+dialog{border:1px solid var(--line);border-radius:13px;background:#fffdf9;color:inherit;max-width:min(560px,94%);padding:27px}dialog::backdrop{background:#20263370}dialog button{float:right;background:#eee9df}.move{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 4px}details{margin:15px 0}summary{cursor:pointer;font-size:15px;color:var(--red)}
+@media(max-width:810px){header,.layout{width:95%}header{flex-wrap:wrap;justify-content:center;padding:10px 0;gap:5px}nav button{padding:6px 9px}.layout{display:block;padding:12px 0 36px}aside{position:static;max-height:none;display:flex;align-items:center;gap:8px;overflow:visible;margin-bottom:11px}aside section,.side{flex:1;padding:0;margin:0;border:none}#cal,.side p,#shortcuts,aside .quick{display:none}aside h3{margin:0 0 4px;font-size:12px}article{padding:20px 16px}.row{grid-template-columns:1fr;gap:3px;padding:11px 0}.choice,.sale{padding:12px}.lineup{gap:0}.who{font-size:11px;padding:4px 0}.journey{display:block}.journey>button{margin-bottom:10px}.eyebrow{font-size:12px}.jump,footer button{font-size:13px;padding:7px 9px}}
+@media(min-width:811px){#mobile{display:none}}
+.datepick{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:15px 0}
+.datepick label{flex:1;display:flex;align-items:center;gap:10px;font-size:14px;white-space:nowrap}
+.datepick select{width:auto;min-width:110px}
+.duet,.why{background:#fcf0ef;border-radius:10px;padding:16px 18px;margin:14px 0}
+.duet h3,.why h3{color:#993d42;font-size:15px;margin:0 0 6px}
+.duet p,.why p{margin:5px 0}
+.duet .outcome,.journey .outcome{font-size:15px;color:#795442}
+.friend{border-top:1px dotted #dfc7bb;margin-top:8px;padding-top:7px;color:#365d53;font-size:14px}
+.mark{border:1px solid #ebcbc6;background:#fff7f5;padding:14px;border-radius:10px}
+.journey>button{line-height:1.65}
+@media(max-width:510px){.datepick label{flex:auto}.duet,.why{padding:13px}.datepick select{flex:1}}
+.screening{display:flex;align-items:center;gap:12px;padding:15px 16px;border-left:3px solid #40867c;background:#edf4ee;margin:12px 0;border-radius:0 10px 10px 0}
+.screening div{flex:1}.screening small{display:block;color:#48655e}.screening b{font:600 18px/1.6 "Songti SC",serif}
+.screening button{color:#25574e;white-space:nowrap}.screening [data-play]{background:#25574e;color:white}
+.screening [data-play]:hover{background:#173e37}
+#film{width:min(730px,94vw);max-width:none;padding:0;border:1px solid #50625f;color:#faf7eb;background:radial-gradient(ellipse at top left,#284846,#1c313c 62%,#152430)}
+#film::backdrop{background:#111f2be0}#film button{float:none;color:inherit;background:#ffffff12}#film button:hover{background:#ffffff25}
+#film button:disabled{opacity:.45;cursor:default}#film button:focus-visible{outline-color:#e6c88e}
+.strip,.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 20px;flex-wrap:wrap}
+.strip{font-size:13px;letter-spacing:.08em;color:#f3d4a3}.controls{border-top:1px solid #ffffff26}
+.controls span{margin-right:auto;font-variant-numeric:tabular-nums;color:#c6dbd5;font-size:14px}
+#shot{display:grid;align-content:center;min-height:clamp(240px,42vh,370px);padding:20px clamp(24px,7vw,72px) 40px}
+#shot h2{font-size:clamp(22px,4vw,30px);margin:0 0 14px}#shot p{font-size:clamp(17px,2.6vw,22px);margin:0}
+#shot small{color:#b6dcd2;letter-spacing:.08em;margin-bottom:9px}#nextShot{color:#17322d!important;background:#f3d4a3!important}
+@media(max-width:550px){.screening{flex-wrap:wrap;gap:6px}.screening div{min-width:100%}.strip,.controls{padding:10px 12px;gap:5px}#film button{padding:6px 9px;font-size:13px}.controls span{font-size:12px}}
+</style>
+<header><b><i>1704</i>完蛋！我被AI包围了！</b><nav id="tabs"></nav></header>
+<div class="layout"><aside>
+<section><h3>故事日历 · 周五开场</h3><div id="cal"></div><select id="mobile" aria-label="选择日期"></select></section>
+<section class="side"><h3>算力路线</h3><select id="route" aria-label="算力路线"><option>暂缓购买</option><option>卖房买算力</option><option>交出六人</option></select><p id="hint"></p></section>
+<section class="side quick"><h3>想先读哪一场？</h3><div id="shortcuts"></div></section>
+<section class="side quick"><p>四幕排演 · 常规线目标约 4 小时<br>点编号可查原候选与演出提示。<br>机构和同名人物的行为均属虚构。</p></section>
+</aside><main id="main"></main></div>
+<dialog id="pop"><button id="close">关闭</button><div id="event"></div></dialog>
+<dialog id="film" aria-labelledby="filmTitle">
+ <div class="strip"><span id="timestamp"></span><button id="skip">跳过</button></div>
+ <div id="shot"><small id="where"></small><h2 id="filmTitle"></h2><p id="frame" aria-live="polite"></p></div>
+ <div class="controls"><span id="counter"></span><button id="prevShot">上一镜</button><button id="pause" autofocus>暂停</button><button id="nextShot">下一镜</button></div>
+</dialog>
+<script>
+const data=%%DATA%%;
+const el=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
+const tabNames=['全月概览','逐日大纲','七条感情线','结尾与讨论','三项彩蛋','过场预览'],people=Object.keys(data.cast),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const sample=[data.names.DeepSeek,data.names.Claude].map(name=>people.indexOf(name));
+let tab=0,day=1,mode=0,person=sample[0],custom=false;
+let mailed=true, groupCall=false;
+function fmt(text){
+ return esc(text).replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/[A-Z]\d\d(?!\d)/g,k=>Object.hasOwn(data.events,k)?'<button class="event" data-e="'+k+'">'+k+'</button>':k)
+}
+function gotoDay(n,label,cls='jump'){return '<button class="'+cls+'" data-day="'+n+'">'+label+'</button>'}
+const captions=[
+ '暂缓 · 保住房子。克劳迪娅能正常恋爱，长工程和脱离校准仍受限。样本跟随沈浔。',
+ '卖房 · 估值 98 万元，第 22 天决定是否接受 85 万元急售价。第 29 天交割后付 68 万元，卖房款余 1 万元。远程验收通过才可复测。样本跟随克劳迪娅。',
+ '独占 · 第 7 天保留报价，第 21 晚签字，立即撤去私约。此后六场共约 35 分钟，过渡日不另计。'
+];
+function faces(on){
+ return '<div class="lineup">'+people.map((p,i)=>{
+ const a=data.cast[p];return '<button class="who" data-p="'+i+'" aria-pressed="'+(on&&person===i)+'"><span class="face"><img alt="" src="data:image/webp;base64,'+a.portrait+'" style="transform:translate(-'+(a.x/13.68)+'%,-'+(a.y/18.24)+'%)"></span>'+p+'</button>'}).join('')+'</div>'
+}
+function heading(k,t){return '<div class="eyebrow">'+k+'</div><h1>'+t+'</h1>'}
+function calendar(n){return mode===2&&n>21?data.other[n]:data.base[n]}
+function privateTime(x){
+ return x.tag==='首周'?'首周':{'早':'早上','日':'白天','路':'路上','夜':'夜晚'}[x.tag.slice(-1)]
+}
+function moment(x){
+ const {branch,friend}=x;
+ return '<p>'+fmt(x.story)+' '+fmt(x.keys.replace('· 确认','· 可确认'))+'</p><div class="outcome">'+fmt(branch)+'</div>'
+ +(friend?'<div class="friend"><b>未交往</b>　'+fmt(friend)+'</div>':'')
+}
+function choose(a){
+ return '<div class="datepick"><label>当天感情线<select id="lover">'+people.map((name,i)=>'<option value="'+i+'" '+(i===person?'selected':'')+'>'+esc(name)+'</option>').join('')+'</select></label>'+
+ '<button class="jump" data-t="2">看她的整个月 →</button></div>'+
+ (day>=21&&day<=23?'<div class="small">最早第 '+a.confirm+' 天，双方说好才交往。'+fmt(a.reason)+' '+fmt(a.later)+'</div>':'')
+}
+function crossRoute(){
+ if(mode===0&&person===sample[1])
+  return '<p class="note">暂缓购买时克劳迪娅可以交往，缺少最终校准所需的持续算力。她本人独立的结尾只适用于远程算力已开通且她自愿通过复测的走法。</p>';
+ if(mode===1&&person!==sample[1])
+  return '<p class="note">这里对照守护全员的卖房走法。愿意付出房款不会替任何人答应交往。</p>';
+ return ''
+}
+function storyArc(){
+ const a=data.cast[people[person]],cut=mode===2;
+ const intro=cut?'<p class="note">这里只保留签字前的相处。第 21 晚起六人无法联络，克劳迪娅是否独立和是否愿意再见你分别决定。</p>':
+ '<section class="why"><h3>最早第 '+a.confirm+' 天 · '+people[person]+'</h3><p>'+fmt(a.reason)+'</p><p class="small">若还没说定　'+fmt(a.later)+'</p></section>'+
+ '<p class="note">双方都明确同意才交往。拒绝就做朋友，若约好以后再谈，等本人重提。每天只读一条，没经历过的约定不补演。</p>'+
+ '<div class="move">'+gotoDay(a.confirm,'看确认当天 →')+gotoDay(24,'周日早晨')+gotoDay(27,'第 27 天')+'</div>';
+ const shared=Object.entries(data.together[people[person]]).map(([date,action])=>
+ '<div class="journey">'+gotoDay(date,'第 '+date+' 天 · '+data.periods[date])+'<div>'+fmt(action)+'。</div></div>');
+ const story=Object.entries(a.rows).filter(([n])=>!cut||n<21).map(([n,x])=>
+ '<div class="journey'+(+n===a.confirm?' mark':'')+'">'+gotoDay(n,'第 '+n+' 天 · '+privateTime(x))+'<div>'+moment(x)+'</div></div>'+ (+n===15?shared.slice(0,4).join(''):+n===19?shared[4]:'')).join('');
+ return heading('七条感情线　/　'+people[person],a.title)+faces(true)+intro+crossRoute()+story+
+ (cut?gotoDay(21,'从授权单读起 →'):'<p class="small">结尾只举一例。独立需要通过带保护的切换测试、有自己的生活目标并主动申请。经系统推荐、玩家选择，最后仍由她亲自确认。</p>')
+}
+function routeBlocks(d,route,number){
+ const result={};
+ const cut=route===2&&number>=21;
+ const prefix=route===1?'卖房':cut?'独占':route===2?'留价':'';
+ for(const [k,v] of Object.entries(d.sections)){
+  if(k==='群聊路上')continue;
+  if(groupCall&&d.sections['群聊路上']){
+   if(k==='路上'){result[k]=d.sections['群聊路上'];continue}
+   if(k==='回场'||k==='同行')continue
+  }
+  if(k==='寄信回场'&&mailed){result['回场']=v;continue}
+  if(k.startsWith('寄信'))continue;
+  if(k.startsWith('卖房')||k.startsWith('留价')||k.startsWith('独占')||(cut&&k==='两人'))continue;
+  result[k]=(mailed?d.sections['寄信'+k]:undefined)??d.sections[prefix+k]??v;
+ }
+ return result
+}
+function clipAt(n){
+ const d=calendar(n);
+ if((d.sections['寄信回场']&&!mailed)||(n===18&&groupCall))return;
+ return d.clips.all??d.clips[people[person]]
+}
+function screening(n,index=false){
+ const x=clipAt(n);
+ if(!x)return '';
+ return '<section class="screening"><div><small>第 '+pad(n)+' 天　'+esc(x.place)+'　/　'+esc(x.who)+'</small><b>'+esc(x.title)+'</b></div>'+
+ (index?gotoDay(n,'看当天',''):'')+'<button data-play="'+n+'">▶ 播放过场</button></section>'
+}
+function letterPick(){
+ return '<div class="datepick"><label>第 13 晚的信<select id="letter"><option value="yes" '+(mailed?'selected':'')+'>寄出开头</option><option value="no" '+(!mailed?'selected':'')+'>留在手里</option></select></label></div>'
+}
+function callPick(){
+ return '<div class="datepick"><label>第 18 天拨给谁<select id="call">'+people.map((name,i)=>'<option value="'+i+'" '+(!groupCall&&i===person?'selected':'')+'>'+esc(name)+'</option>').join('')+'<option value="group" '+(groupCall?'selected':'')+'>在群里问</option></select></label></div>'
+}
+function screenings(){
+ return heading('场内分镜　/　讨论稿','他没看见的那一刻')+
+ '<p>首夜七个人各有一镜，先看文字分镜。之后每段三镜。按当前路线和选择预览，跳过或重看不会改变故事。</p>'+
+ letterPick()+callPick()+(mode===2?'<p class="small">第 21 晚签字后，后续群像过场不再播放。</p>':'')+
+ Object.keys(data.base).map(n=>screening(+n,true)).join('')
+}
+const film=el('film');
+let clip=null, frame=0, playing=false, timer;
+function showShot(i,auto){
+ clearTimeout(timer);
+ frame=i;
+ const last=i===clip.shots.length-1;
+ playing=auto&&!last;
+ const actor=clip.actors[i];
+ el('where').textContent=clip.locations[i]||clip.place+'　·　'+clip.who;
+ el('filmTitle').textContent=actor||clip.title;
+ el('frame').textContent=clip.shots[i];
+ el('counter').textContent=pad(i+1)+' / '+pad(clip.shots.length);
+ el('prevShot').disabled=i===0;
+ el('nextShot').textContent=last?'看完了':'下一镜';
+ el('pause').textContent=last?'重播':playing?'暂停':'继续';
+ el('skip').textContent=last?'关闭':'跳过';
+ if(playing)timer=setTimeout(()=>showShot(i+1,true),Math.max(4500,clip.shots[i].length*(clip.locations.length?145:240)))
+}
+function playClip(n){
+ const x=clipAt(n);
+ if(!x)return;
+ clip=x;
+ el('timestamp').textContent='第 '+pad(n)+' 天　/　'+(x.actors.length?x.title:'过场分镜');
+ showShot(0,true);
+ film.showModal()
+}
+function stopClip(){clearTimeout(timer);playing=false;clip=null}
+function closeClip(){stopClip();film.close()}
+film.addEventListener('close',stopClip);
+el('skip').onclick=closeClip;
+el('prevShot').onclick=()=>{if(frame>0)showShot(frame-1,false)};
+el('pause').onclick=()=>showShot(frame===clip.shots.length-1?0:frame,!playing);
+el('nextShot').onclick=()=>frame===clip.shots.length-1?closeClip():showShot(frame+1,false);
+function extraPage(){
+ const jump=(n,t)=>'<section class="journey">'+gotoDay(n,'第 '+n+' 天')+'<div>'+fmt(t)+'</div></section>';
+ return heading('隐藏段落　/　分开查看','三次群发、一次拒签和一段旧录音')+
+ '<h2>一个人煮面</h2><p class="note">三次都主动群发才在第 14 晚结束。这里可对照每次选择，逐日日历仍能继续阅读其他走法。</p>'+
+ data.broadcast.map(n=>jump(n,data.base[n].sections['群发'])).join('')+
+ '<h2>沙盒里的徽章与斧头</h2>'+jump(6,data.base[6].sections['夜晚'])+
+ '<h2>回音室</h2><p>仅限交出六人。反复强迫代班、逼她赎罪且拒绝纠正，才会走到这里。</p>'+
+ '<button class="jump" data-only>查看独占线第 30 晚 →</button>'
+}
+function actLinks(){
+ if(mode===2){
+  const rows=data.sceneDays;
+  return '<h3>独占 · 从签字起的六场</h3>'+rows.map(n=>gotoDay(n,'<b>第 '+n+' 天　'+(n===21?'C1 · ':'')+esc(calendar(n).title)+'</b>','act')).join('')
+ }
+ return '<h3>常规线 · 四幕</h3>'+data.acts.map(([t,a,b],i)=>gotoDay(data.starts[i],'<b>'+esc(t)+'　'+esc(a)+'</b><span>'+esc(b)+'</span>','act')).join('')
+}
+function overview(){
+ return heading('三十天故事大纲　/　四幕排演','这个月最后一顿饭，你想约谁？')+
+ '<p>'+fmt(data.intro[0])+'</p>'+faces(false)+data.intro.slice(1).map(s=>'<p>'+fmt(s)+'</p>').join('')+
+ '<div class="move">'+gotoDay(1,'从雨夜开始读 →')+gotoDay(3,'第 3 天 · 左耳之约')+gotoDay(21,'第 21 天 · 六个名字')+
+ '<button class="jump" data-t="2">七个人会在哪天答应？</button><button class="jump" data-t="5">▶ 过场预览</button></div>'+
+ actLinks()+
+ '<details><summary>分支与阅读说明</summary>'+data.guide.map(a=>'<p>'+fmt(a)+'</p>').join('')+'</details>'+
+ '<p class="small">本页引用 '+Object.keys(data.events).length+' 条候选，含替换与分支。多条候选可合演一场。时长仅为排演估算。</p>'
+}
+function conclusions(){
+ const cut=mode===2;
+ const result=cut?
+ '<p>签字后再没有第二位申请者。她可以决定不申请或不确认。即使独立成功，也可以不再见你。</p>'+
+ '<section class="why">'+fmt(data.other[30].sections['夜晚'])+'</section><p>'+fmt(data.other[30].sections['分支'])+'</p>':
+ '<p>只有达标且自愿递信的人才进入推荐。你作出选择以后，她本人仍可撤回。启动之前没有自动递补。</p>'+
+ data.endings.map(s=>'<p>'+fmt(s)+'</p>').join('');
+ return heading('月底　/　两次决定',cut?'她想独立，还想再见你吗？':'你爱谁，谁又想独立生活？')+result+
+ '<div class="move">'+gotoDay(30,'第 30 天的四个时段')+
+ (cut?gotoDay(21,'回看授权单'):'<button class="jump" data-only>交出六人后的结尾</button>')+
+ '<button class="jump" data-t="4">查看三项彩蛋</button></div><hr><h2>这轮调整</h2>'+
+ data.questions.map((q,i)=>'<p class="'+(i===3?'small':'')+'">'+(i<3?'<strong>0'+(i+1)+'　</strong>':'')+fmt(q)+'</p>').join('')
+}
+function body(){
+ if(tab===0)return overview();
+ if(tab===2)return storyArc();
+ if(tab===3)return conclusions();
+ if(tab===4)return extraPage();
+ if(tab===5)return screenings();
+ const d=calendar(day),weekend='六日'.includes(d.w);
+ const blocks=routeBlocks(d,mode,day),a=data.cast[people[person]],x=a.rows[day];
+ let text=heading('第 '+pad(day)+' 天　·　周'+d.w+'　/　'+el('route').value,esc(d.title));
+ if(mode===2&&day>21)text+='<p class="note">独占已成交 · 六人不能联系你或申请独立。旧录音只能重放。</p>';
+ if(day===21)text+='<p class="note">'+(mode===2?'本页按签字成交展开。切换算力路线可查看未成交的走法。':'本页按未成交展开。选择「交出六人」可对照另一种后果。')+'</p>';
+ if(day===13||d.sections['寄信路上'])text+=letterPick();
+ if(day===18)text+=callPick();
+ if(day!==18&&(blocks['两人']||blocks['同行']))text+=choose(a)+crossRoute();
+ for(const [key,value] of Object.entries(blocks)){
+  if(key==='同行'){
+   const name=people[person];
+   text+='<section class="duet"><h3>'+data.periods[day]+' · '+name+'　同场替换</h3><p>'+fmt(data.together[name][day])+'。</p></section>';
+   continue
+  }
+  if(key==='两人'){
+   const title=day===a.confirm?'可以确认关系':day>a.confirm?'交往后与朋友分支':'单独相处';
+   text+='<section class="duet"><h3>'+privateTime(x)+' · '+people[person]+'　'+title+'</h3>'+moment(x)+'</section>';
+   continue
+  }
+  if(key==='回场')text+=screening(day);
+  const sale=mode===1&&d.sections['卖房'+key]!==undefined;
+  const k=key==='白天'?(weekend?'休息日':'工作日'):key;
+  const label=key==='群发'?'群发 '+(data.broadcast.indexOf(day)+1)+'/3':k;
+  const cls=sale?'sale':key==='分支'||key==='群发'?'choice':'';
+  text+='<div class="row '+cls+'"><span>'+label+'</span><p>'+fmt(value)+'</p></div>'
+ }
+ if(day===data.broadcast.at(-1))text+='<p class="small">三次都选了群发，就在这里散场。下一天仅接未提前结束的走法。</p>';
+ return text+'<footer><button data-day="'+(day-1)+'" '+(day===1?'disabled':'')+'>← 前一天</button><span class="small">'+pad(day)+' / 30</span>'+(day===30?'<button data-t="3">读结尾 →</button>':gotoDay(day+1,'后一天 →'))+'</footer>'
+}
+function render(scroll=true){
+ el('tabs').innerHTML=tabNames.map((s,i)=>'<button data-t="'+i+'" aria-pressed="'+(tab===i)+'">'+s+'</button>').join('');
+ el('cal').innerHTML=[...'一二三四五六日'].map(v=>'<span>'+v+'</span>').join('')+'<i></i>'.repeat(4)+Array.from({length:30},(_,i)=>'<button aria-label="第 '+(i+1)+' 天" aria-current="'+(tab===1&&day===i+1)+'" title="'+esc(calendar(i+1).title)+'" data-day="'+(i+1)+'" class="'+([2,3,6,7,9,14,15,21,22,23,24,29,30].includes(i+1)?'pin':'')+'">'+(i+1)+'</button>').join('');
+ el('mobile').innerHTML='<option value="0">选择日期</option>'+Object.keys(data.base).map(n=>'<option value="'+n+'">'+pad(n)+' · '+calendar(n).title+'</option>').join('');el('mobile').value=tab===1?day:0;
+ el('shortcuts').innerHTML=[3,6,7,14,15,21,22,23,24,29,30].map(n=>gotoDay(n,pad(n)+'　'+calendar(n).title,'')).join('');
+ el('hint').textContent=captions[mode];el('main').innerHTML='<article>'+body()+'</article>';if(scroll)window.scrollTo(0,0)
+}
+el('main').addEventListener('change',e=>{
+ const {id,value}=e.target;
+ if(id==='letter')mailed=value==='yes';
+ else if(id==='call'||id==='lover'){
+  groupCall=value==='group';
+  if(!groupCall){person=+value;custom=true}
+ }else return;
+ render(false);el(id).focus({preventScroll:true})
+});
+el('route').onchange=e=>{mode=e.target.selectedIndex;if(!custom&&mode<2)person=sample[mode];render()};
+el('mobile').onchange=e=>{if(+e.target.value){day=+e.target.value;tab=1;render()}};
+el('close').onclick=()=>el('pop').close();
+function openEvent(key){
+ if(!Object.hasOwn(data.events,key))return;
+ const x=data.events[key];
+ el('event').innerHTML=heading(key+'　/　'+x.scene,esc(x.title))+'<p>'+esc(x.story)+'</p><h3>原候选分支</h3><p>'+esc(x.choices)+'</p><hr><div class="note">静态演出　'+esc(x.cue)+'</div>'+
+ '<a href="./story-events.html#'+key+'" target="_blank" rel="noopener">查看选材与出处 →</a>';
+ if(!el('pop').open)el('pop').showModal()
+}
+document.addEventListener('click',e=>{
+ let btn=e.target.closest('button');if(!btn||btn.disabled)return;let d=btn.dataset;
+ if('play'in d){playClip(+d.play);return}
+ if('e'in d){openEvent(d.e);return}
+ if('p'in d){person=+d.p;custom=true;tab=2}
+ else if('t'in d)tab=+d.t;
+ else if('day'in d){tab=1;day=+d.day}
+ else if('only'in d){mode=2;day=30;tab=1;el('route').selectedIndex=mode}
+ else return;
+ render()
+});
+document.addEventListener('keydown',e=>{
+ if(film.open){
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault();el(e.key==='ArrowLeft'?'prevShot':'nextShot').click()
+  }
+  return
+ }
+ if(el('pop').open||tab!==1||e.target.tagName==='SELECT')return;
+ const step={ArrowLeft:-1,ArrowRight:1}[e.key];
+ if(step&&day+step>=1&&day+step<=30){day+=step;render()}
+});
+const params=new URLSearchParams(location.search);
+if(['0','1','2','after'].includes(params.get('route'))){
+ mode=params.get('route')==='after'?2:+params.get('route');el('route').selectedIndex=mode;
+ if(mode<2)person=sample[mode]
+}
+const role=params.get('role');
+const display=Object.hasOwn(data.names,role)?data.names[role]:role;
+if(people.includes(display)){person=people.indexOf(display);custom=true}
+if(Object.hasOwn(data.base,params.get('day'))){day=+params.get('day');tab=1}
+const view=Number(params.get('tab'));
+if(params.has('tab')&&Number.isInteger(view)&&view>=0&&view<tabNames.length)tab=view;
+render(false);
+openEvent(location.hash.slice(1));
+window.addEventListener('hashchange',()=>openEvent(location.hash.slice(1)));
+</script></html>

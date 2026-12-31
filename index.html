@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11162f">
+  <meta name="description" content="一句晚饭吃什么，七个意想不到的回答。三十天后，你们还会一起吃晚饭吗？">
+  <title>完蛋！我被AI包围了！</title>
+  <link rel="icon" type="image/svg+xml" href="./src/platform/star.svg">
+  <style>
+    :root{color-scheme:dark;font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+    *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+    html,body,#theater{margin:0;width:100%;height:100%;background:#0b0c1c;overflow:hidden;overscroll-behavior:none}
+    #theater{position:fixed;inset:0;display:grid;place-items:center;isolation:isolate;
+      padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+    #theater::before{content:"";position:absolute;inset:-7%;background:var(--wash,#13142c) center/cover;filter:blur(42px) saturate(.88);opacity:.46;z-index:-1}
+    #stage-root{position:relative;box-shadow:0 0 58px #0006;max-width:100%;isolation:isolate;
+      touch-action:none;user-select:none;-webkit-user-select:none;outline:none}
+    #game-canvas{display:block;width:100%;height:100%;outline:none}
+    #theater:fullscreen{display:grid}
+    #theater video{pointer-events:none}
+    #splash{background:radial-gradient(ellipse at 40% 70%,#373568,#11162f 80%);position:fixed;inset:0;display:flex;gap:22px;align-items:center;justify-content:center;flex-direction:column;color:#ffe6c5;letter-spacing:.19em;transition:opacity .32s;pointer-events:none}
+    #splash i{font-size:32px;animation:twinkle 1.3s ease-in-out infinite alternate}
+    @keyframes twinkle{from{opacity:.36;transform:scale(.85)}to{opacity:1;transform:scale(1.18)}}
+    #splash.ready{opacity:0}
+    .reader{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:pre-wrap}
+    #touch-hint{display:none}
+    @media(orientation:portrait) and (max-width:900px){
+      #touch-hint{display:flex;position:absolute;top:calc(50% + 34vw);flex-direction:column;align-items:center;gap:16px;color:#ffebd1;letter-spacing:.08em;font-size:14px}
+      #touch-hint button{border:1px solid #f9dfb98c;background:#141c39ba;color:inherit;font:inherit;border-radius:8px;padding:10px 26px}
+      #theater.turned #touch-hint{display:none}
+      #theater.turned #stage-root{max-width:none;transform:translate(-50%,-50%) rotate(90deg);position:absolute;left:50%;top:50%}
+    }
+    dialog{color:#fdf7f2;border:1px solid #c1cbee66;border-radius:16px;background:#18203d;width:min(520px,88vw);padding:22px;box-shadow:0 20px 80px #05092366}
+    dialog::backdrop{background:#040818a6}
+    dialog h2{font-size:20px;margin:0 0 14px}
+    dialog p{line-height:1.65;font-size:14px;color:#ccd3e6}
+    dialog textarea{display:block;resize:vertical;max-height:30dvh;color:white;width:100%;border:1px solid #c1cbee66;border-radius:8px;padding:12px;font-size:16px;background:#10162b;outline-color:#ffbfb7}
+    dialog form{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+    dialog button{background:#303d60;color:white;font:inherit;cursor:pointer;padding:10px 22px;border:none;border-radius:8px}
+    dialog button.primary{background:#ffcab8;color:#282036;font-weight:600}
+    @media(prefers-reduced-motion:reduce){#splash i{animation:none}}
+  </style>
+</head>
+<body>
+  <main id="theater" aria-label="互动故事">
+    <div id="stage-root">
+      <canvas width="1920" height="1080" id="game-canvas" tabindex="0" aria-label="游戏画面"></canvas>
+      <div id="caption" class="reader" role="status" aria-live="polite"></div>
+      <nav id="controls" class="reader" aria-label="游戏操作"></nav>
+    </div>
+    <aside id="touch-hint">横过手机，画面会更大<button type="button" id="rotate">旋转画面</button></aside>
+    <dialog id="transfer" aria-labelledby="transfer-title">
+      <h2 id="transfer-title"></h2><p></p>
+      <textarea rows="4" aria-label="存档码" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="4096"></textarea>
+      <form method="dialog"><button value="close">关闭</button><button class="primary" value="ok"></button></form>
+    </dialog>
+  </main>
+  <div id="splash"><i>✦</i><span>下班后的 1704</span><noscript>请在浏览器中启用 JavaScript。</noscript></div>
+  <script type="module" src="./src/entries/entry-web.ts"></script>
+</body>
+</html>

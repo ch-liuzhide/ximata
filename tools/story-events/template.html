@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>七个人的第一个月 · 1704 选材手册</title>
+<style>
+:root{color-scheme:light;--ink:#252724;--mute:#615f59;--green:#176150;--red:#a8402b;--rule:#dcd9ce;--paper:#f8f6ef}
+*{box-sizing:border-box} body{margin:auto;color:var(--ink);background:var(--paper);font:16px/1.75 system-ui,"PingFang SC",sans-serif}header,main,.panel{width:min(1120px,92%);margin:auto}header{padding:49px 0 26px;position:relative}
+h1,h2,h3{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;margin:0;text-wrap:balance;line-height:1.35}
+h1{font-size:clamp(32px,5vw,55px);letter-spacing:1px;margin:12px 0}
+header p{margin:0;color:var(--mute)}header em{color:var(--green);font:600 13px/1.5 ui-monospace,monospace;letter-spacing:2px}
+.seal{position:absolute;right:12px;top:40px;transform:rotate(6deg);font:italic 70px Georgia,serif;border:1.5px solid;border-radius:50%;color:var(--red);padding:0 24px 7px;line-height:1.12}
+nav{border-block:1px solid var(--rule);background:var(--paper);position:sticky;top:0;z-index:2}
+.panel{padding:15px 0 10px}.form,.row,.top{display:flex;align-items:center;gap:10px}.form{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr}
+button,input,select{font:inherit;font-size:14px;color:inherit;cursor:pointer;border:1px solid #ccc9bf;border-radius:7px;background:#fffefa;padding:8px 11px;min-width:0}
+input{cursor:text;width:100%}button{border:0;background:none;padding:4px 9px;font-weight:550}button:hover,summary:hover{color:var(--red);background:#f4ede1}button[aria-pressed=true]{background:var(--green);color:#fff}select,input{min-height:42px}
+.row{margin-top:9px;gap:6px;flex-wrap:wrap}.row output{margin-left:auto;font-size:14px;color:var(--mute)}.row button{font-size:14px}
+section{padding:27px 0 10px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+h2{font-size:24px;margin:0 0 15px}h2 small,.number{color:var(--red);font:600 15px ui-monospace,monospace;letter-spacing:1px}
+h2 small{margin-right:5px}article{border:1px solid var(--rule);border-radius:13px;background:#fffefa;padding:20px 24px 15px;scroll-margin-top:206px}
+article:target{outline:2px solid var(--green)}.top{font-size:14px;color:var(--green)}.save{font-size:13px;white-space:nowrap;margin-left:auto;border:1px solid var(--rule);padding:4px 9px}
+h3{font-size:23px;margin-top:9px}article p{margin:9px 0 13px}.choices{background:#f1f4ed;border-radius:7px;padding:10px 13px;font-size:15px;color:#2f473d}.choices strong{margin-right:.7em;color:var(--green);font-size:13px}
+details{font-size:14px;color:var(--mute);margin-top:10px}summary{cursor:pointer;width:fit-content;padding:3px 0}details p{border-top:1px dotted var(--rule);padding-top:8px}a{color:var(--green);text-underline-offset:3px}
+footer,#empty{padding:36px 0 60px;color:var(--mute);font-size:14px}footer{margin-top:26px;border-top:1px solid var(--rule)}[hidden]{display:none!important}
+@media(max-width:820px){.seal{display:none}.grid{grid-template-columns:1fr}.form{grid-template-columns:1fr 1fr;gap:6px}.row{gap:3px}.row button{padding:4px 6px;font-size:13px}nav{position:static}article{padding:17px;scroll-margin-top:12px}header{padding:24px 0 19px}h3{font-size:21px}select,input{font-size:14px;padding:5px 6px}.row output{font-size:13px}.row button#origin{display:none}}
+@media print{nav,.save,.seal{display:none}article{break-inside:avoid;padding:12px}body{font-size:12px}.grid{display:block}}
+.form{grid-template-columns:1.35fr 1fr 1fr .9fr 1fr}
+nav .panel{padding:11px 0 7px}
+.tabs{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+.tabs button{font-size:14px;padding:5px 11px}
+.sub{font-size:14px;color:var(--mute);margin-top:16px}
+article .cue{margin:12px 0 1px;font-size:14px;color:#635747}
+.cue b{color:var(--red);font-weight:600;margin-right:.7em}
+article h3{display:flex;align-items:start;gap:6px}
+article h3 a{flex:1;color:inherit;text-decoration:none}
+article h3 a:hover{color:var(--green)}
+.top span:nth-child(2){line-height:1.35}
+.top .save{min-width:66px}
+.jump{background:transparent;color:var(--green);padding:0;font-size:14px}
+.sectionmeta{font-size:13px;padding-left:9px;color:var(--mute);font-family:system-ui,sans-serif;font-weight:400}
+#day{max-width:108px;min-height:33px;padding:3px 6px}
+#library{padding-bottom:28px}
+#notice{font-size:13px;color:var(--mute)}
+@media(min-width:821px) and (max-height:680px){nav{position:static}}
+@media(max-width:820px){.form{grid-template-columns:1fr 1fr}.form input{grid-column:1/-1}.tabs{gap:2px}.tabs button{font-size:13px;padding:4px 7px}.row button#origin{display:block}.sub{font-size:13px}article{scroll-margin-top:6px}h3{font-size:20px}.row output{font-size:12px}.tabs button{min-height:32px}.sectionmeta{font-size:12px}}
+</style>
+<header><em>ROOM 1704 &nbsp; / &nbsp; 故事选材手册</em><span class="seal" aria-hidden="true" id="count"></span>
+<h1>七个人的第一个月</h1>
+<p>从「今晚怎么吃」到「今晚想跟谁吃」。按角色挑戏，或沿一条路线读完这个月。同一场的几张卡共用一份时间预算。</p></header>
+<nav aria-label="筛选事件"><div class="panel">
+<div class="tabs" id="tabs">
+<button data-mode="all" aria-pressed="true">全部事件</button>
+<button data-mode="0" aria-pressed="false">暂缓购买</button>
+<button data-mode="1" aria-pressed="false">卖房买算力</button>
+<button data-mode="2" aria-pressed="false">交出六人</button>
+<button data-mode="after" aria-pressed="false">独占六场</button>
+<button data-mode="spare" aria-pressed="false">样本外备选</button>
+</div>
+<div class="form"><input id="q" type="search" placeholder="搜编号、情节或道具" aria-label="搜索">
+<select id="group" aria-label="按剧情筛选"><option value="">所有剧情</option>%%KINDS%%</select>
+<select id="role" aria-label="按人物筛选"><option value="">所有人物</option>%%WHO%%</select>
+<select id="scene" aria-label="按机位筛选"><option value="">所有机位</option>%%SCENES%%</select>
+<select id="book" aria-label="按出处筛选"><option value="">所有出处</option>%%BOOKS%%</select></div>
+<div class="row"><select id="day" aria-label="按日筛选" hidden></select><button id="intro" aria-pressed="false">先读 16 条</button><button id="newer" aria-pressed="false">只看新增</button><button id="saved" aria-pressed="false">备选 0</button><button id="origin" aria-pressed="false">展开取材</button><button id="reset">重置筛选</button><output aria-live="polite" id="total"></output></div></div></nav>
+<main><div id="notice"></div><div class="sub" id="hint"></div><div id="library"></div>
+<footer>本页是事件提案，含原作剧透。日期和交往对象仅供排演。个人线的主归属请在「个人」分类查看，群像事件可涉及多个角色。备选只保留在当前浏览器本地。<br>
+<a href="./month-outline.html">四幕大纲</a>　<a href="./11-story-events.md">选材索引</a>　<a href="./12-route-rehearsal.md">排演前置</a>　<a href="./13-romance-paths.md">七条感情线</a>　<a href="./14-scene-coverage.md">场景说明</a>　<a href="../design/organizations/README.md">组织与阵营</a></footer></main>
+<script type="application/json" id="data">%%DATA%%</script>
+<script>
+const $=s=>document.getElementById(s);
+const {cards,routes,names,groups}=JSON.parse($('data').textContent), people=Object.keys(names).slice(0,7);
+const featured='N01 M04 N03 D02 M07 F07 N05 P27 Q19 P40 R19 B01 B08 B11 E05 E07'.split(' ');
+const fields=['q','group','role','scene','book','day'], toggles=['intro','newer','saved','origin'];
+const active=k=>$(k).getAttribute('aria-pressed')==='true';
+const key='room1704-event-selection-1', all=Object.keys(cards).sort(), visited=new Set(routes.flatMap(r=>Object.keys(r)));
+const enc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+$('count').textContent=all.length;
+const adapted=all.filter(k=>cards[k].source==='A').length;
+const hints={
+ all:all.length+' 条候选中有 '+(all.length-adapted)+' 条原作事件和 '+adapted+' 条新增改编。展开取材可追溯来源。',
+ 0:'暂缓购买 · 沈浔和男主交往，苏千问独立。克劳迪娅能正常相处，无法完成满负荷校准。',
+ 1:'卖房买算力 · 第 22 天以 85 万元签约，第 29 天交割后搬家。付 68 万元接通同批算力，卖房款余 1 万元。克劳迪娅自愿复测、申请并确认独立，也与男主交往。',
+ 2:'交出六人 · 第 21 晚签字。工程跑完，你下意识又问起晚饭。这次只有克劳迪娅回答。样本走到极难的信任修复，十分钟不保证原谅。',
+ after:'从第 21 晚签字算起。六人无法回应。克劳迪娅是否独立和是否愿意再见你分别决定。',
+ spare:'另外 '+(all.length-visited.size)+' 条留给其他选择、拒绝、未申请或同场替换。'
+};
+let saved=new Set(), mode='all', selected='';
+try{saved=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(k=>cards[k]))}catch{}
+const after=Object.fromEntries(Object.entries(routes[2]).filter(([,slot])=>/^C\d+$/.test(slot[3])));
+const route=()=>mode==='after'?after:routes[mode];
+function saveButton(k){return '<button class="save" data-save="'+k+'" aria-label="备选 '+k+'" aria-pressed="'+saved.has(k)+'">'+(saved.has(k)?'✓ 已选':'＋ 备选')+'</button>'}
+function render(k,r){
+ const c=cards[k], peopleHere=c.people.filter(x=>people.includes(x)), who=peopleHere.length===7?'群像':c.people.map(i=>names[i]).join(' · ')||'男主视角';
+ const when=r?'场 '+r[k][3]+'　':'';
+ const info=c.owner?'个人线 · '+names[c.owner]:c.group;
+ return '<article id="'+k+'"><div class="top"><span class="number">'+k+'</span><span>'+when+who+'</span>'+saveButton(k)+'</div>'+
+ '<h3><a href="#'+k+'">'+enc(c.title)+'</a></h3><p>'+enc(c.story)+'</p>'+
+ '<div class="choices"><strong>分支</strong>'+enc(c.choices)+'</div><p class="cue"><b>'+c.scene+'</b>'+enc(c.cue)+'</p>'+
+ '<details '+(active('origin')||selected===k?'open':'')+'><summary>'+info+'　·　'+(c.label==='取材'?'看改编依据':'看原作')+'</summary><p>'+c.ref+'</p></details></article>'
+}
+function show(){
+ const r=route(), list=r?Object.keys(r):all;
+ const query=$('q').value.trim().toLowerCase().split(/\s+/);
+ let n=0, sections=new Map();
+ for(const k of list){
+  const c=cards[k], day=r?r[k][0]:0;
+  if((mode==='spare'&&visited.has(k))||(r&&$('day').value&&day!==Number($('day').value)))continue;
+  if((active('saved')&&!saved.has(k))||(active('intro')&&!featured.includes(k))||(active('newer')&&c.source!=='A'))continue;
+  if(($('group').value&&c.group!==$('group').value)||($('scene').value&&c.scene!==$('scene').value)||($('book').value&&!c.books.includes($('book').value)))continue;
+  if($('role').value&&($('group').value==='个人'?c.owner!==$('role').value:!c.people.includes($('role').value)))continue;
+  if(!query.every(t=>[k,c.story,c.title,c.choices,c.cue,c.people.join(' '),c.people.map(p=>names[p]).join(' '),c.ref].join(' ').toLowerCase().includes(t)))continue;
+  const group=r?r[k][3]:c.group;
+  if(!sections.has(group))sections.set(group,[]);
+  sections.get(group).push(k);n++;
+ }
+ let markup='',minutes=0;
+ for(const g of r?sections.keys():groups){
+  const ids=sections.get(g);if(!ids)continue;
+  const [date,w,period,scene,duration]=r?r[ids[0]]:[];
+  if(r)minutes+=duration;
+  const label=r?'<small>'+scene+'</small>第 '+date+' 天 · 周'+w+' · '+period:'<small>0'+(groups.indexOf(g)+1)+'</small> '+g;
+  const heading=r?'<a href="./month-outline.html?route='+mode+'&amp;day='+date+'" title="查看当天大纲">'+label+' ↗</a>':label;
+  markup+='<section><h2>'+heading+'<span class="sectionmeta">'+(r?'整场 '+duration+' 分钟　':'')+ids.length+' 条</span></h2><div class="grid">'+ids.map(k=>render(k,r)).join('')+'</div></section>';
+ }
+ $('library').innerHTML=markup||'<p id="empty">这个组合下没有事件。可以重置筛选，或查看其他路线。</p>';
+ $('total').textContent=n+' / '+list.length+' 条';$('saved').textContent='备选 '+saved.size;$('origin').textContent=active('origin')?'收起取材':'展开取材';$('hint').textContent=hints[mode]+(r?' 当前所列 '+sections.size+' 场，按整场合计约 '+minutes+' 分钟。':'');
+ for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.mode===mode);
+ $('day').hidden=!r;
+}
+function switchTo(next){
+ mode=next;$('day').replaceChildren(new Option('整条路线',''));
+ if(route())for(const d of new Set(Object.values(route()).map(t=>t[0])))$('day').add(new Option('第 '+d+' 天',d));
+}
+function filter(){selected='';show();window.scrollTo(0,0)}
+function reset(){switchTo('all');for(const id of fields)$(id).value='';for(const id of toggles)$(id).setAttribute('aria-pressed','false');selected=''}
+$('reset').onclick=()=>{reset();filter()};
+for(const btn of $('tabs').children)btn.onclick=()=>{switchTo(btn.dataset.mode);filter()};
+for(const id of fields)$(id).addEventListener('input',filter);
+for(const id of toggles)$(id).onclick=()=>{$(id).setAttribute('aria-pressed',!active(id));filter()};
+$('library').addEventListener('click',e=>{
+ const b=e.target.closest('[data-save]');
+ if(b){
+   const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);
+   try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{$('notice').textContent='浏览器未允许保存，这次勾选仅在当前页面可见。'}
+   if(active('saved'))show();else {b.outerHTML=saveButton(id);$('saved').textContent='备选 '+saved.size}
+ }else{
+   const a=e.target.closest('a[href^="#"]');
+   if(a&&a.hash===location.hash){e.preventDefault();navigate()}
+ }
+});
+function navigate(){
+ const k=location.hash.slice(1);
+ if(!Object.hasOwn(cards,k))return;
+ if(!$(k))reset();
+ selected=k;show();requestAnimationFrame(()=>$(k)?.scrollIntoView());
+}
+const params=new URLSearchParams(location.search);
+if(params.has('role')){
+ const role=params.get('role');
+ $('role').value=Object.keys(names).find(key=>key===role||names[key]===role)??''
+}
+if(Object.hasOwn(hints,params.get('route')))switchTo(params.get('route'));
+if(route()&&Object.values(route()).some(x=>String(x[0])===params.get('day')))$('day').value=params.get('day');
+show();navigate();window.addEventListener('hashchange',navigate)
+</script>
+</html>

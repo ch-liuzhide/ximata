@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wandan 改稿与镜头复用"
+  short_description: "比对小说和分镜改稿，列出可复用、只改配音或字幕、需重做和待核实的镜头"
+  default_prompt: "用 $wandan-video-workflow 对照现有成片检查这次改稿，列出可复用、需重做和待确认的镜头，只做分析。"

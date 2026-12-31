@@ -1,0 +1,303 @@
+import {props} from './props'
+import {enlarged,thumbnails} from './photos'
+import {circleButton,plainButton} from './buttons'
+import {icon} from './icons'
+import {clamp, dot, fade, font, gold, H, ink, label, line, linear, panel, peach, pearl, star, W, white,
+  wrap, type Pen} from './ink'
+import {character,colorOf,displayPlace,revealPending,thought,type Surface} from './screen'
+import type {Option} from '../core/story'
+
+export function topBar(s:Surface){
+  const {v,c}=s,{frame:f}=v
+  const pictured=f.cg||(f.shot.reveal?.from.startsWith('cg_')&&revealPending(v))
+  if(!pictured||f.cutaway){
+    const place=displayPlace(f.location)
+    const date=f.cutaway?'仅玩家可见':f.date
+    font(c,27,600)
+    const dw=Math.min(328,c.measureText(date).width)
+    font(c,26,500)
+    const pw=Math.min(634,c.measureText(place).width)
+    const w=dw+pw+(place?129:77)
+    panel(c,43,33,w,62,31,'#10172ec9','#e8deee59',1.15)
+    icon(c,f.cutaway?'spark':/[夜晚暮宵晨前]|凌晨/.test(date)?'moon':'sun',82,64,30,gold)
+    label(c,date,111,66,27,gold,620,'left',dw)
+    if(place){
+      line(c,135+dw,51,135+dw,77,'#ffffff62',1)
+      label(c,place,153+dw,66,26,white,500,'left',pw)
+    }
+  }
+  circleButton(s,'status','当前状态','heart',1550,65,66)
+  circleButton(s,'hide','隐藏界面','eye',1648,65,66)
+  circleButton(s,'mute',v.saves.prefs.muted?'打开声音':'静音',v.saves.prefs.muted?'mute':'sound',1746,65,66)
+  circleButton(s,'pause','游戏菜单','menu',1844,65,66)
+  if(f.node.metaEffect){
+    const message=v.game.manifest.banners[f.node.metaEffect]
+    if(message){
+      const text=message.replace(/^\S+\s/,'')
+      font(c,26,560)
+      const width=clamp(c.measureText(text).width+108,345,1110)
+      panel(c,960-width/2,112,width,60,17,'#30182fe6','#ff98a1bd',2)
+      icon(c,'info',960-width/2+40,142,29,peach)
+      label(c,text,980,143,26,white,560,'center',width-86)
+    }
+  }
+}
+
+export interface TextBox {size:number;rows:string[];offsets:number[];step:number;top:number}
+const textCache=new Map<string,TextBox>()
+function dialogueLines(c:Pen,text:string,limit:number){
+  return text.split('\n').flatMap(paragraph=>{
+    const rows=wrap(c,paragraph,limit)
+    if(rows.length<2||c.measureText(rows.at(-1)!).width>limit*.42)return rows
+    // Do not strand the last word below a full line. Prefer a sentence or
+    // clause boundary, without disturbing authored breaks or adding a row.
+    let tail=paragraph
+    for(const line of rows.slice(0,-2))tail=tail.trimStart().slice(line.trimStart().length)
+    tail=tail.trim()
+    const width=c.measureText(tail).width
+    let best=Infinity,parts:string[]|undefined
+    for(const match of tail.matchAll(/[。！？…；，、：][」』”）】》]*/gu)){
+      const pos=match.index!+match[0].length
+      const left=tail.slice(0,pos),right=tail.slice(pos).trimStart()
+      const w=c.measureText(left).width
+      if(w>limit)break
+      if(w<width*.43||w>width*.74||/^[，。！？…；、：]/u.test(right))continue
+      const score=Math.abs(w/width-.57)+(/[，、：]/u.test(match[0])?.064:0)
+      if(score<best&&c.measureText(right).width<=limit){best=score;parts=[left,right]}
+    }
+    if(!parts)parts=wrap(c,tail,Math.min(limit,Math.ceil(width*.63)))
+    return parts.length===2?[...rows.slice(0,-2),...parts]:rows
+  })
+}
+export function textLayout(c:Pen,text:string,fontSize:number,small:boolean,illustration=false,limit=1642):TextBox{
+  const key=fontSize+'-'+small+'-'+illustration+'-'+limit+'-'+text
+  const known=textCache.get(key)
+  if(known)return known
+  let size=[34,39,46][fontSize]+(small?4:0)
+  let rows:string[]=[]
+  for(;size>=30;size--){
+    font(c,size,500)
+    rows=dialogueLines(c,text,limit)
+    if(rows.length<=4&&rows.length*size<168)break
+  }
+  const step=Math.min(64,Math.round(size*1.4))
+  // Keep the bottom of the line block fixed on full illustrations. This
+  // leaves the book, interlocked fingers and invitation above the subtitle.
+  const top=illustration?967-step*rows.length:Math.min(815,982-step*rows.length-47)
+  // Each row starts at its position in the manuscript. Do not let a hidden
+  // newline or a space trimmed by wrapping show the next phrase too early.
+  let cursor=0
+  const offsets=rows.map(row=>{
+    const start=Math.max(cursor,text.indexOf(row,cursor))
+    cursor=start+row.length
+    return [...text.slice(0,start)].length
+  })
+  const item={size,rows,offsets,step,top}
+  if(textCache.size>512)textCache.clear()
+  textCache.set(key,item)
+  return item
+}
+
+function words(s:Surface,box:TextBox){
+  const {c,v}=s,{frame:f}=v
+  const {size,step,rows,top}=box
+  const name=character(v)?.displayName||''
+  const showName=f.speaker!=='narrator'
+  const tint=showName?colorOf(v):gold
+  const p=v.saves.prefs
+  c.save()
+  const depth=.5+p.panel*.0048
+  const shade=(alpha:number)=>'rgba(12,16,38,'+clamp(depth*alpha)+')'
+  const hasVoice=!!f.voice||!!f.sound.replay
+  const captionOnly=f.cg&&!showName&&!hasVoice&&!thought(v)
+  const startY=top-(captionOnly?61:f.cg?117:143)
+  const anchor=(top-(captionOnly?-6:28)-startY)/(H-startY)
+  const aside=f.shot.captionWidth
+  const l=aside?(f.shot.captionSide==='right'?W-aside-131:91):139
+  if(aside){
+    // Keep the opposite side of the illustration lit down to the toolbar.
+    c.save()
+    const r=aside*.5+209
+    const x=l+aside*.5,y=top+(967-top)*.65
+    c.translate(x,y)
+    c.scale(1,(967-top+116)/r)
+    const under=c.createRadialGradient(0,0,0,0,0,r)
+    under.addColorStop(0,shade(1.09))
+    under.addColorStop(.72,shade(.94))
+    under.addColorStop(1,shade(0))
+    fade(c,-r,-r,r*2,r*2,under)
+    c.restore()
+    fade(c,0,944,W,136,linear(c,0,944,0,H,shade(0),[.6,shade(.89)],shade(1.14)))
+  }else{
+    fade(c,0,startY,W,H-startY,linear(c,0,startY,0,H,
+      '#10132a00',[anchor*.48,shade(.26)],[anchor,shade(.87)],[(anchor+1)/2,shade(1.04)],shade(1.16)))
+  }
+  const n=showName?name:''
+  font(c,35,670)
+  const len=c.measureText(n).width
+  star(c,l-25,captionOnly?top+step*.5+7:top-14,captionOnly?8:11,tint)
+  let end=l
+  if(n){
+    c.shadowColor='#101226aa';c.shadowBlur=9;c.shadowOffsetY=1
+    label(c,n,l,top-13,35,tint,670)
+    c.shadowColor='transparent'
+    end=l+len+18
+  }
+  if(hasVoice){
+    const over=s.hot.add('voice',f.voice?'重听本句':'重听现场声',end-2,top-50,69,68)
+    const led=f.sound.lamp,t=v.voiceTime
+    if(led&&t!==undefined&&t>=led[0]&&t<led[1]){
+      c.save()
+      c.shadowColor=led[2];c.shadowBlur=17
+      dot(c,end+25,top-14,10,led[2],white,1.4)
+      c.restore()
+    }else if(v.voicePlaying&&!(t!==undefined&&t<0)){
+      for(let i=0;i<5;i++){
+        const a=p.motion?Math.abs(Math.sin(v.time*8+i*.88)):.44
+        const y=(i%2?8:3)+a*9
+        line(c,end+12+i*7,top-15-y,end+12+i*7,top-15+y,over?white:tint,3.6)
+      }
+    }else if(v.voicePlaying){
+      for(let i=0;i<3;i++){
+        const r=p.motion?3.6+Math.sin(v.time*6-i*1.25):3.6
+        dot(c,end+12+i*13,top-14,r,over?white:tint)
+      }
+    }else icon(c,'replay',end+25,top-14,34,over?white:tint)
+    end+=68
+  }
+  const heart=!!thought(v)
+  const u=aside?l+aside:heart?1573:1808
+  if(!captionOnly)line(c,end,top-15,u,top-15,linear(c,end,0,u,0,tint+'bf',tint+'21','#ffd8cc4f'),1.35)
+  if(heart){
+    const hot=s.hot.add('heart','倾听心声',1597,top-48,205,67)
+    panel(c,1599,top-42,200,54,28,hot?'#fff6ed':'#29243fca',tint,1.5)
+    icon(c,'heart',1634,top-15,25,hot?ink:tint)
+    label(c,'倾听心声',1717,top-14,25,hot?ink:tint,600,'center')
+  }else if(!captionOnly)star(c,u+3,top-15,6,tint)
+  c.shadowColor='#06081bba';c.shadowBlur=4;c.shadowOffsetY=2
+  for(const [i,row] of rows.entries()){
+    const letters=[...row]
+    const left=v.visible-box.offsets[i]
+    const copy=letters.slice(0,Math.max(0,Math.floor(left))).join('')
+    label(c,copy,l,top+step*(.5+i)+7,size,'#fffcfb',500)
+  }
+  c.restore()
+  if(v.full&&!v.story.options.length){
+    const dy=p.motion?Math.sin(v.time*3.72)*4:0
+    icon(c,'next',1833,953+dy,34,tint)
+  }
+  line(c,106,992,1814,992,linear(c,106,0,1814,0,'#ffffff00','#ffffff4d','#ffffff08'))
+  const controls:[string,string,Parameters<typeof plainButton>[3],boolean?,boolean?][]=[
+    ['history','回顾','history'],['auto','自动',v.auto?'pause':'play',v.auto],['skip','快进','skip',v.skip],
+    ['save','存档','save'],['load','读档','load'],['settings','设置','settings']
+  ]
+  for(let i=0;i<controls.length;i++){
+    const [id,name,ico,chosen,locked]=controls[i]
+    plainButton(s,id,name,ico,v.small?629+i*204:848+i*164,998,v.small?201:159,chosen,locked)
+  }
+  const chapter=v.game.chapters.findIndex(ch=>ch.chapterId===v.story.state.currentChapterId)
+  const chapterName=v.game.manifest.chapters[chapter]?.title.split(' · ')[0]||''
+  const side=v.auto?'自动阅读中':v.skip?'正在跳过已读':v.story.options.length?'请选择':f.node.endingId?'点击收录结局':!v.saves.slots[0]||v.story.pages.length<4?'轻触或按空格继续':chapterName
+  star(c,134,1033,9,v.auto||v.skip?peach:gold)
+  label(c,side,159,1035,v.small?30:25,v.auto||v.skip?peach:pearl,500,'left',v.small?445:655)
+}
+
+export function optionLayout(c:Pen,options:Option[],compact:boolean,small:boolean,portrait=false,artBand?:'lower'|'upper'){
+  const w=compact?662:artBand==='upper'?880:814
+  const x=1870-w
+  const split=(o:Option,size:number)=>{
+    font(c,size,600)
+    const rows=wrap(c,o.label,w-130)
+    const secondary=o.lock||o.preview||o.hint||''
+    font(c,Math.max(23,size-5),500)
+    const details=secondary?wrap(c,secondary,w-130):[]
+    const h=Math.max(portrait?93:105,rows.length*(size+11)+details.length*(size+4)+(details.length?50:40)-(portrait?12:0))
+    return {o,rows,details,h}
+  }
+  let size=small?36:34
+  let items=options.map(o=>split(o,size))
+  if(artBand==='upper'&&!compact&&items.length===2){
+    while(size>30&&items.some(i=>i.h>145)){size--;items=options.map(o=>split(o,size))}
+  }
+  const height=()=>items.reduce((total,b)=>total+b.h+18,-18)
+  const prompt=options.some(o=>o.preview)
+  const limit=portrait?364:prompt?480:534
+  while(size>26&&height()>limit){size--;items=options.map(o=>split(o,size))}
+  const y=portrait?554-height()/2:Math.min(prompt?446:435,686-height()/2)-height()/2
+  // Keep a centered handwritten message legible while the player considers both responses.
+  const pair=artBand&&items.length===2&&!prompt&&!compact&&items.every(b=>b.h<=(artBand==='upper'?145:132))
+  const h=pair?Math.max(...items.map(i=>i.h)):height()
+  const bandY=artBand==='upper'?Math.min(111,250-h):680-h
+  return {x:pair?(W-w*2-26)/2:x,y:pair?bandY:y,w,size,items,h,stride:pair?w+26:0}
+}
+function branches(s:Surface){
+  const {v,c,hot}=s
+  const options=v.story.options
+  if(!options.length)return
+  const portrait=v.frame.desk&&v.frame.actors.length>0
+  const artBand=v.frame.shot.choiceBand||(v.frame.cg?'lower':undefined)
+  const {x:origin,y,w,items,size,stride}=optionLayout(c,options,v.frame.desk,v.small,portrait,artBand)
+  const prompt=v.frame.node.promptChallenge
+  if(!stride)fade(c,origin-170,105,W-origin+170,690,linear(c,origin-170,105,W,105,'#12133000','#13153630'))
+  let top=y
+  if(prompt){
+    const x=origin
+    panel(c,x,top-97,w,81,22,'#211e3eda','#ffd7ad99')
+    icon(c,'pen',x+44,top-57,30,gold)
+    font(c,25,520)
+    const intent=wrap(c,prompt.baseIntent,w-96)
+    intent.forEach((t,i)=>label(c,t,x+79,top-55+(i-(intent.length-1)/2)*32,25,white,530))
+  }
+  for(const [i,{o,rows,details,h}] of items.entries()){
+    const x=origin+i*stride
+    const id='choice-'+i
+    const locked=!!o.lock
+    const over=hot.add(id,[o.label,o.lock||o.preview||o.hint].filter(Boolean).join(' '),x,top,w,h,locked)
+    const p=over?ink:locked?'#c3c7da':white
+    const warn=!locked&&/⚠|不可逆|提前结束/.test(o.hint||'')
+    const accent=over?'#934854':locked?'#bbc5da':warn?peach:gold
+    c.save()
+    c.shadowColor='#04092466';c.shadowBlur=22;c.shadowOffsetY=7
+    panel(c,x,top,w,h,20,over?linear(c,x,top,x+w,top+h,'#fff8ef','#ffd5c6'):
+      locked?'#14182be8':linear(c,x,top,x+w,top+h,'#1a2143f0','#2c2d53f0'),over?white:locked?'#d1d6fa68':'#ffedcfce',2)
+    c.shadowColor='transparent'
+    if(locked)icon(c,'lock',x+48,top+h/2,31,accent)
+    else{
+      dot(c,x+48,top+h/2,24,over?'#ffcfb4':'#ffdec811',accent,1.5)
+      label(c,String(i+1),x+48,top+h/2+2,27,accent,520,'center')
+    }
+    const heading=rows.length*(size+11)
+    const sum=heading+details.length*(size+4)+(details.length?9:0)
+    const start=top+(h-sum)*.5
+    rows.forEach((t,j)=>label(c,t,x+93,start+(j+.5)*(size+11)+1,size,p,600))
+    details.forEach((t,j)=>label(c,t,x+93,start+heading+10+(j+.5)*(size+4),Math.max(23,size-5),
+      over?'#613844':warn?'#ffb59f':locked?'#ffc8ae':'#cbd6ed',warn?600:500))
+    if(over)star(c,x+w-24,top+h/2,9,'#be6871')
+    c.restore()
+    if(!stride)top+=h+18
+  }
+}
+
+export function reading(s:Surface) {
+  const {v,c}=s
+  if(v.inspection!==undefined){enlarged(s);return}
+  if(v.clip){
+    panel(c,1598,959,247,70,35,'#10152bca','#ffffff77')
+    label(c,'跳过片段',1704,996,30,white,600,'center')
+    icon(c,'skip',1798,994,30,white)
+    s.hot.add('advance','跳过片段',0,0,W,H)
+    return
+  }
+  if(v.hidden){
+    if(v.frame.shot.device?.photo)props(s,815)
+    s.hot.add('hide','显示界面',0,0,W,H)
+    return
+  }
+  if(!v.full||!v.story.options.length)s.hot.add('advance',v.full?'继续阅读':'显示完整台词',0,0,W,H)
+  const box=textLayout(c,v.frame.text,v.saves.prefs.font,v.small,!!v.frame.cg,v.frame.shot.captionWidth)
+  if(v.frame.shot.photos)thumbnails(s,box.top)
+  props(s,box.top)
+  topBar(s)
+  words(s,box)
+  if(v.full)branches(s)
+}

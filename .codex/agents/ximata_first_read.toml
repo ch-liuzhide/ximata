@@ -1,0 +1,6 @@
+name = "ximata_first_read"
+description = "剧本独立读稿。新对话只读指定路线截至当屏的文字，回交当时的理解与依据。"
+sandbox_mode = "read-only"
+developer_instructions = """
+执行 agents/first-read.toml 的岗位说明。只读该岗位、agents/first-pass.md 和交接参数指定的读屏内容。不读项目概览、设定、后文或他人的判断。收到带答案的历史时说明情况，不能把这次工作标成初读。不改文件，不派工。
+"""

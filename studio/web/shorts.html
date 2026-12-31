@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>短剧台本 · Omni Studio</title>
+<style>
+*{box-sizing:border-box}
+:root{--red:#a5402a;--quiet:#6c6c60;--rule:#e6e2da;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--mono:ui-monospace,Consolas,monospace}
+body{margin:0;background:#f7f6f1;color:#272720;font:15px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+h1,h2,p{margin:0} a{text-decoration:none;color:inherit} a:hover,summary:hover{color:var(--red)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #df9f86;outline-offset:2px}
+button,.btn{cursor:pointer;border:1px solid #d7d4cb;background:#fff;color:inherit;padding:6px 12px;border-radius:7px;font:inherit;font-size:13px;line-height:1.6;font-weight:500;white-space:nowrap}
+button:hover,.btn:hover{background:#f7eee9;border-color:#dec2b2;color:var(--red)}
+header{background:#fff;border-bottom:1px solid var(--rule)}
+header>div{display:flex;align-items:center;gap:15px;padding:12px 24px;max-width:1380px;margin:auto}
+header strong{letter-spacing:-.5px;font-size:19px}header strong span{font-weight:400}
+header b{color:var(--red);font-size:14px;border-left:1px solid var(--rule);padding-left:15px}
+header small{margin-left:auto;color:var(--quiet)}
+main{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:235px minmax(0,1fr);align-items:start;padding:25px;gap:28px}
+aside{position:sticky;top:20px;max-height:calc(100dvh - 35px);overflow:auto}
+aside>p{font-weight:600;letter-spacing:.08em;color:var(--quiet);font-size:12px;padding:0 8px 12px}
+nav{display:grid;gap:3px}
+nav a{display:flex;align-items:baseline;gap:10px;padding:9px;border-radius:7px;font-size:14px}
+nav a[aria-current]{background:#f3e6db;color:var(--red);font-weight:600}
+nav a:hover{background:#edece5} nav i,nav small{font:12px var(--mono);color:var(--quiet)}nav small{margin-left:auto}
+article{min-width:0;padding:30px clamp(20px,3.1vw,46px);background:white;border:1px solid var(--rule);border-radius:12px;box-shadow:0 4px 15px #302a1806}
+.eyebrow{font:600 12px/1.6 var(--mono);color:var(--red);letter-spacing:.04em}
+h1{font:700 clamp(25px,2.4vw,34px)/1.48 var(--serif);margin:10px 0}
+h2{font-size:16px}
+#logline{font:18px/1.75 var(--serif)}
+#cast{margin:12px 0 22px;font-size:13px;color:var(--quiet)}
+.shot{display:grid;grid-template-columns:103px minmax(0,1fr);gap:20px;border-top:1px solid var(--rule);padding:19px 0}
+.shot time{font:12px/1.6 var(--mono);color:var(--quiet);white-space:nowrap}
+.shot a{display:block;color:var(--red);font-size:12px;margin-top:4px}
+.shot a:hover{text-decoration:underline}
+.action{font-size:14px;color:#615e55}
+.quote{display:grid;grid-template-columns:75px minmax(0,1fr);gap:14px;margin-top:9px;align-items:baseline;white-space:pre-wrap}
+.quote b{font-size:13px;color:#393932}
+.quote span{font:17px/1.75 var(--serif);overflow-wrap:anywhere}
+.silent b{color:#887154}.silent span{font:inherit;font-size:14px;color:#675e50}
+#choice{background:#f9f1e9;padding:17px 21px;border-radius:8px;margin:8px 0 24px}
+#choice a{font-size:14px;font-weight:600;color:var(--red)}#choice p{font-size:14px;margin-top:5px}
+details{padding:12px 0;border-bottom:1px solid var(--rule);font-size:14px}
+summary{cursor:pointer}summary b{font:12px var(--mono);color:var(--red);margin-right:14px}
+details p{margin:10px 0;color:var(--quiet)}details textarea{width:100%;font:inherit;font-size:14px;line-height:1.8;padding:14px;background:#f8f8f4;border:1px solid var(--rule);resize:vertical;border-radius:7px}
+footer{font-size:12px;color:var(--quiet);margin-top:18px}
+@media(max-width:890px){
+main{display:block;padding:10px}aside{position:static;max-height:none;overflow:visible}aside>p{display:none}
+nav{display:flex;overflow:auto;gap:5px;margin-bottom:8px}nav a{flex:none;font-size:13px;white-space:nowrap}nav small{display:none}
+article{padding:18px}.shot{grid-template-columns:1fr;gap:7px;padding:14px 0}.shot a{display:inline;margin-left:10px}
+header>div{gap:8px;padding:9px 12px}header small{display:none}header strong{font-size:16px}header b{font-size:13px;padding-left:8px}header button{margin-left:auto}
+.quote{grid-template-columns:62px 1fr;gap:10px}.quote b{font-size:12px}.quote span{font-size:16px}
+}
+@media print{
+@page{size:A4;margin:14mm}
+header,aside,footer,details,#art-title{display:none}body,article{background:#fff;color:#000;font-size:10pt}
+article,main{display:block;margin:0;border:0;padding:0;box-shadow:none}
+h1{font-size:18pt;margin:3mm 0}#logline{font-size:12pt}#cast{margin:2mm 0}
+.shot{display:grid;grid-template-columns:27mm 1fr;gap:3mm;padding:3mm 0;break-inside:avoid}
+.quote{margin-top:1mm}.action,.quote b,.shot time,.shot a{font-size:9pt}.quote span{font-size:10.5pt;line-height:1.55}
+#choice{padding:2mm 0;margin:0;break-inside:avoid}#choice p{font-size:9pt}
+}
+</style>
+</head>
+<body>
+<header><div><strong>Omni <span>Studio</span></strong><b>短剧台本</b><small id="format"></small><button id="print">打印本篇</button></div></header>
+<main>
+  <aside><p id="count"></p><nav id="list" aria-label="短剧目录"></nav></aside>
+  <article>
+    <p class="eyebrow" id="timing"></p><h1 id="title"></h1><p id="logline"></p><p id="cast"></p>
+    <div id="shots"></div>
+    <section id="choice"></section>
+    <h2 id="art-title">本篇背景稿</h2><div id="backgrounds"></div>
+    <footer>时间为试剪估算。画面与屏幕文字按动作处理，角色行供对白走读。分支入口从对应选择开始，前文经历留空。</footer>
+  </article>
+</main>
+<!--sequence-->
+<script>
+const data=JSON.parse(document.getElementById("cuts").textContent);
+const el=id=>document.getElementById(id);
+const make=(tag,txt,cls)=>{const a=document.createElement(tag);if(txt!=null)a.textContent=txt;if(cls)a.className=cls;return a};
+const pad=n=>String(n).padStart(2,"0");
+const clock=t=>pad(Math.floor(t/60))+":"+pad(t%60);
+const link=(id,text)=>{
+  const a=make("a",text);
+  a.href=(data.offline?"preview.html":"/preview")+"#"+encodeURIComponent(id);
+  a.target="_blank";a.rel="noopener";
+  return a;
+};
+el("count").textContent=data.title+"  /  "+data.cuts.length+" 篇";
+el("format").textContent="Web 网页版　·　16:9 横屏分镜";
+el("print").onclick=()=>window.print();
+for(const c of data.cuts){
+  const a=make("a");
+  a.href="#"+c.id;
+  a.append(make("i",c.id),make("span",c.title),make("small",c.duration+"s"));
+  el("list").append(a);
+}
+function render(){
+  const cut=data.cuts.find(c=>c.id===location.hash.slice(1))||data.cuts[0];
+  document.title=cut.title+" · "+data.title;
+  for(const a of el("list").children){
+    if(a.hash==="#"+cut.id){
+      a.setAttribute("aria-current","page");
+      a.scrollIntoView({block:"nearest",inline:"nearest"});
+    } else a.removeAttribute("aria-current");
+  }
+  el("timing").textContent=cut.id+"　/　约 "+cut.duration+" 秒　·　"+cut.shots.length+" 镜";
+  el("title").textContent=cut.title;el("logline").textContent=cut.summary;
+  const scenes=new Set(),cast=new Set();
+  el("shots").replaceChildren();
+  let t=0;
+  for(const shot of cut.shots){
+    const section=make("div",null,"shot"),meta=make("div"),dialogue=make("div");
+    scenes.add(shot.scene);
+    meta.append(make("time",clock(t)+"–"+clock(t+shot.seconds)));
+    t+=shot.seconds;
+    const a=link(shot.lines[0].id,shot.scene+" · "+data.scenes[shot.scene].title+" ↗");
+    a.title="在剧本中打开 "+shot.lines[0].id;meta.append(a);
+    dialogue.append(make("p",shot.cue,"action"));
+    for(const line of shot.lines){
+      if(!line.silent)cast.add(line.who);
+      const p=make("p",null,line.silent?"quote silent":"quote");
+      p.append(make("b",line.silent?"画面":line.who),make("span",line.text));dialogue.append(p);
+    }
+    section.append(meta,dialogue);el("shots").append(section);
+  }
+  el("cast").textContent="出声　"+[...cast].join("  /  ");
+  el("choice").replaceChildren(link(cut.decision,"回到游戏里选一次 ↗"));
+  cut.options.forEach((o,i)=>el("choice").append(make("p",pad(i+1)+"　"+o)));
+  el("backgrounds").replaceChildren();
+  for(const key of scenes){
+    const scene=data.scenes[key],d=make("details"),summary=make("summary");
+    summary.append(make("b",key),make("span",scene.title+"  ·  "+scene.bg));
+    const field=make("textarea");field.rows=7;field.readOnly=true;field.value=scene.prompt;
+    field.setAttribute("aria-label",scene.title+"空景提示词");
+    const copy=make("button","复制空景提示词");
+    copy.onclick=async()=>{
+      try{await navigator.clipboard.writeText(field.value);copy.textContent="已复制"}
+      catch{field.focus();field.select();copy.textContent="已选中，请手动复制"}
+    };
+    d.append(summary,make("p",scene.description),field,copy,make("p","另做图层　"+scene.overlay));
+    el("backgrounds").append(d);
+  }
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",render);render();
+</script>
+</body>
+</html>

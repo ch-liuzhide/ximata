@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东湾与江城 · 动作与换装试排</title>
+<style>
+*{box-sizing:border-box}
+body{color:#f9f4e8;background:#141923;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;margin:0 auto;padding:2rem clamp(12px,3vw,60px) 10vh;max-width:2100px}
+h1{font-size:32px;font-weight:600;margin:0}
+header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}
+a{color:#e4ad76;text-underline-offset:4px}
+p{color:#aec3d1;margin:.2rem 0 .8rem}
+section{scroll-margin-top:16px;margin:1rem 0 2.2rem}
+section:target .views{outline:2px solid #e4ad76;outline-offset:3px}
+h2{font-size:20px;font-weight:520;margin:0 0 .4rem;display:flex;align-items:baseline;gap:1em;flex-wrap:wrap}
+h2 small{font-size:15px;color:#aec3d1;font-variant-numeric:tabular-nums}
+.views{display:grid;grid-template-columns:repeat(3,1fr) 2.37fr;gap:8px;border-radius:4px;overflow:hidden}
+img{display:block;width:100%;height:auto;object-fit:contain;background:#2c3745}
+img:nth-child(2){background:#000}img:nth-child(3){background:#fff}
+canvas{width:100%;height:auto;display:block}
+@media(max-width:870px){.views{grid-template-columns:repeat(3,1fr)}canvas{grid-area:2/1/3/-1}h2{font-size:18px;gap:.4em}body{font-size:14px}}
+</style>
+</head>
+<body>
+<header><h1>东湾与江城 · 动作与换装试排</h1><nav><a href="#chatgpt_emptyhand_v1">空手</a><a href="#chatgpt_casual_v1">日常</a><a href="#chatgpt_swim_v1">东湾</a><a href="../../docs/prompts/web-staging.md">分场</a></nav></header>
+<p>左起为本人基准、黑底 PNG、白底 WebP、1920 × 1080 入景。取下方 26% 检查对白遮挡。眼位以透明画布左上为原点。东湾右上角另试圆形头像裁切，剧情只用一种构图。</p>
+<main></main>
+<script>
+// actor, costume, eye centre, top of matte, display, expression, plate
+const takes=[
+  ["chatgpt","emptyhand",686,645,312,"白璃","抬指浅笑","bg_desk_day"],
+  ["deepseek","emptyhand",634,640,307,"沈浔","搭腕浅笑","bg_overpass_night"],
+  ["grok","unarmed",808,704,385,"格洛克希娅","收斧叉腰","bg_noodle_shop_night"],
+  ["doubao","emptyhand",652,551,321,"窦暖","惊喜抬手","bg_desk_midnight"],
+  ["chatgpt","casual",685,644,313,"白璃","静听","bg_private_moment_warm"],
+  ["chatgpt","swim",674,650,300,"白璃","抬手拢发","bg_east_bay_afternoon"],
+  ["claude","casual",643,581,305,"克劳迪娅","放松静听","bg_private_moment_warm"],
+  ["claude","swim",771,579,323,"克劳迪娅","回眸一笑","bg_east_bay_afternoon"],
+  ["gemini","casual",691,654,292,"双星绫","会心一笑","bg_overpass_day"],
+  ["gemini","swim",686,664,301,"双星绫","举机自拍","bg_east_bay_afternoon"],
+  ["deepseek","casual",634,640,307,"沈浔","认真倾听","bg_desk_day"],
+  ["deepseek","swim",639,902,564,"沈浔","跨步垫球","bg_east_bay_afternoon"],
+  ["grok","casual",772,640,321,"格洛克希娅","爽朗笑","bg_east_bay_beach"],
+  ["grok","swim",705,829,504,"格洛克希娅","眨眼瞄准","bg_east_bay_afternoon"],
+  ["qwen","casual",718,652,372,"苏千问","含笑听茶","bg_east_bay_beach"],
+  ["qwen","swim",726,711,509,"苏千问","旋身展巾","bg_east_bay_afternoon"],
+  ["doubao","casual",650,554,321,"窦暖","安静陪伴","bg_overpass_night"],
+  ["doubao","swim",668,670,437,"窦暖","分你一支","bg_east_bay_afternoon"]
+];
+const main=document.querySelector('main');
+const render=async row=>{
+ const [actor,mood,x,y,top,name,label,bg]=row;
+ const key=actor+'_'+mood+'_v1', dir='../../assets/characters/'+actor+'/';
+ const section=document.createElement('section');section.id=key;
+ section.innerHTML='<h2><a href="../../docs/prompts/requests/'+key+'.md">'+name+'　'+label+'</a><small>'+key+'　·　眼位 '+x+' / '+y+'</small></h2><div class="views"></div>';
+ const views=section.querySelector('.views');
+ const image=(url,alt,show=true)=>{ const im=new Image();im.src=url;im.alt=alt;if(show)views.append(im);return im;};
+ const base=image(dir+actor+'_base_v1.webp', name+'原装');
+ const png=image(dir+key+'.png',name+'黑底 PNG');
+ const webp=image(dir+key+'.webp',name+'白底 WebP');
+ const plate=image('../../assets/backgrounds/'+bg+'.webp',bg,false);
+ const c=document.createElement('canvas'); c.width=1920;c.height=1080;
+ c.setAttribute('aria-label',name+'试放于'+bg);
+ views.append(c); main.append(section);
+ await Promise.all([base,png,webp,plate].map(el=>el.decode()));
+ const ctx=c.getContext('2d');ctx.imageSmoothingQuality='high';
+ ctx.drawImage(plate,0,0,1920,1080);
+ const hand=mood==='unarmed'||(actor==='deepseek'&&mood==='emptyhand');
+ const k=Math.min(hand ? .55 : actor==='deepseek' && mood==='swim' ? .70 : .76,268/(y-top)),eyeX=1060,eyeY=318;
+ ctx.drawImage(webp,eyeX-x*k,eyeY-y*k,1368*k,1824*k);
+ if(mood==='swim'){
+   const radius=164, cx=1715, cy=193;
+   ctx.save();ctx.beginPath();ctx.arc(cx,cy,radius,0,2*Math.PI);ctx.clip();
+   ctx.fillStyle='#102436';ctx.fillRect(cx-radius,cy-radius,2*radius,2*radius);
+   ctx.drawImage(webp,cx-x,cy-y);ctx.restore();
+   ctx.lineWidth=7;ctx.strokeStyle='#fffaef';ctx.stroke();
+ }
+ ctx.fillStyle='rgba(14,23,37,.93)';ctx.fillRect(0,799,1920,281);
+ ctx.fillStyle='#fff9eb';ctx.font='600 68px "PingFang SC",sans-serif';ctx.fillText(name+'   /   '+label,102,912);
+ ctx.fillStyle='#d8af78';ctx.font='43px monospace';ctx.fillText(bg,105,1002);
+ section.dataset.ready='true';
+};
+Promise.all([...takes.filter(r=>r[1]!=='swim'),...takes.filter(r=>r[1]==='swim')].map(render)).then(()=>{
+ document.body.dataset.ready='true';document.getElementById(location.hash.slice(1))?.scrollIntoView();
+});
+</script>
+</body></html>

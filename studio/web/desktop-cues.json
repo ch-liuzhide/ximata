@@ -1,0 +1,376 @@
+{
+  "preset": [
+    "idle",
+    "test",
+    "listen",
+    "request"
+  ],
+  "meter": [
+    "test",
+    "listen"
+  ],
+  "still": [
+    "playback",
+    "trim"
+  ],
+  "roam": [
+    "home",
+    "morning"
+  ],
+  "sources": {
+    "views": [
+      "sealed",
+      "voice",
+      "hand",
+      "trim"
+    ],
+    "nodes": [
+      "c01_n022_test",
+      "c01_n022_link",
+      "c01_n023",
+      "c01_n024a",
+      "c01_n024a1",
+      "c01_n024a2",
+      "c01_n024a3",
+      "c01_n024a4",
+      "c01_n025a",
+      "c01_n025a_port_q",
+      "c01_n025a1",
+      "c01_n026a",
+      "c01_n024b",
+      "c01_n024b1",
+      "c01_n024b_port_q",
+      "c01_n024b2",
+      "c01_n024b3",
+      "c01_n024b4",
+      "c01_n025b",
+      "c01_n025b1",
+      "c01_n026b",
+      "c01_n027",
+      "c01_n027a",
+      "c01_n027b",
+      "c01_n027c",
+      "c01_n027d",
+      "c01_n028",
+      "c01_n028a",
+      "c01_n028_at_once",
+      "c01_n028_pardon",
+      "c01_n028_one",
+      "c01_n028_tail",
+      "c01_n028b",
+      "c01_n028c",
+      "c01_n028d",
+      "c01_n028e",
+      "c01_n028f",
+      "c01_n028g",
+      "c01_n028_upgrade",
+      "c01_n028_edit",
+      "c01_n028_habit",
+      "c01_n028_better",
+      "c01_n028_me_too",
+      "c01_n028_questions",
+      "c01_n028_pick",
+      "c01_n028_second",
+      "c01_n028_blink",
+      "c01_n028_days",
+      "c01_n028_math",
+      "c01_n028_number",
+      "c01_n028_fast",
+      "c01_n028_trick",
+      "c01_n028_plus",
+      "c01_n028_missed",
+      "c01_n028_repeat",
+      "c01_n028_sum",
+      "c01_n028_reask",
+      "c01_n028_add",
+      "c01_n028_verbatim",
+      "c01_n028_quote",
+      "c01_n028_check",
+      "c01_n028_word",
+      "c01_n028_peek",
+      "c01_n028_how",
+      "c01_n028_eyes",
+      "c01_n028_admit",
+      "c01_n028_online",
+      "c01_n028_screen",
+      "c01_n028_rice",
+      "c01_n028_runner",
+      "c01_n028_unsure",
+      "c01_n028_list",
+      "c01_n028_orders",
+      "c01_n028_remind",
+      "c01_n028_human",
+      "c01_n028_turns",
+      "c01_n028_last",
+      "c01_n028_empty_slot",
+      "c01_n028_memory",
+      "c01_n028_note",
+      "c01_n028_switch",
+      "c01_n028_why",
+      "c01_n028_ask",
+      "c01_n028_voice_cam",
+      "c01_n028_hand_mic",
+      "c01_n028_smile",
+      "c01_n028_believe",
+      "c01_n028_answer",
+      "c01_n028_welcome",
+      "c01_n028_my_answer",
+      "c01_n028_yes",
+      "c01_n028_home",
+      "c01_n028_hubbub",
+      "c01_n028_default",
+      "c01_n028g2",
+      "c01_n029",
+      "c01_n029_reply",
+      "c01_n029_again"
+    ]
+  },
+  "beforeGreeting": [
+    "c01_n010",
+    "c01_n010a",
+    "c01_n010b",
+    "c01_n010c",
+    "c01_n010d",
+    "c01_n010_seek",
+    "c01_n011"
+  ],
+  "nodes": {
+    "c01_n010": {
+      "seat": "arrive"
+    },
+    "c01_n010a": {
+      "seat": "sit"
+    },
+    "c01_n010b": {
+      "seat": "squash"
+    },
+    "c01_n010c": {
+      "seat": "spring"
+    },
+    "c01_n010d": {
+      "seat": "share"
+    },
+    "c01_n010_seek": {
+      "seat": "shareEnd"
+    },
+    "c01_n011": {
+      "seat": "shareEnd"
+    },
+    "c01_n011a": {
+      "gather": true
+    },
+    "c01_n012": {
+      "hold": true
+    },
+    "c01_n013c": {
+      "searched": true,
+      "deviceChoices": {
+        "keyboard": "c01_n013_draft",
+        "mic": "c01_n013_mute",
+        "camera": "c01_n013_fingers"
+      }
+    },
+    "c01_n013_draft": {
+      "hold": true,
+      "draft": "written"
+    },
+    "c01_n013_read": {
+      "draft": "cleared"
+    },
+    "c01_n013_reply": {
+      "actor": "claude",
+      "motion": "peek",
+      "face": "base",
+      "holdAt": 0.46
+    },
+    "c01_n013_mute": {
+      "actor": "doubao",
+      "motion": "peek",
+      "face": "surprise",
+      "direction": 1,
+      "holdAt": 0.46
+    },
+    "c01_n013_mic": {
+      "actor": "doubao",
+      "motion": "jump",
+      "face": "happy"
+    },
+    "c01_n013_fingers": {
+      "actor": "gemini",
+      "count": 4,
+      "motion": "peek",
+      "face": "base",
+      "holdAt": 0.45
+    },
+    "c01_n013_four": {
+      "actor": "gemini",
+      "raiseHand": true
+    },
+    "c01_n013_count": {
+      "actor": "gemini",
+      "motion": "peek",
+      "face": "happy",
+      "holdAt": 0.45,
+      "raiseHand": true,
+      "held": true
+    },
+    "c01_n014_stop": {
+      "reach": [
+        0,
+        0.36
+      ]
+    },
+    "c01_n014_tip": {
+      "reach": [
+        0.36,
+        0.36
+      ]
+    },
+    "c01_n014_tick": {
+      "reach": [
+        0.36,
+        1
+      ]
+    },
+    "c01_n014a": {
+      "catch": true
+    },
+    "c01_n014c": {
+      "catch": true,
+      "actor": "chatgpt",
+      "raiseHand": true
+    },
+    "c01_n014_turn": {
+      "catch": true,
+      "actor": "chatgpt",
+      "raiseHand": true,
+      "held": true
+    },
+    "c01_n014_wait": {
+      "hold": true
+    },
+    "c01_n014_ask": {
+      "personChoices": {
+        "chatgpt": "c01_n014_thought",
+        "gemini": "c01_n014_secret",
+        "deepseek": "c01_n014_exit"
+      }
+    },
+    "c01_n018b2": {
+      "pausedVoice": "qwen"
+    },
+    "c01_n018b3": {
+      "pausedVoice": "qwen"
+    },
+    "c01_n019a2": {
+      "actor": "doubao",
+      "motion": "peek",
+      "face": "shy",
+      "pad": true
+    },
+    "c01_n022_echo": {
+      "actor": "grok",
+      "motion": "shake",
+      "face": "surprise"
+    },
+    "c01_n022_test": {
+      "source": "cloud"
+    },
+    "c01_n022_link": {
+      "source": "local"
+    },
+    "c01_n023": {
+      "personChoices": {
+        "deepseek": "c01_n024a",
+        "grok": "c01_n024b"
+      }
+    },
+    "c01_n028_pardon": {
+      "actor": "grok",
+      "motion": "peek",
+      "face": "surprise",
+      "direction": 1,
+      "holdAt": 0.45
+    },
+    "c01_n028_tail": {
+      "actor": "grok",
+      "motion": "peek",
+      "face": "base",
+      "direction": 1,
+      "holdAt": 0.45
+    },
+    "c01_n028c": {
+      "actor": "grok",
+      "motion": "peek",
+      "face": "shy",
+      "direction": 1,
+      "holdAt": 0.45
+    },
+    "c01_n028d": {
+      "seat": "tuck"
+    },
+    "c01_n028e": {
+      "seat": "ready"
+    },
+    "c01_n028f": {
+      "seat": "visit"
+    },
+    "c01_n028g": {
+      "seat": "beside"
+    },
+    "c01_n028_check": {
+      "source": "all"
+    },
+    "c01_n028_word": {
+      "source": "all"
+    },
+    "c01_n028g2": {
+      "inspect": "default"
+    },
+    "c01_n029_reply": {
+      "inspect": "default"
+    },
+    "c01_n028_wait": {
+      "deviceChoices": {
+        "mic": "c01_n028_voice",
+        "camera": "c01_n028_hand"
+      }
+    },
+    "c01_n028_hubbub": {
+      "gather": true
+    },
+    "c01_n031a": {
+      "recording": "local"
+    },
+    "c01_n031b": {
+      "recording": "local"
+    },
+    "c01_n031c": {
+      "recording": "local"
+    },
+    "c01_n046c": {
+      "inspect": "default"
+    },
+    "c01_n046d": {
+      "inspect": "default"
+    },
+    "c01_n046e": {
+      "inspect": "default"
+    },
+    "c01_n057": {
+      "hold": true
+    },
+    "c01_n099": {
+      "envelope": true
+    },
+    "c01_n100a_3": {
+      "firstRecord": true
+    },
+    "c01_n100a_4": {
+      "firstRecord": true
+    },
+    "c01_n100a_5": {
+      "firstRecord": true
+    }
+  }
+}

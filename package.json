@@ -1,0 +1,25 @@
+{
+  "name": "ximata",
+  "version": "1.2.5",
+  "private": true,
+  "type": "module",
+  "description": "完蛋！我被AI包围了！（下班后的 1704） - 16:9 横屏互动视觉小说网页版（TypeScript + Canvas 2D）",
+  "scripts": {
+    "dev:web": "vite --mode web",
+    "build:web": "vite build --mode web",
+    "package:web": "npm run build:web && node tools/web/archive.mjs",
+    "verify:web": "node tools/web/archive.mjs --check",
+    "typecheck": "tsc --noEmit",
+    "studio": "python3 studio/server/app.py",
+    "story:web": "python3 studio/server/linter_compiler.py web",
+    "story:check": "python3 tools/check-story.py",
+    "story:balance": "python3 tools/check-weekend.py",
+    "story:playtest": "node tools/check-play.mjs && node tools/check-trust.mjs && node --test tools/check-players.mjs",
+    "story:players": "node tools/players.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

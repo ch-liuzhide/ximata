@@ -1,0 +1,12 @@
+[
+  {
+    "first": "../../../assets/backgrounds/bg_cafe_morning.jpg",
+    "last": "../../../assets/backgrounds/bg_cafe_night.jpg",
+    "prompt": "固定机位，桌面和座椅保持不动。窗外由白昼过渡到夜晚，店内亮起暖灯。无人物、文字和音乐。",
+    "out": "../../../.raw_assets/flow-example/cafe.mp4",
+    "model": "omni-1.2-flash",
+    "seconds": 5,
+    "ratio": "16:9",
+    "scale": 1080
+  }
+]

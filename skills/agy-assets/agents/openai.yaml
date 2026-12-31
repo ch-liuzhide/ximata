@@ -1,0 +1,4 @@
+interface:
+  display_name: "AGY 素材生成"
+  short_description: "用 agy 制图，为 Google Flow 首尾帧视频选模型、估算积分并验收"
+  default_prompt: "用 $agy-assets 根据我的素材需求选择制作方式。若使用 Flow，说明推荐模型、首尾帧要求和预计积分，按授权范围制作和验收。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wandan 场景与资产"
+  short_description: "从提示词搭建三维布景，复用模型与镜头，追踪引用并验收出片"
+  default_prompt: "用 $wandan-scenes 查找可复用的布景和道具，制作所需镜头，核验出片并更新资产库。"
