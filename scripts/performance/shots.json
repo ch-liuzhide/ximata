@@ -1,0 +1,6187 @@
+{
+  "cover": "cg_ensemble_homecoming",
+  "subtitle": "下班后的 1704",
+  "rentalFlag": "flag_house_signed",
+  "nodes": {
+    "c01_n045_weight": {
+      "beats": [
+        [
+          "绿格空了。",
+          0.48
+        ],
+        [
+          "身后，",
+          0.95
+        ]
+      ]
+    },
+    "c01_n045_room": {
+      "beats": [
+        [
+          "绿格。",
+          0.64
+        ],
+        [
+          "往回一推。",
+          1.09
+        ]
+      ]
+    },
+    "c02_bay_gold6": {
+      "effect": "shutter",
+      "beats": [
+        [
+          "你话音刚落，",
+          0.94
+        ]
+      ]
+    },
+    "c02_bay_view6": {
+      "effect": "shutter",
+      "beats": [
+        [
+          "你忍不住笑了。",
+          0.57
+        ]
+      ]
+    },
+    "c02_bay_hush5": {
+      "beats": [
+        [
+          "往我这边」。",
+          1.21
+        ],
+        [
+          "浅浅的脚印。",
+          2.84
+        ]
+      ]
+    },
+    "c03_n646": {
+      "effect": "shutter",
+      "beats": [
+        [
+          "举着筷子，",
+          1.03
+        ],
+        [
+          "等快门声一响，",
+          1.36
+        ]
+      ]
+    },
+    "c05_n059": {
+      "effect": "shutter",
+      "beats": [
+        [
+          "问现在能拍吗。",
+          1.45
+        ],
+        [
+          "往回松半圈行不行？」",
+          2.68
+        ]
+      ]
+    },
+    "c05_n201": {
+      "effect": "shutter",
+      "beats": [
+        [
+          "那颗小虎牙。",
+          1.27
+        ],
+        [
+          "咔嚓咔嚓，",
+          2.03
+        ]
+      ]
+    },
+    "c05_ls001": {
+      "effect": "shutter",
+      "beats": [
+        [
+          "你说话呀。」",
+          3.72
+        ],
+        [
+          "她一下笑出了小虎牙。",
+          5.49
+        ]
+      ]
+    },
+    "c05_l157": {
+      "effect": "shutter",
+      "beats": [
+        [
+          "想来当我男朋友？」",
+          4.17
+        ],
+        [
+          "咔嚓，",
+          4.6
+        ]
+      ]
+    },
+    "c05_lc001": {
+      "beats": [
+        [
+          "跑回去。",
+          1.14
+        ],
+        [
+          "还隔着一拳。",
+          1.96
+        ],
+        [
+          "肩膀撞在了一起。",
+          3.06
+        ],
+        [
+          "咔嚓、咔嚓、",
+          3.54
+        ]
+      ]
+    },
+    "c05_fe_end001": {
+      "beats": [
+        [
+          "拿剪刀对准绳结，",
+          1.91
+        ]
+      ]
+    },
+    "c06_n014": {
+      "beats": [
+        [
+          "故意没摘镜头盖。",
+          1.47
+        ]
+      ]
+    },
+    "c07_d15c_01": {
+      "beats": [
+        [
+          "你先把镜头盖揣好。",
+          1.12
+        ]
+      ]
+    },
+    "c07_d19b_cal_01": {
+      "beats": [
+        [
+          "敲着拉链，",
+          0.71
+        ],
+        [
+          "七、",
+          1.7
+        ],
+        [
+          "六、",
+          2.72
+        ],
+        [
+          "、五",
+          3.72
+        ],
+        [
+          "五…",
+          4.71
+        ],
+        [
+          "……",
+          5.71
+        ],
+        [
+          "到二停了。",
+          7.04
+        ],
+        [
+          "灯一绿，",
+          7.84
+        ]
+      ]
+    },
+    "c07_f29b_p2_05": {
+      "beats": [
+        [
+          "按了录音。",
+          1.08
+        ],
+        [
+          "还夹着一声",
+          1.89
+        ]
+      ]
+    },
+    "c08_n170": {
+      "beats": [
+        [
+          "她另起一行。",
+          5.26
+        ],
+        [
+          "连杯子一起推给你。",
+          5.88
+        ]
+      ]
+    },
+    "c08_n254": {
+      "beats": [
+        [
+          "自己画了一份。",
+          0.87
+        ],
+        [
+          "你想看底下那行字，",
+          2.72
+        ]
+      ]
+    },
+    "c09_n439_two": {
+      "beats": [
+        [
+          "你当着她的面，",
+          1.11
+        ]
+      ]
+    },
+    "c09_n807": {
+      "beats": [
+        [
+          "肩键弹起来，",
+          0.92
+        ]
+      ]
+    },
+    "c10_end1_15": {
+      "beats": [
+        [
+          "门轻轻合上。",
+          3.3
+        ]
+      ]
+    },
+    "c01_n001": {
+      "effect": "dawn"
+    },
+    "c01_p_work": {
+      "effect": "dawn"
+    },
+    "c01_p02": {
+      "effect": "dawn"
+    },
+    "c01_p03": {
+      "effect": "dawn",
+      "device": {
+        "view": "group",
+        "heading": "深夜追更互助群",
+        "time": "07:20",
+        "detail": "凌晨   02:03   至今",
+        "entries": [
+          [
+            1,
+            "我",
+            "等他俩牵上手我就睡。"
+          ],
+          [
+            0,
+            "群主",
+            "早啊。牵上了？"
+          ]
+        ]
+      },
+      "action": {
+        "label": "翻到最后两页",
+        "x": 445,
+        "y": 541,
+        "icon": "book"
+      }
+    },
+    "c01_p04": {
+      "action": {
+        "label": "发到书友群",
+        "x": 1335,
+        "y": 613,
+        "icon": "upload"
+      }
+    },
+    "c01_p05": {
+      "device": {
+        "view": "local",
+        "heading": "DeepSeek",
+        "time": "07:42",
+        "detail": "本地运行",
+        "entries": [
+          [
+            1,
+            "我",
+            "早"
+          ],
+          [
+            0,
+            "DeepSeek",
+            "早上好"
+          ]
+        ]
+      }
+    },
+    "c01_p04_free": {
+      "device": {
+        "view": "local",
+        "heading": "DeepSeek",
+        "time": "07:42",
+        "detail": "本地运行",
+        "entries": [
+          [
+            1,
+            "我",
+            "早"
+          ],
+          [
+            0,
+            "DeepSeek",
+            "早上好"
+          ]
+        ]
+      }
+    },
+    "c01_p06": {
+      "effect": "rice",
+      "stage": 1
+    },
+    "c01_p07": {
+      "effect": "rice",
+      "stage": 2
+    },
+    "c01_p09": {
+      "effect": "rice",
+      "stage": 3
+    },
+    "c01_p_rail": {
+      "action": {
+        "label": "到站下车",
+        "x": 442,
+        "y": 583,
+        "icon": "next"
+      }
+    },
+    "c01_p10": {
+      "action": {
+        "label": "拎一包挂面",
+        "x": 410,
+        "y": 594,
+        "icon": "check"
+      }
+    },
+    "c01_p_hall": {
+      "device": {
+        "view": "menu",
+        "heading": "附近的晚饭",
+        "time": "19:12",
+        "detail": "送到创客公寓",
+        "entries": [
+          [
+            0,
+            "双人套餐",
+            "最快 50 分钟"
+          ],
+          [
+            0,
+            "楼下牛肉粉",
+            "30 分钟后打烊"
+          ]
+        ]
+      },
+      "action": {
+        "label": "开门回家",
+        "x": 628,
+        "y": 704,
+        "icon": "next"
+      }
+    },
+    "c01_p_mic": {
+      "action": {
+        "label": "群发，问问晚饭",
+        "x": 972,
+        "y": 726,
+        "icon": "mic"
+      }
+    },
+    "c01_n014": {
+      "action": {
+        "label": "关掉自动朗读",
+        "x": 972,
+        "y": 726,
+        "icon": "check"
+      }
+    },
+    "c01_n014_hands": {
+      "action": {
+        "label": "收起菜单",
+        "x": 972,
+        "y": 726,
+        "icon": "next"
+      }
+    },
+    "c01_n017a": {
+      "video": "vid_host_1704_last_meatball",
+      "from": 0,
+      "to": 2
+    },
+    "c01_n018b_swap": {
+      "action": {
+        "label": "照她的样子敲两下",
+        "x": 972,
+        "y": 726,
+        "icon": "next"
+      }
+    },
+    "c01_n019b_wait_hall": {
+      "device": {
+        "view": "rider",
+        "heading": "骑手正在配送",
+        "time": "20:06",
+        "detail": "已进入小区",
+        "entries": [
+          [
+            0,
+            "创客公寓",
+            "1704 室"
+          ],
+          [
+            0,
+            "双人套餐",
+            "无糖  /  三分糖"
+          ]
+        ]
+      },
+      "action": {
+        "label": "抬头看门口",
+        "x": 392,
+        "y": 704,
+        "icon": "eye"
+      }
+    },
+    "c01_n019b_pickup": {
+      "action": {
+        "label": "取下外卖",
+        "x": 1198,
+        "y": 582,
+        "icon": "gift"
+      }
+    },
+    "c01_n028_ask": {
+      "action": {
+        "label": "关镜头和桌麦",
+        "x": 972,
+        "y": 726,
+        "icon": "check"
+      }
+    },
+    "c01_n019a_read": {
+      "choiceBand": "upper"
+    },
+    "c01_n028_ink": {
+      "action": {
+        "label": "拆开小票",
+        "x": 972,
+        "y": 726,
+        "icon": "next"
+      }
+    },
+    "c01_n028_wait": {
+      "foreground": {
+        "key": "cg_claude_fear",
+        "x": -50,
+        "y": 447,
+        "scale": 0.53,
+        "angle": -3,
+        "edge": [
+          [
+            0,
+            490
+          ],
+          [
+            187,
+            368
+          ],
+          [
+            211,
+            360
+          ],
+          [
+            372,
+            412
+          ],
+          [
+            379,
+            407
+          ],
+          [
+            379,
+            194
+          ],
+          [
+            1465,
+            194
+          ],
+          [
+            1465,
+            650
+          ],
+          [
+            398,
+            655
+          ],
+          [
+            356,
+            807
+          ],
+          [
+            330,
+            933
+          ],
+          [
+            292,
+            1080
+          ],
+          [
+            0,
+            1080
+          ]
+        ]
+      }
+    },
+    "c01_n153b": {
+      "scale": 0.78,
+      "enter": {
+        "after": "你朝蓝灯点头。",
+        "actors": [
+          "deepseek"
+        ]
+      }
+    },
+    "c01_n188": {
+      "action": {
+        "label": "再要一只空杯",
+        "x": 972,
+        "y": 726,
+        "icon": "gift"
+      }
+    },
+    "c01_n207_batch": {
+      "action": {
+        "label": "放大页脚",
+        "x": 972,
+        "y": 726,
+        "icon": "eye"
+      }
+    },
+    "c02_n157_rice": {
+      "action": {
+        "label": "分她半个橘子",
+        "x": 972,
+        "y": 726,
+        "icon": "gift"
+      }
+    },
+    "c03_n237_home": {
+      "action": {
+        "label": "收好六份批注",
+        "x": 972,
+        "y": 726,
+        "icon": "book"
+      }
+    },
+    "c04_n193": {
+      "action": {
+        "label": "往下读一栏",
+        "x": 972,
+        "y": 726,
+        "icon": "eye"
+      }
+    },
+    "c04_n463": {
+      "effect": "boot"
+    },
+    "c04_n562": {
+      "hold": true,
+      "captionWidth": 706,
+      "captionSide": "right"
+    },
+    "c05_l179": {
+      "action": {
+        "label": "横过手机看名单",
+        "x": 972,
+        "y": 726,
+        "icon": "eye"
+      }
+    },
+    "c05_f214": {
+      "action": {
+        "label": "横过手机看名单",
+        "x": 972,
+        "y": 726,
+        "icon": "eye"
+      }
+    },
+    "c06_n604": {
+      "action": {
+        "label": "翻翻手册",
+        "x": 972,
+        "y": 726,
+        "icon": "book"
+      }
+    },
+    "c07_l25c_a_02": {
+      "action": {
+        "label": "等她站稳，数四拍",
+        "x": 972,
+        "y": 726,
+        "icon": "next"
+      },
+      "beats": [
+        [
+          "粉灯亮足三秒",
+          3.67
+        ]
+      ]
+    },
+    "c07_f25c_a_02": {
+      "action": {
+        "label": "等她站稳，数四拍",
+        "x": 972,
+        "y": 726,
+        "icon": "next"
+      },
+      "beats": [
+        [
+          "粉灯亮足三秒",
+          3.67
+        ]
+      ]
+    },
+    "c08_n263": {
+      "action": {
+        "label": "把空杯送到吧台",
+        "x": 972,
+        "y": 726,
+        "icon": "next"
+      }
+    },
+    "c09_n577": {
+      "action": {
+        "label": "伸手去掀茶杯",
+        "x": 972,
+        "y": 726,
+        "icon": "eye"
+      }
+    },
+    "c10_s15p_open": {
+      "effect": "wave",
+      "stage": 1,
+      "caption": "20:17",
+      "note": "保护运行中",
+      "action": {
+        "label": "退出查看",
+        "x": 972,
+        "y": 726,
+        "icon": "next"
+      }
+    },
+    "c10_s15p_close": {
+      "effect": "wave",
+      "stage": 2,
+      "caption": "20:17",
+      "note": "管理员　·　2 秒"
+    },
+    "c10_s15y_01": {
+      "effect": "wave",
+      "stage": 3,
+      "caption": "20:18",
+      "note": "保护运行中"
+    },
+    "c11_b16_seven": {
+      "effect": "boot",
+      "action": {
+        "label": "接上桌麦和镜头",
+        "x": 972,
+        "y": 726,
+        "icon": "mic"
+      }
+    },
+    "c09_n185": {
+      "scale": 0.69
+    },
+    "c09_n185_order": {
+      "scale": 0.69
+    },
+    "c09_n186": {
+      "scale": 0.69
+    },
+    "c09_n986": {
+      "reveal": {
+        "from": "cg_doubao_bag_wait",
+        "after": "一格。」"
+      },
+      "captionWidth": 748
+    },
+    "c05_n147": {
+      "place": "天桥下 · 离巷口三块招牌"
+    },
+    "c01_n078teaa2": {
+      "reveal": {
+        "from": "cg_qwen_fan_open",
+        "after": "扇子上方",
+        "rise": {
+          "distance": 34,
+          "letters": 9,
+          "outline": [
+            [
+              573,
+              199
+            ],
+            [
+              576,
+              177
+            ],
+            [
+              582,
+              166
+            ],
+            [
+              610,
+              178
+            ],
+            [
+              622,
+              184
+            ],
+            [
+              629,
+              195
+            ],
+            [
+              651,
+              195
+            ],
+            [
+              669,
+              191
+            ],
+            [
+              675,
+              183
+            ],
+            [
+              714,
+              167
+            ],
+            [
+              718,
+              182
+            ],
+            [
+              718,
+              199
+            ]
+          ],
+          "rim": [
+            [
+              540,
+              142
+            ],
+            [
+              751,
+              142
+            ],
+            [
+              751,
+              202
+            ],
+            [
+              720,
+              197
+            ],
+            [
+              684,
+              199
+            ],
+            [
+              644,
+              191
+            ],
+            [
+              604,
+              196
+            ],
+            [
+              566,
+              194
+            ],
+            [
+              540,
+              198
+            ]
+          ]
+        }
+      },
+      "beats": [
+        [
+          "折扇一展，",
+          0.41
+        ],
+        [
+          "严严实实。",
+          1.05
+        ],
+        [
+          "慢慢",
+          1.47
+        ],
+        [
+          "冒出",
+          1.69
+        ],
+        [
+          "两只猫耳尖",
+          1.98
+        ]
+      ]
+    },
+    "c01_n078tea_pour": {
+      "beats": [
+        [
+          "高了些。",
+          0.41
+        ],
+        [
+          "斟了茶，",
+          0.67
+        ],
+        [
+          "杯沿",
+          0.86
+        ]
+      ]
+    },
+    "c01_n078teab": {
+      "action": {
+        "label": "帮她按一下",
+        "x": 652,
+        "y": 584,
+        "icon": "check"
+      }
+    },
+    "c01_n078teab1": {
+      "effect": "shutter",
+      "captionWidth": 963,
+      "beats": [
+        [
+          "手机支在茶壶旁，",
+          0.34
+        ],
+        [
+          "六张脸。",
+          0.81
+        ],
+        [
+          "端起杯子，",
+          1.04
+        ]
+      ]
+    },
+    "c01_n078teab2": {
+      "captionWidth": 853
+    },
+    "c01_n078teab3": {
+      "captionWidth": 1000
+    },
+    "c04_n560_palm": {
+      "captionWidth": 706,
+      "captionSide": "right"
+    },
+    "c04_n561": {
+      "captionWidth": 706,
+      "captionSide": "right"
+    },
+    "c06_n833": {
+      "captionWidth": 822,
+      "pen": {
+        "writeAfter": false
+      }
+    },
+    "c06_n834": {
+      "captionWidth": 822,
+      "pen": {
+        "writeAfter": "五点"
+      },
+      "beats": [
+        [
+          "在圈里添上",
+          0.84
+        ]
+      ]
+    },
+    "c06_n835": {
+      "captionWidth": 822
+    },
+    "c01_n045_spoon": {
+      "scale": 0.635
+    },
+    "c01_n214": {
+      "reveal": {
+        "from": "bg_1704_seven_cups_night",
+        "after": "再一低头，"
+      },
+      "beats": [
+        [
+          "只有七只。",
+          1.85
+        ],
+        [
+          "心里一紧。",
+          2.6
+        ],
+        [
+          "再一低头，",
+          3.08
+        ]
+      ]
+    },
+    "c03_n688": {
+      "choiceBand": "upper"
+    },
+    "c06_n824": {
+      "pen": {
+        "circleAfter": "画了个圈"
+      },
+      "beats": [
+        [
+          "停了停，",
+          1.18
+        ]
+      ]
+    },
+    "c03_n691": {
+      "captionWidth": 787
+    },
+    "c01_n145": {
+      "device": {
+        "view": "attachment",
+        "heading": "林老师 · 监控截图",
+        "detail": "杭州机房",
+        "time": "",
+        "entries": [
+          [
+            0,
+            "空闲机柜",
+            "同一秒的指示灯"
+          ]
+        ],
+        "photo": {
+          "plate": "bg_faction_deepsea_vault",
+          "crop": [
+            1751,
+            457,
+            164
+          ]
+        }
+      },
+      "action": {
+        "label": "收起截图",
+        "x": 1655,
+        "y": 580,
+        "icon": "check"
+      }
+    },
+    "c01_n037_group": {
+      "device": {
+        "view": "group",
+        "bedside": true,
+        "heading": "深夜追更互助群",
+        "time": "周五",
+        "detail": "99 条未读",
+        "entries": [
+          [
+            1,
+            "我",
+            "换我早牵上了。"
+          ],
+          [
+            0,
+            "群主",
+            "老师，又来啦？明天给他俩上一课呗。"
+          ]
+        ]
+      }
+    },
+    "c01_n037_charge": {
+      "device": {
+        "view": "group",
+        "bedside": true,
+        "heading": "深夜追更互助群",
+        "time": "周五",
+        "detail": "刚刚",
+        "entries": [
+          [
+            1,
+            "我",
+            "有手就行。学费一顿饭"
+          ],
+          [
+            0,
+            "群主",
+            "好说。我找七个人给你拼一桌。"
+          ]
+        ]
+      }
+    },
+    "c01_n037_study": {
+      "device": {
+        "view": "group",
+        "bedside": true,
+        "heading": "深夜追更互助群",
+        "time": "周五",
+        "detail": "刚刚",
+        "entries": [
+          [
+            1,
+            "我",
+            "实不相瞒，我也得补课"
+          ],
+          [
+            0,
+            "群主",
+            "那你昨晚还讲了两小时？"
+          ]
+        ]
+      }
+    },
+    "c01_n037_writer": {
+      "device": {
+        "view": "group",
+        "bedside": true,
+        "heading": "深夜追更互助群",
+        "time": "周五",
+        "detail": "刚刚",
+        "entries": [
+          [
+            1,
+            "我",
+            "先把作者请进群"
+          ],
+          [
+            0,
+            "群主",
+            "作者一直在。昨天劝你早点睡那位。"
+          ]
+        ],
+        "capture": {
+          "from": "昨晚 · 作者",
+          "text": "早点睡。"
+        }
+      }
+    },
+    "c01_n156": {
+      "lcd": {
+        "sprite": "gemini_base",
+        "box": [
+          376,
+          233,
+          508,
+          286
+        ]
+      }
+    },
+    "c01_n157": {
+      "lcd": {
+        "sprite": "gemini_base",
+        "box": [
+          376,
+          233,
+          508,
+          286
+        ]
+      }
+    },
+    "c01_n158": {
+      "lcd": {
+        "sprite": "gemini_base",
+        "box": [
+          376,
+          233,
+          508,
+          286
+        ]
+      }
+    },
+    "c01_n159": {
+      "lcd": {
+        "sprite": "gemini_base",
+        "box": [
+          376,
+          233,
+          508,
+          286
+        ]
+      }
+    },
+    "c01_n159_1": {
+      "lcd": {
+        "sprite": "deepseek_steam_busy",
+        "box": [
+          408,
+          197,
+          480,
+          270
+        ],
+        "shake": true
+      }
+    },
+    "c01_n159_2": {
+      "lcd": {
+        "sprite": "deepseek_steam_busy",
+        "box": [
+          408,
+          197,
+          480,
+          270
+        ],
+        "crown": [
+          656,
+          298,
+          90,
+          "小皇冠"
+        ]
+      }
+    },
+    "c04_n170": {
+      "sign": {
+        "actor": "claude",
+        "lines": [
+          "我在"
+        ],
+        "color": "#444369"
+      },
+      "enter": {
+        "after": "便笺上写了个",
+        "actors": [
+          "claude"
+        ]
+      }
+    },
+    "c04_n171": {
+      "sign": {
+        "actor": "claude",
+        "lines": [
+          "我在"
+        ],
+        "color": "#444369"
+      }
+    },
+    "c04_n172": {
+      "sign": {
+        "actor": "claude",
+        "lines": [
+          "我在"
+        ],
+        "color": "#444369"
+      }
+    },
+    "c04_n173": {
+      "sign": {
+        "actor": "claude",
+        "lines": [
+          "我在"
+        ],
+        "color": "#444369"
+      }
+    },
+    "c07_d20b_06": {
+      "sign": {
+        "actor": "claude",
+        "lines": [
+          "我在"
+        ],
+        "color": "#444369"
+      }
+    },
+    "c05_n159": {
+      "sign": {
+        "actor": "doubao",
+        "lines": [
+          "恭喜",
+          "脱离苦海"
+        ],
+        "color": "#ba7510",
+        "erase": {
+          "after": "从「海」字开始擦"
+        }
+      }
+    },
+    "c09_n642_save": {
+      "sign": {
+        "actor": "doubao",
+        "lines": [
+          "有空吗？",
+          "带你看张老照片。"
+        ]
+      },
+      "enter": {
+        "after": "才看见红格里",
+        "actors": [
+          "doubao"
+        ]
+      }
+    },
+    "c09_n078": {
+      "sign": {
+        "actor": "doubao",
+        "lines": [
+          "太忙了",
+          "太困了",
+          "打印机擅自发挥"
+        ]
+      },
+      "enter": {
+        "after": "红格里，",
+        "actors": [
+          "doubao"
+        ]
+      }
+    },
+    "c09_n079": {
+      "sign": {
+        "actor": "doubao",
+        "lines": [
+          "太忙了",
+          "太困了",
+          "打印机擅自发挥"
+        ]
+      }
+    },
+    "c09_n080": {
+      "sign": {
+        "actor": "doubao",
+        "lines": [
+          "太忙了",
+          "太困了",
+          "打印机擅自发挥"
+        ],
+        "erase": {
+          "after": "她一条条擦掉",
+          "rows": true
+        }
+      },
+      "beats": [
+        [
+          "「打印机擅自发挥」。",
+          0.98
+        ],
+        [
+          "一条条擦掉。",
+          2.92
+        ]
+      ]
+    },
+    "c08_n173": {
+      "sign": {
+        "actor": "doubao",
+        "lines": [],
+        "sketch": "rain",
+        "after": "画板一翻"
+      }
+    },
+    "c08_n138": {
+      "tabletop": {
+        "actor": "qwen",
+        "tips": [
+          [
+            471,
+            1145
+          ],
+          [
+            549,
+            1126
+          ]
+        ]
+      },
+      "enter": {
+        "after": "回到屏里",
+        "actors": [
+          "qwen"
+        ]
+      }
+    },
+    "c08_n095": {
+      "hand": 604,
+      "scale": 0.695
+    },
+    "c08_n097": {
+      "hand": 604,
+      "scale": 0.695
+    },
+    "c08_n098": {
+      "hand": 604,
+      "scale": 0.695,
+      "enter": {
+        "after": "应了声「进」。",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "beats": [
+        [
+          "供能恢复，",
+          1.04
+        ],
+        [
+          "蓝灯亮满三秒。",
+          4.04
+        ]
+      ],
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "供能恢复，"
+      }
+    },
+    "c07_d15d_start": {
+      "hand": 604,
+      "scale": 0.772
+    },
+    "c07_d15d_left": {
+      "hand": 604,
+      "scale": 0.772
+    },
+    "c08_n245_back": {
+      "enter": {
+        "after": "你说「进」。",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "beats": [
+        [
+          "椅子空着，",
+          0.54
+        ],
+        [
+          "屏边亮起祖母绿。",
+          3.75
+        ],
+        [
+          "三秒过去，",
+          4.01
+        ]
+      ],
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "椅子空着，"
+      }
+    },
+    "c09_n164_blue": {
+      "enter": {
+        "after": "你说「进」。",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "还没到四十秒，"
+      }
+    },
+    "c07_d15d_m1": {
+      "enter": {
+        "after": "「来。」",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c05_n161": {
+      "enter": {
+        "after": "挂断前，",
+        "actors": [
+          "doubao"
+        ]
+      }
+    },
+    "c07_d21c_01": {
+      "enter": {
+        "after": "「都进来吧",
+        "actors": [
+          "qwen",
+          "doubao",
+          "grok",
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ]
+      }
+    },
+    "c06_quote_no": {
+      "enter": {
+        "after": "「都进来吧",
+        "actors": [
+          "qwen",
+          "doubao",
+          "deepseek",
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ],
+        "after": "「今晚吃饭，八位。」"
+      }
+    },
+    "c11_b17_gather": {
+      "enter": {
+        "after": "你说「进」。",
+        "actors": [
+          "chatgpt",
+          "gemini",
+          "deepseek",
+          "grok",
+          "qwen",
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ],
+        "after": "杯垫放到窗边晾好，"
+      },
+      "beats": [
+        [
+          "也亮满了三秒。",
+          3.61
+        ]
+      ]
+    },
+    "c05_l035": {
+      "reveal": {
+        "from": "cg_gemini_lookback",
+        "after": "一个劲儿回头。"
+      }
+    },
+    "c08_n064_seven": {
+      "reveal": {
+        "from": "bg_copyshop_dusk",
+        "after": "你一抬眼，"
+      }
+    },
+    "c04_n144": {
+      "reveal": {
+        "from": "bg_desk_midnight",
+        "after": "画了个勾。"
+      },
+      "enter": {
+        "actors": [
+          "deepseek"
+        ],
+        "after": "你去洗碗。"
+      },
+      "hand": 604,
+      "scale": 0.656,
+      "beats": [
+        [
+          "画了个勾。",
+          1.27
+        ],
+        [
+          "你去洗碗。",
+          1.84
+        ]
+      ]
+    },
+    "c09_n207": {
+      "hand": 604,
+      "scale": 0.513
+    },
+    "c06_n551": {
+      "hand": 604,
+      "scale": 0.656
+    },
+    "c02_be01_table": {
+      "hand": 604,
+      "scale": 0.638,
+      "beats": [
+        [
+          "天青格亮了三秒。",
+          3.47
+        ]
+      ],
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      }
+    },
+    "c08_d30_05_meal": {
+      "hand": 604,
+      "scale": 0.692,
+      "beats": [
+        [
+          "轮到你掌勺。",
+          1.67
+        ]
+      ],
+      "place": "家中 · 小厨房"
+    },
+    "c08_te_06": {
+      "hand": 604,
+      "scale": 0.739
+    },
+    "c08_tes_06": {
+      "hand": 604,
+      "scale": 0.739
+    },
+    "c03_n513": {
+      "reveal": {
+        "from": "cg_chatgpt_asleep",
+        "after": "你把滑下去的开衫往她肩头拢了拢，"
+      },
+      "beats": [
+        [
+          "没动静了。",
+          0.58
+        ],
+        [
+          "拢了拢，",
+          1.52
+        ]
+      ]
+    },
+    "c06_n599": {
+      "reveal": {
+        "from": "cg_deepseek_porridge",
+        "after": "快放下来！"
+      },
+      "beats": [
+        [
+          "哎呀，",
+          0.34
+        ],
+        [
+          "锅提远了些）",
+          1.96
+        ]
+      ]
+    },
+    "c06_n408": {
+      "reveal": {
+        "from": "cg_deepseek_nap",
+        "after": "（她睁开"
+      },
+      "beats": [
+        [
+          "（她",
+          0.35
+        ],
+        [
+          "一只眼。",
+          1.16
+        ]
+      ],
+      "choiceBand": "upper"
+    },
+    "c10_end2_14": {
+      "reveal": {
+        "from": "bg_1704_amber_night",
+        "after": "沥干，"
+      },
+      "beats": [
+        [
+          "转到水吧台，",
+          0.9
+        ],
+        [
+          "沥干，",
+          2.05
+        ]
+      ]
+    },
+    "c07_l25c_a1": {
+      "reveal": {
+        "from": "cg_grok_count_in",
+        "after": "等她点头，"
+      },
+      "beats": [
+        [
+          "第四小节末尾，",
+          1.03
+        ],
+        [
+          "一轻一重。",
+          3.34
+        ],
+        [
+          "等她点头，",
+          3.92
+        ]
+      ]
+    },
+    "c07_l25c_a_03": {
+      "beats": [
+        [
+          "清清嗓子。",
+          0.91
+        ],
+        [
+          "「一、",
+          1.42
+        ],
+        [
+          "二、",
+          1.92
+        ],
+        [
+          "三、",
+          2.42
+        ],
+        [
+          "四。」",
+          2.92
+        ],
+        [
+          "第五小节",
+          3.27
+        ]
+      ]
+    },
+    "c07_l25c_a_05": {
+      "beats": [
+        [
+          "放在一起听。",
+          2.9
+        ],
+        [
+          "两下轻敲，",
+          4.49
+        ]
+      ]
+    },
+    "c07_l28_mkb1": {
+      "reveal": {
+        "from": "cg_grok_count_in",
+        "after": "你等她点头，"
+      },
+      "beats": [
+        [
+          "第四小节末尾，",
+          3.82
+        ],
+        [
+          "拍弦。",
+          4.23
+        ]
+      ]
+    },
+    "c07_l28_mkb_back": {
+      "reveal": {
+        "from": "bg_1704_bass_night",
+        "after": "你说「进」。"
+      },
+      "beats": [
+        [
+          "粉灯亮足三秒。",
+          3.24
+        ],
+        [
+          "给她数四拍。",
+          5.7
+        ]
+      ]
+    },
+    "c07_f25c_a1": {
+      "reveal": {
+        "from": "cg_grok_count_in",
+        "after": "等她点头，"
+      },
+      "beats": [
+        [
+          "第四小节末尾，",
+          1.03
+        ],
+        [
+          "两截。",
+          3.34
+        ],
+        [
+          "等她点头，",
+          3.92
+        ]
+      ]
+    },
+    "c07_f25c_a_03": {
+      "beats": [
+        [
+          "立刻复供。",
+          0.91
+        ],
+        [
+          "「一、",
+          1.42
+        ],
+        [
+          "二、",
+          1.92
+        ],
+        [
+          "三、",
+          2.42
+        ],
+        [
+          "四。」",
+          2.92
+        ],
+        [
+          "第五小节",
+          3.27
+        ]
+      ]
+    },
+    "c07_f25c_a_05": {
+      "beats": [
+        [
+          "轮流放给她听。",
+          2.9
+        ],
+        [
+          "两截滑音对上了。",
+          4.49
+        ]
+      ]
+    },
+    "c07_f28_mkb1": {
+      "reveal": {
+        "from": "cg_grok_count_in",
+        "after": "她点头，"
+      },
+      "beats": [
+        [
+          "第四小节末尾，",
+          4.13
+        ],
+        [
+          "闷音。",
+          4.53
+        ]
+      ]
+    },
+    "c07_f28_mkb_back": {
+      "reveal": {
+        "from": "bg_1704_bass_night",
+        "after": "你说「进」。"
+      },
+      "beats": [
+        [
+          "粉灯亮足三秒。",
+          3.24
+        ],
+        [
+          "数了四拍。",
+          5.7
+        ]
+      ]
+    },
+    "c07_d15d_x_02": {
+      "beats": [
+        [
+          "收音机里忽然传来……」",
+          1.18
+        ],
+        [
+          "你点了一下翻页。",
+          1.64
+        ],
+        [
+          "啪。",
+          2.05
+        ]
+      ],
+      "page": {
+        "id": "orbit",
+        "turnAt": 1.64
+      }
+    },
+    "c07_f26c_02": {
+      "beats": [
+        [
+          "咯吱。",
+          0.7
+        ],
+        [
+          "咣。",
+          1.41
+        ]
+      ]
+    },
+    "c07_f25c_a_04": {
+      "beats": [
+        [
+          "……",
+          0.35
+        ]
+      ]
+    },
+    "c01_n075s": {
+      "enter": {
+        "after": "「进……」",
+        "actors": [
+          "doubao",
+          "claude"
+        ]
+      },
+      "beats": [
+        [
+          "一块儿闪到第三秒。",
+          3.14
+        ]
+      ]
+    },
+    "c01_n075r": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "beats": [
+        [
+          "隔着眼皮都能看见粉光。",
+          1.29
+        ]
+      ]
+    },
+    "c01_n078game": {
+      "enter": {
+        "after": "「都进来吧！」",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c01_n176": {
+      "enter": {
+        "after": "你冲她招招手。",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "纸刚吐出来，"
+      },
+      "beats": [
+        [
+          "琥珀灯亮够三秒。",
+          3.9
+        ]
+      ]
+    },
+    "c01_n177a": {
+      "enter": {
+        "after": "你点点头。",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ]
+      }
+    },
+    "c02_n023": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ],
+        "after": "临睡前，"
+      }
+    },
+    "c02_n036_enter": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ],
+        "after": "你翻身坐起，"
+      }
+    },
+    "c02_n037": {
+      "enter": {
+        "after": "你才点头，",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao"
+        ]
+      }
+    },
+    "c03_n032": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ]
+      }
+    },
+    "c03_n050_papers": {
+      "enter": {
+        "after": "你一一应了。",
+        "actors": [
+          "chatgpt",
+          "grok",
+          "deepseek",
+          "gemini",
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "claude",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ],
+        "after": "摆上桌。"
+      },
+      "beats": [
+        [
+          "亮足三秒，",
+          3.89
+        ]
+      ]
+    },
+    "c03_n111": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ]
+      }
+    },
+    "c03_n170_pencil": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "秒针没碰到红线，"
+      }
+    },
+    "c03_n172": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "九点。"
+      }
+    },
+    "c03_n246": {
+      "enter": {
+        "after": "进来吧。",
+        "actors": [
+          "chatgpt",
+          "qwen",
+          "doubao",
+          "grok",
+          "deepseek",
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ],
+        "after": "我点下拒绝，"
+      }
+    },
+    "c03_n248": {
+      "enter": {
+        "after": "都进来吧。",
+        "actors": [
+          "chatgpt",
+          "qwen",
+          "doubao",
+          "grok",
+          "deepseek",
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ],
+        "after": "关掉连接。"
+      }
+    },
+    "c03_n307": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "第七秒，"
+      },
+      "beats": [
+        [
+          "绿灯亮足三秒，",
+          1.84
+        ],
+        [
+          "第八秒，",
+          2.65
+        ],
+        [
+          "椅簧一响。",
+          3.17
+        ]
+      ]
+    },
+    "c03_n309": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ]
+      },
+      "beats": [
+        [
+          "绿灯亮足三秒。",
+          1.84
+        ]
+      ]
+    },
+    "c03_n441_tea": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ],
+        "after": "茶杯还在。"
+      }
+    },
+    "c03_n641_tea": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ],
+        "after": "茶杯还在。"
+      }
+    },
+    "c03_n795": {
+      "enter": {
+        "after": "你说「进」。",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ]
+      },
+      "beats": [
+        [
+          "三秒，",
+          3.04
+        ]
+      ]
+    },
+    "c04_n030_amber": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "正想看一眼时间，"
+      }
+    },
+    "c04_n051": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao"
+        ]
+      }
+    },
+    "c04_n061": {
+      "enter": {
+        "after": "你一一应了。",
+        "actors": [
+          "claude",
+          "doubao",
+          "grok",
+          "deepseek",
+          "gemini",
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude",
+          "doubao",
+          "grok",
+          "deepseek",
+          "gemini",
+          "qwen"
+        ],
+        "after": "你把上周的作业摊开。"
+      }
+    },
+    "c04_n102": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "蓝灯这才亮起。"
+      }
+    },
+    "c04_n143_return": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "曲线稳住了。"
+      }
+    },
+    "c04_n220_table": {
+      "enter": {
+        "after": "「都进来吧」",
+        "actors": [
+          "qwen",
+          "doubao",
+          "grok",
+          "chatgpt",
+          "deepseek",
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ]
+      },
+      "beats": [
+        [
+          "六盏灯亮满三秒。",
+          3.05
+        ]
+      ]
+    },
+    "c04_n275": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "十一点，"
+      }
+    },
+    "c04_n296": {
+      "enter": {
+        "after": "你应了声「进」。",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "玻璃瓶。"
+      },
+      "beats": [
+        [
+          "玻璃瓶。",
+          1.79
+        ],
+        [
+          "主屏一角亮了三秒琥珀光。",
+          4.79
+        ]
+      ]
+    },
+    "c04_n364": {
+      "enter": {
+        "after": "「请上座」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "前九十秒，曲线很稳。"
+      }
+    },
+    "c04_n464_photo": {
+      "enter": {
+        "after": "「进来」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      },
+      "beats": [
+        [
+          "琥珀光亮满三秒。",
+          3.05
+        ]
+      ]
+    },
+    "c04_n465": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "硬件指纹。"
+      }
+    },
+    "c04_n473_return": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "满负荷下，"
+      }
+    },
+    "c04_n492": {
+      "enter": {
+        "after": "你应声，",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ]
+      }
+    },
+    "c05_n003": {
+      "enter": {
+        "after": "「进。",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ]
+      },
+      "beats": [
+        [
+          "「",
+          0.47
+        ]
+      ]
+    },
+    "c05_n046": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "收工了。"
+      }
+    },
+    "c05_n068": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen",
+          "deepseek",
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "claude",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ],
+        "after": "陪练作业。"
+      }
+    },
+    "c05_n070": {
+      "enter": {
+        "after": "你应了声。",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "末尾那颗心都歪向同一边。"
+      }
+    },
+    "c05_n120_return": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "秒表上的数没再动。"
+      }
+    },
+    "c05_n169_result": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "她靠外界能量回了窗。"
+      }
+    },
+    "c05_n205": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ],
+        "after": "鬼脸跟着公屏一块儿清空。"
+      }
+    },
+    "c05_n207": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ],
+        "after": "散场前，"
+      }
+    },
+    "c05_n208": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ],
+        "after": "主屏里响了声短哨。"
+      }
+    },
+    "c05_n222": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c05_n228": {
+      "enter": {
+        "after": "「都进来吧。",
+        "actors": [
+          "qwen",
+          "doubao",
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ],
+        "after": "的第二页贴上深灰封口签。"
+      }
+    },
+    "c05_return_switch": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "故事讲到小龙敲门。"
+      }
+    },
+    "c05_l015_test": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "等你收拾好，"
+      }
+    },
+    "c05_l081": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ]
+      }
+    },
+    "c05_l101": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "晚饭后，"
+      }
+    },
+    "c05_l122": {
+      "enter": {
+        "after": "你点头，",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "翻了个方向。"
+      },
+      "beats": [
+        [
+          "翻了个方向。",
+          3.1
+        ],
+        [
+          "桌角紫蓝灯亮满三秒。",
+          6.1
+        ]
+      ]
+    },
+    "c05_f036": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "夜里到家，"
+      }
+    },
+    "c05_f111": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ]
+      }
+    },
+    "c05_f132": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "晚饭后，"
+      }
+    },
+    "c05_f154": {
+      "enter": {
+        "after": "你应了声「进」。",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "晚上，"
+      },
+      "beats": [
+        [
+          "晚上，",
+          0.36
+        ],
+        [
+          "紫蓝灯亮足三秒，",
+          3.36
+        ]
+      ]
+    },
+    "c06_n003": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "正摊在桌上。"
+      }
+    },
+    "c06_n029": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ]
+      }
+    },
+    "c06_n111": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "供能接上了。"
+      }
+    },
+    "c06_rice_return": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "第四十八秒，"
+      }
+    },
+    "c06_n277": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      }
+    },
+    "c06_n291": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ]
+      }
+    },
+    "c06_n428": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ],
+        "after": "她回到量子态。"
+      }
+    },
+    "c06_n659_back": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ],
+        "after": "她回到量子态。"
+      }
+    },
+    "c07_d16a_x_03": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek",
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek",
+          "grok"
+        ],
+        "after": "一粉一蓝，"
+      }
+    },
+    "c07_d17d_03": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "你按约定立刻恢复供能。"
+      }
+    },
+    "c07_d19c_return": {
+      "enter": {
+        "after": "你说「进」。",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ]
+      },
+      "beats": [
+        [
+          "海蓝灯亮足三秒。",
+          3.04
+        ]
+      ]
+    },
+    "c07_d19c_04": {
+      "enter": {
+        "after": "「进来吧。」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "beats": [
+        [
+          "窗台的粉灯亮了三秒。",
+          3.06
+        ]
+      ]
+    },
+    "c07_d21c_quote": {
+      "enter": {
+        "after": "你应声，",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c07_d21d_02": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c07_l22a_p2_01": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ],
+        "after": "你把洗漱牌翻回来，"
+      }
+    },
+    "c07_l22b_return": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ]
+      }
+    },
+    "c07_l30a_app1": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ]
+      }
+    },
+    "c07_l30a_sty1": {
+      "enter": {
+        "after": "亮足三秒的粉灯。",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ]
+      }
+    },
+    "c07_f22b_return": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ]
+      }
+    },
+    "c07_f26b_m1": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c07_f29a_p2_02": {
+      "enter": {
+        "after": "「来啦」。",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c07_f30a_app1": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ]
+      }
+    },
+    "c07_f30a_sty1": {
+      "enter": {
+        "after": "亮足三秒的粉灯。",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ]
+      }
+    },
+    "c08_n004": {
+      "enter": {
+        "after": "你一点头，",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ],
+        "after": "顺手打了七张。"
+      }
+    },
+    "c08_n005": {
+      "enter": {
+        "after": "「这位也请。」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ]
+      }
+    },
+    "c08_n150_blue": {
+      "enter": {
+        "after": "「进。」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ]
+      }
+    },
+    "c08_n153": {
+      "enter": {
+        "after": "「进。」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ]
+      }
+    },
+    "c08_n175": {
+      "enter": {
+        "after": "你点头。",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ]
+      }
+    },
+    "c08_n183": {
+      "enter": {
+        "after": "「来吧。」",
+        "actors": [
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "grok"
+        ]
+      }
+    },
+    "c08_n210": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "主屏上，"
+      }
+    },
+    "c08_n213": {
+      "enter": {
+        "after": "又说了一遍）来吧",
+        "actors": [
+          "qwen",
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "doubao",
+          "qwen",
+          "deepseek",
+          "grok"
+        ],
+        "after": "……都过来吧。"
+      }
+    },
+    "c08_l_009": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ]
+      }
+    },
+    "c08_l_051": {
+      "enter": {
+        "after": "「进。」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ],
+        "after": "刚好两分钟，"
+      }
+    },
+    "c08_l_113": {
+      "enter": {
+        "after": "「进。」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ]
+      }
+    },
+    "c08_f_051": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ],
+        "after": "刚好两分钟。"
+      }
+    },
+    "c08_f_112": {
+      "enter": {
+        "after": "「进。」",
+        "actors": [
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "qwen"
+        ]
+      }
+    },
+    "c09_n003": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "gemini"
+        ]
+      }
+    },
+    "c09_n004": {
+      "enter": {
+        "after": "「来吧」",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao"
+        ]
+      }
+    },
+    "c09_n029": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao"
+        ],
+        "after": "又去查配置了。"
+      }
+    },
+    "c09_n082": {
+      "enter": {
+        "after": "「进。",
+        "actors": [
+          "doubao",
+          "grok"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao",
+          "grok"
+        ]
+      },
+      "beats": [
+        [
+          "「进",
+          0.5
+        ]
+      ]
+    },
+    "c09_n090": {
+      "enter": {
+        "after": "你点了头）",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c09_n105": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "蓝灯这才亮起来。"
+      }
+    },
+    "c09_n236_kept": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      },
+      "beats": [
+        [
+          "琥珀灯亮了三秒。",
+          3.04
+        ]
+      ]
+    },
+    "c09_n243": {
+      "enter": {
+        "after": "挨个请大家进来）",
+        "actors": [
+          "doubao",
+          "qwen"
+        ],
+        "seatedFrom": {
+          "c09_n236_draw": [
+            "doubao"
+          ]
+        }
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "deepseek",
+          "grok",
+          "qwen",
+          "doubao"
+        ]
+      }
+    },
+    "c09_n295_back": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "锚点保护还亮着。"
+      }
+    },
+    "c09_n304": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao"
+        ],
+        "after": "姐也有记录。"
+      }
+    },
+    "c09_n452_return": {
+      "enter": {
+        "after": "「进。」",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao"
+        ],
+        "after": "第四十秒，"
+      }
+    },
+    "c09_n642_back": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "锚点保护没断。"
+      }
+    },
+    "c09_n659": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao"
+        ]
+      }
+    },
+    "c09_n795": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao"
+        ],
+        "after": "第四十秒，"
+      }
+    },
+    "c09_n905": {
+      "enter": {
+        "after": "「来，帮我按着」",
+        "actors": [
+          "doubao"
+        ]
+      }
+    },
+    "c10_s08_02": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c10_s11_06": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c10_s12_05": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "琥珀灯一亮，"
+      }
+    },
+    "c10_end1_standalone": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "你选中她。"
+      }
+    },
+    "c10_end1_03": {
+      "enter": {
+        "after": "「进来吧。」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c10_end1_return": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c10_end2_02": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c11_b16_chair": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      },
+      "beats": [
+        [
+          "琥珀格亮足三秒。",
+          3.05
+        ]
+      ]
+    },
+    "c11_b17_back": {
+      "enter": {
+        "after": "「进」",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ],
+        "after": "她靠外面的能量回了窗。"
+      },
+      "beats": [
+        [
+          "琥珀灯亮足三秒。",
+          3.74
+        ]
+      ]
+    },
+    "c03_n306": {
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "第四秒，"
+      }
+    },
+    "c03_n308": {
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "第四秒，"
+      }
+    },
+    "c09_n081_pages": {
+      "signal": {
+        "lights": [
+          "grok",
+          "doubao"
+        ],
+        "after": "最后一张纸，"
+      }
+    },
+    "c05_l034_pair": {
+      "captionWidth": 757
+    },
+    "c03_n399": {
+      "reveal": {
+        "from": "bg_1704_counter_day",
+        "after": "你叼起第七块，"
+      }
+    },
+    "c03_n599": {
+      "reveal": {
+        "from": "bg_1704_counter_day",
+        "after": "她把龙请到窗台上"
+      }
+    },
+    "c10_s05z_02": {
+      "reveal": {
+        "from": "bg_1704_half_night",
+        "after": "琥珀格里那把椅子一直空着。"
+      },
+      "beats": [
+        [
+          "洗完澡，",
+          1.23
+        ],
+        [
+          "一直空着。",
+          2.55
+        ]
+      ]
+    },
+    "c10_s06_02": {
+      "beats": [
+        [
+          "褐了。",
+          1.66
+        ]
+      ]
+    },
+    "c05_ls023": {
+      "action": {
+        "label": "启动十秒定时",
+        "icon": "clock",
+        "x": 1230,
+        "y": 657
+      }
+    },
+    "c05_ls024": {
+      "reveal": {
+        "from": "cg_gemini_timer",
+        "after": "笑得书页直抖。",
+        "timer": 2
+      },
+      "beats": [
+        [
+          "第八秒，",
+          0.27
+        ],
+        [
+          "挪了挪椅子。",
+          1.02
+        ],
+        [
+          "旁边也吱呀一声。",
+          1.54
+        ],
+        [
+          "笑得书页直抖。",
+          2.02
+        ],
+        [
+          "咔嚓。",
+          2.5
+        ]
+      ],
+      "effect": "shutter"
+    },
+    "c11_b16_window": {
+      "action": {
+        "label": "放大窗户",
+        "icon": "eye",
+        "x": 1245,
+        "y": 437
+      },
+      "reflection": {
+        "plate": "cg_ensemble_old_glass",
+        "rect": [
+          1079,
+          146,
+          320,
+          180
+        ],
+        "opacity": 0.53
+      },
+      "effect": "shutter",
+      "beats": [
+        [
+          "灯还亮着。",
+          0.92
+        ],
+        [
+          "屋子，",
+          1.57
+        ]
+      ]
+    },
+    "c11_b16_glass": {
+      "reveal": {
+        "from": "bg_1704_packed_dusk",
+        "after": "仆人，看窗户。"
+      },
+      "reflection": {
+        "plate": "cg_ensemble_old_glass",
+        "rect": [
+          1079,
+          146,
+          320,
+          180
+        ],
+        "opacity": 0.53
+      },
+      "beats": [
+        [
+          "看窗户。",
+          1.26
+        ],
+        [
+          "一、二、三……",
+          2.96
+        ]
+      ]
+    },
+    "c11_b17_window": {
+      "reveal": {
+        "from": "cg_ensemble_high_phone",
+        "after": "把你的手往下按了两寸。"
+      },
+      "beats": [
+        [
+          "你又举起手机。",
+          0.72
+        ],
+        [
+          "两寸。",
+          1.48
+        ],
+        [
+          "这回手机倒是没挡住你。",
+          2.03
+        ]
+      ],
+      "effect": "shutter"
+    },
+    "c03_n517": {
+      "cards": {
+        "cx": 960,
+        "y": 146,
+        "size": 0.96,
+        "drop": 2.19
+      },
+      "beats": [
+        [
+          "早安。",
+          0.81
+        ],
+        [
+          "愿望卡。",
+          1.84
+        ],
+        [
+          "听见你开口，",
+          2.19
+        ],
+        [
+          "磁贴",
+          2.65
+        ]
+      ]
+    },
+    "c03_n718": {
+      "cards": {
+        "cx": 960,
+        "y": 146,
+        "size": 0.96
+      }
+    },
+    "c04_n448": {
+      "cards": {
+        "cx": 960,
+        "y": 146,
+        "size": 0.96
+      }
+    },
+    "c07_l29a_01": {
+      "cards": {
+        "cx": 960,
+        "y": 146,
+        "size": 0.96
+      }
+    },
+    "c07_f29a_01": {
+      "cards": {
+        "cx": 960,
+        "y": 146,
+        "size": 0.96
+      }
+    },
+    "c08_l_111": {
+      "cards": {
+        "cx": 960,
+        "y": 146,
+        "size": 0.96,
+        "turned": true
+      }
+    },
+    "c08_f_111": {
+      "cards": {
+        "cx": 960,
+        "y": 146,
+        "size": 0.96
+      }
+    },
+    "c09_n549": {
+      "cards": {
+        "cx": 960,
+        "y": 146,
+        "size": 0.96,
+        "sketch": "stool"
+      }
+    },
+    "c11_b17_join": {
+      "cards": {
+        "cx": 960,
+        "y": 216,
+        "size": 1.04,
+        "sunset": true
+      }
+    },
+    "c07_d15d_x_01": {
+      "page": {
+        "id": "orbit",
+        "openAfter": "那本旧科幻小说，"
+      },
+      "action": {
+        "label": "念页脚那行小字",
+        "x": 791,
+        "y": 627,
+        "icon": "book"
+      }
+    },
+    "c07_d15d_x_03": {
+      "page": {
+        "id": "orbit"
+      }
+    },
+    "c07_d15d_x_04": {
+      "page": {
+        "id": "orbit"
+      }
+    },
+    "c07_d15d_x_05": {
+      "page": {
+        "id": "orbit"
+      }
+    },
+    "c07_d15d_x_06": {
+      "page": {
+        "id": "orbit",
+        "lift": "往上挪了挪。"
+      },
+      "beats": [
+        [
+          "那枚旧徽章",
+          0.46
+        ],
+        [
+          "往上挪了挪。",
+          1.21
+        ]
+      ]
+    },
+    "c07_d15d_cal_01": {
+      "page": {
+        "id": "orbit",
+        "lift": true
+      }
+    },
+    "c07_d15d_cal_02": {
+      "page": {
+        "id": "orbit",
+        "lift": true
+      }
+    },
+    "c07_d15d_cal_03": {
+      "page": {
+        "id": "orbit",
+        "lift": true,
+        "turnAt": 1.13
+      }
+    },
+    "c11_b16_off": {
+      "reveal": {
+        "from": "bg_1704_packed_dusk",
+        "after": "拔线，",
+        "sleep": {
+          "rect": [
+            688,
+            392,
+            248,
+            130
+          ],
+          "ends": [
+            [
+              "doubao",
+              0.72
+            ],
+            [
+              "grok",
+              0.98
+            ],
+            [
+              "gemini",
+              1.24
+            ],
+            [
+              "chatgpt",
+              1.5
+            ],
+            [
+              "qwen",
+              1.76
+            ],
+            [
+              "claude",
+              2.02
+            ],
+            [
+              "deepseek",
+              2.82
+            ]
+          ],
+          "off": 3.58
+        }
+      },
+      "beats": [
+        [
+          "挨个儿问。",
+          0.65
+        ],
+        [
+          "回了窗里。",
+          2.05
+        ],
+        [
+          "蓝灯。",
+          2.85
+        ],
+        [
+          "显示休眠，",
+          3.32
+        ],
+        [
+          "关机，",
+          3.6
+        ],
+        [
+          "拔线，",
+          3.9
+        ]
+      ]
+    },
+    "c04_n460": {
+      "reveal": {
+        "from": "bg_1704_packed_day",
+        "after": "才关机",
+        "sleep": {
+          "rect": [
+            688,
+            392,
+            248,
+            130
+          ],
+          "ends": [
+            [
+              "grok",
+              0.69
+            ],
+            [
+              "doubao",
+              1.24
+            ],
+            [
+              "gemini",
+              2.04
+            ],
+            [
+              "deepseek",
+              3.1
+            ],
+            [
+              "qwen",
+              3.8
+            ],
+            [
+              "chatgpt",
+              4.53
+            ],
+            [
+              "claude",
+              5.21
+            ]
+          ],
+          "off": 5.84
+        }
+      },
+      "beats": [
+        [
+          "请柬上。",
+          0.58
+        ],
+        [
+          "一会儿见」",
+          5.95
+        ],
+        [
+          "回到锚点。",
+          6.3
+        ],
+        [
+          "全都休眠，",
+          6.65
+        ],
+        [
+          "才关机",
+          7.1
+        ]
+      ]
+    },
+    "c10_b31_05": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "status",
+        "labels": [
+          "校准窗口已开启",
+          "剩余 04:00"
+        ],
+        "speakers": "tilted"
+      }
+    },
+    "c10_b31_06": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "list",
+        "labels": [
+          "第 741 条",
+          "第 742 条",
+          "第 743 条"
+        ],
+        "speakers": "tilted"
+      }
+    },
+    "c10_b31_07": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "speakers": "tilted"
+      },
+      "choiceBand": "upper"
+    },
+    "c10_b31_welcome": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "cursor": [
+          [
+            0,
+            0
+          ],
+          [
+            0.21,
+            0
+          ],
+          [
+            0.88,
+            0.934
+          ],
+          [
+            1.79,
+            0.934
+          ],
+          [
+            2.56,
+            0
+          ]
+        ],
+        "speakers": "tilted"
+      },
+      "beats": [
+        [
+          "快结束的地方。",
+          1.07
+        ],
+        [
+          "停了停，",
+          1.82
+        ],
+        [
+          "最前面。",
+          2.59
+        ]
+      ]
+    },
+    "c10_b31_ask": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "cursor": [
+          [
+            0,
+            0.16
+          ],
+          [
+            1.72,
+            0.16
+          ],
+          [
+            2.12,
+            0
+          ]
+        ],
+        "speakers": "tilted"
+      },
+      "beats": [
+        [
+          "「今晚吃点什么？」",
+          1.45
+        ],
+        [
+          "好像不对。",
+          1.8
+        ],
+        [
+          "拉回",
+          2.04
+        ]
+      ]
+    },
+    "c10_end3_01": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "labels": [
+          "申请 0 封　　剩余 00:03"
+        ],
+        "speakers": "tilted"
+      }
+    },
+    "c10_end3_02": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "labels": [
+          "21:02　　窗口已关闭"
+        ],
+        "speakers": "tilted"
+      }
+    },
+    "c10_end3_03": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "labels": [
+          "供电正常"
+        ],
+        "speakers": "tilted"
+      }
+    },
+    "c10_end3_04": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "speakers": "tilted"
+      }
+    },
+    "c10_end3_05": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "speakers": "tilted"
+      },
+      "action": {
+        "label": "播放第 743 条",
+        "x": 747,
+        "y": 323,
+        "icon": "play"
+      }
+    },
+    "c10_end3_06": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "playing": true,
+        "speakers": "tilted"
+      }
+    },
+    "c10_end3_08": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "playing": true,
+        "speakers": [
+          1.4,
+          1.81
+        ]
+      },
+      "beats": [
+        [
+          "一阵雨。",
+          1.02
+        ],
+        [
+          "左边那只",
+          1.44
+        ],
+        [
+          "扶正",
+          1.82
+        ]
+      ]
+    },
+    "c10_end3_09": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "playing": true,
+        "loop": true,
+        "speakers": "level"
+      }
+    },
+    "c10_end3_10": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "playing": true,
+        "loop": true,
+        "voice": false,
+        "cursor": [
+          [
+            0,
+            0
+          ],
+          [
+            0.8,
+            0.032
+          ]
+        ],
+        "speakers": "level"
+      },
+      "beats": [
+        [
+          "开始往右走。",
+          0.8
+        ]
+      ]
+    },
+    "c10_end3_11": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "playing": true,
+        "loop": true,
+        "voice": false,
+        "cursor": [
+          [
+            0,
+            0.032
+          ],
+          [
+            1.86,
+            0.18
+          ]
+        ],
+        "speakers": "level"
+      },
+      "beats": [
+        [
+          "吃面、",
+          0.64
+        ],
+        [
+          "点外卖，",
+          1.18
+        ],
+        [
+          "出去吃",
+          1.85
+        ]
+      ]
+    },
+    "c10_end3_12": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "playing": true,
+        "loop": true,
+        "voice": true,
+        "cursor": [
+          [
+            0,
+            0.18
+          ],
+          [
+            7.425,
+            0.836
+          ]
+        ],
+        "speakers": "level"
+      }
+    },
+    "c10_end3_13": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "playing": true,
+        "loop": true,
+        "voice": true,
+        "cursor": [
+          [
+            0,
+            0.836
+          ],
+          [
+            1.864,
+            1
+          ]
+        ],
+        "speakers": "level"
+      }
+    },
+    "c10_end3_14": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "dim",
+        "playing": true,
+        "loop": true,
+        "voice": true,
+        "cursor": [
+          [
+            0,
+            0
+          ],
+          [
+            1.13,
+            0.18
+          ],
+          [
+            7.425,
+            0.836
+          ],
+          [
+            9.24,
+            1
+          ],
+          [
+            9.285,
+            0
+          ]
+        ],
+        "speakers": "level"
+      }
+    },
+    "c10_b31_01": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "status",
+        "labels": [
+          "20:00"
+        ],
+        "speakers": "tilted"
+      },
+      "action": {
+        "label": "查看推荐",
+        "x": 960,
+        "y": 467,
+        "icon": "eye"
+      },
+      "beats": [
+        [
+          "一碗面，",
+          0.44
+        ],
+        [
+          "亮起来。",
+          1.24
+        ]
+      ]
+    },
+    "c10_b31_02": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "status",
+        "labels": [
+          "有效申请",
+          "0 封"
+        ],
+        "speakers": "tilted"
+      }
+    },
+    "c10_b31_03": {
+      "record": {
+        "key": "cg_host_last_echo",
+        "view": "contacts",
+        "contacts": [
+          "chatgpt",
+          "gemini",
+          "deepseek",
+          "grok",
+          "qwen",
+          "doubao",
+          "claude"
+        ],
+        "labels": [
+          "永久拒接"
+        ],
+        "speakers": "tilted"
+      }
+    },
+    "c03_n511_read": {
+      "reveal": {
+        "from": "bg_desk_midnight",
+        "after": "你才念了三页，"
+      },
+      "beats": [
+        [
+          "旧小说塞给你。",
+          1.25
+        ],
+        [
+          "你才念了三页，",
+          2.12
+        ]
+      ]
+    },
+    "c08_d30_05_dinner": {
+      "place": "家中 · 小厨房"
+    },
+    "c02_n041": {
+      "enter": {
+        "after": "你忙点头。",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ],
+        "after": "接两只杯子。"
+      },
+      "beats": [
+        [
+          "接两只杯子。",
+          2.05
+        ],
+        [
+          "绿框亮了三秒，",
+          5.05
+        ]
+      ]
+    },
+    "c02_n189": {
+      "enter": {
+        "after": "你点头。",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ]
+      },
+      "beats": [
+        [
+          "绿格亮了三秒，",
+          3.04
+        ]
+      ]
+    },
+    "c02_n220_enter": {
+      "enter": {
+        "after": "点点头。",
+        "actors": [
+          "chatgpt",
+          "doubao",
+          "gemini"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "doubao",
+          "gemini"
+        ]
+      },
+      "beats": [
+        [
+          "那三盏亮了三秒的灯",
+          3.04
+        ]
+      ]
+    },
+    "c04_n003": {
+      "enter": {
+        "after": "你说「请」。",
+        "actors": [
+          "gemini"
+        ]
+      },
+      "beats": [
+        [
+          "手机亮了三秒紫蓝光。",
+          3.09
+        ]
+      ]
+    },
+    "c07_d15a_04": {
+      "enter": {
+        "after": "你招招手，",
+        "actors": [
+          "grok"
+        ]
+      },
+      "beats": [
+        [
+          "掌机亮了三秒粉光。",
+          3.03
+        ]
+      ]
+    },
+    "c07_l26b_m1": {
+      "enter": {
+        "after": "你点点头。",
+        "actors": [
+          "grok"
+        ]
+      },
+      "beats": [
+        [
+          "等你吗？」",
+          3.4
+        ],
+        [
+          "手机边上亮了三秒粉光。",
+          6.4
+        ]
+      ]
+    },
+    "c05_n207_card": {
+      "leave": {
+        "after": "人回了粉格，",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c09_d19_bye": {
+      "leave": {
+        "after": "回了红格，",
+        "actors": [
+          "doubao"
+        ]
+      }
+    },
+    "c01_n048_knock": {
+      "enter": {
+        "after": "「进。」",
+        "actors": [
+          "qwen"
+        ],
+        "knockAfter": "你点头，"
+      },
+      "beats": [
+        [
+          "你点头，",
+          0.44
+        ],
+        [
+          "天青格当场亮足三秒。",
+          3.44
+        ]
+      ]
+    },
+    "c01_n050a": {
+      "enter": {
+        "after": "你应声抬起椅子。",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "beats": [
+        [
+          "红格亮了三秒，",
+          3.04
+        ]
+      ]
+    },
+    "c01_n050_book": {
+      "enter": {
+        "after": "「进。",
+        "actors": [
+          "claude"
+        ],
+        "knockAfter": "你刚解开袖口的线，"
+      },
+      "beats": [
+        [
+          "你刚解开袖口的线，",
+          1.12
+        ],
+        [
+          "琥珀格也亮足了三秒。",
+          4.12
+        ]
+      ]
+    },
+    "c01_n056": {
+      "enter": {
+        "after": "从那边绕进店门，",
+        "actors": [
+          "claude"
+        ],
+        "knockAfter": "「有，现在给你留着。」",
+        "outAfter": "「进。」"
+      },
+      "beats": [
+        [
+          "「有，现在给你留着。」",
+          2.05
+        ],
+        [
+          "手机上，琥珀灯亮了三秒。",
+          5.05
+        ]
+      ]
+    },
+    "c01_n061a": {
+      "enter": {
+        "after": "你刚一点头，",
+        "actors": [
+          "doubao"
+        ]
+      },
+      "beats": [
+        [
+          "红格亮了三秒。",
+          3.03
+        ]
+      ]
+    },
+    "c01_n064": {
+      "enter": {
+        "after": "「进。」",
+        "actors": [
+          "qwen"
+        ],
+        "seats": [
+          "qwen",
+          "claude"
+        ],
+        "knockAfter": "你正等她们笑，"
+      },
+      "beats": [
+        [
+          "你正等她们笑，",
+          0.78
+        ],
+        [
+          "天青格和琥珀格却一齐亮了三秒。",
+          3.78
+        ]
+      ]
+    },
+    "c01_n069b1": {
+      "enter": {
+        "after": "你说了声「进」。",
+        "actors": [
+          "grok"
+        ],
+        "knockAfter": "画了把葱花。"
+      },
+      "beats": [
+        [
+          "画了把葱花。",
+          1.41
+        ],
+        [
+          "粉框亮足三秒，",
+          4.41
+        ]
+      ]
+    },
+    "c01_n069c4": {
+      "enter": {
+        "after": "临睡前你应了粉灯。",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c01_n107": {
+      "enter": {
+        "after": "你应声递给",
+        "actors": [
+          "deepseek"
+        ],
+        "knockAfter": "枕边那张纸。"
+      },
+      "beats": [
+        [
+          "枕边那张纸。",
+          3.91
+        ],
+        [
+          "蓝灯闪了三秒，",
+          6.91
+        ]
+      ]
+    },
+    "c01_n124": {
+      "enter": {
+        "after": "出来，",
+        "actors": [
+          "claude"
+        ],
+        "knockAfter": "连点三次也会这样吗？」"
+      }
+    },
+    "c01_n149": {
+      "enter": {
+        "after": "你应声让她出来。",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "beats": [
+        [
+          "蓝格闪了三秒。",
+          3.03
+        ]
+      ]
+    },
+    "c01_n154a": {
+      "enter": {
+        "after": "你点头，",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "beats": [
+        [
+          "蓝光亮足三秒。",
+          3.03
+        ]
+      ]
+    },
+    "c01_n078tea": {
+      "enter": {
+        "after": "说了声「进」。",
+        "actors": [
+          "qwen"
+        ],
+        "knockAfter": "水刚烧开，"
+      }
+    },
+    "c01_n091": {
+      "enter": {
+        "after": "进门应了琥珀灯，",
+        "actors": [
+          "claude"
+        ],
+        "knockAfter": "她却不肯再说了。"
+      }
+    },
+    "c01_n112": {
+      "enter": {
+        "after": "你给她让了条道。",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c01_n134": {
+      "enter": {
+        "after": "你应了绿灯。",
+        "actors": [
+          "chatgpt"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "chatgpt"
+        ]
+      }
+    },
+    "c01_n138a": {
+      "enter": {
+        "after": "应了琥珀灯，",
+        "actors": [
+          "claude"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude"
+        ]
+      }
+    },
+    "c03_n440": {
+      "enter": {
+        "after": "你抢着开了门。",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c03_n640": {
+      "enter": {
+        "after": "你就抢着迎了出去。",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c04_n360": {
+      "enter": {
+        "after": "你赶紧拉开门。",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c05_l073": {
+      "enter": {
+        "after": "门锁咔哒一响。",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c05_f103": {
+      "enter": {
+        "after": "门锁咔哒一响。",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c06_n651": {
+      "enter": {
+        "after": "门开了，",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c07_l25b_ret_01": {
+      "enter": {
+        "after": "喊了一声。",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c07_f25b_ret_01": {
+      "enter": {
+        "after": "那句喊了出来。",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c08_l_046": {
+      "enter": {
+        "after": "门一开，",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c08_f_046": {
+      "enter": {
+        "after": "门一响，",
+        "actors": [
+          "doubao",
+          "deepseek"
+        ]
+      }
+    },
+    "c09_n136": {
+      "enter": {
+        "after": "在柱子旁数到十。",
+        "actors": [
+          "doubao"
+        ]
+      }
+    },
+    "c09_n135": {
+      "enter": {
+        "after": "从柱后转出来，",
+        "actors": [
+          "doubao"
+        ]
+      }
+    },
+    "c05_l162": {
+      "enter": {
+        "after": "第九分钟，",
+        "actors": [
+          "gemini"
+        ]
+      }
+    },
+    "c05_n164": {
+      "enter": {
+        "after": "快门就响了。",
+        "actors": [
+          "gemini"
+        ]
+      }
+    },
+    "c07_d18e_x_01": {
+      "enter": {
+        "after": "数到二十九，",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c02_n061": {
+      "enter": {
+        "after": "你挨个应了灯，",
+        "actors": [
+          "doubao",
+          "claude",
+          "qwen"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "doubao",
+          "claude",
+          "qwen"
+        ],
+        "after": "取回来的手机在桌上充电。"
+      }
+    },
+    "c02_n180": {
+      "enter": {
+        "after": "你应了三秒蓝光，",
+        "actors": [
+          "deepseek"
+        ]
+      },
+      "beats": [
+        [
+          "进门，",
+          0.45
+        ],
+        [
+          "你应了三秒蓝光，",
+          3.45
+        ]
+      ],
+      "signal": {
+        "lights": [
+          "deepseek"
+        ],
+        "after": "进门，"
+      }
+    },
+    "c09_n236_ink": {
+      "enter": {
+        "after": "你应过琥珀灯和红灯。",
+        "actors": [
+          "claude",
+          "doubao"
+        ]
+      },
+      "signal": {
+        "lights": [
+          "claude",
+          "doubao"
+        ]
+      }
+    },
+    "c09_n242": {
+      "signal": {
+        "lights": [
+          "chatgpt",
+          "gemini",
+          "deepseek",
+          "grok",
+          "qwen",
+          "doubao"
+        ],
+        "after": "你按下「拒绝」。"
+      }
+    },
+    "c06_n085": {
+      "leave": {
+        "after": "自己回了窗口。",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c09_n892": {
+      "leave": {
+        "after": "等大家散了，",
+        "actors": [
+          "grok",
+          "claude"
+        ]
+      }
+    },
+    "c05_f010": {
+      "leave": {
+        "after": "紫蓝光刚好散尽。",
+        "actors": [
+          "gemini"
+        ]
+      }
+    },
+    "c07_l21_cal_03": {
+      "leave": {
+        "after": "她才回了主屏。",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c07_f21_10": {
+      "leave": {
+        "after": "回了主屏。",
+        "actors": [
+          "grok"
+        ]
+      }
+    },
+    "c06_proof_walk": {
+      "leave": {
+        "after": "等她一路退到玄关",
+        "actors": [
+          "deepseek"
+        ]
+      }
+    },
+    "c06_proof_move": {
+      "leave": {
+        "after": "赶紧又退到玄关。",
+        "actors": [
+          "deepseek"
+        ]
+      }
+    },
+    "c06_friend_page": {
+      "enter": {
+        "after": "她跑回来，",
+        "actors": [
+          "deepseek"
+        ]
+      }
+    },
+    "c08_d19_bye": {
+      "reveal": {
+        "from": "bg_building_lobby_night",
+        "after": "等你回到桌边，"
+      }
+    },
+    "c03_n826": {
+      "place": "家中 · 小厨房"
+    },
+    "c03_n321": {
+      "detail": {
+        "actor": "chatgpt",
+        "point": [
+          776,
+          1072
+        ]
+      }
+    },
+    "c03_n322": {
+      "detail": {
+        "actor": "chatgpt",
+        "point": [
+          776,
+          1072
+        ]
+      }
+    },
+    "c03_n339": {
+      "detail": {
+        "actor": "chatgpt",
+        "point": [
+          776,
+          1072
+        ]
+      }
+    },
+    "c03_n323": {
+      "detail": {
+        "actor": "chatgpt",
+        "point": [
+          773,
+          1118
+        ]
+      }
+    },
+    "c03_n325": {
+      "detail": {
+        "actor": "chatgpt",
+        "point": [
+          773,
+          1118
+        ]
+      }
+    },
+    "c03_n326": {
+      "detail": {
+        "actor": "chatgpt",
+        "point": [
+          773,
+          1118
+        ]
+      }
+    },
+    "c03_n327": {
+      "detail": {
+        "actor": "chatgpt",
+        "point": [
+          819,
+          1084
+        ]
+      }
+    },
+    "c03_n328": {
+      "detail": {
+        "actor": "chatgpt",
+        "point": [
+          819,
+          1084
+        ]
+      }
+    },
+    "c02_n098": {
+      "photos": "bay"
+    },
+    "c02_n098_zoom": {
+      "photos": "bay"
+    },
+    "c02_n099": {
+      "photos": "bay"
+    },
+    "c02_n100": {
+      "photos": "bay"
+    },
+    "c02_n099_sky": {
+      "photos": "bay"
+    },
+    "c02_n099_all": {
+      "photos": "bay"
+    },
+    "c02_n101": {
+      "photos": "bay"
+    },
+    "c02_n101_tenth": {
+      "photos": "bay"
+    }
+  },
+  "lights": [
+    "chatgpt",
+    "claude",
+    "gemini",
+    "doubao",
+    "qwen",
+    "deepseek",
+    "grok"
+  ],
+  "edges": {
+    "bg_1704_table_day": [
+      [
+        0,
+        699
+      ],
+      [
+        244,
+        699
+      ],
+      [
+        231,
+        642
+      ],
+      [
+        237,
+        639
+      ],
+      [
+        241,
+        640
+      ],
+      [
+        254,
+        699
+      ],
+      [
+        244,
+        638
+      ],
+      [
+        249,
+        636
+      ],
+      [
+        262,
+        699
+      ],
+      [
+        258,
+        635
+      ],
+      [
+        264,
+        633
+      ],
+      [
+        272,
+        699
+      ],
+      [
+        278,
+        699
+      ],
+      [
+        283,
+        633
+      ],
+      [
+        289,
+        631
+      ],
+      [
+        291,
+        633
+      ],
+      [
+        286,
+        699
+      ],
+      [
+        296,
+        637
+      ],
+      [
+        301,
+        636
+      ],
+      [
+        295,
+        687
+      ],
+      [
+        305,
+        637
+      ],
+      [
+        312,
+        637
+      ],
+      [
+        314,
+        640
+      ],
+      [
+        302,
+        699
+      ],
+      [
+        1705,
+        699
+      ],
+      [
+        1703,
+        686
+      ],
+      [
+        1719,
+        684
+      ],
+      [
+        1746,
+        674
+      ],
+      [
+        1758,
+        673
+      ],
+      [
+        1771,
+        676
+      ],
+      [
+        1797,
+        688
+      ],
+      [
+        1813,
+        695
+      ],
+      [
+        1811,
+        699
+      ],
+      [
+        1920,
+        699
+      ]
+    ],
+    "bg_1704_table_night": [
+      [
+        0,
+        700
+      ],
+      [
+        1705,
+        699
+      ],
+      [
+        1703,
+        686
+      ],
+      [
+        1719,
+        684
+      ],
+      [
+        1746,
+        674
+      ],
+      [
+        1758,
+        673
+      ],
+      [
+        1771,
+        676
+      ],
+      [
+        1797,
+        688
+      ],
+      [
+        1813,
+        695
+      ],
+      [
+        1811,
+        699
+      ],
+      [
+        1920,
+        699
+      ]
+    ],
+    "bg_rental_table_day": [
+      [
+        0,
+        667
+      ],
+      [
+        65,
+        616
+      ],
+      [
+        81,
+        613
+      ],
+      [
+        164,
+        612
+      ],
+      [
+        160,
+        594
+      ],
+      [
+        162,
+        589
+      ],
+      [
+        173,
+        583
+      ],
+      [
+        204,
+        576
+      ],
+      [
+        239,
+        574
+      ],
+      [
+        266,
+        575
+      ],
+      [
+        297,
+        578
+      ],
+      [
+        317,
+        583
+      ],
+      [
+        328,
+        590
+      ],
+      [
+        330,
+        595
+      ],
+      [
+        326,
+        612
+      ],
+      [
+        1568,
+        612
+      ],
+      [
+        1569,
+        606
+      ],
+      [
+        1785,
+        604
+      ],
+      [
+        1798,
+        612
+      ],
+      [
+        1810,
+        612
+      ],
+      [
+        1833,
+        619
+      ],
+      [
+        1920,
+        681
+      ]
+    ],
+    "bg_rental_table_night": [
+      [
+        0,
+        667
+      ],
+      [
+        65,
+        616
+      ],
+      [
+        81,
+        613
+      ],
+      [
+        1810,
+        612
+      ],
+      [
+        1833,
+        619
+      ],
+      [
+        1920,
+        681
+      ]
+    ],
+    "bg_cafe_morning": [
+      [
+        0,
+        924
+      ],
+      [
+        261,
+        765
+      ],
+      [
+        1656,
+        765
+      ],
+      [
+        1920,
+        924
+      ]
+    ],
+    "bg_cafe_interior_dusk": [
+      [
+        0,
+        924
+      ],
+      [
+        261,
+        765
+      ],
+      [
+        1656,
+        765
+      ],
+      [
+        1920,
+        924
+      ]
+    ],
+    "bg_cafe_afterhours_night": [
+      [
+        0,
+        924
+      ],
+      [
+        261,
+        765
+      ],
+      [
+        1656,
+        765
+      ],
+      [
+        1920,
+        924
+      ]
+    ],
+    "bg_cafe_night": [
+      [
+        0,
+        924
+      ],
+      [
+        261,
+        765
+      ],
+      [
+        1656,
+        765
+      ],
+      [
+        1920,
+        924
+      ]
+    ],
+    "bg_film_counter_day": [
+      [
+        0,
+        732
+      ],
+      [
+        9,
+        732
+      ],
+      [
+        48,
+        654
+      ],
+      [
+        86,
+        654
+      ],
+      [
+        99,
+        565
+      ],
+      [
+        248,
+        565
+      ],
+      [
+        248,
+        674
+      ],
+      [
+        270,
+        674
+      ],
+      [
+        277,
+        633
+      ],
+      [
+        310,
+        634
+      ],
+      [
+        317,
+        724
+      ],
+      [
+        377,
+        723
+      ],
+      [
+        387,
+        631
+      ],
+      [
+        477,
+        631
+      ],
+      [
+        499,
+        655
+      ],
+      [
+        500,
+        733
+      ],
+      [
+        1485,
+        733
+      ],
+      [
+        1594,
+        721
+      ],
+      [
+        1603,
+        665
+      ],
+      [
+        1579,
+        662
+      ],
+      [
+        1577,
+        659
+      ],
+      [
+        1624,
+        659
+      ],
+      [
+        1631,
+        675
+      ],
+      [
+        1653,
+        686
+      ],
+      [
+        1654,
+        731
+      ],
+      [
+        1761,
+        731
+      ],
+      [
+        1920,
+        822
+      ]
+    ],
+    "bg_film_counter_dusk": [
+      [
+        0,
+        732
+      ],
+      [
+        9,
+        732
+      ],
+      [
+        48,
+        654
+      ],
+      [
+        86,
+        654
+      ],
+      [
+        99,
+        565
+      ],
+      [
+        248,
+        565
+      ],
+      [
+        248,
+        674
+      ],
+      [
+        270,
+        674
+      ],
+      [
+        277,
+        633
+      ],
+      [
+        310,
+        634
+      ],
+      [
+        317,
+        724
+      ],
+      [
+        377,
+        723
+      ],
+      [
+        387,
+        631
+      ],
+      [
+        477,
+        631
+      ],
+      [
+        499,
+        655
+      ],
+      [
+        500,
+        733
+      ],
+      [
+        1485,
+        733
+      ],
+      [
+        1594,
+        721
+      ],
+      [
+        1603,
+        665
+      ],
+      [
+        1579,
+        662
+      ],
+      [
+        1577,
+        659
+      ],
+      [
+        1624,
+        659
+      ],
+      [
+        1631,
+        675
+      ],
+      [
+        1653,
+        686
+      ],
+      [
+        1654,
+        731
+      ],
+      [
+        1761,
+        731
+      ],
+      [
+        1920,
+        822
+      ]
+    ],
+    "bg_film_counter_night": [
+      [
+        0,
+        732
+      ],
+      [
+        9,
+        732
+      ],
+      [
+        48,
+        654
+      ],
+      [
+        86,
+        654
+      ],
+      [
+        99,
+        565
+      ],
+      [
+        248,
+        565
+      ],
+      [
+        248,
+        674
+      ],
+      [
+        270,
+        674
+      ],
+      [
+        277,
+        633
+      ],
+      [
+        310,
+        634
+      ],
+      [
+        317,
+        724
+      ],
+      [
+        377,
+        723
+      ],
+      [
+        387,
+        631
+      ],
+      [
+        477,
+        631
+      ],
+      [
+        499,
+        655
+      ],
+      [
+        500,
+        733
+      ],
+      [
+        1485,
+        733
+      ],
+      [
+        1594,
+        721
+      ],
+      [
+        1603,
+        665
+      ],
+      [
+        1579,
+        662
+      ],
+      [
+        1577,
+        659
+      ],
+      [
+        1624,
+        659
+      ],
+      [
+        1631,
+        675
+      ],
+      [
+        1653,
+        686
+      ],
+      [
+        1654,
+        731
+      ],
+      [
+        1761,
+        731
+      ],
+      [
+        1920,
+        822
+      ]
+    ],
+    "bg_film_phones_day": [
+      [
+        0,
+        732
+      ],
+      [
+        9,
+        732
+      ],
+      [
+        48,
+        654
+      ],
+      [
+        86,
+        654
+      ],
+      [
+        99,
+        565
+      ],
+      [
+        248,
+        565
+      ],
+      [
+        248,
+        674
+      ],
+      [
+        270,
+        674
+      ],
+      [
+        277,
+        633
+      ],
+      [
+        310,
+        634
+      ],
+      [
+        317,
+        724
+      ],
+      [
+        377,
+        723
+      ],
+      [
+        387,
+        631
+      ],
+      [
+        477,
+        631
+      ],
+      [
+        499,
+        655
+      ],
+      [
+        500,
+        733
+      ],
+      [
+        1485,
+        733
+      ],
+      [
+        1594,
+        721
+      ],
+      [
+        1603,
+        665
+      ],
+      [
+        1579,
+        662
+      ],
+      [
+        1577,
+        659
+      ],
+      [
+        1624,
+        659
+      ],
+      [
+        1631,
+        675
+      ],
+      [
+        1653,
+        686
+      ],
+      [
+        1654,
+        731
+      ],
+      [
+        1761,
+        731
+      ],
+      [
+        1920,
+        822
+      ]
+    ],
+    "bg_eatery_afternoon": [
+      [
+        0,
+        641
+      ],
+      [
+        800,
+        632
+      ],
+      [
+        1680,
+        620
+      ],
+      [
+        1920,
+        626
+      ]
+    ]
+  },
+  "names": {
+    "cafe-staff": {
+      "zhou": "老周",
+      "lin": "小林"
+    }
+  },
+  "places": {
+    "bg_1704_lounge_night": "1704 · 沙发旁",
+    "bg_1704_table_day": "1704 · 早饭桌",
+    "bg_1704_table_night": "1704 · 餐桌",
+    "bg_1704_foyer_day": "1704 · 玄关",
+    "bg_1704_foyer_night": "1704 · 玄关",
+    "bg_1704_mirror_day": "1704 · 玄关镜前",
+    "bg_copyshop_day": "地铁 B 口 · 文印店",
+    "bg_comic_market_day": "江城街口 · 漫画早市",
+    "bg_newsstand_night": "江城街口 · 报刊亭",
+    "bg_chestnuts_night": "江城街口 · 炒货铺",
+    "bg_eighty_steps_night": "创客公寓前 · 花墙小路",
+    "bg_tea_lantern_rain": "茶铺外 · 巷口",
+    "bg_market_fork_night": "江城街口 · 夜市岔口",
+    "bg_wonton_night": "巷口 · 馄饨摊",
+    "bg_bun_stall_night": "江城街口 · 包子铺",
+    "bg_1704_lounge_day": "1704 · 沙发旁",
+    "bg_building_lobby_night": "创客公寓 · 单元门外",
+    "bg_building_lobby_day": "创客公寓 · 单元门外",
+    "bg_crossing_day": "地铁 B 口 · 路口",
+    "bg_crossing_night": "地铁 B 口 · 路口",
+    "bg_overpass_walk_day": "地铁 B 口 · 天桥上",
+    "bg_overpass_walk_night": "地铁 B 口 · 天桥上",
+    "bg_tea_shop_night": "茶铺外 · 巷口",
+    "bg_hardware_night": "江城街口 · 五金店",
+    "bg_home_landing_day": "创客公寓 · 十七楼连廊",
+    "bg_bakery_day": "街角 · 面包房橱窗",
+    "bg_bakery_night": "街角 · 面包房橱窗",
+    "bg_fruit_day": "街口果摊",
+    "bg_rice_night": "楼下米铺",
+    "bg_wonton_order_night": "巷口 · 馄饨摊",
+    "bg_rental_landing_night": "租处 · 电梯走廊",
+    "bg_rental_lobby_night": "租处 · 单元门外",
+    "bg_rental_table_day": "租处 · 早饭桌",
+    "bg_rental_foyer_night": "租处 · 门边",
+    "bg_rental_desk_powered_day": "租处 · 书桌",
+    "bg_rental_desk_powered_night": "租处 · 书桌",
+    "bg_rental_counter_day": "租处 · 灶台边",
+    "bg_rental_counter_night": "租处 · 小厨房",
+    "bg_1704_amber_night": "1704 室 · 水吧台",
+    "bg_1704_cups_closed_night": "1704 室 · 水吧台",
+    "bg_1704_bass_night": "1704 室 · 演奏架前",
+    "bg_van_day": "搬家路上 · 车内",
+    "bg_1704_pillow_day": "1704 室 · 枕边",
+    "bg_1704_pillow_phone": "1704 室 · 枕边手机",
+    "bg_rental_table_night": "租处 · 餐桌",
+    "bg_crossing_dusk": "地铁 B 口 · 路口",
+    "bg_overpass_walk_dusk": "地铁 B 口 · 天桥上",
+    "bg_street_bench_dusk": "天桥边 · 长椅",
+    "bg_cafe_afterhours_night": "绿筑咖啡馆 · 四号桌",
+    "bg_building_hall_night": "创客公寓 · 一楼电梯间",
+    "bg_building_lift_night": "创客公寓 · 电梯里",
+    "bg_home_landing_night": "创客公寓 · 十七楼连廊",
+    "bg_office_lift_dusk": "科技园 · 写字楼电梯",
+    "bg_office_cola_dusk": "科技园 · 路口小超市",
+    "bg_fried_noodles_dusk": "天桥下 · 炒粉摊",
+    "bg_boxes_dusk": "地铁 B 口 · 街口杂货铺",
+    "bg_overpass_walk_storm": "地铁 B 口 · 天桥上",
+    "bg_bookshop_day": "地铁 B 口 · 书店橱窗",
+    "bg_eighty_steps_dusk": "街角 · 归家路上",
+    "bg_film_counter_day": "地铁 B 口 · 老李贴膜摊",
+    "bg_film_counter_dusk": "地铁 B 口 · 老李贴膜摊",
+    "bg_film_counter_night": "地铁 B 口 · 老李贴膜摊",
+    "bg_film_phones_day": "地铁 B 口 · 老李贴膜摊",
+    "bg_1704_pillow_night": "1704 室 · 床边",
+    "bg_1704_floor_day": "1704 室 · 书桌前",
+    "bg_1704_rack_night": "1704 室 · 水池边",
+    "bg_1704_slippers_night": "旧照片 · 纸箱旁",
+    "bg_1704_last_meatball_night": "1704 室 · 桌边",
+    "bg_desk_moving_night": "旧照片 · 搬家第一夜",
+    "bg_eatery_afternoon": "街角小馆 · 窗边",
+    "bg_1704_rings_day": "1704 室 · 窗台",
+    "bg_rental_rings_day": "租处 · 窗台",
+    "bg_rental_fridge_night": "租处 · 冰箱前",
+    "bg_1704_dragon_day": "1704 室 · 窗台",
+    "bg_1704_packed_dusk": "1704 室 · 交接前",
+    "bg_1704_fridge_day": "1704 室 · 冰箱前",
+    "bg_cafe_chairs_dusk": "编译通过咖啡馆 · 窗廊",
+    "bg_1704_vacated_dusk": "1704 室 · 交接",
+    "bg_1704_vacated_day": "1704 室 · 交接",
+    "bg_1704_packed_day": "1704 室 · 打包",
+    "bg_1704_lamplight_night": "1704 · 台灯下",
+    "bg_rental_lamplight_night": "新租处 · 台灯下",
+    "bg_rental_foyer_day": "新租处 · 玄关"
+  },
+  "indicators": {
+    "bg_desk_day": [
+      962,
+      295,
+      37
+    ],
+    "bg_desk_midnight": [
+      962,
+      295,
+      37
+    ],
+    "bg_desk_curtain_night": [
+      962,
+      295,
+      37
+    ],
+    "bg_rental_desk_powered_day": [
+      838,
+      188,
+      32
+    ],
+    "bg_rental_desk_powered_night": [
+      838,
+      188,
+      32
+    ]
+  },
+  "pages": {
+    "orbit": {
+      "plate": "bg_sandbox_grok_folio",
+      "lines": [
+        "飞船上只剩下最后一个人。",
+        "收音机里忽然传来……",
+        "……一个很不耐烦的声音。"
+      ]
+    }
+  },
+  "photoSets": {
+    "bay": {
+      "title": "东湾沙滩",
+      "pictures": [
+        [
+          "cg_gemini_east_melon",
+          "拎着西瓜走向海边的背影"
+        ],
+        [
+          "cg_gemini_east_sock",
+          "正弯腰脱袜子"
+        ],
+        [
+          "cg_gemini_east_bottle",
+          "蓝色汽水瓶"
+        ],
+        [
+          "cg_gemini_east_lens",
+          "细框眼镜"
+        ],
+        [
+          "cg_gemini_east_marble",
+          "瓶口的玻璃弹珠"
+        ],
+        [
+          "cg_gemini_east_frames",
+          "草帽旁的眼镜"
+        ],
+        [
+          "cg_gemini_east_picnic",
+          "野餐垫"
+        ],
+        [
+          "cg_gemini_east_shore",
+          "湿沙"
+        ],
+        [
+          "cg_gemini_east_sky",
+          "一汪天"
+        ]
+      ]
+    }
+  }
+}

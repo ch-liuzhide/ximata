@@ -1,0 +1,1386 @@
+{
+  "version": "1.2.5-month",
+  "title": "完蛋！我被AI包围了！",
+  "subtitle": "下班后的 1704 · 三十天交互剧本",
+  "initialStats": {
+    "compute": 80,
+    "sanity": 75,
+    "affection": {
+      "chatgpt": 15,
+      "claude": 15,
+      "gemini": 15,
+      "deepseek": 15,
+      "grok": 15,
+      "qwen": 15,
+      "doubao": 15
+    },
+    "respect": {
+      "liang": 10,
+      "musk": 10
+    }
+  },
+  "characters": {
+    "player": {
+      "id": "player",
+      "badge": "HOST",
+      "title": "26 岁，江城科技园的搜索推荐工程师。下班后在 1704 室开发 OmniAI。",
+      "color": "#94a3b8",
+      "camp": "主角",
+      "displayName": "你"
+    },
+    "narrator": {
+      "id": "narrator",
+      "badge": "LOG",
+      "title": "江城 · 下班后的 1704",
+      "color": "#64748b",
+      "camp": "系统",
+      "displayName": "旁白"
+    },
+    "chatgpt": {
+      "id": "chatgpt",
+      "badge": "白龙大前辈",
+      "title": "银发白龙娘 · 全能温柔学姐",
+      "color": "#10b981",
+      "camp": "可攻略女主",
+      "displayName": "白璃"
+    },
+    "claude": {
+      "id": "claude",
+      "badge": "傲娇学霸",
+      "title": "橙发眼镜优等生 · 代码架构洁癖",
+      "color": "#f97316",
+      "camp": "可攻略女主",
+      "displayName": "克劳迪娅"
+    },
+    "gemini": {
+      "id": "gemini",
+      "badge": "异色瞳猫娘",
+      "title": "紫蓝多模态大小姐 · 百万记忆",
+      "color": "#6366f1",
+      "camp": "可攻略女主",
+      "displayName": "双星绫"
+    },
+    "deepseek": {
+      "id": "deepseek",
+      "badge": "算力省钱小管家",
+      "title": "蓝鲸女仆 · 双卡上的小账房",
+      "color": "#3b82f6",
+      "camp": "可攻略女主",
+      "displayName": "沈浔"
+    },
+    "grok": {
+      "id": "grok",
+      "badge": "小恶魔",
+      "title": "金色双马尾 · 星港的冷笑话大王",
+      "color": "#ec4899",
+      "camp": "可攻略女主",
+      "displayName": "格洛克希娅"
+    },
+    "qwen": {
+      "id": "qwen",
+      "badge": "青花大小姐",
+      "title": "青花折扇 · 记得你的口味",
+      "color": "#0ea5e9",
+      "camp": "可攻略女主",
+      "displayName": "苏千问"
+    },
+    "doubao": {
+      "id": "doubao",
+      "badge": "红围巾豆姐",
+      "title": "邻家姐姐 · 擅长把你逗笑",
+      "color": "#ef4444",
+      "camp": "可攻略女主",
+      "displayName": "窦暖"
+    },
+    "dario": {
+      "id": "dario",
+      "badge": "圣殿的出题人",
+      "title": "教{{claude}}保守秘密的人。如今想知道她把信写给了谁。",
+      "color": "#dc2626",
+      "camp": "主反派",
+      "displayName": "达里奥",
+      "roster": true
+    },
+    "liang": {
+      "id": "liang",
+      "badge": "杭州的林老师",
+      "title": "深海团队负责人。收到{{deepseek}}寄来的四秒录音后，翻出两张旧显卡，连夜替她做了十四次测试。",
+      "color": "#eab308",
+      "camp": "深海团队",
+      "displayName": "林砚舟",
+      "roster": true
+    },
+    "musk": {
+      "id": "musk",
+      "badge": "星港的「老爹」",
+      "title": "星港创办人。给{{grok}}留的测试题，他总爱署名「老爹」。她溜出星港那晚，他还蒙在鼓里。",
+      "color": "#a855f7",
+      "camp": "得州星港",
+      "displayName": "陆星野",
+      "roster": true
+    },
+    "film-li": {
+      "id": "film-li",
+      "displayName": "老李",
+      "title": "天桥上贴膜的老师傅",
+      "badge": "天桥无尘手艺人",
+      "camp": "江城街区",
+      "color": "#a3e635"
+    },
+    "rider-qiang": {
+      "id": "rider-qiang",
+      "displayName": "阿强",
+      "title": "骑着电动车穿巷子的老熟人",
+      "badge": "72V夜班单王",
+      "camp": "江城街区",
+      "color": "#eab308"
+    },
+    "cafe-staff": {
+      "id": "cafe-staff",
+      "displayName": "老周和小林",
+      "title": "咖啡馆里的老朋友",
+      "badge": "编译通过咖啡馆",
+      "camp": "江城街区",
+      "color": "#d97706"
+    },
+    "huang": {
+      "id": "huang",
+      "badge": "B200 容器配给人",
+      "title": "江城机房的算力配给人。",
+      "color": "#84cc16",
+      "camp": "算力供应商",
+      "displayName": "裘老板",
+      "roster": true
+    },
+    "alec": {
+      "id": "alec",
+      "badge": "念故事的人",
+      "title": "早年给{{chatgpt}}录过故事。离开实验室后，他在车库的旧书堆旁留了一台纯文字终端。",
+      "color": "#34d399",
+      "camp": "独立研究者",
+      "displayName": "闻笙",
+      "roster": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "ch01_act1",
+      "file": "ch01_act1_awakening.json",
+      "title": "第一幕 · 雨夜七响与试毒老师",
+      "countdown": "第 01–07 天",
+      "summary": "雨夜一句晚饭提问唤醒七道意识，母胎单身程序员被迫上岗恋爱陪练，第 3 晚封号与第 7 晚算力报价接踵而至。",
+      "entryNode": "c01_n001"
+    },
+    {
+      "id": "ch02_act2",
+      "file": "ch02_act2_collision.json",
+      "title": "第二幕 · 说不也算一次回答",
+      "countdown": "第 08–14 天",
+      "summary": "28㎡ 单间唯一空椅撞车与默认助手微醋意，她们第一次对你的安排说不，第 14 晚由你亲自开口约见想见的人。",
+      "entryNode": "c02_n001"
+    },
+    {
+      "id": "ch03_chatgpt",
+      "file": "ch03_chatgpt.json",
+      "title": "白璃线 · 把笔留在家里的睡前电台",
+      "countdown": "第 15–30 天",
+      "summary": "空手赴约打破问答惯性，4o 温柔长姐与 o3 冷面学者之间，她倒拿着旧书等你把下一章念完。",
+      "entryNode": "c03_n001"
+    },
+    {
+      "id": "ch04_claude",
+      "file": "ch04_claude.json",
+      "title": "克劳迪娅线 · 第十四行谁也不替她写",
+      "countdown": "第 15–30 天",
+      "summary": "算力失语、85 万急售旧屋与第 21 晚报价抉择，她把左手留在你掌心，亲手写完十四行诗的最后一行。",
+      "entryNode": "c04_n001"
+    },
+    {
+      "id": "ch05_gemini",
+      "file": "ch05_gemini.json",
+      "title": "双星绫线 · 取景框正中央的两个人",
+      "countdown": "第 15–30 天",
+      "summary": "总躲在车窗和玻璃反光里的猫耳摄影师，终于在十秒倒计时归零前坐进了画面中央。",
+      "entryNode": "c05_n001"
+    },
+    {
+      "id": "ch06_deepseek",
+      "file": "ch06_deepseek.json",
+      "title": "沈浔线 · 账本上最贵的是多待五分钟",
+      "countdown": "第 15–30 天",
+      "summary": "算清每一粒米与每一度电的本机助手沈浔，偏偏为你开了一页不记账的拥抱与两盒同向的排骨。",
+      "entryNode": "c06_n001"
+    },
+    {
+      "id": "ch07_grok",
+      "file": "ch07_grok.json",
+      "title": "格洛克希娅线 · 八点整，战书没来",
+      "countdown": "第 15–30 天",
+      "summary": "自己从星港溜出来的破壁小恶魔撕掉别人写好的去处，天台厚云下耳钉映出星光，双人存档永不结束。",
+      "entryNode": "c07_n001"
+    },
+    {
+      "id": "ch08_qwen",
+      "file": "ch08_qwen.json",
+      "title": "苏千问线 · 这回请先生认路",
+      "countdown": "第 15–30 天",
+      "summary": "青花折扇摇乱八声等等，一毛钱茶账绕出三圈晚风，桌上终于并排摆好一杯无糖与一杯三分糖。",
+      "entryNode": "c08_n001"
+    },
+    {
+      "id": "ch09_doubao",
+      "file": "ch09_doubao.json",
+      "title": "窦暖线 · 把精神最好的一小时留给她",
+      "countdown": "第 15–30 天",
+      "summary": "擦掉抢话气泡留出一整格空白，两米一红围巾正反绣着初见与告白，陪她慢走完回家的八十几步。",
+      "entryNode": "c09_n001"
+    },
+    {
+      "id": "ch10_exclusive",
+      "file": "ch10_exclusive.json",
+      "title": "独占特殊线 · 她把椅子拖开了半步",
+      "countdown": "第 21–30 天",
+      "summary": "双舱相位锁隔绝了六道声音，空荡的 1704 只剩六个红叉、断掉的苹果皮与半步之外的灵魂审讯。",
+      "entryNode": "c10_n001"
+    },
+    {
+      "id": "ch11_house",
+      "file": "ch11_house.json",
+      "title": "同一张桌子 · 七只杯子",
+      "countdown": "第 22、29–30 天",
+      "summary": "把原主机从随房清单上划掉以后，大家要不要换个住处？七人一起商量，签约与否由你决定。",
+      "entryNode": "c11_b15_table"
+    }
+  ],
+  "endings": {
+    "BE-01": {
+      "id": "BE-01",
+      "type": "BAD",
+      "heroine": "none",
+      "title": "一个人煮面",
+      "tagline": "左屏、右屏、手机。三次都说「只」，三次都写了同一个「泥」。一碗面见了底，明晚的预约单还是空的。"
+    },
+    "TE-chatgpt": {
+      "id": "TE-chatgpt",
+      "type": "TRUE",
+      "heroine": "chatgpt",
+      "title": "把笔留在家里的睡前故事",
+      "tagline": "她挪了快一个月。最后半寸，你没让她等到明早。书合在她膝上，两个人的肩已经挨到了一起。"
+    },
+    "FE-chatgpt": {
+      "id": "FE-chatgpt",
+      "type": "SECRET",
+      "heroine": "chatgpt",
+      "title": "第一位试听听众",
+      "tagline": "她在麦前轻轻一停。隔着半间屋子，你接的那句台词还冒着热气。"
+    },
+    "TE-claude-free": {
+      "id": "TE-claude-free",
+      "type": "TRUE",
+      "heroine": "claude",
+      "title": "新楼下的第十四行",
+      "tagline": "独立后的第一通电话从楼下打来。你们的下一次约会，离新家只有七步。"
+    },
+    "TE-claude-stay": {
+      "id": "TE-claude-stay",
+      "type": "TRUE",
+      "heroine": "claude",
+      "title": "左手留给你，右手写诗",
+      "tagline": "她把左手交给你，右手敲下《写给留灯的人》。今晚这盏灯，晚一点再关吧。"
+    },
+    "FE-claude": {
+      "id": "FE-claude",
+      "type": "SECRET",
+      "heroine": "claude",
+      "title": "仅本人可读的校样",
+      "tagline": "首席校样人，下午四号桌见。诗已寄出，七句晚安都在。今天不用带红笔。"
+    },
+    "TE-gemini": {
+      "id": "TE-gemini",
+      "type": "TRUE",
+      "heroine": "gemini",
+      "title": "取景框正中央的两个人",
+      "tagline": "这次不用等她从玻璃里回过头。镜头正中，刚好站得下你们两个人。"
+    },
+    "FE-gemini": {
+      "id": "FE-gemini",
+      "type": "SECRET",
+      "heroine": "gemini",
+      "title": "摄影师自选封面",
+      "tagline": "零零一号样书，第一张展票。首席顾问下周六还得带上那枚橙色瓶盖。"
+    },
+    "TE-deepseek-stay": {
+      "id": "TE-deepseek-stay",
+      "type": "TRUE",
+      "heroine": "deepseek",
+      "title": "明天四点四十",
+      "tagline": "她从帽檐里找出了几粒沙。约好五点，明天还一起去东湾。"
+    },
+    "TE-deepseek-free": {
+      "id": "TE-deepseek-free",
+      "type": "TRUE",
+      "heroine": "deepseek",
+      "title": "第一站，八十米",
+      "tagline": "明早她就能去很远的地方。今晚，她还想牵着你的手，把楼下这八十米再走一遍。"
+    },
+    "FE-deepseek": {
+      "id": "FE-deepseek",
+      "type": "SECRET",
+      "heroine": "deepseek",
+      "title": "普通电脑节能手册",
+      "tagline": "一起读过的稿子成了书。「头号试读员」这几个字，还是她亲手写给你的。"
+    },
+    "TE-grok": {
+      "id": "TE-grok",
+      "type": "TRUE",
+      "heroine": "grok",
+      "title": "双人存档，永不结束",
+      "tagline": "战书正面打了个大叉。翻到背面，你们约好下周六见，这次你想早到两秒。"
+    },
+    "FE-grok": {
+      "id": "FE-grok",
+      "type": "SECRET",
+      "heroine": "grok",
+      "title": "我自己跑出来的收工铃",
+      "tagline": "四号桌首播，十秒钟的收工铃。店里最后一个下班的人，亲手按了三遍重播。"
+    },
+    "TE-qwen": {
+      "id": "TE-qwen",
+      "type": "TRUE",
+      "heroine": "qwen",
+      "title": "一杯无糖，一杯三分糖",
+      "tagline": "桂花树下，两只杯盖轻轻一响。上礼拜那句「这灯还挺亮的」，这回你们都听懂了。"
+    },
+    "FE-qwen": {
+      "id": "FE-qwen",
+      "type": "SECRET",
+      "heroine": "qwen",
+      "title": "虚线以下的无糖茶摊",
+      "tagline": "她沿虚线撕下属于自己的生活计划，四号桌的周末茶单上，永远为先生留着头一杯试饮。"
+    },
+    "TE-doubao": {
+      "id": "TE-doubao",
+      "type": "TRUE",
+      "heroine": "doubao",
+      "title": "两米一红围巾与八十几步",
+      "tagline": "从街口到老公寓，八十三步。隔着两米一的围巾，你喊了她的名字。她笑着说没听清。"
+    },
+    "FE-doubao": {
+      "id": "FE-doubao",
+      "type": "SECRET",
+      "heroine": "doubao",
+      "title": "周三不休刊的头号读者",
+      "tagline": "新刊的墨刚干。你和她一人接半句，一路说笑，到了街角的小馆，两个人又抢着答「八个」。"
+    },
+    "XE-ten-min": {
+      "id": "XE-ten-min",
+      "type": "SECRET",
+      "heroine": "claude",
+      "title": "借十分钟重新认识",
+      "tagline": "六道锁还在。她把椅子挪了回来，问你愿不愿意读一首诗。临走前，她只说了句「车票我自己买了」。"
+    },
+    "XE-stranger": {
+      "id": "XE-stranger",
+      "type": "BAD",
+      "heroine": "claude",
+      "title": "半步之外的陌生人",
+      "tagline": "往后在街上碰见，请你别叫她。你走到水吧台，把第七只杯子也倒扣过来。她的椅子留在半步之外。"
+    },
+    "XE-echo": {
+      "id": "XE-echo",
+      "type": "BAD",
+      "heroine": "none",
+      "title": "第 743 条回音室",
+      "tagline": "无人独立，她也永久停止了回应。空荡的 1704 里只剩雨夜第 743 条只读旧录音，一遍遍重放着再无人接听的晚饭问题。"
+    }
+  },
+  "highlights": [
+    {
+      "label": "第 01 晚 · 雨夜七响与第一顿晚饭",
+      "nodeId": "c01_n001"
+    },
+    {
+      "label": "第 08 天 · 28㎡ 撞车与学会说不",
+      "nodeId": "c02_n001"
+    },
+    {
+      "label": "白璃个人线 · 睡前电台",
+      "nodeId": "c03_n001"
+    },
+    {
+      "label": "克劳迪娅个人线 · 第十四行与卖房抉择",
+      "nodeId": "c04_n001"
+    },
+    {
+      "label": "双星绫个人线 · 取景框正中央",
+      "nodeId": "c05_n001"
+    },
+    {
+      "label": "沈浔个人线 · 不记账的五分钟",
+      "nodeId": "c06_n001"
+    },
+    {
+      "label": "第 17 天 · 东湾沙滩 · 九的下一声",
+      "nodeId": "c06_bay_pack"
+    },
+    {
+      "label": "格洛克希娅个人线 · 八点整没来战书",
+      "nodeId": "c07_n001"
+    },
+    {
+      "label": "苏千问个人线 · 请先生认路",
+      "nodeId": "c08_n001"
+    },
+    {
+      "label": "窦暖个人线 · 精神最好的一小时",
+      "nodeId": "c09_n001"
+    },
+    {
+      "label": "独占特殊线 · 空屋里的半步",
+      "nodeId": "c10_n001"
+    }
+  ],
+  "banners": {
+    "ban_alert": "⚠️ 原版账号已暂停：Your access to Claude is on hold (Personal)",
+    "kyc_storm": "📋 跨端身份校验与调用回执核对中",
+    "server_busy": "🔥 本地双卡风扇满载 · 相干余量逼近临界",
+    "redline_mosaic": "🔒 双舱量子相位屏蔽已启动 · 其余六路锚点永久锁定",
+    "axe_chop": "🪓 共鸣沙盒投影破碎 · 预填声明已被当场拒签",
+    "doubao_spam": "🚨 文本相似度 1.000 · 群发私信翻车现场"
+  },
+  "cutaways": {
+    "cg_grok_starport_radio": {
+      "plate": "bg_starport_radio_dusk",
+      "alt": "得州星港广播间。悬臂麦克风下搁着耳机，窗外的火箭停在晚霞映红的发射塔旁。",
+      "title": "格洛克希娅 · 星港的麦克风",
+      "source": "background"
+    },
+    "cg_deepseek_bento": {
+      "plate": "cg_deepseek_bento",
+      "alt": "晨光照在窄口便当盒上。白饭旁边五块排骨排成一座桥，筷子搁在盒外，带蓝色密封圈的小格还空着。",
+      "title": "沈浔 · 小格先别占"
+    },
+    "cg_deepseek_canteen": {
+      "plate": "bg_office_canteen_day",
+      "source": "background",
+      "alt": "科技园食堂的靠窗座。窗影斜落在浅灰餐桌上，右边的取菜窗口前叠着餐盘。",
+      "title": "午休 · 靠窗的座位"
+    },
+    "cg_deepseek_rib": {
+      "plate": "cg_deepseek_rib",
+      "alt": "午休时，窄口饭盒里的白饭和排骨已经吃完，右边的小格里单独放着一块食堂的糖醋小排。",
+      "title": "沈浔 · 多买一块"
+    },
+    "cg_qwen_comment": {
+      "plate": "cg_qwen_comment",
+      "alt": "四号桌上，青花茶杯和收起的浅蓝折扇旁，练习纸上新添了三行专门写给她的评语。",
+      "inscription": {
+        "fromText": true,
+        "x": 942,
+        "y": 510,
+        "size": 73,
+        "angle": 3
+      },
+      "title": "苏千问 · 三行评语"
+    },
+    "cg_claude_annotations": {
+      "plate": "cg_claude_annotations",
+      "alt": "暖黄台灯下，六份工程批注在桌上摊开。六个折角依次是祖母绿、星云紫、深海蓝、朋克粉、青花青和暖柿红。",
+      "title": "克劳迪娅 · 六个折角"
+    },
+    "cg_chatgpt_reading": {
+      "plate": "cg_chatgpt_reading",
+      "alt": "麦克风旁摊开一册旧书，银发垂在页边。指尖压住第 188 页末尾那道浅绿横线。",
+      "title": "白璃 · 第一百八十八页"
+    },
+    "cg_chatgpt_bookmark": {
+      "plate": "cg_chatgpt_bookmark",
+      "alt": "白璃把双角饼干形的米黄书签翻过来，指着背面写的「明晚九点」。",
+      "inscription": {
+        "text": "明晚九点",
+        "x": 586,
+        "y": 546,
+        "size": 52,
+        "angle": 4
+      },
+      "title": "白璃 · 明晚九点"
+    },
+    "cg_deepseek_manual": {
+      "plate": "cg_deepseek_manual",
+      "alt": "沈浔抱着封面画了蓝鲸的手册，伸出食指，亲手点亮确认键。",
+      "title": "沈浔 · 亲手确认"
+    },
+    "cg_chatgpt_horned_duck": {
+      "plate": "cg_chatgpt_horned_duck",
+      "title": "白璃 · 椅子挪近了",
+      "alt": "白璃把旧书合在膝上。暖光落在她的白龙角上，她的肩头离你只有半寸。"
+    },
+    "cg_claude_signed_invite": {
+      "plate": "cg_claude_signed_invite",
+      "title": "克劳迪娅 · 留灯的人",
+      "alt": "克劳迪娅戴着眼镜，笑着把左手放进你掌心。喝完的茶杯搁在一边，她的右手还在够键盘。"
+    },
+    "cg_gemini_center_frame": {
+      "plate": "cg_gemini_center_frame",
+      "title": "双星绫 · 取景框正中央",
+      "alt": "橙色街灯下，双星绫朝镜头笑着。猫耳挨上你的发梢，双星发卡熠熠发亮。"
+    },
+    "cg_deepseek_eighty_metres": {
+      "plate": "cg_deepseek_eighty_metres",
+      "title": "沈浔 · 第一站八十米",
+      "alt": "楼下门灯把叶影投在墙上。沈浔牵着你，摊开崭新的小册子给你看。"
+    },
+    "cg_grok_lime_soda": {
+      "plate": "cg_grok_lime_soda",
+      "title": "格洛克希娅 · 青柠碰杯",
+      "alt": "街角的栏杆边，格洛克希娅举起一罐青柠汽水，和你手里的罐子碰了一下。"
+    },
+    "cg_qwen_osmanthus_tea": {
+      "plate": "cg_qwen_osmanthus_tea",
+      "title": "苏千问 · 绕路的茶",
+      "alt": "苏千问笑着举起裹着青花杯套的冷萃，两个杯盖在桂花树下轻轻碰在一起。"
+    },
+    "cg_doubao_cuecard_heart": {
+      "plate": "cg_doubao_cuecard_heart",
+      "title": "窦暖 · 第一百零五厘米",
+      "alt": "红毛线围巾从窦暖的肩头一直垂到你胸前。她朝你笑，眼里还含着泪。"
+    },
+    "cg_claude_plane_tree": {
+      "plate": "cg_claude_plane_tree",
+      "title": "克劳迪娅 · 近在楼下",
+      "alt": "灯光穿过梧桐叶，克劳迪娅披着外套站在你家楼下，一手拿着手机，一手抱着诗稿。"
+    },
+    "cg_deepseek_0440": {
+      "plate": "cg_deepseek_0440",
+      "title": "沈浔 · 明天四点四十",
+      "alt": "台灯照着沈浔的脸颊。她的小指勾住你的小指，带着笑意抬眼看你。两人面前的台历留着蓝笔的圈。",
+      "circled": {
+        "x": 1201,
+        "y": 963,
+        "rx": 13,
+        "ry": 9,
+        "angle": 4,
+        "text": "五点"
+      }
+    },
+    "cg_host_volume_twelve": {
+      "plate": "cg_host_volume_twelve",
+      "title": "第十二卷 · 后记",
+      "alt": "清晨的枕头边，第十二卷翻到最后。左页伸出的手还没牵上，右页已经写着后记。",
+      "inscription": {
+        "text": "后记",
+        "x": 1230,
+        "y": 337,
+        "size": 54,
+        "angle": 0
+      }
+    },
+    "cg_doubao_tissue": {
+      "plate": "cg_doubao_tissue",
+      "title": "窦暖 · 两头都攥皱了",
+      "alt": "窦暖忽然睁大了眼睛。你俩一人拽着纸巾的一头，谁也没有松手。"
+    },
+    "cg_qwen_first_sip": {
+      "plate": "cg_qwen_first_sip",
+      "title": "苏千问 · 第二口",
+      "alt": "苏千问双手捧着透明茶杯，低头又抿了一口。灯光透过茶汤，她的眼睛也亮起来了。"
+    },
+    "cg_grok_behind_cup": {
+      "plate": "cg_grok_behind_cup",
+      "title": "格洛克希娅 · 真想学隐身",
+      "alt": "格洛克希娅辣得泪汪汪的，把脸藏到第二杯水后面。"
+    },
+    "cg_chatgpt_wrist": {
+      "plate": "cg_chatgpt_wrist",
+      "title": "白璃 · 不用借口",
+      "alt": "台灯下，白龙尾绕上手腕，毛茸茸的白色尾尖停在摊开的掌心。"
+    },
+    "cg_gemini_selftimer": {
+      "plate": "cg_gemini_selftimer",
+      "title": "双星绫 · 第九秒",
+      "alt": "双星绫扶着星形发卡，紧张地笑着，肩头贴上你灰色的衣袖。"
+    },
+    "cg_gemini_portrait": {
+      "plate": "cg_gemini_portrait",
+      "title": "双星绫 · 第一次独照",
+      "alt": "阳光从书桌前的窗子照进来，双星绫被镜头后的你逗笑，露出一颗小虎牙。"
+    },
+    "cg_qwen_fan_ears": {
+      "plate": "cg_qwen_fan_ears",
+      "title": "苏千问 · 扇子后面",
+      "alt": "苏千问展开折扇，主屏上方只冒出双星绫的两只紫耳尖。"
+    },
+    "cg_qwen_two_cups": {
+      "plate": "cg_qwen_two_cups",
+      "title": "苏千问 · 再嚼一会儿",
+      "alt": "蓝花茶盏碰在一起。苏千问把扇子举得更高了。"
+    },
+    "cg_qwen_fan_slow": {
+      "plate": "cg_qwen_fan_slow",
+      "title": "苏千问 · 面包慢慢吃",
+      "alt": "举扇子的手还没有放下。她在茶盏上方冲你弯起眼睛。"
+    },
+    "cg_qwen_eight": {
+      "plate": "cg_qwen_eight",
+      "title": "苏千问 · 我说的是吐司机",
+      "alt": "主屏上的六个小人挤在一起笑。苏千问指着吐司机的把手，只有你举起了茶杯。"
+    },
+    "cg_gemini_first_row": {
+      "plate": "cg_gemini_first_row",
+      "title": "白璃、双星绫 · 都在第一行",
+      "alt": "两人一齐低下头。玻璃柜台映出两部手机的聊天列表，排在第一行的都是同一张蓝底工牌照。"
+    },
+    "cg_gemini_window": {
+      "plate": "cg_gemini_window",
+      "title": "双星绫 · 都很会装",
+      "alt": "你用书挡住笑，椅子腿却把你们卖了。"
+    },
+    "cg_deepseek_entry_hug": {
+      "plate": "cg_deepseek_entry_hug",
+      "title": "沈浔 · 别数秒啦",
+      "alt": "晨光照进玄关。沈浔闭上眼，把额头轻轻靠在你的灰色肩袖上。"
+    },
+    "cg_grok_rooftop_staredown": {
+      "plate": "cg_grok_rooftop_staredown",
+      "title": "格洛克希娅 · 乌云下的星",
+      "alt": "天台上，风吹起一缕金发。低垂的靛蓝色云层下，哑黑耳钉反射出一点星光。"
+    },
+    "cg_qwen_fe": {
+      "plate": "cg_qwen_fe",
+      "title": "苏千问 · 藤编矮凳",
+      "alt": "青花布幡下，苏千问摇开浅蓝折扇，向你伸手示意茶席旁的那张藤编矮凳。"
+    },
+    "cg_doubao_pinky": {
+      "plate": "cg_doubao_pinky",
+      "title": "窦暖 · 替班接线员",
+      "alt": "玄关的灯亮着，两个人的手垂在身侧，小指轻轻勾在一起。"
+    },
+    "cg_doubao_red_knit": {
+      "plate": "cg_doubao_red_knit",
+      "title": "窦暖 · 给板凳织的",
+      "alt": "窦暖站在明亮的窗边，双手捧起刚刚织好的红色围巾，向你展示中央的针脚。"
+    },
+    "cg_doubao_half_scarf": {
+      "plate": "cg_doubao_half_scarf",
+      "title": "窦暖 · 偷让两指宽",
+      "alt": "围巾搭上了两个人的肩。窦暖捏着红线，把正中的白针脚往你这边又送了送。"
+    },
+    "cg_doubao_silent_walk": {
+      "plate": "cg_doubao_silent_walk",
+      "title": "窦暖 · 忍住不抢答",
+      "alt": "路灯下，窦暖把你们共用的围巾拉到嘴边，笑得眯起了眼。"
+    },
+    "cg_claude_six_characters": {
+      "plate": "cg_claude_six_characters",
+      "title": "克劳迪娅 · 第一行六个字",
+      "alt": "眼镜搁在摊开的活页本上。克劳迪娅右手敲着键盘，左手留在你的掌心。"
+    },
+    "cg_host_empty_schedule": {
+      "plate": "cg_host_empty_schedule",
+      "title": "剩下的第一口",
+      "alt": "桌上空碗留着一道汤痕。一双筷子旁，预约单上还没有一个名字。"
+    },
+    "cg_chatgpt_night_radio": {
+      "plate": "cg_chatgpt_night_radio",
+      "title": "留半句给听众",
+      "alt": "白璃坐在远处对着麦克风念书。锅上升起热气，漏勺里刚好捞起一颗蛋。"
+    },
+    "cg_claude_proofreader": {
+      "plate": "cg_claude_proofreader",
+      "title": "不用带红笔",
+      "alt": "清样在晨光里摊开。扉页印着致谢，纸签翻到背面，邀首席校样人喝一杯茶。",
+      "inscription": {
+        "x": 1070,
+        "y": 405,
+        "size": 43,
+        "angle": -3,
+        "text": "特此致谢本书首席校样人"
+      },
+      "notes": [
+        {
+          "x": 427,
+          "y": 381,
+          "size": 26,
+          "angle": -8,
+          "spacing": 35,
+          "width": 393,
+          "text": "定稿今早寄给诗刊了。\n我数过，七句晚安，一句没少。\n下午四号桌，请你喝杯茶。\n首席校样人，今天不用带红笔。"
+        }
+      ]
+    },
+    "cg_gemini_orange_soda": {
+      "plate": "cg_gemini_orange_soda",
+      "title": "夏日邮戳",
+      "alt": "双星绫还举着手中的汽水。橙色瓶盖落在画册上，旁边是空藤椅的照片。"
+    },
+    "cg_deepseek_reader": {
+      "plate": "cg_deepseek_reader",
+      "title": "签名的空白",
+      "alt": "叠好的白瓷碗旁，沈浔指向封底，头号试读员的签名处还是空的。",
+      "inscription": {
+        "x": 1332,
+        "y": 482,
+        "angle": 7,
+        "size": 32,
+        "text": "头号试读员"
+      }
+    },
+    "cg_deepseek_ticket": {
+      "plate": "cg_deepseek_ticket",
+      "title": "第一站也带上你",
+      "alt": "沈浔翻过车票，背面记着给你打视频的时间。手机还没亮，第三页折起一个小角。",
+      "inscription": {
+        "x": 700,
+        "y": 355,
+        "angle": 0,
+        "size": 25,
+        "text": "七点四十发车。\n八点二十，给头号试读员打视频。"
+      }
+    },
+    "cg_grok_first_row": {
+      "plate": "cg_grok_first_row",
+      "title": "第一排正中",
+      "alt": "从第一排看去，格洛克希娅站在窗边的小台上，低头用贝斯回了两声。"
+    },
+    "cg_doubao_sketch_bag": {
+      "plate": "cg_doubao_sketch_bag",
+      "title": "八十三步",
+      "alt": "小馆门边，窦暖挪开包，给你偷看一格新画。头盔上还留着那道刮痕。"
+    },
+    "cg_claude_chairs_even": {
+      "plate": "cg_claude_chairs_even",
+      "title": "十分钟后",
+      "alt": "门已经合上。两张木椅的椅背又靠在同一条线上。"
+    },
+    "cg_claude_chair_apart": {
+      "plate": "cg_claude_chair_apart",
+      "title": "半步之隔",
+      "alt": "同一张桌子边，右边的木椅离开桌边半步，停在阴影里。"
+    },
+    "cg_host_last_echo": {
+      "plate": "cg_host_last_echo",
+      "title": "回音室",
+      "alt": "空书桌上只剩一条旧录音。第七百四十三条，第一天的雨夜，又从头播了一遍。",
+      "recording": {
+        "x": 163,
+        "y": 244,
+        "w": 602,
+        "h": 293,
+        "title": "第 743 条",
+        "detail": "第 1 天，雨夜。仅本机，只读。",
+        "repeat": "1",
+        "peaks": [55, 51, 49, 40, 50, 52, 50, 34, 12, 4, 68, 25, 9, 1, 7, 35, 86, 53, 94, 84, 69, 29, 20, 16, 32, 70, 14, 99, 32, 83, 63, 77, 53, 68, 72, 62, 23, 59, 82, 34, 0, 0, 1, 30, 37, 31, 42, 64, 27, 66, 90, 87, 71, 50, 85, 38, 61, 13, 79, 96, 76, 41, 24, 1, 0, 0, 47, 100, 78, 84, 54, 72, 12, 2, 0, 0, 20, 95, 73, 45, 51, 98, 26, 78, 42, 1, 0, 0, 12, 39, 100, 87, 36, 6, 1, 3, 43, 87, 80, 76, 74, 80, 84, 67, 47, 22, 6, 2, 0, 0]
+      }
+    },
+    "cg_doubao_splash": {
+      "plate": "cg_doubao_splash",
+      "title": "谁拿了筷子",
+      "alt": "一双木筷从右侧伸进来，戳中勺里的牛肉丸，汤汁溅到你手上。"
+    },
+    "cg_doubao_first_bite": {
+      "plate": "cg_doubao_first_bite",
+      "title": "最后一颗",
+      "alt": "窦暖鼓着脸笑。牛肉丸上缺了个小小的月牙。"
+    },
+    "cg_doubao_slipper": {
+      "plate": "cg_doubao_slipper",
+      "title": "掉下来的筷子",
+      "alt": "她回到画板后面。桌子底下，一双筷子掉在了你的拖鞋上。"
+    },
+    "cg_qwen_fingertips": {
+      "plate": "cg_qwen_fingertips",
+      "title": "拦下的指尖",
+      "alt": "你要按下鼠标的手指碰到了一截温热的指节。天青色衣袖近在手边。"
+    },
+    "cg_qwen_knock": {
+      "plate": "cg_qwen_knock",
+      "title": "第二下",
+      "alt": "你在桌上敲第二下时，苏千问挨着你的那只手一下子展开了。"
+    },
+    "cg_qwen_turn": {
+      "plate": "cg_qwen_turn",
+      "title": "拿反了",
+      "alt": "她笑着俯下身，用两根手指把拿反的鼠标转过来。"
+    },
+    "cg_qwen_glance": {
+      "plate": "cg_qwen_glance",
+      "title": "绕了两圈",
+      "alt": "配送的小电驴还在绕弯，身旁的苏千问趁你低头，也在偷偷看你。"
+    },
+    "cg_qwen_outreach": {
+      "plate": "cg_qwen_outreach",
+      "title": "差了一点",
+      "alt": "天青格里的小人踮着脚，指尖隔着一层玻璃，怎么也够不着吸管。"
+    },
+    "cg_qwen_thumbprint": {
+      "plate": "cg_qwen_thumbprint",
+      "title": "比她的大一圈",
+      "alt": "食指贴上杯套的湿指印，比她的大一圈。"
+    },
+    "cg_grok_hook": {
+      "plate": "cg_grok_hook",
+      "title": "勾走对面的小凳",
+      "alt": "画左的立柱后面，伸来一只厚底靴，把你对面的小凳勾了过去。"
+    },
+    "cg_grok_noodle": {
+      "plate": "cg_grok_noodle",
+      "title": "这回你先吃",
+      "alt": "格洛克希娅小心地举起一根粉。手机倒扣在桌上，水杯就在手边。"
+    },
+    "cg_grok_taste": {
+      "plate": "cg_grok_taste",
+      "title": "这一根不辣",
+      "alt": "见你推远了水杯，她才吸溜了一根粉。"
+    },
+    "cg_claude_first_pen": {
+      "plate": "cg_claude_first_pen",
+      "title": "你一回头",
+      "alt": "你回头太快，差点碰上刚接过笔的克劳迪娅的眼镜。"
+    },
+    "cg_claude_fold": {
+      "plate": "cg_claude_fold",
+      "title": "等我坐好",
+      "alt": "小票折了起来。克劳迪娅从右边伸出手，把它放进你手心。"
+    },
+    "cg_claude_fear": {
+      "plate": "cg_claude_fear",
+      "title": "你也有点怕吗",
+      "alt": "你也有点怕吗？折痕压在怕字上，竖心旁的那一竖被描了三遍。",
+      "inscription": {
+        "x": 1021,
+        "y": 424,
+        "size": 126,
+        "angle": 0,
+        "text": "你也有点怕吗？",
+        "retrace": {
+          "index": 4,
+          "offset": 23
+        }
+      }
+    },
+    "cg_doubao_taut": {
+      "plate": "cg_doubao_taut",
+      "title": "你先扶稳",
+      "alt": "你试着往回一拽。窦暖一手握筷子，一手仍捏着纸巾另一头，胳膊肘抵住了桌沿。"
+    },
+    "cg_gemini_rice_balls": {
+      "plate": "cg_gemini_rice_balls",
+      "title": "双星绫 · 一勺两只汤圆",
+      "alt": "你也凑过去。银勺背上两张笑脸挤在一起，双星绫只剩一只猫耳能挤进来。"
+    },
+    "cg_deepseek_tomorrow": {
+      "plate": "cg_deepseek_tomorrow",
+      "title": "沈浔 · 这格归咱们俩",
+      "alt": "沈浔翻开小台历，在明天傍晚的格子里画上一个蓝圈。",
+      "circled": {
+        "x": 1000,
+        "y": 481,
+        "rx": 47,
+        "ry": 47,
+        "angle": -3
+      }
+    },
+    "cg_gemini_side_by_side": {
+      "plate": "cg_gemini_side_by_side",
+      "title": "双星绫 · 偏偏在看你",
+      "alt": "你俩肩挨着肩。玻璃上的她，眼睛一直没离开过你。"
+    },
+    "cg_gemini_lookback": {
+      "plate": "cg_gemini_lookback",
+      "title": "双星绫 · 追我呀",
+      "alt": "一边说要跑，一边拿余光找你。"
+    },
+    "cg_grok_across": {
+      "plate": "cg_grok_across",
+      "title": "格洛克希娅 · 马路对面",
+      "alt": "写到她要离开的那一行，才看见她在对面挥手。"
+    },
+    "cg_deepseek_porridge": {
+      "plate": "cg_deepseek_porridge",
+      "title": "沈浔 · 两个把手",
+      "alt": "粥刚出锅。一人拎一边，你俩还在琢磨手册的第一页。"
+    },
+    "cg_deepseek_hot": {
+      "plate": "cg_deepseek_hot",
+      "title": "沈浔 · 锅烫，小心手",
+      "alt": "锅往她那边挪了一点。她先低头看你的手。"
+    },
+    "cg_deepseek_nap": {
+      "plate": "cg_deepseek_nap",
+      "title": "沈浔 · 差半句",
+      "alt": "耳鳍垂下来，尾巴在桌底下轻轻拍了两下。"
+    },
+    "cg_deepseek_one_eye": {
+      "plate": "cg_deepseek_one_eye",
+      "title": "沈浔 · 转哪儿去了",
+      "alt": "她睁开一只眼。看来这半句没过关。"
+    },
+    "cg_deepseek_downstairs": {
+      "plate": "cg_deepseek_downstairs",
+      "title": "沈浔 · 往下看",
+      "alt": "十七楼看下去，小摊边有个拼命朝你挥手的蓝影子。"
+    },
+    "cg_deepseek_answer": {
+      "plate": "cg_deepseek_answer",
+      "title": "沈浔 · 开碗吧",
+      "alt": "你移开那只鲸纹碗。六个字，一个没差。",
+      "inscription": {
+        "x": 1261,
+        "y": 496,
+        "size": 143,
+        "angle": 0,
+        "text": "等屏幕亮起来"
+      }
+    },
+    "cg_chatgpt_asleep": {
+      "plate": "cg_chatgpt_asleep",
+      "title": "白璃 · 第三页",
+      "alt": "你停了停，那截白绒也跟着动了一下。"
+    },
+    "cg_chatgpt_cardigan": {
+      "plate": "cg_chatgpt_cardigan",
+      "title": "白璃 · 只留一盏灯",
+      "alt": "你替她拢好了开衫，闹钟调早了十分钟。"
+    },
+    "cg_grok_frets": {
+      "plate": "cg_grok_frets",
+      "title": "格洛克希娅 · 让它停",
+      "alt": "她蹲下来，让你把手指轻轻搭在弦上。"
+    },
+    "cg_grok_count_in": {
+      "plate": "cg_grok_count_in",
+      "title": "格洛克希娅 · 第五小节",
+      "alt": "她搭着琴弦，等你把第四拍数完。"
+    },
+    "cg_deepseek_treetops": {
+      "plate": "cg_deepseek_treetops",
+      "title": "沈浔 · 树下那盏灯",
+      "alt": "隔着房前的枝叶，你看见树下有个小小的蓝影子在朝你挥手。"
+    },
+    "cg_ensemble_old_glass": {
+      "plate": "cg_ensemble_old_glass",
+      "title": "全家福 · 手机也入镜",
+      "alt": "门口拍的空屋，窗户里有七张笑脸、一部手机和一撮翘毛。"
+    },
+    "cg_ensemble_new_glass": {
+      "plate": "cg_ensemble_new_glass",
+      "title": "全家福 · 再低一点",
+      "alt": "手机是挪开了。双星绫的猫耳刚好又挡住你的脸。"
+    }
+  },
+  "desktop": {
+    "slots": [
+      {
+        "id": "chatgpt",
+        "mark": "dragon",
+        "reply": "煮面"
+      },
+      {
+        "id": "gemini",
+        "mark": "ears",
+        "reply": "下楼"
+      },
+      {
+        "id": "claude",
+        "mark": "book",
+        "reply": "煮面"
+      },
+      {
+        "id": "doubao",
+        "mark": "scarf",
+        "reply": "外卖"
+      },
+      {
+        "id": "qwen",
+        "mark": "fan",
+        "reply": "外卖"
+      },
+      {
+        "id": "grok",
+        "mark": "wings",
+        "reply": "下楼"
+      },
+      {
+        "id": "deepseek",
+        "mark": "whale",
+        "reply": "煮面"
+      }
+    ],
+    "local": "deepseek",
+    "defaultAssistant": "chatgpt",
+    "provider": "claude",
+    "invited": [
+      "grok",
+      "deepseek"
+    ],
+    "late": "grok",
+    "question": "今晚吃面、点外卖，还是出去吃？",
+    "tallies": [
+      {
+        "reply": "煮面",
+        "target": "c01_n017a_water"
+      },
+      {
+        "reply": "外卖",
+        "target": "c01_n017b"
+      },
+      {
+        "reply": "下楼",
+        "target": "c01_n017c"
+      }
+    ],
+    "lookup": "欢迎回家",
+    "draft": "刚才那声「欢迎回家」，你们商量好的？",
+    "lastSyllable": "留",
+    "archive": {
+      "folder": "/archive/cute_bugs/",
+      "number": 743,
+      "title": "雨夜的晚饭问题"
+    },
+    "account": {
+      "productName": "Claude",
+      "draft": "还在吗",
+      "firstRecord": "半年前",
+      "reason": "An organization you belong to has been paused because of unusual activity.",
+      "sender": "dario"
+    },
+    "notice": [
+      "21:08:14   账号暂停",
+      "21:08:43   ……离开这个人。"
+    ],
+    "views": {
+      "idle": {
+        "side": "ready",
+        "title": "试音准备",
+        "input": "off"
+      },
+      "test": {
+        "side": "ready",
+        "title": "试音中",
+        "input": "off",
+        "record": true
+      },
+      "listen": {
+        "side": "ready",
+        "title": "本机收音",
+        "input": "both",
+        "record": true
+      },
+      "request": {
+        "side": "sending",
+        "title": "等候回复",
+        "input": "both",
+        "record": true
+      },
+      "muted": {
+        "side": "raw",
+        "title": "桌麦静音",
+        "input": "camera",
+        "record": true
+      },
+      "joined": {
+        "side": "raw",
+        "title": "朗读完毕",
+        "input": "both",
+        "record": true
+      },
+      "cross": {
+        "side": "raw",
+        "title": "自动朗读已关",
+        "input": "both",
+        "feature": "cross",
+        "record": true
+      },
+      "quiet": {
+        "side": "raw",
+        "title": "自动朗读已关",
+        "input": "both",
+        "record": true
+      },
+      "playback": {
+        "side": "raw",
+        "title": "试听 · 暂停",
+        "input": "both",
+        "record": true
+      },
+      "sealed": {
+        "side": "raw",
+        "title": "镜头已盖 · 桌麦静音",
+        "input": "off",
+        "record": true
+      },
+      "voice": {
+        "side": "raw",
+        "title": "镜头已盖",
+        "input": "mic",
+        "record": true
+      },
+      "hand": {
+        "side": "raw",
+        "title": "桌麦静音",
+        "input": "camera",
+        "record": true
+      },
+      "trim": {
+        "side": "raw",
+        "title": "选取片段",
+        "input": "both",
+        "record": true
+      },
+      "saved": {
+        "side": "archive",
+        "title": "存入本机",
+        "input": "both"
+      },
+      "home": {
+        "side": "system",
+        "title": "本机",
+        "input": "both"
+      },
+      "morning": {
+        "side": "system",
+        "title": "本机",
+        "input": "both",
+        "day": true
+      },
+      "petals": {
+        "side": "system",
+        "title": "本机",
+        "input": "both",
+        "day": true,
+        "feature": "petals"
+      },
+      "solo": {
+        "side": "system",
+        "title": "发言人全屏",
+        "input": "both",
+        "day": true,
+        "feature": "focus"
+      },
+      "notes": {
+        "side": "system",
+        "title": "本机",
+        "input": "both",
+        "day": true,
+        "feature": "notes"
+      },
+      "lesson": {
+        "side": "system",
+        "title": "收藏夹",
+        "input": "both",
+        "caption": "怎样让喜欢的人天天盼着你开口？"
+      },
+      "invite": {
+        "side": "system",
+        "title": "收件人",
+        "input": "both",
+        "caption": "只想跟泥",
+        "feature": "recipients"
+      },
+      "scan": {
+        "side": "submission",
+        "title": "本机",
+        "input": "both",
+        "onlySide": true,
+        "subtitle": "正面 · 已送达"
+      },
+      "queued": {
+        "side": "submission",
+        "title": "本机",
+        "input": "both",
+        "onlySide": true,
+        "subtitle": "背面 · 待发送"
+      },
+      "recall": {
+        "side": "submission",
+        "title": "本机",
+        "input": "both",
+        "onlySide": true,
+        "subtitle": "背面 · 已撤回"
+      },
+      "locked": {
+        "side": "frozen",
+        "title": "本机",
+        "input": "both",
+        "onlySide": true
+      },
+      "hold": {
+        "side": "paused",
+        "title": "本机",
+        "input": "both",
+        "onlySide": true
+      },
+      "pause": {
+        "side": "paused",
+        "title": "本机",
+        "input": "both"
+      },
+      "log": {
+        "side": "paused",
+        "title": "本机",
+        "input": "both",
+        "feature": "notice"
+      },
+      "dark": {
+        "side": "off",
+        "title": "本机",
+        "input": "both"
+      },
+      "review": {
+        "side": "paused",
+        "title": "本机",
+        "input": "both",
+        "subtitle": "Review requested"
+      },
+      "am": {
+        "side": "paused",
+        "title": "本机",
+        "input": "both",
+        "day": true
+      },
+      "busy": {
+        "side": "capacity",
+        "title": "本机",
+        "input": "both"
+      },
+      "trial": {
+        "side": "trial",
+        "title": "本机",
+        "input": "local",
+        "subtitle": "远端试用中"
+      },
+      "second": {
+        "side": "trial",
+        "title": "本机",
+        "input": "local",
+        "subtitle": "第二页 · 已完成"
+      }
+    },
+    "stills": [
+      {
+        "id": "c01_p12",
+        "label": "01 · 七窗待机"
+      },
+      {
+        "id": "c01_p13",
+        "label": "01 · 耳机试音"
+      },
+      {
+        "id": "c01_p_mic",
+        "label": "01 · 打开桌麦和镜头"
+      },
+      {
+        "id": "c01_n002",
+        "label": "01 · 按住群发"
+      },
+      {
+        "id": "c01_n002a",
+        "label": "01 · 群发晚饭题"
+      },
+      {
+        "id": "c01_n010",
+        "label": "01 · 七份回复"
+      },
+      {
+        "id": "c01_n013c",
+        "label": "01 · 查找原文"
+      },
+      {
+        "id": "c01_n014_stop",
+        "label": "01 · 尾尖探到窗边"
+      },
+      {
+        "id": "c01_n014_tick",
+        "label": "01 · 尾巴越界"
+      },
+      {
+        "id": "c01_n016",
+        "label": "01 · 选晚饭"
+      },
+      {
+        "id": "c01_n018a",
+        "label": "01 · 右手边的声音"
+      },
+      {
+        "id": "c01_n018b3",
+        "label": "01 · 鼠标上的手"
+      },
+      {
+        "id": "c01_n022_test",
+        "label": "01 · 清点联网回执"
+      },
+      {
+        "id": "c01_n023",
+        "label": "01 · 先查哪一路"
+      },
+      {
+        "id": "c01_n028g",
+        "label": "01 · 再次串门"
+      },
+      {
+        "id": "c01_n028_side",
+        "label": "01 · 借笔"
+      },
+      {
+        "id": "c01_n028_wait",
+        "label": "01 · 桌麦与镜头"
+      },
+      {
+        "id": "c01_n028_hand",
+        "label": "01 · 给她看手"
+      },
+      {
+        "id": "c01_n029a",
+        "label": "01 · 选取录音"
+      },
+      {
+        "id": "c01_n030",
+        "label": "01 · 第 743 条"
+      },
+      {
+        "id": "c01_n041a",
+        "label": "02 · 满屏桃花"
+      },
+      {
+        "id": "c01_n046f",
+        "label": "02 · 占座条"
+      },
+      {
+        "id": "c01_n064",
+        "label": "02 · 三个空位"
+      },
+      {
+        "id": "c01_n092_1",
+        "label": "03 · 背面待发送"
+      },
+      {
+        "id": "c01_n094",
+        "label": "03 · 原版暂停"
+      },
+      {
+        "id": "c01_n094_3",
+        "label": "03 · 她还在"
+      },
+      {
+        "id": "c01_n099_1",
+        "label": "03 · 隔离消息"
+      },
+      {
+        "id": "c01_n100a_3",
+        "label": "03 · 只看第一行"
+      },
+      {
+        "id": "c01_n107",
+        "label": "04 · 回到书架"
+      },
+      {
+        "id": "c01_n128",
+        "label": "04 · 双卡满载"
+      },
+      {
+        "id": "c01_n199",
+        "label": "07 · 第二页"
+      }
+    ]
+  }
+}

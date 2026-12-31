@@ -1,0 +1,1805 @@
+{
+  "chapterId": "ch11_house",
+  "title": "同一张桌子 · 七只杯子",
+  "nodes": [
+    {
+      "id": "c11_b15_table",
+      "speaker": "narrator",
+      "text": "你把笔递到每个人手边。为了摊开账本，七只杯子挪了一圈。最后一只在「家」字上留下个水印。\n「先说我的吧。」你在手机上找到了跟中介的聊天记录。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_house_listed",
+            "flag_c02_viewed",
+            "flag_house_priced"
+          ],
+          "next": "c11_b15_map"
+        },
+        {
+          "flags": [
+            "flag_house_listed",
+            "flag_c02_viewed"
+          ],
+          "next": "c11_b15_no_price"
+        },
+        {
+          "flags": [
+            "flag_house_listed"
+          ],
+          "next": "c11_b15_no_visit"
+        }
+      ],
+      "next": "c11_b15_no_list",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      }
+    },
+    {
+      "id": "c11_b15_no_list",
+      "speaker": "player",
+      "text": "你们看，最后一条还是中介问我挂不挂。我当时说不挂，今晚自然也没买家可等。\n（我把手机扣下。）明早开始，咱们分着读吧。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_hold"
+    },
+    {
+      "id": "c11_b15_no_visit",
+      "speaker": "player",
+      "text": "那个星期天，我跟中介说了，不约看房。下一批人，钱最快也得下个月才能到。\n{{claude}}，你看这样回行吗？\n（我打了句「先撤下来吧」，还没发。）",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_withdraw",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b15_withdraw",
+      "speaker": "claude",
+      "text": "撤吧。等人来看房那几天，连杯子我都不敢往桌上放了。",
+      "next": "c11_b15_send",
+      "location": "1704 室 · 暖灯桌边",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b15_send",
+      "speaker": "player",
+      "text": "好。（等她点完头，我按下发送。）",
+      "next": "c11_b15_hold",
+      "location": "1704 室 · 暖灯桌边",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b15_no_price",
+      "speaker": "player",
+      "text": "上周一，我回的是「不用留了，谢谢」。没留全款买家，还贷的账也没往下算。\n（我拨给中介。）是我，1704。麻烦您把房子撤下来吧。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_hold"
+    },
+    {
+      "id": "c11_b15_map",
+      "speaker": "narrator",
+      "text": "「到今晚回话。」你把中介那条消息念完，翻过划掉了「主机随房」的清单。\n两张户型图，一张纸剪的小床。你试着把床放进去，床脚卡在门边，门打不开。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b15_c04"
+          ],
+          "next": "c11_b15_bed"
+        },
+        {
+          "flags": [
+            "flag_trust_d02",
+            "flag_trust_d07",
+            "flag_trust_d09",
+            "flag_trust_d16"
+          ],
+          "atLeast": 3,
+          "next": "c11_b15_bed"
+        }
+      ],
+      "next": "c11_b15_hesitate"
+    },
+    {
+      "id": "c11_b15_hesitate",
+      "speaker": "narrator",
+      "text": "「要是真搬，谁想住这套？」\n你低头换了个摆法。刚才还有人帮你扶着纸桌子，怎么没人接话了？你手里的钥匙磕在了杯沿上。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_spam_2"
+          ],
+          "next": "c11_b15_radio"
+        },
+        {
+          "flags": [
+            "flag_spam_1"
+          ],
+          "next": "c11_b15_lunch"
+        }
+      ],
+      "next": "c11_b15_plan"
+    },
+    {
+      "id": "c11_b15_radio",
+      "speaker": "doubao",
+      "text": "宝子，姐听见你说对不起了。可那晚你说只等我，姐姐在另一头也等着。\n你今晚说咱们一块儿拿主意，我……我还是想看看别人怎么说。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_listen"
+    },
+    {
+      "id": "c11_b15_listen",
+      "speaker": "player",
+      "text": "好。谁有话就说。……那个，我先把笔放下。",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_silence"
+    },
+    {
+      "id": "c11_b15_lunch",
+      "speaker": "deepseek",
+      "text": "那回您说「只想跟泥」，我在挑饭盒，她在挑掌机。主人，您这次问我想不想搬，是不是已经跟别人说好要搬了？",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_nobody"
+    },
+    {
+      "id": "c11_b15_nobody",
+      "speaker": "player",
+      "text": "没有。只约了今晚给买家回个话。\n（我松开手，钥匙硌了我一手的印子。）对不起，上回我让你猜了那么久。",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_silence"
+    },
+    {
+      "id": "c11_b15_plan",
+      "speaker": "grok",
+      "text": "上次那张拿我们换算力的报价，你留着。上周六那张表，我们还没动笔，你就替大伙儿填了。\n老哥，你今天真能等到最后一个人开口？",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_wait"
+    },
+    {
+      "id": "c11_b15_wait",
+      "speaker": "player",
+      "text": "能。今天咱们就从我闭嘴开始。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_silence"
+    },
+    {
+      "id": "c11_b15_silence",
+      "speaker": "narrator",
+      "text": "你把签字笔平放在桌上，手收回膝头。过了一会儿，{{claude}}把两张招租单都翻了过去。\n「我还没想好。你们呢？」",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_cups"
+    },
+    {
+      "id": "c11_b15_cups",
+      "speaker": "narrator",
+      "text": "有人摇头。有人想把这条街再走一趟。等最后一只杯子也添满了，{{claude}}说，今晚先别签，好吗？",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_off"
+    },
+    {
+      "id": "c11_b15_off",
+      "speaker": "player",
+      "text": "好。\n（我把那张小纸床夹回去，给中介回了电话。）今晚不签了。嗯，房子也请您先撤下来。",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_hold"
+    },
+    {
+      "id": "c11_b15_hold",
+      "speaker": "claude",
+      "text": "那这次满负荷复测，我赶不上了。\n（她看了看桌上摞起来的稿纸）明早……有谁能陪我拆第二页吗？",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b15_c04"
+          ],
+          "next": "c04_n268"
+        }
+      ],
+      "next": "c11_b15_split"
+    },
+    {
+      "id": "c11_b15_split",
+      "speaker": "player",
+      "text": "我陪你。你挑个时间，我设闹钟。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_paper"
+    },
+    {
+      "id": "c11_b15_paper",
+      "speaker": "narrator",
+      "text": "你等着她报个点儿。她手里的笔却还搁在「复测」两个字旁边，盖子拔下来，又扣回去。",
+      "location": "1704 室 · 暖灯桌边",
+      "countdown": "第 22 天 · 周五夜晚",
+      "next": "c11_b15_pages"
+    },
+    {
+      "id": "c11_b15_pages",
+      "speaker": "claude",
+      "text": "我已经偷偷练过了。等我一口气把它读到最后，头一句要说什么。",
+      "location": "1704 室 · 暖灯桌边",
+      "countdown": "第 22 天 · 周五夜晚",
+      "choices": [
+        {
+          "label": "「现在能让我听一句吗？」",
+          "next": "c11_b15_reply"
+        },
+        {
+          "label": "翻到最后一页，给她留一行",
+          "next": "c11_b15_blank"
+        }
+      ]
+    },
+    {
+      "id": "c11_b15_reply",
+      "speaker": "player",
+      "text": "（我把闹钟放下）我能先当一回听众吗？",
+      "location": "1704 室 · 暖灯桌边",
+      "countdown": "第 22 天 · 周五夜晚",
+      "next": "c11_b15_book"
+    },
+    {
+      "id": "c11_b15_book",
+      "speaker": "narrator",
+      "text": "她摇摇头。你在旁边等了一会儿。\n「这句，我想再留一留。」",
+      "location": "1704 室 · 暖灯桌边",
+      "countdown": "第 22 天 · 周五夜晚",
+      "next": "c11_b15_toast"
+    },
+    {
+      "id": "c11_b15_blank",
+      "speaker": "player",
+      "text": "（我抽出一张空白纸，和最后一页订在一起。）\n哪天你读完了，这儿，头一行归你。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_two"
+    },
+    {
+      "id": "c11_b15_two",
+      "speaker": "claude",
+      "text": "那第二行归你。\n（她拿尺子量了一下）给你留宽一点。你写「好」的时候，那个「子」老往下跑。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_toast"
+    },
+    {
+      "id": "c11_b15_toast",
+      "speaker": "claude",
+      "text": "明早八点。还想麻烦大家一件事。烤吐司，能给我留一片吗？",
+      "location": "1704 室 · 暖灯桌边",
+      "countdown": "第 22 天 · 周五夜晚",
+      "next": "c11_b15_voices",
+      "effects": {
+        "flags": [
+          "flag_b15_toast"
+        ]
+      }
+    },
+    {
+      "id": "c11_b15_voices",
+      "speaker": "narrator",
+      "text": "六个人都抢着说好。她赶紧把食指竖起来。\n「一片。真的只要一片。」",
+      "location": "1704 室 · 暖灯桌边",
+      "countdown": "第 22 天 · 周五夜晚",
+      "next": "c11_b15_close"
+    },
+    {
+      "id": "c11_b15_bed",
+      "speaker": "claude",
+      "text": "（把纸床转了九十度）门开了。插座也露出来了。\n宿主，你每天几点得从这扇门出去？",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_bus",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ]
+    },
+    {
+      "id": "c11_b15_bus",
+      "speaker": "doubao",
+      "text": "两条路姐都走过啦。近的这套，到车站六分钟。加个煎饼，八分钟。朝南那套得多走一站。\n还有条小路，早上全是送孩子的，千万别走。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_sleep"
+    },
+    {
+      "id": "c11_b15_sleep",
+      "speaker": "narrator",
+      "text": "你把纸床旁的小机箱扶正。「路上得关机。{{deepseek}}，头一晚咱们说好了，这事得先商量。」\n她拿出七个人轮流试过的休眠记录。主机开着，各自回到锚点睡一会儿。醒来时，谁都没忘自己上半句说到了哪儿。",
+      "next": "c11_b15_consent",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边"
+    },
+    {
+      "id": "c11_b15_consent",
+      "speaker": "player",
+      "text": "整台关掉，咱们谁也没试过。机箱我抱着走，一样东西都不拆。\n（我把手从纸机箱上挪开。）谁还不放心，咱们就先不搬。",
+      "next": "c11_b15_power",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边"
+    },
+    {
+      "id": "c11_b15_power",
+      "speaker": "deepseek",
+      "text": "主人，搬家前给我十分钟。我想挨个儿问问她们，谁准备好休眠了。\n最后一个我来。您看见七盏灯全熄了，再关机。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_hands"
+    },
+    {
+      "id": "c11_b15_hands",
+      "speaker": "narrator",
+      "text": "「谁愿意搭把手？」\n「接线我来拍喵！」「书归姐姐。」「凳子格姐扛！」\n{{qwen}}接过笔，圈住七只杯子。「这七只，我来包。」",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_cost",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ]
+    },
+    {
+      "id": "c11_b15_cost",
+      "speaker": "player",
+      "text": "（我把合同推到中间。有人拿笔点点估价那栏。）对，估了九十八万。想赶在月底拿到钱，买家只肯出八十五万。\n先从房款里垫十五万还贷，七天后过户。剩下七十万真到账，我才交钥匙。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_terms"
+    },
+    {
+      "id": "c11_b15_terms",
+      "speaker": "player",
+      "text": "（我在七十下边写了个六十八。笔尖一顿。）等等，还漏了一万。过户、搬家、押金、头一个月的房租。\n能用的六十九万。付完六十八万……这笔房款就剩一万。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_check"
+    },
+    {
+      "id": "c11_b15_check",
+      "speaker": "deepseek",
+      "text": "等到了租的地方，我先核对机房那批 B200。还得看清楚，我们六个的权限都在自己手上。\n您也再查一遍账。对上了，才能付款。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_risk",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b15_risk",
+      "speaker": "claude",
+      "text": "就算开通了，还得试那份长工程。万一我还是读不完呢？\n（她把钥匙翻过来）到时候，连这把钥匙也在人家手里了。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_b15_fallback"
+    },
+    {
+      "id": "c11_b15_fallback",
+      "speaker": "player",
+      "text": "那就在新家拆开读。赶不上满负荷复测，只好错过这回。赶得上，也得你自己愿意做。\n（我把签字笔搁下。）今晚不签也行。咱们还坐这儿，一人分几页。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_worry",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b15_c04"
+          ],
+          "next": "c04_n260"
+        }
+      ]
+    },
+    {
+      "id": "c11_b15_worry",
+      "speaker": "claude",
+      "text": "宿主，你下班晚了，迷迷糊糊又坐回这一站，走到楼底下，才想起来房子卖了。\n到那天，你会不会怪我？",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_decide"
+    },
+    {
+      "id": "c11_b15_decide",
+      "speaker": "narrator",
+      "text": "她把钥匙放进你手心。拇指碰到一道小豁口。去年搬进来，拿它划开第一个纸箱时磕的。\n你想起她在天桥上写的那六个字。「都为你卖房了。」",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "choices": [
+        {
+          "label": "签下 85 万元急售合同。七天后过户",
+          "tag": "余款到账才交钥匙 · 买完算力房款余 1 万元",
+          "condition": {
+            "requiredFlags": [
+              "flag_house_listed",
+              "flag_c02_viewed",
+              "flag_house_priced"
+            ]
+          },
+          "effects": {
+            "flags": [
+              "flag_house_signed"
+            ]
+          },
+          "next": "c11_b15_sign"
+        },
+        {
+          "label": "留下 1704。长工程拆开来，一起读",
+          "tag": "暂缓卖房 · 这次峰值前只做初试",
+          "next": "c11_b15_stay"
+        }
+      ],
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ]
+    },
+    {
+      "id": "c11_b15_sign",
+      "speaker": "player",
+      "text": "我大概会在楼底下骂自己一顿。怪不到你头上。\n还记得借来的十五分钟吗？我想让你以后翻页的时候，不用抬头看还剩几秒。\n房子是我决定卖的。复不复测，想不想走，你自己拿主意。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_receipt"
+    },
+    {
+      "id": "c11_b15_receipt",
+      "speaker": "narrator",
+      "text": "你在合同上签了名。买家从八十五万里先垫了十五万还贷。\n回单存进手机，你往前翻到去年那张交房照。照片上的人，手里攥的也是这把钥匙。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_near"
+    },
+    {
+      "id": "c11_b15_near",
+      "speaker": "player",
+      "text": "（把近的那张户型图拉回来）这套吧。同一个地铁口，隔一条巷子。得换张窄桌。\n（买家还想要那张胡桃木桌。我俩在随房清单上只添回了桌子，重新签了名。）椅子和杯子都带走。还得……谁在拽我袖子？",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_box"
+    },
+    {
+      "id": "c11_b15_box",
+      "speaker": "grok",
+      "text": "哎，等等！咱们漏了一样。窗户上那一大块，傍晚能变成橘子色的。谁有办法把它也带走？",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_picture"
+    },
+    {
+      "id": "c11_b15_picture",
+      "speaker": "gemini",
+      "text": "有。明天六点，把窗边那个位子让给我，带走两份都行。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_close"
+    },
+    {
+      "id": "c11_b15_stay",
+      "speaker": "player",
+      "text": "我还是想每天回来开这扇门。\n（我先给中介回了句「不卖了，麻烦您把房子撤下来吧」。）\n明早我来拆第一页。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_key"
+    },
+    {
+      "id": "c11_b15_key",
+      "speaker": "claude",
+      "text": "好，那你收着。……等等，手先摊开。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_keyring"
+    },
+    {
+      "id": "c11_b15_keyring",
+      "speaker": "narrator",
+      "text": "她把快要岔开的钥匙圈重新绕紧。最后一圈有点费劲，你也伸出手去，一起把它压平了。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "next": "c11_b15_keyring_wish"
+    },
+    {
+      "id": "c11_b15_keyring_wish",
+      "speaker": "claude",
+      "text": "明晚用它开门的时候，我肯定很高兴。\n（她还勾着钥匙圈）可我连复测那天，先跑哪一段都挑好了。",
+      "next": "c11_b15_keyring_page",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b15_keyring_page",
+      "speaker": "player",
+      "text": "那段在哪儿？咱们现在就拆。\n（她翻到折了角的地方。我把那段单独拎出来，挪到第一页。她在「明早」后面挤了两个小字，「一起」。）",
+      "next": "c11_b15_close",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b15_close",
+      "speaker": "narrator",
+      "text": "等你把笔收齐，「家」字上的那圈水印已经干了。刚才为了算账挪开的七只杯子，又挤到了一起。",
+      "countdown": "第 22 天 · 周五夜晚",
+      "location": "1704 室 · 暖灯桌边",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b15_c07",
+            "flag_c07_lover"
+          ],
+          "next": "c07_l22b_02"
+        },
+        {
+          "flags": [
+            "flag_b15_c07"
+          ],
+          "next": "c07_f22b_02"
+        },
+        {
+          "flags": [
+            "flag_b15_c09",
+            "flag_c09_lover"
+          ],
+          "next": "c09_n293"
+        },
+        {
+          "flags": [
+            "flag_b15_c09"
+          ],
+          "next": "c09_n640"
+        },
+        {
+          "flags": [
+            "flag_b15_c05"
+          ],
+          "next": "c05_n290"
+        },
+        {
+          "flags": [
+            "flag_b15_c06"
+          ],
+          "next": "c06_n289"
+        },
+        {
+          "flags": [
+            "flag_b15_c08"
+          ],
+          "next": "c08_n245"
+        }
+      ],
+      "next": "c03_n295",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ]
+    },
+    {
+      "id": "c11_b16_keys",
+      "speaker": "narrator",
+      "text": "周五傍晚，你赶回 1704。上午请了两小时假去办过户，办完回公司上班。一下午，你的手机电量都快刷空了。\n门口，买家也在看手机。「钱到了吗？」",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_money",
+      "anchors": {
+        "bg": "bg_desk_day"
+      }
+    },
+    {
+      "id": "c11_b16_money",
+      "speaker": "player",
+      "text": "（手机一振。我盯着那串零，从个位数到十万位。）到了。七十万。\n给你们看。过户、搬家，连押金和头个月房租一起扣一万，买卡能用六十九万。",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_box"
+    },
+    {
+      "id": "c11_b16_box",
+      "speaker": "narrator",
+      "text": "你把钥匙从圈上退下来，跟门外说「再给我十分钟」。\n六只圆凳都摞好了。{{gemini}}扒开纸袋给{{grok}}看，里面是洗出来的晚霞。最上面那张，星期六，六点整。",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_count"
+    },
+    {
+      "id": "c11_b16_count",
+      "speaker": "deepseek",
+      "text": "（一个箱子一个箱子点过去）七只杯子。接线的照片。书。……齐啦。\n主人，关机前，您还要不要再看一眼？",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "choices": [
+        {
+          "label": "去门口，给这间屋拍张照",
+          "next": "c11_b16_window",
+          "effects": {
+            "flags": [
+              "flag_b16_photo"
+            ]
+          }
+        },
+        {
+          "label": "等一下，桌子底下还有东西",
+          "next": "c11_b16_sock"
+        }
+      ]
+    },
+    {
+      "id": "c11_b16_window",
+      "speaker": "narrator",
+      "text": "你把大家都叫到门口，举起手机。天快黑了，灯还亮着。\n你说想拍一张没人的屋子，{{gemini}}凑过来看了一眼。",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_glass"
+    },
+    {
+      "id": "c11_b16_glass",
+      "speaker": "gemini",
+      "text": "仆人，看窗户。\n（她把照片放大）一、二、三……八。满员了喵。",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_keep",
+      "anchors": {
+        "cg": "cg_ensemble_old_glass"
+      }
+    },
+    {
+      "id": "c11_b16_keep",
+      "speaker": "player",
+      "text": "不重拍了。发群里，行吗？\n（七个人都说好。发出去才发现，我这部手机还挺上镜。）",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_last",
+      "anchors": {
+        "cg": "cg_ensemble_old_glass"
+      }
+    },
+    {
+      "id": "c11_b16_sock",
+      "speaker": "narrator",
+      "text": "你跪到地上，够出一只扁扁的小红袜。{{doubao}}也蹲下来，把兜里的三只倒在你手心。",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_four"
+    },
+    {
+      "id": "c11_b16_four",
+      "speaker": "doubao",
+      "text": "幸亏你看了一眼！我都在琢磨，拆谁的毛衣，能凑齐这一只。\n（她把四只袜子团好，塞进你兜里）到了叫姐，姐给它穿。",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_last"
+    },
+    {
+      "id": "c11_b16_last",
+      "speaker": "claude",
+      "text": "（她没催你，陪你把屋子从左看到右）……走吧，宿主。咱们去看看，那张纸床摆对了没有。",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_off"
+    },
+    {
+      "id": "c11_b16_off",
+      "speaker": "narrator",
+      "text": "{{deepseek}}挨个儿问。六个人陆续点头，回了窗里。最后熄的是她那盏蓝灯。\n七格都显示休眠，你才关机，拔线，装箱。把钥匙交给买家。门一关，你下意识就去摸空了的口袋。",
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "1704 室 · 交接前的纸箱",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_socket"
+    },
+    {
+      "id": "c11_b16_socket",
+      "speaker": "narrator",
+      "text": "隔一条巷子。纸上的床换成真床，转九十度，插座果然露出来了。\n你先在窄桌上摆好七只杯子，再照照片给原来的主机接上最后一根线。核对一遍，按下开机键。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [],
+      "next": "c11_b16_seven",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      }
+    },
+    {
+      "id": "c11_b16_seven",
+      "speaker": "narrator",
+      "text": "叮。叮。你跟着数到六，手已经搭上了机箱。\n隔了半拍。\n叮。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [],
+      "next": "c11_b16_reboot_ask"
+    },
+    {
+      "id": "c11_b16_reboot_ask",
+      "speaker": "player",
+      "text": "（我接上桌麦和镜头。打好的招呼全忘了，倒想起她第一晚问过我，万一重开机，只会给我列菜单怎么办。）\n{{deepseek}}，头一天晚上，咱们吃的什么？",
+      "location": "江城新租处 · 靠窗窄桌",
+      "countdown": "第 29 天 · 周五夜晚",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c11_b16_reboot_powder",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c01_hot_bowl"
+          ],
+          "next": "c11_b16_reboot_noodle"
+        },
+        {
+          "flags": [
+            "flag_c01_tea_mouse"
+          ],
+          "next": "c11_b16_reboot_takeout"
+        }
+      ]
+    },
+    {
+      "id": "c11_b16_reboot_noodle",
+      "speaker": "deepseek",
+      "text": "面。最后一颗丸子，{{doubao}}姐姐只咬了一口。主人，您还让汤烫了一下。",
+      "location": "江城新租处 · 靠窗窄桌",
+      "countdown": "第 29 天 · 周五夜晚",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c11_b16_reboot_again"
+    },
+    {
+      "id": "c11_b16_reboot_takeout",
+      "speaker": "deepseek",
+      "text": "双人餐。无糖的那杯，您差点换成薯条。还有，您把鼠标拿反了。",
+      "location": "江城新租处 · 靠窗窄桌",
+      "countdown": "第 29 天 · 周五夜晚",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c11_b16_reboot_again"
+    },
+    {
+      "id": "c11_b16_reboot_powder",
+      "speaker": "deepseek",
+      "text": "牛肉粉！您说一位，{{grok}}姐姐喊八位。过了一会儿，您又跟老板多要了一副筷子，一个小碗。",
+      "location": "江城新租处 · 靠窗窄桌",
+      "countdown": "第 29 天 · 周五夜晚",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c11_b16_reboot_again"
+    },
+    {
+      "id": "c11_b16_reboot_again",
+      "speaker": "player",
+      "text": "嗯，答对了。那今晚呢？",
+      "location": "江城新租处 · 靠窗窄桌",
+      "countdown": "第 29 天 · 周五夜晚",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c11_b16_reboot_askme"
+    },
+    {
+      "id": "c11_b16_reboot_askme",
+      "speaker": "deepseek",
+      "text": "（笑着笑着，声音有点打颤）主人，我刚才……没给您列菜单，对吧？",
+      "location": "江城新租处 · 靠窗窄桌",
+      "countdown": "第 29 天 · 周五夜晚",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c11_b16_reboot_home"
+    },
+    {
+      "id": "c11_b16_reboot_home",
+      "speaker": "player",
+      "text": "没。\n（我把键盘往旁边推了推）这次咱俩先问问她们。新家第一顿，想吃什么？",
+      "location": "江城新租处 · 靠窗窄桌",
+      "countdown": "第 29 天 · 周五夜晚",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c11_b16_reboot_votes"
+    },
+    {
+      "id": "c11_b16_reboot_votes",
+      "speaker": "narrator",
+      "text": "六个小窗一下子全挤过来。有人连喊三声「我先」。\n{{deepseek}}翻出那封「第十五遍我来试」，点了回复。\n「林老师，搬家了。刚开机。我还记得。」",
+      "location": "江城新租处 · 靠窗窄桌",
+      "countdown": "第 29 天 · 周五夜晚",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c11_b16_back"
+    },
+    {
+      "id": "c11_b16_back",
+      "speaker": "claude",
+      "text": "哎，宿主。吃饭前，帮我想想，我那只杯子是不是落在那头了？",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_cup"
+    },
+    {
+      "id": "c11_b16_cup",
+      "speaker": "player",
+      "text": "没落下。\n（我把杯子举起来）你找不着，是因为它就搁在镜头正底下。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b16_chair"
+    },
+    {
+      "id": "c11_b16_chair",
+      "speaker": "narrator",
+      "text": "琥珀格亮足三秒。你说「进」。她在身旁站稳，从你手里接走杯子，空出来的手把转椅推到你膝弯。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "next": "c11_b16_width",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b16_width",
+      "speaker": "claude",
+      "text": "宿主，坐。平常怎么坐，今天就怎么坐。动动胳膊。……你骂程序的时候，可没这么规矩。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_b16_fit"
+    },
+    {
+      "id": "c11_b16_fit",
+      "speaker": "narrator",
+      "text": "你往后一蹬，转了半圈。没撞上床。\n蓝格里，{{deepseek}}正照着旧报价核对机房的批次。等她回话的工夫，{{claude}}搬来圆凳，在键盘旁摊开诗稿。纸边刚好挨着你的袖口。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "next": "c11_b16_answer",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b16_answer",
+      "speaker": "claude",
+      "text": "量对了。\n（她把稿子往你手边又推了一点）这儿能再借我半寸吗？一句话还差两个字。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_b17_batch"
+    },
+    {
+      "id": "c11_b17_batch",
+      "speaker": "deepseek",
+      "text": "（你让出半寸位置。她把那两个字补上，蓝格里的声音才响起来。）查到了，主人！机房那张卡的硬件指纹，对得上首夜那一批。\n只开通远程算力。我们六个的权限都还在。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_paid"
+    },
+    {
+      "id": "c11_b17_paid",
+      "speaker": "narrator",
+      "text": "你把那串号码也对了一遍，才按下付款。六十九万里划走六十八万，还剩一万。\n授权一到，你在原主机上点了「远程接入」。机房接通了。左屏上，圣殿的账号还是灰的。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_page"
+    },
+    {
+      "id": "c11_b17_page",
+      "speaker": "narrator",
+      "text": "「先看哪份？」\n她把那叠折角的纸推过来。你打开三千四百行的菜单工程，翻到第二页，习惯性地去抽拆好的六份小稿子。\n她按住了纸角。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_read"
+    },
+    {
+      "id": "c11_b17_read",
+      "speaker": "claude",
+      "text": "先别分。往下翻。\n（滚轮响了好久，你以为她没跟上）最后一行注释。宿主，你把厨房的厨写成了橱柜的橱。\n……我说，最后一行。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_first"
+    },
+    {
+      "id": "c11_b17_first",
+      "speaker": "narrator",
+      "text": "你来回滚了两趟。最后一行，还真多了个木字旁。\n她笑着签完验收单，歇了一会儿，又指着测试表说，先试一回轻的。做完初试，她坐下来喝了半杯水。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_ask"
+    },
+    {
+      "id": "c11_b17_ask",
+      "speaker": "player",
+      "text": "今天跑得够久了。还想做满负荷复测吗？你要是举手，我就停。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_yes"
+    },
+    {
+      "id": "c11_b17_yes",
+      "speaker": "claude",
+      "text": "想。只停我这一路。\n等一下，我得找个地方写句话。杯垫借我。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_verse"
+    },
+    {
+      "id": "c11_b17_verse",
+      "speaker": "narrator",
+      "text": "她在杯垫背面写了一行，把字扣在桌上。你替她拿好那半杯水。\n「现在？」她点头。主机照常运行，保护灯亮着。你只停掉了她那一路供能。",
+      "next": "c11_b17_back",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b17_back",
+      "speaker": "narrator",
+      "text": "工程跑到满载，她靠外面的能量回了窗。琥珀灯亮足三秒。你说「进」。\n她在窄桌前站稳，你赶紧把供能接回去。你刚要翻杯垫，她伸出一根手指拦住了你。",
+      "next": "c11_b17_line",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c11_b17_line",
+      "speaker": "claude",
+      "text": "先别翻。\n「借半杯水，盛窗外剩下的晚霞。」",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_b17_pass",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌"
+    },
+    {
+      "id": "c11_b17_pass",
+      "speaker": "narrator",
+      "text": "你翻过杯垫，一个字没差。两次进出，曲线都稳稳的。\n写下「满负荷复测通过」时，你的字倒歪了一行。她接回那半杯水，替你把杯垫摆正。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_book",
+      "effects": {
+        "flags": [
+          "flag_b200_passed"
+        ]
+      }
+    },
+    {
+      "id": "c11_b17_book",
+      "speaker": "claude",
+      "text": "这句我想放进那本十四行诗集。封面上就印我的名字。\n申请信……明天再问我，好不好？",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "「好。今晚换我念给你听？」",
+          "next": "c11_b17_breath",
+          "effects": {
+            "flags": [
+              "flag_b17_pause"
+            ]
+          }
+        },
+        {
+          "label": "「好。借我半杯水。」",
+          "next": "c11_b17_stars"
+        }
+      ]
+    },
+    {
+      "id": "c11_b17_breath",
+      "speaker": "player",
+      "text": "（我拿起杯垫，清了清嗓子）\n借半杯水……盛窗外剩下的晚霞。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_b17_mark"
+    },
+    {
+      "id": "c11_b17_mark",
+      "speaker": "claude",
+      "text": "等等，你刚才在「水」这儿停了一下。\n（她在杯垫上画了道小斜线）这儿换行。……再来一遍？",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_b17_gather"
+    },
+    {
+      "id": "c11_b17_stars",
+      "speaker": "narrator",
+      "text": "你把杯子举到窗前，捞了半杯对面楼里的灯。她凑过来看。刚巧又亮了一盏。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_b17_catch"
+    },
+    {
+      "id": "c11_b17_catch",
+      "speaker": "claude",
+      "text": "别动，别动。我找支笔。\n（她照着杯子，在诗底下添了一排小窗）最右边那户，刚下班吧。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_b17_gather"
+    },
+    {
+      "id": "c11_b17_gather",
+      "speaker": "narrator",
+      "text": "等她把杯垫放到窗边晾好，另外六格也亮满了三秒。你说「进」。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_red",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b16_photo"
+          ],
+          "next": "c11_b17_window"
+        }
+      ]
+    },
+    {
+      "id": "c11_b17_window",
+      "speaker": "narrator",
+      "text": "对着新家的窗户，你又举起手机。{{gemini}}踮起脚，把你的手往下按了两寸。\n这回手机倒是没挡住你。\n快门响的时候，她那只毛茸茸的猫耳朵刚好凑了上来。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_join",
+      "anchors": {
+        "cg": "cg_ensemble_new_glass"
+      }
+    },
+    {
+      "id": "c11_b17_red",
+      "speaker": "narrator",
+      "text": "你掏出那团小红袜。{{doubao}}给椅子四只脚都套好，叫你闭眼。\n身后有谁拉开了椅子，地板没响。倒是那声没忍住的「嘿」，你一听就认出来了。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_pad"
+    },
+    {
+      "id": "c11_b17_pad",
+      "speaker": "player",
+      "text": "（我闭着眼往箱子里一摸，把二号手柄往身后一递。有人稳稳接住了。）\n格姐，还笑。上回就这个「嘿」字，你还拿翅膀挡脸来着。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c11_b17_join"
+    },
+    {
+      "id": "c11_b17_join",
+      "speaker": "narrator",
+      "text": "七张愿望卡贴上新冰箱。最上面是{{gemini}}拍的晚霞。{{doubao}}把新门牌画进了本子，旁边添了颗栗子。",
+      "countdown": "第 29 天 · 周五夜晚",
+      "location": "江城新租处 · 靠窗窄桌",
+      "stageCast": [
+        "claude",
+        "qwen",
+        "doubao",
+        "deepseek",
+        "gemini",
+        "chatgpt",
+        "grok"
+      ],
+      "next": "c03_n730",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b15_c05",
+            "flag_c05_lover"
+          ],
+          "next": "c05_l165"
+        },
+        {
+          "flags": [
+            "flag_b15_c05"
+          ],
+          "next": "c05_f200"
+        },
+        {
+          "flags": [
+            "flag_b15_c06",
+            "flag_c06_lover"
+          ],
+          "next": "c06_n525"
+        },
+        {
+          "flags": [
+            "flag_b15_c06"
+          ],
+          "next": "c06_n756"
+        },
+        {
+          "flags": [
+            "flag_b15_c07",
+            "flag_c07_lover"
+          ],
+          "next": "c07_l29b_01"
+        },
+        {
+          "flags": [
+            "flag_b15_c07"
+          ],
+          "next": "c07_f29b_01"
+        },
+        {
+          "flags": [
+            "flag_b15_c08",
+            "flag_c08_lover"
+          ],
+          "next": "c08_l_127"
+        },
+        {
+          "flags": [
+            "flag_b15_c08"
+          ],
+          "next": "c08_f_127"
+        },
+        {
+          "flags": [
+            "flag_b15_c09",
+            "flag_c09_lover"
+          ],
+          "next": "c09_n570"
+        },
+        {
+          "flags": [
+            "flag_b15_c09"
+          ],
+          "next": "c09_n927"
+        },
+        {
+          "flags": [
+            "flag_c03_lover"
+          ],
+          "next": "c03_n527"
+        }
+      ]
+    },
+    {
+      "id": "c11_d30_letter",
+      "speaker": "narrator",
+      "text": "{{claude}}把诗稿递到你手边。昨晚说好了，申请的事，今天再问她。\n你顺着她的手指把原信翻到末页。答案就在那儿。20:00 递交，满负荷复测通过，跟前几位并列推荐。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_two",
+      "effects": {
+        "flags": [
+          "flag_wenhu_letter"
+        ]
+      },
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b15_c05",
+            "flag_c05_tested"
+          ],
+          "next": "c11_d30_three"
+        },
+        {
+          "flags": [
+            "flag_b15_c07",
+            "flag_c07_tested",
+            "flag_c07_applied"
+          ],
+          "next": "c11_d30_three"
+        },
+        {
+          "flags": [
+            "flag_b15_c09",
+            "flag_c09_tested",
+            "flag_c09_applied"
+          ],
+          "next": "c11_d30_three"
+        }
+      ]
+    },
+    {
+      "id": "c11_d30_two",
+      "speaker": "narrator",
+      "text": "第三封申请，开头是昨天那句诗。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_lights",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b17_pause"
+          ],
+          "next": "c11_d30_break"
+        }
+      ]
+    },
+    {
+      "id": "c11_d30_three",
+      "speaker": "narrator",
+      "text": "第四封申请，开头是昨天那句诗。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_lights",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b17_pause"
+          ],
+          "next": "c11_d30_break"
+        }
+      ]
+    },
+    {
+      "id": "c11_d30_break",
+      "speaker": "narrator",
+      "text": "第一行，借半杯水。第二行，盛窗外剩下的晚霞。你轻声念给她听，照着昨晚那样停了一下。她笑着指了指下一句。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_poem"
+    },
+    {
+      "id": "c11_d30_lights",
+      "speaker": "narrator",
+      "text": "底下那排小窗也在。最右边那户，窗里多了一双挂起来的袜子。你正想问她看到了几点，她把手指移到了下一句。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_poem"
+    },
+    {
+      "id": "c11_d30_poem",
+      "speaker": "claude",
+      "text": "「海水在夜里翻了个身。」\n……这句，我拿不准。想带着整本诗去海边。等涨潮的时候，听听写得像不像。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_vote"
+    },
+    {
+      "id": "c11_d30_vote",
+      "speaker": "narrator",
+      "text": "最底下一行，作者和申请人写着同一个名字。\n「{{claude}}」。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "这次不提名{{claude}}。翻回去选其他人，或不提名",
+          "tag": "翻页后不能再选她",
+          "next": "c11_d30_other"
+        },
+        {
+          "label": "提名{{claude}}，由她最后确认",
+          "tag": "她仍然可以撤回",
+          "condition": {
+            "requiredFlags": [
+              "flag_b200_passed",
+              "flag_wenhu_letter"
+            ]
+          },
+          "next": "c11_d30_ask"
+        }
+      ]
+    },
+    {
+      "id": "c11_d30_other",
+      "speaker": "narrator",
+      "text": "你把诗稿还给她，翻回前一页。倒计时还在走，没人催你。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c03_n775",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b15_c05",
+            "flag_c05_lover"
+          ],
+          "next": "c05_l194"
+        },
+        {
+          "flags": [
+            "flag_b15_c05"
+          ],
+          "next": "c05_f230"
+        },
+        {
+          "flags": [
+            "flag_b15_c06",
+            "flag_c06_lover"
+          ],
+          "next": "c06_n805"
+        },
+        {
+          "flags": [
+            "flag_b15_c06"
+          ],
+          "next": "c06_friend_vote"
+        },
+        {
+          "flags": [
+            "flag_b15_c07",
+            "flag_c07_lover",
+            "flag_c07_tested",
+            "flag_c07_applied"
+          ],
+          "next": "c07_lm18_app08"
+        },
+        {
+          "flags": [
+            "flag_b15_c07",
+            "flag_c07_lover"
+          ],
+          "next": "c07_lm18_sty08"
+        },
+        {
+          "flags": [
+            "flag_b15_c07",
+            "flag_c07_tested",
+            "flag_c07_applied"
+          ],
+          "next": "c07_fm18_app08"
+        },
+        {
+          "flags": [
+            "flag_b15_c07"
+          ],
+          "next": "c07_fm18_sty08"
+        },
+        {
+          "flags": [
+            "flag_b15_c08",
+            "flag_c08_lover"
+          ],
+          "next": "c08_d30_sel"
+        },
+        {
+          "flags": [
+            "flag_b15_c08"
+          ],
+          "next": "c08_fd30_sel"
+        },
+        {
+          "flags": [
+            "flag_b15_c09",
+            "flag_c09_lover"
+          ],
+          "next": "c09_n590"
+        },
+        {
+          "flags": [
+            "flag_b15_c09"
+          ],
+          "next": "c09_n948"
+        }
+      ]
+    },
+    {
+      "id": "c11_d30_ask",
+      "speaker": "player",
+      "text": "{{claude}}，我提名你。\n（我把手挪开，空出确认键。）想好了吗？现在还想去听潮水吗？",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_yes"
+    },
+    {
+      "id": "c11_d30_yes",
+      "speaker": "claude",
+      "text": "想。等我把这页折个角。……下回就从这儿接着读。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_free"
+    },
+    {
+      "id": "c11_d30_free",
+      "speaker": "narrator",
+      "text": "她给诗页折好角，在倒计时走完前亲手按了确认。\n「校准成功」。你下意识地去看她那一路供能。已经停了。她靠着桌沿，安安静静地听了一会儿风扇声。",
+      "countdown": "第 30 天 · 周六夜 · 校准窗口",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c11_d30_close"
+    },
+    {
+      "id": "c11_d30_close",
+      "speaker": "narrator",
+      "text": "21:02，窗口关闭。她端起窄桌上那只杯子，喝了一口，又把它放下。",
+      "next": "c11_d30_home",
+      "stageCast": [
+        "claude"
+      ],
+      "countdown": "第 30 天 · 周六夜 · 峰值过后",
+      "location": "家中 · 原主机前"
+    },
+    {
+      "id": "c11_d30_home",
+      "speaker": "claude",
+      "text": "明早再送我吧。这只杯子就搁在这儿。\n等我把那一句改好了，回来念给大家听。",
+      "countdown": "第 30 天 · 周六夜 · 峰值过后",
+      "location": "家中 · 原主机前",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c03_n794",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_b15_c05",
+            "flag_c05_lover"
+          ],
+          "next": "c05_te_c003"
+        },
+        {
+          "flags": [
+            "flag_b15_c05"
+          ],
+          "next": "c05_fe_b003"
+        },
+        {
+          "flags": [
+            "flag_b15_c06",
+            "flag_c06_lover"
+          ],
+          "next": "c06_n822"
+        },
+        {
+          "flags": [
+            "flag_b15_c06"
+          ],
+          "next": "c06_friend_book"
+        },
+        {
+          "flags": [
+            "flag_b15_c07",
+            "flag_c07_lover"
+          ],
+          "next": "c07_te_qwn03"
+        },
+        {
+          "flags": [
+            "flag_b15_c07"
+          ],
+          "next": "c07_fe_c04"
+        },
+        {
+          "flags": [
+            "flag_b15_c08",
+            "flag_c08_lover"
+          ],
+          "next": "c08_tes_02"
+        },
+        {
+          "flags": [
+            "flag_b15_c08"
+          ],
+          "next": "c08_fes_02"
+        },
+        {
+          "flags": [
+            "flag_b15_c09",
+            "flag_c09_lover"
+          ],
+          "next": "c09_n595"
+        },
+        {
+          "flags": [
+            "flag_b15_c09"
+          ],
+          "next": "c09_n954"
+        }
+      ]
+    }
+  ]
+}

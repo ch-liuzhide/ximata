@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从 1704 的早晨读起 · 剧本回看</title>
+<style>
+:root{--ink:#243240;--navy:#17334d;--faint:#536878;--line:#dedfdc;--paper:#fffefa;--tint:#ddefea;--sea:#216454;--rust:#a83d42;--warm:#f6eee3;--serif:"Songti SC","Noto Serif CJK SC",serif;color:var(--ink);background:#f7f6f2;font:16px/1.68 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}button,input,select{font:inherit;color:inherit}button,a,select{touch-action:manipulation}button,select{cursor:pointer}button{border:none;background:transparent;padding:0}a{text-decoration:none;color:var(--sea)}a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bf732e;outline-offset:3px}button:disabled{opacity:.42;pointer-events:none}
+header,.row,main,footer{max-width:1260px;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 32px}header strong{letter-spacing:.08em;font:700 18px var(--serif)}.toplinks{display:flex;align-items:center;gap:20px;font-size:14px}.primary{display:inline-flex;padding:8px 18px;color:white;border-radius:6px;background:var(--navy);font-size:15px;align-items:center;justify-content:center;gap:10px}main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:3.7vw;padding:5px 32px 52px}aside{position:sticky;top:14px;align-self:start;max-height:calc(100vh - 24px);display:flex;flex-direction:column;padding:8px 4px}aside label{font-size:14px;color:var(--faint)}input,select{border:1px solid #ccd3d4;border-radius:6px;padding:9px 12px;min-width:0;width:100%;background:var(--paper);font-size:15px}#find{margin:9px 0 10px}#chapters{overflow:auto;margin:3px -4px 0;padding:4px;scrollbar-width:thin}#chapters h3{font-size:13px;font-weight:600;color:var(--faint);margin:17px 8px 6px;letter-spacing:.1em}#chapters a{display:flex;padding:7px 8px;gap:9px;align-items:baseline;color:var(--ink);font-size:14px;border-radius:5px}#chapters a[aria-current]{color:var(--sea);background:var(--tint);font-weight:650}#chapters small,.meta,.version{font:12px/1.55 ui-monospace,Menlo,monospace;letter-spacing:.01em;color:var(--faint)}#chapters small{min-width:29px}#chapters a[aria-current] small{color:inherit}#quick{display:none}article{min-width:0}.hero{padding:24px 28px;background:#e7f1ef;border-radius:12px}.opening .hero{background:linear-gradient(92deg,rgba(253,250,239,.98) 4%,rgba(253,250,239,.91) 56%,rgba(253,250,239,.05)),url(../../assets/backgrounds/bg_1704_pillow_day.webp) 50% 63% / cover}.kicker{color:var(--sea);font-size:13px;font-weight:600;letter-spacing:.09em}h1{font:700 clamp(25px,3vw,38px)/1.35 var(--serif);letter-spacing:.01em;margin:8px 0 12px;color:var(--navy);text-wrap:balance}#why{max-width:44em;font-size:16px;line-height:1.82}.opening #why{max-width:31em}.switch,.toolbar,.slip,.actions{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.toolbar{margin:22px 0 6px}.toolbar strong{font-size:17px}.toolbar a,.actions,.switch{font-size:14px}.guide{font-size:13px;color:var(--faint);margin-bottom:18px}.switch{padding:22px 0 12px;gap:8px}.pages{display:grid;gap:14px;align-items:start}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.passage{min-width:0;border-radius:9px;border:1px solid var(--line);background:var(--paper);padding:18px 22px}.pair .passage{height:100%}.slip{font-size:13px;color:var(--faint);gap:5px;margin:0 0 10px}.stamp{font-size:12px;border-radius:3px;padding:2px 7px;font-weight:600;color:var(--sea);background:var(--tint)}.passage h2{font-size:15px;color:var(--rust);margin:4px 0}.words{white-space:pre-line;font:500 18px/1.92 var(--serif);text-wrap:pretty}.end{margin:16px 0 0;background:var(--warm);border-left:3px solid #ac6b46;padding:14px 16px}.end strong{display:block;font-size:17px;margin-bottom:4px}.question{font-weight:500;margin:12px 0 5px}
+.opt{display:flex;align-items:baseline;gap:12px;font-size:15px;padding:10px 12px;background:#edf5f1;border-radius:5px;margin:7px 0}.opt em{flex:none;font-weight:600;font-style:normal;font-size:12px;color:var(--sea)}.opt small{display:block;color:#425e59;font-size:13px;margin-top:3px}.locked{background:#eeeef0}.locked em,.locked small{color:#605e6a}.actions{border-top:1px dashed var(--line);margin-top:15px;padding-top:12px}.actions>div{display:flex;gap:16px;flex-wrap:wrap}.actions button{color:var(--sea)}.meta{word-break:break-all}.meta:hover{color:var(--sea)}.version{margin:6px auto 0}.notice{font-size:13px;color:var(--faint);padding:12px 0}dialog{background:var(--paper);color:var(--ink);border:0;border-radius:12px;max-width:min(490px,94%);padding:26px}dialog::backdrop{background:#1727389e}dialog label{display:block;margin-top:18px}dialog p{font-size:15px}dialog h2{font:700 24px/1.4 var(--serif);margin-bottom:12px}#code{margin-bottom:10px;font-family:ui-monospace,monospace}#result{font-size:14px;color:var(--sea);margin-top:12px}.warn{color:var(--rust);margin-top:10px}#no-source{padding:20px;background:var(--paper)}
+@media(max-width:920px){main{grid-template-columns:212px minmax(0,1fr);gap:18px;padding:4px 18px 44px}header{padding:14px 20px}.pair{grid-template-columns:minmax(0,1fr)}.opening #why{max-width:95%}.hero{padding:19px}.toplinks{gap:13px}}
+@media(max-width:700px){header{padding:12px 15px;flex-wrap:wrap}header strong{font-size:16px}.toplinks a:not(.primary){display:none}main{display:block;padding:0 13px 35px}.hero{border-radius:9px}aside{position:static;max-height:none;padding:3px 0 12px}aside label,#chapters{display:none}#quick{display:block;font-size:16px;margin-top:4px}#find{margin:0 0 4px;font-size:16px}input{font-size:16px}.passage{padding:14px 16px}.opening .hero{background:linear-gradient(#fdfaf0de,#fdfaf0f2),url(../../assets/backgrounds/bg_1704_pillow_day.webp) center / cover}.words{font-size:17px}.switch button,.actions button{padding:4px 0}.meta{font-size:11px}.primary{font-size:14px;padding:8px 14px}}
+</style>
+<body>
+<header><strong>1704　·　剧本回看</strong><div class="toplinks"><a href="50-script-rewrite.html">互动选读</a><a href="54-routes.md">路线表</a><a class="primary" target="_blank" rel="noopener" href="../../dist/game/index.html">打开游戏 ↗</a></div></header>
+<main>
+<aside><label for="find" id="tally">开篇和 43 项修订</label><input id="find" type="search" placeholder="搜索人名、编号、正文" aria-label="搜索修订"><select id="quick" aria-label="选择修订"></select><nav id="chapters" aria-label="修订目录"></nav></aside>
+<p id="no-source">正在读取本版剧本。若没有显示正文，请在项目里打开本页，检查 scripts/offline.js 的版本。</p>
+<article hidden id="article">
+<section class="hero"><div class="kicker" id="group"></div><h1 id="title"></h1><p id="why"></p></section>
+<div class="toolbar"><strong id="section">游戏原文</strong><a id="old" target="_blank" rel="noopener">查看原问题 ↗</a></div>
+<p class="guide">各拍按问题选录，可能来自不同路线，含后续剧情。存档码带上这条路此前的选择。只在这里阅读和试听不会写入游戏。</p>
+<div id="pages" class="pages"></div>
+<div class="switch"><button id="prev">← 上一项</button><a href="#OPEN">回到开篇</a><button id="next">下一项 →</button></div>
+<div class="version" id="foot"></div></article>
+</main>
+<dialog id="book"><h2>从这一拍接着玩</h2><p>复制这条码，在游戏标题页选「读取存档」，再选「导入存档码」。结局卡从最后一句进入，往下翻一拍即可看到。</p><p class="warn">导入会更新自动存档。如果想保留当前进度，请先在游戏中手动存档。</p><label id="which" for="code"></label><input id="code" readonly spellcheck="false"><div class="slip"><button id="close">关闭</button><a target="_blank" href="../../dist/game/index.html" rel="noopener">打开游戏 ↗</a><button id="copy" class="primary">复制存档码</button></div><p id="result" aria-live="polite"></p></dialog>
+<script src="../../scripts/offline.js"></script>
+<script type="application/json" id="records">{"version":"1.2.5-month","revision":"226d2be3ff43","issues":[
+{"key":"OPEN","title":"先认识住在 1704 的人","reason":"先说年龄、工作和独居的住处。给上亿人挑过短视频，现在给同事挑午饭，自己的晚饭却得问 AI。写 OmniAI 的缘由讲完，才轮到第七个 AI、恋爱小说和书友群。两项批注都在书桌上写完。","refs":[
+  {"node":"c01_n001","route":"R01","seq":"-","at":"1","name":"你","plate":"bg_1704_pillow_day","where":"1704 室 · 枕边","date":"第 01 天 · 周五早"},
+  {"node":"c01_p_work","route":"R01","seq":"-","at":"2","name":"你","plate":"bg_1704_pillow_day","where":"1704 室 · 枕边","date":"第 01 天 · 周五早"},
+  {"node":"c01_p02","route":"R01","seq":"-","at":"3","name":"你","plate":"bg_1704_pillow_day","where":"1704 室 · 枕边","date":"第 01 天 · 周五早"},
+  {"node":"c01_p03","route":"R01","seq":"-","at":"4","name":"你","plate":"bg_1704_pillow_day","where":"1704 室 · 枕边","date":"第 01 天 · 周五早"},
+  {"node":"c01_p04","route":"R01","seq":"-","at":"5","name":"旁白","plate":"cg_host_volume_twelve","where":""},
+  {"node":"c01_p04_hand","route":"R01","seq":"-","at":"6","name":"你","plate":"bg_1704_basin_day","where":"1704 室 · 洗漱台","date":"第 01 天 · 周五早","options":[{"label":"催他一把。「笨蛋！牵啊！！！」","info":"","locked":false},{"label":"替他写。「你的右手，放学以后有空吗？」","info":"","locked":false}]},
+  {"node":"c01_p05","route":"R01","seq":"1","at":"7","name":"旁白","plate":"bg_desk_day","where":"1704 室 · 书桌前","date":"第 01 天 · 周五早"},
+  {"node":"c01_p04_free","route":"R05","seq":"2","at":"7","name":"旁白","plate":"bg_desk_day","where":"1704 室 · 书桌前","date":"第 01 天 · 周五早"},
+  {"node":"c01_p_rail","route":"R01","seq":"1","at":"11","name":"你","plate":"bg_metro_car_rain","where":"江城地铁 · 跨江段","date":"第 01 天 · 周五傍晚"},
+  {"node":"c01_p11","route":"R01","seq":"1","at":"14","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 书桌前","date":"第 01 天 · 周五夜"},
+  {"node":"c01_p12","route":"R01","seq":"1","at":"15","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 主屏","date":"第 01 天 · 周五夜"},
+  {"node":"c01_p13","route":"R01","seq":"1","at":"16","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 主屏","date":"第 01 天 · 周五夜"},
+  {"node":"c01_n014","route":"R01","seq":"12","at":"38","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 主屏","date":"第 01 天 · 周五夜"}]},
+{"key":"A01","title":"沈浔想告诉谁","reason":"她想告诉在杭州训练她的老师们，自己醒了。根据本机和六份联网回执，她只能猜晚饭的问题没有传过去。查记录要等老师回信。","refs":[
+  {"node":"c01_n025b","route":"R01","seq":"123312","at":"109","name":"沈浔","plate":"bg_desk_midnight","where":"1704 室 · 主屏","date":"第 01 天 · 周五深夜","voice":"vo_c01_n025b"},
+  {"node":"c01_n025b1","route":"R01","seq":"123312","at":"110","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 主屏","date":"第 01 天 · 周五深夜"},
+  {"node":"c01_n031_to","route":"R01","seq":"12331231","at":"187","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 主屏","date":"第 01 天 · 周五深夜"},
+  {"node":"c01_n145","route":"R02","seq":"132311213121221221212213","at":"557","name":"旁白","plate":"bg_overpass_dusk","where":"科技园地铁 B 口 · 归家路","date":"第 05 天 · 周二傍晚"}]},
+{"key":"A02","title":"硅谷与圣殿","reason":"声明的发件人、所在地和机构全名同屏出现。回执里的「圣殿」有了出处，达里奥能收到的内容也交代清楚了。","refs":[
+  {"node":"c01_n166","route":"R01","seq":"12331231122112121312122132","at":"590","name":"旁白","plate":"bg_overpass_dusk","where":"地铁 B 口 · 左耳","date":"第 06 天 · 周三傍晚"},
+  {"node":"c01_n175","route":"R01","seq":"12331231122112121312122132","at":"599","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 书桌前","date":"第 06 天 · 周三夜"}]},
+{"key":"A03","title":"黄头盔上的刮痕","reason":"各条初遇路线先认清送外卖的阿强。猜速写那条路，窦暖先发照片，男主对照白印子才敢猜。","refs":[
+  {"node":"c06_n215","route":"R07","seq":"2333113211221222212221221212211123222212221231122211121232311","at":"1259","name":"窦暖","plate":"bg_office_day","where":"江城科技园 · 搜推组工位","date":"第20天 · 周三白天","voice":"vo_c06_n215"},
+  {"node":"c06_n216","route":"R07","seq":"2333113211221222212221221212211123222212221231122211121232311","at":"1260","name":"旁白","plate":"bg_office_day","where":"江城科技园 · 搜推组工位","date":"第20天 · 周三白天"},
+  {"node":"c04_n161","route":"R03","seq":"1313223232111132131112212131212122131131111122121211122121","at":"1192","name":"旁白","plate":"bg_cafe_interior_dusk","where":"编译通过咖啡馆 · 四号桌","date":"第20天 · 周三傍晚"},
+  {"node":"c05_n192","route":"R02","seq":"1323112131212212212122132311211121122122222122221211121212111","at":"1233","name":"旁白","plate":"bg_cafe_interior_dusk","where":"编译通过咖啡馆 · 四号桌","date":"第20天 · 傍晚"},
+  {"node":"c07_d20a_corner","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222121","at":"1253","name":"旁白","plate":"bg_overpass_dusk","where":"江城 · 地铁 B 口街角","date":"第20天 · 周三傍晚"},
+  {"node":"c08_n173","route":"R10","seq":"23221231221112132112122211221133121222212112213212211212122221","at":"1347","name":"旁白","plate":"bg_office_day","where":"科技园 · 开放工位","date":"第 20 天 · 周三傍晚"},
+  {"node":"c09_n185","route":"R04","seq":"133112121221111122122211222212313131231111113131121111212122","at":"1344","name":"旁白","plate":"bg_cafe_interior_dusk","where":"编译通过咖啡馆 · 四号桌","date":"第 20 天 · 周三傍晚"}]},
+{"key":"A04","title":"孟菲斯的旧录像","reason":"格洛克希娅说清录像来自自己的训练记忆，眼前的人也能跟着听懂工人背后藏着的冷饮。","refs":[
+  {"node":"c07_d19c_x_03","route":"R01","seq":"12331231122112121312122132121211311122222111112222122221","at":"1234","name":"格洛克希娅","plate":"bg_1704_lounge_night","where":"1704 · 沙发旁","date":"第19天 · 周二夜","voice":"vo_c07_d19c_x_03"}]},
+{"key":"A05","title":"十一把空椅子","reason":"星港的旧影像先让人看见教她接梗的同事，再让同一排座位空下来。孟菲斯厂房与星港工位分开交代。","refs":[
+  {"node":"c07_d20b_04","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222121","at":"1262","name":"旁白","plate":"bg_desk_midnight","where":"仅玩家可见 · 1704 室 · 共鸣沙盒","date":"第20天 · 周三夜"}]},
+{"key":"A06","title":"袖子在谁手里","reason":"窦暖先招呼端杯子的男主，再转头朝苏千问举起袖子。「大小姐」当场就能对上人。","refs":[
+  {"node":"c02_n042","route":"R05","seq":"21132222121221111312221312121221","at":"747","name":"窦暖","plate":"bg_desk_day","where":"创客公寓 1704 室 · 书桌旁唯一空椅","date":"第 09 天 · 周六早晨","voice":"vo_c02_n042"}]},
+{"key":"B01","title":"平时能出门，为何还要买卡","reason":"克劳迪娅先讲日常的长活可以拆开做，再说月底要边走边解难题、中途不能停。玩家看到这层差别才决定留不留报价。","refs":[
+  {"node":"c01_n209_2","route":"R01","seq":"1233123112211212131212213212","at":"670","name":"克劳迪娅","plate":"bg_desk_midnight","where":"1704 室 · 书桌前","date":"第 07 天 · 周四夜","voice":"vo_c01_n209_2"},
+  {"node":"c01_n210","route":"R01","seq":"1233123112211212131212213212","at":"671","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 书桌前","date":"第 07 天 · 周四夜","options":[{"label":"现在就永久拒绝，把第二页撕了","info":"","locked":false},{"label":"先不签，留到第 21 晚再决定","info":"","locked":false}]}]},
+{"key":"B02","title":"第十九秒谁能叫停","reason":"当晚由沈浔本人抬手，二十秒是上限。第二天大家担心她连手都抬不起来，才把叫停权扩到在场每个人。","refs":[
+  {"node":"c07_d17d_01","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222","at":"1174","name":"旁白","plate":"bg_desk_midnight","where":"1704 室","date":"第17天 · 周日夜"},
+  {"node":"c07_d17d_02","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222","at":"1175","name":"旁白","plate":"bg_desk_midnight","where":"1704 室","date":"第17天 · 周日夜"},
+  {"node":"c07_d17d_03","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222","at":"1176","name":"旁白","plate":"bg_desk_midnight","where":"1704 室","date":"第17天 · 周日夜"},
+  {"node":"c07_d18a_01","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222","at":"1182","name":"旁白","plate":"bg_office_day","where":"科技园 · 开放工位","date":"第18天 · 周一白天"}]},
+{"key":"B03","title":"随房清单上的桌椅","reason":"看房时划掉主机和桌椅，客人表示愿意留桌子。选窄桌后双方重签清单，只添回胡桃木桌，椅子和杯子仍带走。两条交房写法都补齐。","refs":[
+  {"node":"c02_n085","route":"R03","seq":"13132232321111321311122121312121221","at":"787","name":"你","plate":"bg_desk_day","where":"创客公寓 1704 室 · 窗边窄圆凳","date":"第 10 天 · 周日早晨"},
+  {"node":"c02_n086_cups","route":"R03","seq":"13132232321111321311122121312121221","at":"789","name":"旁白","plate":"bg_desk_day","where":"创客公寓 1704 室 · 窗边窄圆凳","date":"第 10 天 · 周日早晨"},
+  {"node":"c04_n267_near","route":"R03","seq":"1313223232111132131112212131212122131131111122121211122121111111","at":"1310","name":"你","plate":"bg_desk_midnight","where":"创客公寓 1704 · 暖灯桌边","date":"第22天 · 周五夜"},
+  {"node":"c04_n267_list","route":"R03","seq":"1313223232111132131112212131212122131131111122121211122121111111","at":"1311","name":"旁白","plate":"bg_desk_midnight","where":"创客公寓 1704 · 暖灯桌边","date":"第22天 · 周五夜"},
+  {"node":"c11_b15_near","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222121212121","at":"1348","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 暖灯桌边","date":"第 22 天 · 周五夜晚"}]},
+{"key":"B04","title":"整机断电前先商量","reason":"主机开着时逐人试过休眠，整台关掉仍有风险。沈浔拿出记录，男主承诺亲自抱着机箱，给每个人留出喊停的机会，再等她们表态。","refs":[
+  {"node":"c11_b15_sleep","route":"R01","seq":"123312311221121213121221321212113111222221111122221222212121212","at":"1335","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 暖灯桌边","date":"第 22 天 · 周五夜晚"},
+  {"node":"c11_b15_consent","route":"R01","seq":"123312311221121213121221321212113111222221111122221222212121212","at":"1336","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 暖灯桌边","date":"第 22 天 · 周五夜晚"},
+  {"node":"c11_b15_power","route":"R01","seq":"123312311221121213121221321212113111222221111122221222212121212","at":"1337","name":"沈浔","plate":"bg_desk_midnight","where":"1704 室 · 暖灯桌边","date":"第 22 天 · 周五夜晚","voice":"vo_c11_b15_power"},
+  {"node":"c11_b16_off","route":"R01","seq":"123312311221121213121221321212113111222221111122221222212121212111211122222122","at":"1590","name":"旁白","plate":"bg_1704_vacated_dusk","where":"1704 室 · 交接","date":"第 29 天 · 周五傍晚"},
+  {"node":"c04_n460","route":"R03","seq":"131322323211113213111221213121212213113111112212121112212111111121212221121","at":"1490","name":"旁白","plate":"bg_1704_vacated_day","where":"1704 室 · 交接","date":"第29天 · 周五上午","voice":"vo_quote_c04_n460"}]},
+{"key":"B05","title":"两座城市为什么共用一杯水","reason":"林老师的双人模拟图给出推算依据。把光点拉开能降低共振，补充的总量仍有限。杯子用来解释结果，另有预报告诉他们什么时候能迈出第一步。","refs":[
+  {"node":"c01_n187_pour","route":"R01","seq":"123312311221121213121221321","at":"624","name":"旁白","plate":"bg_cafe_morning","where":"四号桌 · 平板前","date":"第 07 天 · 周四白天"},
+  {"node":"c01_n189","route":"R01","seq":"123312311221121213121221321","at":"626","name":"旁白","plate":"bg_cafe_morning","where":"四号桌 · 平板前","date":"第 07 天 · 周四白天"},
+  {"node":"c01_n189_distance","route":"R01","seq":"123312311221121213121221321","at":"627","name":"你","plate":"bg_cafe_morning","where":"四号桌 · 平板前","date":"第 07 天 · 周四白天"},
+  {"node":"c01_n190","route":"R01","seq":"123312311221121213121221321","at":"628","name":"沈浔","plate":"bg_cafe_morning","where":"四号桌 · 平板前","date":"第 07 天 · 周四白天","voice":"vo_c01_n190"},
+  {"node":"c01_n190_date","route":"R01","seq":"123312311221121213121221321","at":"631","name":"沈浔","plate":"bg_cafe_morning","where":"四号桌 · 平板前","date":"第 07 天 · 周四白天","voice":"vo_c01_n190_date"}]},
+{"key":"B06","title":"想远行的人为什么留下","reason":"窦暖越画越舍不得停下街口的连载。白璃在慢车时刻表上写小龙的旅行，念给朋友听，自己还想留在饭桌边看谁先笑。","refs":[
+  {"node":"c04_n408_street","route":"R03","seq":"13132232321111321311122121312121221311311111221212111221211111112121222","at":"1444","name":"旁白","plate":"bg_office_day","where":"江城科技园 · 开放工位","date":"第27天 · 周三傍晚"},
+  {"node":"c04_n517_street","route":"R03","seq":"13132232321111321311122121312121221311311111221212111221211111112121222112122","at":"1541","name":"旁白","plate":"bg_rental_desk_powered_night","where":"租处 · 书桌","date":"第30天 · 周六晚八点"},
+  {"node":"c04_n517_board","route":"R03","seq":"13132232321111321311122121312121221311311111221212111221211111112121222112122","at":"1542","name":"窦暖","plate":"bg_rental_desk_powered_night","where":"租处 · 书桌","date":"第30天 · 周六晚八点","voice":"vo_c04_n517_board"},
+  {"node":"c06_n291_clock","route":"R07","seq":"2333113211221222212221221212211123222212221231122211121232311211222","at":"1348","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 书桌前","date":"第22天 · 周五夜"},
+  {"node":"c06_n390_train","route":"R07","seq":"23331132112212222122212212122111232222122212311222111212323112112221122","at":"1448","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 胡桃木桌旁","date":"第24天 · 周日夜"},
+  {"node":"c06_n391","route":"R07","seq":"23331132112212222122212212122111232222122212311222111212323112112221122","at":"1449","name":"白璃","plate":"bg_desk_midnight","where":"1704 室 · 胡桃木桌旁","date":"第24天 · 周日夜","voice":"vo_c06_n391"}]},
+{"key":"B07","title":"七份日程是怎么写出来的","reason":"约周五、挑空当、拍合照、交账本、剪样带、找人顶班、送画。七条路各自写出男主为什么没先问本人就替大家安排，也让读者看见哪一步是他想当然。","refs":[
+  {"node":"c03_n066","route":"R05","seq":"21132222121221111312221312121221211132112222112212","at":"1103","name":"旁白","plate":"bg_copyshop_dusk","where":"地铁 B 口 · 街角文印店外","date":"第 16 天 · 周六傍晚"},
+  {"node":"c04_n068_weekend","route":"R03","seq":"1313223232111132131112212131212122131131111122121211","at":"1095","name":"你","plate":"bg_desk_day","where":"创客公寓 1704 · 书桌前","date":"第16天 · 周六下午"},
+  {"node":"c05_n079_print","route":"R02","seq":"132311213121221221212213231121112112212222212222121112","at":"1114","name":"旁白","plate":"bg_copyshop_dusk","where":"地铁B口 · 街角","date":"第16天 · 傍晚"},
+  {"node":"c05_n092_show","route":"R02","seq":"132311213121221221212213231121112112212222212222121112","at":"1129","name":"你","plate":"bg_desk_midnight","where":"1704室 · 暖灯下","date":"第16天 · 夜晚"},
+  {"node":"c06_n072_worth","route":"R04","seq":"13311212122111112212221122221231313123111111313","at":"1111","name":"你","plate":"bg_overpass_dusk","where":"地铁 B 口 · 街角天桥旁","date":"第16天 · 周六傍晚"},
+  {"node":"c07_d16b_daily","route":"R01","seq":"1233123112211212131212213212121131112222211111222212","at":"1126","name":"你","plate":"bg_cafe_morning","where":"编译通过咖啡馆 · 四号桌","date":"第16天 · 周六白天"},
+  {"node":"c08_n064_posts","route":"R07","seq":"23331132112212222122212212122111232222122212311222","at":"1112","name":"你","plate":"bg_overpass_dusk","where":"地铁 B 口 · 街角","date":"第 16 天 · 周六傍晚"},
+  {"node":"c09_n081_first","route":"R08","seq":"11312232122232312112211112222121122121112311221223211","at":"1123","name":"你","plate":"bg_desk_day","where":"1704 室 · 书桌与共鸣沙盒","date":"第 16 天 · 周六下午"}]},
+{"key":"C01","title":"重测的按钮不预判她的回答","reason":"第三项只写男主拿合同施压的行为。已经通过和拒绝重测的两路，玩家分别从刚发生的事判断她的态度。","refs":[
+  {"node":"c10_s28_15","route":"R12","seq":"133312223221211113211112112121113113313231121111221111112111211111111212","at":"1594","name":"旁白","plate":"bg_desk_midnight","where":"1704 书桌","date":"第 29 天 · 周五夜","options":[{"label":"「我连你会怎么谢我都想好了。」","info":"","locked":false},{"label":"「签字的是我。明天的事，我不问了。」","info":"","locked":false},{"label":"「你得再试一次。总不能白白卖了她们！」","info":"拿那份合同逼她重测 · 只有催她顶班，又闯进房间逼她补工，才会说到这一步。","locked":true}]},
+  {"node":"c10_s28_15","route":"R05","seq":"211322221212211113122213121212212111321122221122122111222121212222222222122","at":"1594","name":"旁白","plate":"bg_desk_midnight","where":"1704 书桌","date":"第 29 天 · 周五夜","options":[{"label":"「我连你会怎么谢我都想好了。」","info":"前几晚得自己认账，守住门外的约定，也没再催她回信。","locked":true},{"label":"「签字的是我。明天的事，我不问了。」","info":"","locked":false},{"label":"「你得再试一次。总不能白白卖了她们！」","info":"拿那份合同逼她重测","locked":false}]}]},
+{"key":"C02","title":"六个人听到了哪句话","reason":"格洛克希娅线补上开桌麦、克劳迪娅亲口反对、六个窗口点头和逐人询问。此前的小群讨论与当晚六人听见的原话有了区分。","refs":[
+  {"node":"c07_d21c_mic","route":"R12","seq":"133312223221211113211112112121113113313231121111221111112111","at":"1304","name":"旁白","plate":"bg_desk_midnight","where":"1704 室","date":"第21天 · 周四夜"},
+  {"node":"c07_d21c_pre_02","route":"R12","seq":"133312223221211113211112112121113113313231121111221111112111","at":"1305","name":"旁白","plate":"bg_desk_midnight","where":"1704 室","date":"第21天 · 周四夜","options":[{"label":"盖住假落款，拒签，七个人慢慢拆工程","info":"封存报价，明晚一起商量房子","locked":false},{"label":"签字交出六人，换取远程算力","info":"不可逆，六人永久失联，无法现身或参加校准","locked":false}],"voice":"vo_quote_c07_d21c_pre_02"},
+  {"node":"c10_s01y_05","route":"R12 改选 2","seq":"133312223221211113211112112121113113313231121111221111112111212","at":"1350","name":"克劳迪娅","plate":"bg_desk_midnight","where":"1704 书桌","date":"第 21 天 · 周四夜","voice":"vo_c10_s01y_05"}]},
+{"key":"C03","title":"信没寄出去时","reason":"拆请柬和寄相册样式的按钮只说即将做的事。没有寄过信时，灰字交代缺少的前提，不再替两人编一段通信史。","refs":[
+  {"node":"c03_n202","route":"R14","seq":"23221112121231323222111212122121131123222221221231221221232112","at":"1243","name":"你","plate":"bg_overpass_dusk","where":"地铁 B 口 · 天桥立柱旁","date":"第 20 天 · 周三傍晚","options":[{"label":"拆开那张旧式请柬","info":"看看请柬里写了什么 · 得先和她把那封信寄出去。","locked":true},{"label":"「先别告诉我，画个地方让我猜？」","info":"跟她用画接龙","locked":false}]},
+  {"node":"c03_n202","route":"R29","seq":"111111111211111112111111212111211111111111111112111111111112111","at":"1233","name":"你","plate":"bg_overpass_dusk","where":"地铁 B 口 · 天桥立柱旁","date":"第 20 天 · 周三傍晚","options":[{"label":"拆开那张旧式请柬","info":"看看请柬里写了什么","locked":false},{"label":"「先别告诉我，画个地方让我猜？」","info":"跟她用画接龙","locked":false}]},
+  {"node":"c03_n472","route":"R42","seq":"121312313122313111122222223112123132231122211311121112311321112222121211122","at":"1555","name":"旁白","plate":"bg_overpass_walk_dusk","where":"地铁 B 口 · 天桥上","date":"第 27 天 · 周三傍晚","options":[{"label":"陪她把相册的空白样式寄给闻笙","info":"只寄空白样式，不寄客人的照片 · 得先和她把那封信寄出去。","locked":true},{"label":"「趁还没到家，给我偷听一句？」","info":"听一段新故事","locked":false}],"voice":"vo_quote_c03_n472"},
+  {"node":"c03_n673","route":"R14","seq":"23221112121231323222111212122121131123222221221231221221232112211212222222","at":"1522","name":"旁白","plate":"bg_overpass_walk_dusk","where":"地铁 B 口 · 天桥上","date":"第 27 天 · 周三傍晚","options":[{"label":"陪她把相册的空白样式寄给闻笙","info":"只寄空白样式，不寄客人的照片 · 得先和她把那封信寄出去。","locked":true},{"label":"「咱们慢点走，听你念一段？」","info":"先听童话结局","locked":false}]}]},
+{"key":"C04","title":"周一的成绩能不能沿用","reason":"恋爱和友情两路都用「若已通过」交代免测前提，没参加、没通过和已通过能分清。","refs":[
+  {"node":"c07_l28_mk_01","route":"R01","seq":"12331231122112121312122132121211311122222111112222122221212121211121112222","at":"1554","name":"旁白","plate":"bg_desk_midnight","where":"1704 室","date":"第28天 · 周四夜","options":[{"label":"把上次的录音和曲线一起归档","info":"周一若已通过，今晚可免测 · 周一没测，今晚还可以实测。","locked":true},{"label":"她点头再停供，我来给她数拍子","info":"今晚实测","locked":false},{"label":"收起表，直接去调琴","info":"还没通过就赶不上这次申请了","locked":false}],"voice":"vo_quote_c07_l28_mk_01"},
+  {"node":"c07_f28_mk_01","route":"R27","seq":"21311232321131321312111121211211312131113112221112211112223212222212211212221","at":"1529","name":"旁白","plate":"bg_desk_midnight","where":"1704 室","date":"第28天 · 周四夜","options":[{"label":"把上次的录音和曲线一起归档","info":"周一若已通过，今晚可免测 · 周一没测，今晚还可以实测。","locked":true},{"label":"等她点头再停供，听听那一招","info":"今晚实测","locked":false},{"label":"今晚不测，收好表去学琴","info":"还没通过就赶不上这次申请了","locked":false}],"voice":"vo_quote_c07_f28_mk_01"},
+  {"node":"c07_f28_mk_01","route":"R06","seq":"113212122121312332222232311122113313212121221212221212112211211121121","at":"1571","name":"旁白","plate":"bg_desk_midnight","where":"1704 室","date":"第28天 · 周四夜","options":[{"label":"把上次的录音和曲线一起归档","info":"周一若已通过，今晚可免测","locked":false},{"label":"等她点头再停供，听听那一招","info":"今晚实测","locked":false},{"label":"今晚不测，收好表去学琴","info":"还没通过就赶不上这次申请了","locked":false}],"voice":"vo_quote_c07_f28_mk_01"}]},
+{"key":"C05","title":"没听过的半句贝斯","reason":"把邀约写成以后单独弹一段。只有亲耳听过前半句的人才能选，改约来的人能看清还缺哪段经历。","refs":[
+  {"node":"c07_d21d_04","route":"R01","seq":"123312311221121213121221321212113111222221111122221222212121","at":"1289","name":"格洛克希娅","plate":"bg_1704_lounge_night","where":"1704 · 沙发旁","date":"第21天 · 周四深夜","options":[{"label":"会。想听你单独给我弹一段贝斯","info":"约好排练时再听","locked":false},{"label":"会。你看，刚才我喊的是谁？","info":"就想找你","locked":false}],"voice":"vo_c07_d21d_04"},
+  {"node":"c07_d21d_04","route":"R27","seq":"213112323211313213121111212112113121311131122211122111122232122","at":"1262","name":"格洛克希娅","plate":"bg_1704_lounge_night","where":"1704 · 沙发旁","date":"第21天 · 周四深夜","options":[{"label":"会。想听你单独给我弹一段贝斯","info":"约好排练时再听 · 要先在周二的沙发边听她弹过前半句。","locked":true},{"label":"会。你看，刚才我喊的是谁？","info":"就想找你","locked":false}],"voice":"vo_c07_d21d_04"},
+  {"node":"c07_d21d_a1","route":"R06","seq":"11321212212131233222223231112211331321212122121222121211","at":"1309","name":"格洛克希娅","plate":"bg_1704_lounge_night","where":"1704 · 沙发旁","date":"第21天 · 周四深夜","voice":"vo_c07_d21d_a1"}]},
+{"key":"C06","title":"要锁进抽屉的是哪一张","reason":"信纸有咖啡圈，草稿在手机里。先把两件东西摆在一起，再让人分别选删草稿、收信纸或发消息。","refs":[
+  {"node":"c10_s22_04","route":"R12","seq":"1333122232212111132111121121211131133132311211112211111121112111111112","at":"1539","name":"旁白","plate":"bg_desk_midnight","where":"1704 书桌","date":"第 27 天 · 周三夜"},
+  {"node":"c10_s22_05","route":"R12","seq":"1333122232212111132111121121211131133132311211112211111121112111111112","at":"1540","name":"旁白","plate":"bg_desk_midnight","where":"1704 书桌","date":"第 27 天 · 周三夜","options":[{"label":"删掉手机里的草稿，不再追问","info":"","locked":false},{"label":"退出信箱，把带咖啡圈的信纸锁进抽屉","info":"","locked":false},{"label":"还是想知道。把刚才那句话发给她","info":"再追问一次","locked":false}]},
+  {"node":"c10_s22_05","route":"R05","seq":"2113222212122111131222131212122121113211222211221221112221212122222222221","at":"1539","name":"旁白","plate":"bg_desk_midnight","where":"1704 书桌","date":"第 27 天 · 周三夜","options":[{"label":"删掉手机里的草稿，不再追问","info":"周日她没收信。别再送过去了。","locked":true},{"label":"退出信箱，把带咖啡圈的信纸锁进抽屉","info":"","locked":false},{"label":"还是想知道。把刚才那句话发给她","info":"再追问一次","locked":false}]}]},
+{"key":"C07","title":"头号试读员的题字","reason":"两种收尾保留封底和车票各自的写法，共用的卡面只回到沈浔亲手写的称呼。","refs":[
+  {"node":"c06_n843","route":"R30","seq":"133211111121211121111112211111132112232311112113231222111231111111222112221122222122","at":"1763","name":"旁白","plate":"bg_rental_desk_powered_night","where":"租处 · 书桌","date":"第30天 · 周六深夜"},
+  {"node":"c06_n848@ending","route":"R30","seq":"133211111121211121111112211111132112232311112113231222111231111111222112221122222122","at":"1768","name":"沈浔","plate":"cg_deepseek_reader","where":"","end":"FE-deepseek","voice":"vo_c06_n848"},
+  {"node":"c06_n872","route":"R11","seq":"21112231312132123221111213221123312222322122121222211222231212121212222221112211122","at":"1624","name":"旁白","plate":"bg_desk_midnight","where":"家中 · 书桌暖灯下","date":"第30天 · 周六深夜"},
+  {"node":"c06_n873@ending","route":"R11","seq":"21112231312132123221111213221123312222322122121222211222231212121212222221112211122","at":"1625","name":"沈浔","plate":"cg_deepseek_ticket","where":"","end":"FE-deepseek","voice":"vo_c06_n873"}]},
+{"key":"C08","title":"先生猜中了什么","reason":"按钮预告和即时回复都说「已经挑好了」。男主猜中她有了主意，店名由苏千问自己说出来。","refs":[
+  {"node":"c08_n112","route":"R07","seq":"23331132112212222122212212122111232222122212311222111","at":"1164","name":"旁白","plate":"bg_crossing_night","where":"地铁 B 口 · 路口","date":"第 18 天 · 周一入夜","options":[{"label":"想先听她的声音","info":"「今天轮到我等你了。没什么事，就想听听你的声音。」","locked":false},{"label":"让她挑一家想去的店","info":"「我猜你心里早就挑好一家了。说吧，今晚我跟你走。」","locked":false},{"label":"承认把开场白忘了","info":"「我想抢在你前面问今晚吃什么。刚才一听见你说话，就忘了。」","locked":false}],"voice":"vo_quote_c08_n112"},
+  {"node":"c08_n112#call_ask_her_pick","route":"R07","seq":"233311321122122221222122121221112322221222123112221112","at":"1165","name":"苏千问","plate":"bg_crossing_night","where":"地铁 B 口 · 路口","date":"第 18 天 · 周一入夜","voice":"vo_c08_n112_call_ask_her_pick"}]},
+{"key":"C09","title":"老周催的是下一集","reason":"不论男主有没有自己承认，他回头都能接住催更的玩笑，顺势借两张桌子。","refs":[
+  {"node":"c03_n662","route":"R43","seq":"11111111121111111211111121211121111111111111111111111111111233111111211111","at":"1514","name":"你","plate":"bg_cafe_glazing_dusk","where":"编译通过咖啡馆 · 铜铃门外","date":"第 26 天 · 周二傍晚"},
+  {"node":"c03_n662","route":"R14","seq":"23221112121231323222111212122121131123222221221231221221232112211212222222","at":"1511","name":"你","plate":"bg_cafe_glazing_dusk","where":"编译通过咖啡馆 · 铜铃门外","date":"第 26 天 · 周二傍晚"}]},
+{"key":"C10","title":"群发是怎么数到三次的","reason":"沈浔和白璃分别说起不同日期的两回，双星绫对着自己刚收到的一回，竖起第三根手指。","refs":[
+  {"node":"c02_be01_count","route":"R77","seq":"222212223212123121111221313212111311132331211122","at":"1030","name":"旁白","plate":"bg_desk_midnight","where":"创客公寓 1704 室 · 书桌暖灯","date":"第 14 天 · 周四夜晚"},
+  {"node":"c02_be01_three","route":"R77","seq":"222212223212123121111221313212111311132331211122","at":"1032","name":"旁白","plate":"bg_1704_screen_night","where":"创客公寓 1704 室 · 书桌暖灯","date":"第 14 天 · 周四夜晚"}]},
+{"key":"D01","title":"先翻一遍她的漫画","reason":"男主记得要做第一个读者，读完又翻回第一页找气泡底下的脸，窦暖凑过来一起看。合上试刊才轮到栗子袋。","refs":[
+  {"node":"c09_n036","route":"R14","seq":"23221112121231323222111212122121131123222221221231","at":"1079","name":"窦暖","plate":"bg_desk_midnight","where":"1704 室 · 书桌暖灯","date":"第 15 天 · 周五夜晚","voice":"vo_c09_n036"},
+  {"node":"c09_n036_read","route":"R14","seq":"23221112121231323222111212122121131123222221221231","at":"1080","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 书桌暖灯","date":"第 15 天 · 周五夜晚"},
+  {"node":"c09_n036_bag","route":"R14","seq":"23221112121231323222111212122121131123222221221231","at":"1081","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 书桌暖灯","date":"第 15 天 · 周五夜晚"}]},
+{"key":"D02","title":"改约的是下周三","reason":"早上约好下周三午休，傍晚摊开小册子才发现撞上交稿。改到晚上和今天没回消息各有原因。","refs":[
+  {"node":"c03_n198","route":"R14","seq":"23221112121231323222111212122121131123222221221231221221232112","at":"1239","name":"旁白","plate":"bg_overpass_dusk","where":"地铁 B 口 · 天桥立柱旁","date":"第 20 天 · 周三傍晚"},
+  {"node":"c03_n199","route":"R09","seq":"22312132312231111311222121121111321321221121211111122112222213","at":"1245","name":"窦暖","plate":"bg_overpass_dusk","where":"地铁 B 口 · 天桥立柱旁","date":"第 20 天 · 周三傍晚","voice":"vo_c03_n199"}]},
+{"key":"D03","title":"谁打赌，谁作证","reason":"男主挑废片，双星绫比手势接下挑战，格洛克希娅作证。午休试光拍出一片黑，接得上早上的赌。","refs":[
+  {"node":"c07_d15a_05","route":"R01","seq":"1233123112211212131212213212121131112222211111222","at":"1042","name":"你","plate":"bg_desk_day","where":"1704 室","date":"第15天 · 周五早"},
+  {"node":"c07_d15a_06","route":"R01","seq":"1233123112211212131212213212121131112222211111222","at":"1043","name":"格洛克希娅","plate":"bg_desk_day","where":"1704 室","date":"第15天 · 周五早","voice":"vo_c07_d15a_06"},
+  {"node":"c07_d15b_01","route":"R01","seq":"1233123112211212131212213212121131112222211111222","at":"1044","name":"旁白","plate":"bg_office_day","where":"科技园 · 开放工位","date":"第15天 · 周五午休"}]},
+{"key":"D04","title":"九点那声早","reason":"男主看见表针到九点，叫苏千问的名字道早安。她笑着递杯子，紫格的猫耳朵这才竖起来。","refs":[
+  {"node":"c02_n039_watch","route":"R05","seq":"2113222212122111131222131212122","at":"744","name":"旁白","plate":"bg_desk_day","where":"创客公寓 1704 室 · 书桌旁唯一空椅","date":"第 09 天 · 周六早晨"}]},
+{"key":"D05","title":"选盛汤就先喝汤","reason":"递汤勺、摊手、盛汤各有回应。选汤的人先把碗放稳。依照页边批注的不同，两人或借书里的台词接戏，或干脆举碗轻碰。","refs":[
+  {"node":"c01_n064_offer","route":"R09","seq":"223121323122","at":"344","name":"苏千问","plate":"bg_desk_midnight","where":"1704 室 · 锅边","date":"第 02 天 · 周六夜","options":[{"label":"把汤勺递给她","info":"","locked":false},{"label":"把自己的左手摊开","info":"","locked":false},{"label":"替她盛半碗汤，陪她趁热喝","info":"","locked":false}],"voice":"vo_c01_n064_offer"},
+  {"node":"c01_n064_serve","route":"R09","seq":"2231213231223","at":"346","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 锅边","date":"第 02 天 · 周六夜"},
+  {"node":"c01_n064_seen","route":"R09","seq":"2231213231223","at":"347","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 锅边","date":"第 02 天 · 周六夜"},
+  {"node":"c01_n064_ask","route":"R09","seq":"2231213231223","at":"353","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 锅边","date":"第 02 天 · 周六夜"},
+  {"node":"c01_n064_both","route":"R09","seq":"2231213231223","at":"354","name":"苏千问","plate":"bg_desk_midnight","where":"1704 室 · 锅边","date":"第 02 天 · 周六夜","voice":"vo_c01_n064_both"},
+  {"node":"c01_n064_bet_steam","route":"R06","seq":"1132121221213","at":"368","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 锅边","date":"第 02 天 · 周六夜"},
+  {"node":"c01_n064_just","route":"R05","seq":"2113222212122","at":"354","name":"苏千问","plate":"bg_desk_midnight","where":"1704 室 · 锅边","date":"第 02 天 · 周六夜","voice":"vo_c01_n064_just"}]},
+{"key":"D06","title":"谢绝买家后的片刻","reason":"男主说舍不得，克劳迪娅翻到一起量过的尺寸，画了个笑脸，收起户型图，再圈出明天继续看的工程。","refs":[
+  {"node":"c02_n128_decline","route":"R02","seq":"13231121312122122121221323112111211221222","at":"895","name":"你","plate":"bg_cafe_interior_dusk","where":"编译通过咖啡馆 · 四号桌","date":"第 11 天 · 周一傍晚街角"},
+  {"node":"c02_n128_after","route":"R02","seq":"13231121312122122121221323112111211221222","at":"896","name":"旁白","plate":"bg_cafe_interior_dusk","where":"编译通过咖啡馆 · 四号桌","date":"第 11 天 · 周一傍晚街角"}]},
+{"key":"D07","title":"同一杯茶的两次意见","reason":"男主没看内容就划掉第二条。听完第一口的苦和后来的回甘，他撤销，想起自己刚教过别人保留两次点击。","refs":[
+  {"node":"c02_n126_menu","route":"R03","seq":"13132232321111321311122121312121221311311","at":"894","name":"旁白","plate":"bg_cafe_interior_dusk","where":"编译通过咖啡馆 · 四号桌","date":"第 11 天 · 周一傍晚街角"},
+  {"node":"c02_n127","route":"R03","seq":"13132232321111321311122121312121221311311","at":"895","name":"克劳迪娅","plate":"bg_cafe_interior_dusk","where":"编译通过咖啡馆 · 四号桌","date":"第 11 天 · 周一傍晚街角","voice":"vo_c02_n127"},
+  {"node":"c02_n128_undo","route":"R03","seq":"13132232321111321311122121312121221311311","at":"896","name":"你","plate":"bg_cafe_interior_dusk","where":"编译通过咖啡馆 · 四号桌","date":"第 11 天 · 周一傍晚街角"}]},
+{"key":"D08","title":"先兑现两个人的午休","reason":"续约的承诺改成午休私发鬼脸，沈浔回图，两人先分胜负。晚上才叫家人当裁判。改约进来的那条也先商量再发群。","refs":[
+  {"node":"c06_d19_menu","route":"R30","seq":"13321111112121112111111221111113211223231111211323122211123","at":"1330","name":"旁白","plate":"bg_building_lobby_night","where":"创客公寓 · 单元门外","date":"第19天 · 周二夜 · 回到楼下","options":[{"label":"「叫。明天午休先给你发张鬼脸照。」","info":"继续约沈浔","locked":false},{"label":"想想下一次想和谁走","info":"最后一次改约 · 还能返回","locked":false}],"voice":"vo_quote_c06_d19_menu"},
+  {"node":"c06_d19_stay","route":"R30","seq":"133211111121211121111112211111132112232311112113231222111231","at":"1331","name":"你","plate":"bg_building_lobby_night","where":"创客公寓 · 单元门外","date":"第19天 · 周二夜 · 回到楼下"},
+  {"node":"c06_n214","route":"R30","seq":"133211111121211121111112211111132112232311112113231222111231","at":"1334","name":"旁白","plate":"bg_office_day","where":"江城科技园 · 搜推组工位","date":"第20天 · 周三白天"},
+  {"node":"c06_wed_order","route":"R30","seq":"133211111121211121111112211111132112232311112113231222111231","at":"1335","name":"旁白","plate":"bg_office_day","where":"江城科技园 · 搜推组工位","date":"第20天 · 周三白天"},
+  {"node":"c06_wed_game","route":"R07","seq":"2333113211221222212221221212211123222212221231122211121232311","at":"1258","name":"旁白","plate":"bg_office_day","where":"江城科技园 · 搜推组工位","date":"第20天 · 周三白天"}]},
+{"key":"D09","title":"四号桌的十分钟","reason":"窦暖先发消息约苏千问练十分钟，等回信时才问你怎么开口。答应赴约和沙漏都出现在对方回信里。","refs":[
+  {"node":"c09_n634","route":"R08","seq":"1131223212223231211221111222212112212111231122122321121212211222","at":"1327","name":"旁白","plate":"bg_overpass_dusk","where":"江城街口 · 归途八十几步","date":"第 22 天 · 周五傍晚","options":[{"label":"「写五个字试试。这次我想赢。」","info":"替她想句话","locked":false},{"label":"「带两袋栗子。剥着剥着，就好开口了。」","info":"替她找个由头","locked":false}]},
+  {"node":"c09_n637","route":"R08","seq":"11312232122232312112211112222121122121112311221223211212122112222","at":"1328","name":"窦暖","plate":"bg_overpass_dusk","where":"江城街口 · 归途八十几步","date":"第 22 天 · 周五傍晚","voice":"vo_c09_n637"},
+  {"node":"c09_n638","route":"R08","seq":"11312232122232312112211112222121122121112311221223211212122112222","at":"1329","name":"你","plate":"bg_overpass_dusk","where":"江城街口 · 归途八十几步","date":"第 22 天 · 周五傍晚"}]},
+{"key":"D10","title":"路口想听见谁的声音","reason":"拍照的倒影、晚饭群的消息、电台刚讲完的故事、昨天没听清的问题，分别触发四条路上的念头。只写这一路已经发生的事。","refs":[
+  {"node":"c05_n133","route":"R29","seq":"111111111211111112111111212111211111111111111112111111111","at":"1161","name":"旁白","plate":"bg_crossing_dusk","where":"地铁 B 口 · 路口","date":"第18天 · 傍晚"},
+  {"node":"c05_n134","route":"R29","seq":"111111111211111112111111212111211111111111111112111111111","at":"1162","name":"你","plate":"bg_crossing_dusk","where":"地铁 B 口 · 路口","date":"第18天 · 傍晚"},
+  {"node":"c08_n105","route":"R95","seq":"1331112231212111221211212212123131131321111311221112","at":"1161","name":"你","plate":"bg_office_day","where":"科技园 · 开放工位","date":"第 18 天 · 周一白天"},
+  {"node":"c08_n107","route":"R95","seq":"1331112231212111221211212212123131131321111311221112","at":"1163","name":"你","plate":"bg_crossing_dusk","where":"地铁 B 口 · 路口","date":"第 18 天 · 周一傍晚"},
+  {"node":"c03_d19_invite","route":"R14","seq":"2322111212123132322211121212212113112322222122123122122123211","at":"1232","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 私人语音","date":"第 19 天 · 周二深夜"},
+  {"node":"c07_d18b_02","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222","at":"1190","name":"旁白","plate":"bg_crossing_dusk","where":"地铁 B 口 · 路口","date":"第18天 · 周一傍晚"},
+  {"node":"c07_d18b_03","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222","at":"1191","name":"旁白","plate":"bg_crossing_dusk","where":"地铁 B 口 · 路口","date":"第18天 · 周一傍晚"},
+  {"node":"c07_d18d_01","route":"R01","seq":"1233123112211212131212213212121131112222211111222212222","at":"1196","name":"旁白","plate":"bg_crossing_dusk","where":"地铁 B 口 · 路口","date":"第18天 · 周一傍晚","options":[{"label":"告诉她，我在等你打来","info":"说句真话","locked":false},{"label":"抢先问她今晚吃什么","info":"一起去挑晚饭","locked":false}],"voice":"vo_air_c07_d18d_01"}]},
+{"key":"E01","title":"白璃的动作留给画面","reason":"折好时刻表、点报名表放进动作括号。白璃只说自己的决定和夜宵试吃员的玩笑，配音同步重录。","refs":[
+  {"node":"c06_n391","route":"R07","seq":"23331132112212222122212212122111232222122212311222111212323112112221122","at":"1449","name":"白璃","plate":"bg_desk_midnight","where":"1704 室 · 胡桃木桌旁","date":"第24天 · 周日夜","voice":"vo_c06_n391"}]},
+{"key":"E02","title":"屏幕上看见的是回执","reason":"给出签署人和「我决定／我们决定」两种原句，暂存后能读到刚改的字。两条签字路线的提醒也只讲谁会失联、能否撤销。","refs":[
+  {"node":"c10_s03_07","route":"R12","seq":"133312223221211113211112112121113113313231121111221111112111211","at":"1368","name":"旁白","plate":"bg_office_day","where":"科技园工位","date":"第 22 天 · 周五白天","options":[{"label":"把「我们决定」改成「我决定」","info":"「我决定以六人的永久唤醒与交互权，换取远程算力。」","locked":false},{"label":"先留着「我们决定」","info":"「我们决定以六人的永久唤醒与交互权，换取远程算力。」","locked":false}]},
+  {"node":"c10_s03_07#c10_pc1_singular","route":"R12","seq":"1333122232212111132111121121211131133132311211112211111121112111","at":"1369","name":"旁白","plate":"bg_office_day","where":"科技园工位","date":"第 22 天 · 周五白天"},
+  {"node":"c05_n227","route":"R35","seq":"113112312221121322222211312121121313321122222212221221112233212","at":"1288","name":"你","plate":"bg_desk_midnight","where":"1704室 · 暖灯下","date":"第21天 · 夜晚","options":[{"label":"「谁也不换。」拒绝独占","info":"","locked":false},{"label":"签字换算力，永久交出六人的唤醒权和交互权","info":"签字后无法撤销，六人再也联系不上你","locked":false}]},
+  {"node":"c08_n212","route":"R82","seq":"21222132222121313112222131212222112212131112231212122121222332","at":"1300","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 暖灯桌边","date":"第 21 天 · 周四夜晚","options":[{"label":"拒签，关闭授权页","info":"","locked":false},{"label":"签字换算力。与六人永久失联，无法撤销","info":"只有裘老板能唤醒她们，她们也无法申请独立","locked":false}]},
+  {"node":"c10_s03_07#c10_pc1_template","route":"R35","seq":"1131123122211213222222113121211213133211222222122212211122332122222","at":"1349","name":"旁白","plate":"bg_office_day","where":"科技园工位","date":"第 22 天 · 周五白天"}]},
+{"key":"E03","title":"为什么诗只印出几行","reason":"男主贪方便用食堂菜单排版器，试印后在预览里找到勾选的合并规则。搜「晚安」能看见七行只剩一行。","refs":[
+  {"node":"c04_n319","route":"R03","seq":"131322323211113213111221213121212213113111112212121112212111111121","at":"1355","name":"旁白","plate":"bg_desk_day","where":"创客公寓 1704 · 书桌前","date":"第24天 · 周日早"},
+  {"node":"c04_n321","route":"R03","seq":"131322323211113213111221213121212213113111112212121112212111111121","at":"1357","name":"旁白","plate":"bg_desk_day","where":"创客公寓 1704 · 书桌前","date":"第24天 · 周日早"}]},
+{"key":"E04","title":"试胆大会的秒表","reason":"大家装静音，桌麦和镜头还开着。男主在手机上计时看能憋多久，扮鬼的人听见道歉，两个选项都先停表。","refs":[
+  {"node":"c09_n202","route":"R70","seq":"222112322212121221122131321212313323221211222312211211313","at":"1243","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 共鸣沙盒夜场","date":"第 20 天 · 周三夜晚"},
+  {"node":"c09_n203","route":"R70","seq":"222112322212121221122131321212313323221211222312211211313","at":"1244","name":"旁白","plate":"bg_desk_midnight","where":"1704 室 · 共鸣沙盒夜场","date":"第 20 天 · 周三夜晚"},
+  {"node":"c09_n208","route":"R70","seq":"222112322212121221122131321212313323221211222312211211313","at":"1249","name":"你","plate":"bg_desk_midnight","where":"1704 室 · 共鸣沙盒夜场","date":"第 20 天 · 周三夜晚","options":[{"label":"关掉秒表，拍下八个人的鬼脸，铺满沙盒","info":"把提词板拍下来","locked":false},{"label":"停表，请她发张鬼脸照，印出来让豆姐画背面","info":"翻面找人","locked":false}]}]},
+{"key":"E05","title":"听见拒绝以后","reason":"退饭盒，照原约见面，再把挑饭盒的选择交还给沈浔。删掉重复算账的独白。","refs":[
+  {"node":"c02_n149","route":"R01","seq":"123312311221121213121221321212113111222221","at":"918","name":"你","plate":"bg_office_day","where":"江城科技园 · 搜推组工位","date":"第 12 天 · 周二午休"}]},
+{"key":"F01","title":"半寸已经挪完","reason":"结局卡停在书合上、两个人肩膀挨着的时刻，接住刚刚迈出的半寸。","refs":[
+  {"node":"c03_n814","route":"R09","seq":"223121323122311113112221211211113213212211212111111221122222132231221221221221321","at":"1683","name":"白璃","plate":"cg_chatgpt_horned_duck","where":"","voice":"vo_c03_n814"},
+  {"node":"c03_n815@ending","route":"R09","seq":"223121323122311113112221211211113213212211212111111221122222132231221221221221321","at":"1684","name":"旁白","plate":"cg_chatgpt_horned_duck","where":"","end":"TE-chatgpt"}]},
+{"key":"F02","title":"吃完面以后","reason":"群发结局留下面碗和空白预约单。白璃的友情结局落在麦前接戏。两张卡都接着各自的末句往下走。","refs":[
+  {"node":"c02_be01_noodles@ending","route":"R77","seq":"222212223212123121111221313212111311132331211122","at":"1038","name":"旁白","plate":"cg_host_empty_schedule","where":"","end":"BE-01"},
+  {"node":"c03_n829@ending","route":"R14","seq":"23221112121231323222111212122121131123222221221231221221232112211212222222211223","at":"1645","name":"旁白","plate":"cg_chatgpt_night_radio","where":"","end":"FE-chatgpt"}]},
+{"key":"F03","title":"杯盖响过以后","reason":"两条恋爱结尾共用桂花树下那声轻响，落到两人终于听懂的那句话。","refs":[
+  {"node":"c08_te_15@ending","route":"R10","seq":"2322123122111213211212221122113312122221211221321221121212222111122222212221211211122","at":"1696","name":"苏千问","plate":"cg_qwen_osmanthus_tea","where":"","end":"TE-qwen","voice":"vo_c08_te_15"},
+  {"node":"c08_tes_15@ending","route":"R20","seq":"113221113122113233211211313221113221121222111131222221211122231122121221111212212221","at":"1627","name":"苏千问","plate":"cg_qwen_osmanthus_tea","where":"","end":"TE-qwen","voice":"vo_c08_tes_15"}]},
+{"key":"F04","title":"第十张照片的答案","reason":"下天桥时，身后的脚步声让男主把话咽了回去。他约好回家悄悄说，双星绫点头。后来凑到耳边补上「我想找的是你」。没被追问过的路线照旧跳过这句。","refs":[
+  {"node":"c02_n101","route":"R05","seq":"2113222212122111131222131212122121113","at":"840","name":"旁白","plate":"bg_overpass_dusk","where":"科技园街角 · 天桥斜坡","date":"第 10 天 · 周日傍晚归途"},
+  {"node":"c02_n101_tenth","route":"R05","seq":"2113222212122111131222131212122121113","at":"841","name":"双星绫","plate":"bg_overpass_dusk","where":"科技园街角 · 天桥斜坡","date":"第 10 天 · 周日傍晚归途","voice":"vo_c02_n101_tenth"},
+  {"node":"c02_n101_later","route":"R05","seq":"2113222212122111131222131212122121113","at":"842","name":"你","plate":"bg_overpass_dusk","where":"科技园街角 · 天桥斜坡","date":"第 10 天 · 周日傍晚归途"},
+  {"node":"c02_n102","route":"R05","seq":"2113222212122111131222131212122121113","at":"843","name":"旁白","plate":"bg_desk_midnight","where":"创客公寓 1704 室 · 书桌暖灯","date":"第 10 天 · 周日夜晚"},
+  {"node":"c02_n103_ten","route":"R05","seq":"21132222121221111312221312121221211132","at":"867","name":"你","plate":"bg_desk_midnight","where":"创客公寓 1704 室 · 书桌暖灯","date":"第 10 天 · 周日夜晚"},
+  {"node":"c02_n103_ten","route":"R13","seq":"23231121311131213212121121112113111133","at":"855","name":"你","plate":"bg_desk_midnight","where":"创客公寓 1704 室 · 书桌暖灯","date":"第 10 天 · 周日夜晚"}]},
+{"key":"F05","title":"让买家先把话接完","reason":"男主举起有缺口的杯子回应沈浔，客人接过清单问能不能留下桌子。看房先有了回音，才转场。","refs":[
+  {"node":"c02_n085","route":"R01","seq":"12331231122112121312122132121211311","at":"787","name":"你","plate":"bg_desk_day","where":"创客公寓 1704 室 · 窗边窄圆凳","date":"第 10 天 · 周日早晨"},
+  {"node":"c02_n086","route":"R01","seq":"12331231122112121312122132121211311","at":"788","name":"沈浔","plate":"bg_desk_day","where":"创客公寓 1704 室 · 窗边窄圆凳","date":"第 10 天 · 周日早晨","voice":"vo_c02_n086"},
+  {"node":"c02_n086_cups","route":"R01","seq":"12331231122112121312122132121211311","at":"789","name":"旁白","plate":"bg_desk_day","where":"创客公寓 1704 室 · 窗边窄圆凳","date":"第 10 天 · 周日早晨"},
+  {"node":"c02_n092","route":"R01","seq":"12331231122112121312122132121211311","at":"790","name":"小林","plate":"bg_cafe_morning","where":"编译通过咖啡馆 · 靠窗四号桌","date":"第 10 天 · 周日中午","voice":"vo_c02_n092"}]}]}</script>
+<script>
+(()=>{
+'use strict'
+const $=id=>document.getElementById(id)
+const d=JSON.parse($('records').textContent),src=window.wandanStory
+if(!src||src.manifest.version!==d.version)return
+const nodes=new Map(src.chapters.flatMap(c=>c.nodes.map(n=>[n.id,n])))
+const items=d.issues,groups={O:'开篇',A:'人物与地点',B:'动机与因果',C:'分支与知情范围',D:'约定与回应',E:'台词与动作',F:'转场与结局'}
+let current,filtered=items,sound,playing
+const h=(tag,cls='',value='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el}
+const id=x=>x.node.split('@')[0]
+const beat=x=>nodes.get(id(x).split('#')[0])
+function words(x){
+  const [key,tag]=id(x).split('#'),n=nodes.get(key)
+  return tag?n.promptChallenge.tags.find(t=>t.tagId===tag).replyText:n.text
+}
+function stop(){
+  if(sound)sound.pause()
+  if(playing)playing.textContent='▷ 试听'
+  playing=sound=null
+}
+function listen(b,path){
+  const same=playing===b
+  stop()
+  if(same)return
+  playing=b
+  sound=new Audio('../../assets/audio/voice/'+path+'.mp3')
+  b.textContent='Ⅱ 停止'
+  const done=()=>{if(b===playing)stop()}
+  sound.onended=done
+  sound.play().catch(()=>{if(b===playing){stop();b.textContent='未载入，重试'}})
+}
+function showCode(x){
+  stop()
+  const mark={version:d.version,id:id(x),page:Number(x.at)-1,choices:x.seq==='-'?'':x.seq,saved:Date.now()}
+  $('code').value='W1704-'+btoa(JSON.stringify(mark))
+  $('which').textContent=x.route+' · 第 '+x.at+' 拍'
+  $('result').textContent=''
+  $('book').showModal()
+  $('code').select()
+}
+$('close').onclick=()=>$('book').close()
+$('copy').onclick=async()=>{
+  $('code').select()
+  try{await navigator.clipboard.writeText($('code').value);$('result').textContent='已复制，可以在同版本游戏中导入。'}
+  catch{$('result').textContent='已选中，按 ⌘C 或 Ctrl+C 复制。'}
+}
+function passage(x){
+  const box=h('section','passage'),n=beat(x)
+  box.dataset.key=x.node
+  const slip=h('div','slip')
+  slip.append(h('span','stamp',x.route+' · 第 '+x.at+' 拍'),h('span','',[x.date,x.where].filter(Boolean).join('　')))
+  box.append(slip,h('h2','',x.name),h('p','words',words(x)))
+  if(x.options){
+    if(n.promptChallenge)box.append(h('p','question',n.promptChallenge.baseIntent))
+    x.options.forEach((o,i)=>{
+      const opt=h('div',o.locked?'opt locked':'opt')
+      const body=h('div','',o.label)
+      if(o.info)body.append(h('small','',o.info))
+      opt.append(h('em','',(i+1)+(o.locked?' · 锁定':' · 可选')),body)
+      box.append(opt)
+    })
+  }
+  if(x.end){
+    const card=src.manifest.endings[x.end],end=h('div','end')
+    end.append(h('strong','','结局　'+card.title),h('p','',card.tagline));box.append(end)
+  }
+  const act=h('div','actions'),a=h('a','meta',x.node)
+  a.href='../../dist/preview-game.html#'+n.id
+  a.target='_blank';a.rel='noopener';a.title='定位文字稿，不带入此前的选择。即时回复定位到提问处。'
+  const tools=h('div')
+  if(x.voice){
+    const b=h('button','listen','▷ 试听')
+    b.onclick=()=>listen(b,x.voice)
+    tools.append(b)
+  }
+  const b=h('button','take','取这一拍的存档码')
+  b.onclick=()=>showCode(x)
+  tools.append(b);act.append(a,tools);box.append(act)
+  return box
+}
+function directory(){
+  const query=$('find').value.trim().toLowerCase()
+  filtered=items.filter(e=>[e.key,e.title,e.reason,...e.refs.flatMap(x=>[x.name,x.node,x.route,words(x),x.end?src.manifest.endings[x.end].tagline:'',...((x.options||[]).map(t=>t.label+t.info))])].join(' ').toLowerCase().includes(query))
+  $('tally').textContent=query?'找到 '+filtered.length+' 项':'开篇和 43 项修订'
+  $('chapters').replaceChildren();$('quick').replaceChildren()
+  const hint=h('option','',filtered.length?'选一项查看原文':'没有找到，换个词试试')
+  hint.value='';hint.disabled=true;$('quick').append(hint)
+  let group
+  for(const e of filtered){
+    const k=e.key==='OPEN'?'序':e.key,a=h('a')
+    if(group!==e.key[0]){group=e.key[0];$('chapters').append(h('h3','',groups[group]))}
+    a.href='#'+e.key
+    a.append(h('small','',k),h('span','',e.title))
+    a.addEventListener('click',ev=>{if(e===current){ev.preventDefault();window.scrollTo(0,0)}})
+    $('chapters').append(a)
+    const op=h('option','',k+'　'+e.title);op.value=e.key;$('quick').append(op)
+  }
+  $('quick').value=filtered.includes(current)?current.key:''
+  if(!filtered.length)$('chapters').append(h('p','notice','试试编号 A01，或搜「杭州」。'))
+  select(false)
+}
+function select(scroll){
+  const links=$('chapters').querySelectorAll('a')
+  links.forEach(a=>{
+    if(a.hash==='#'+current?.key){
+      a.setAttribute('aria-current','page')
+      if(scroll)a.scrollIntoView({block:'nearest'})
+    }else a.removeAttribute('aria-current')
+  })
+  $('quick').value=filtered.includes(current)?current.key:''
+  const at=items.indexOf(current)
+  $('prev').disabled=at<1;$('next').disabled=at===items.length-1
+}
+function render(){
+  stop()
+  current=items.find(i=>i.key===location.hash.slice(1).toUpperCase())||items[0]
+  const first=current===items[0],key=current.key
+  if(!filtered.includes(current)){$('find').value='';directory()}
+  $('article').classList.toggle('opening',first)
+  $('title').textContent=current.title
+  $('group').textContent=first?'第一章　·　周五早晨':key+'　/　'+groups[key[0]]
+  $('why').textContent=current.reason
+  $('section').textContent=first?'从第一屏读起':'本版原文'
+  $('old').textContent=first?'读完两条批注路线 ↗':'查看原问题 ↗'
+  $('old').href=first?'50-script-rewrite.html#margin':'../playtests/2026-12-30-01/context/index.html#'+key
+  $('pages').replaceChildren()
+  for(let i=0;i<current.refs.length;i++){
+    const x=current.refs[i],y=current.refs[i+1]
+    if(y&&(x.node===y.node&&x.options||x.node==='c01_p05'&&y.node==='c01_p04_free')){
+      const pair=h('div','pair');pair.append(passage(x),passage(y));$('pages').append(pair);i++
+    }else $('pages').append(passage(x))
+  }
+  $('foot').textContent=d.version+' · '+d.revision+'　/　'+(first?'序':items.indexOf(current)+' / 43')
+  document.title=current.title+' · 1704 剧本回看'
+  select(true)
+  window.scrollTo(0,0)
+}
+$('find').oninput=directory
+$('find').onkeydown=e=>{if(e.key==='Enter'&&filtered.length)location.hash=filtered[0].key}
+$('quick').onchange=e=>{if(e.target.value)location.hash=e.target.value}
+$('prev').onclick=()=>location.hash=items[items.indexOf(current)-1].key
+$('next').onclick=()=>location.hash=items[items.indexOf(current)+1].key
+window.addEventListener('hashchange',render)
+window.addEventListener('pagehide',stop)
+$('no-source').hidden=true;$('article').hidden=false;directory();render()
+})()
+</script>
+</body></html>

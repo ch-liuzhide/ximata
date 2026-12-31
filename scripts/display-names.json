@@ -1,0 +1,92 @@
+{
+  "player": {
+    "displayName": {
+      "web": "你"
+    }
+  },
+  "narrator": {
+    "displayName": {
+      "web": "旁白"
+    }
+  },
+  "chatgpt": {
+    "displayName": {
+      "web": "白璃"
+    }
+  },
+  "claude": {
+    "displayName": {
+      "web": "克劳迪娅"
+    }
+  },
+  "gemini": {
+    "displayName": {
+      "web": "双星绫"
+    }
+  },
+  "deepseek": {
+    "displayName": {
+      "web": "沈浔"
+    }
+  },
+  "grok": {
+    "displayName": {
+      "web": "格洛克希娅"
+    }
+  },
+  "qwen": {
+    "displayName": {
+      "web": "苏千问"
+    }
+  },
+  "doubao": {
+    "displayName": {
+      "web": "窦暖"
+    }
+  },
+  "dario": {
+    "displayName": {
+      "web": "达里奥"
+    }
+  },
+  "huang": {
+    "displayName": {
+      "web": "裘老板"
+    }
+  },
+  "liang": {
+    "displayName": {
+      "web": "林砚舟"
+    }
+  },
+  "musk": {
+    "displayName": {
+      "web": "陆星野"
+    }
+  },
+  "alec": {
+    "displayName": {
+      "web": "闻笙"
+    }
+  },
+  "yiming": {
+    "displayName": {
+      "web": "程远"
+    }
+  },
+  "cafe-staff": {
+    "displayName": {
+      "web": "老周和小林"
+    }
+  },
+  "rider-qiang": {
+    "displayName": {
+      "web": "阿强"
+    }
+  },
+  "film-li": {
+    "displayName": {
+      "web": "老李"
+    }
+  }
+}

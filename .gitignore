@@ -1,0 +1,41 @@
+# macOS / OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# 原始未处理大体积素材与本地非游戏目录
+.raw_assets/*
+!.raw_assets/.gitkeep
+novel/
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+temp/
+library/
+local/
+profiles/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python / 工具脚本虚拟环境
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 环境变量与本地密钥
+.env
+.env.*
+!.env.example
+!studio/.env.example
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo

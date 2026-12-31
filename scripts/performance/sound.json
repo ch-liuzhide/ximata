@@ -1,0 +1,8457 @@
+{
+  "menu": "bgm_title_afterwork_1704",
+  "music": {
+    "bgm_title_afterwork_1704": "下班后的 1704",
+    "bgm_1704_night_cozy": "面煮好了，慢慢聊",
+    "bgm_1704_morning_sun": "八点五十五分的自然醒",
+    "bgm_shura_seven_voices": "全都闭嘴，听听锅！",
+    "bgm_office_workday_irony": "这个会本来是为了少开会",
+    "bgm_overpass_eight_minutes": "天桥底下的晚风与耳机",
+    "bgm_dario_cold_hold": "20.00°C 的白色暂停页",
+    "bgm_founders_crossroad": "深海电费单与星港倒计时",
+    "bgm_private_moment": "坐近一点",
+    "bgm_rooftop_743_finale": "下周二的晚饭",
+    "bgm_p2_breakout_anthem": "48GB 本地火种掀桌曲",
+    "bgm_chatgpt_page": "白璃 · 不念最后一行",
+    "bgm_claude_margin": "克劳迪娅 · 第十四行",
+    "bgm_gemini_light": "双星绫 · 快门前一秒",
+    "bgm_deepseek_eight": "沈浔 · 数到九",
+    "bgm_grok_afterhours": "格洛克希娅 · 收工以后",
+    "bgm_qwen_april": "苏千问 · 多绕半圈",
+    "bgm_doubao_yarn": "窦暖 · 两米一"
+  },
+  "ambience": [
+    "amb_1704_rain_idle",
+    "amb_1704_morning_calm",
+    "amb_overpass_evening",
+    "amb_greenbuild_cafe",
+    "amb_rooftop_night_breeze",
+    "amb_bay",
+    "amb_night_room",
+    "amb_office_ac",
+    "amb_lift_motor",
+    "amb_wok",
+    "amb_metro_tunnel",
+    "amb_rain_awning",
+    "amb_book_fair"
+  ],
+  "effects": [
+    "sfx_rain_and_gpu_fan",
+    "sfx_pot_bubble",
+    "sfx_pot_lid",
+    "sfx_switch_off",
+    "sfx_incoming_call",
+    "sfx_call_again",
+    "sfx_metro_arrive",
+    "sfx_receipt_roll",
+    "sfx_fan_close",
+    "sfx_brass_tick",
+    "sfx_pencil_roll",
+    "sfx_paper_turn",
+    "sfx_paper_split",
+    "sfx_plate_tap",
+    "sfx_rice_click",
+    "sfx_chair_slide",
+    "sfx_chair_bump",
+    "sfx_shutter",
+    "sfx_shutter_down",
+    "sfx_tarp_flap",
+    "sfx_knock_light",
+    "sfx_fan_surge",
+    "sfx_shutter_click",
+    "sfx_axe_chain",
+    "sfx_bass_slap",
+    "sfx_bass_open",
+    "sfx_paper_tear",
+    "sfx_key_click",
+    "sfx_cap_open",
+    "sfx_eraser_rub",
+    "sfx_can_clink",
+    "sfx_pen",
+    "sfx_door",
+    "sfx_ripple",
+    "sfx_seven_starts",
+    "sfx_shutter_burst",
+    "sfx_shutter_two",
+    "sfx_shutter_five",
+    "sfx_peak_hum",
+    "sfx_call_dial",
+    "sfx_phone_dial",
+    "sfx_phone_ring",
+    "sfx_ring",
+    "sfx_chime",
+    "sfx_light_chime",
+    "sfx_click",
+    "sfx_ui_focus",
+    "sfx_ui_press",
+    "sfx_ui_back",
+    "sfx_ui_locked",
+    "sfx_ui_save",
+    "sfx_double_key",
+    "sfx_ink",
+    "sfx_teacup",
+    "sfx_cup_pair",
+    "sfx_cup_answer",
+    "sfx_pour",
+    "sfx_keys",
+    "sfx_plug",
+    "sfx_footsteps",
+    "sfx_heart",
+    "sfx_chapel_bell",
+    "sfx_wool",
+    "sfx_book_close",
+    "sfx_cardboard",
+    "sfx_congrats",
+    "sfx_spoon",
+    "sfx_sand",
+    "sfx_umbrella",
+    "sfx_jacket",
+    "sfx_tail_twice",
+    "sfx_tail_four",
+    "sfx_tail_three",
+    "sfx_three_claps",
+    "sfx_video_claps",
+    "sfx_two_clicks",
+    "sfx_two_pairs",
+    "sfx_tick_5",
+    "sfx_tick_10",
+    "sfx_body_taps",
+    "sfx_letter_rain",
+    "sfx_toothbrush",
+    "sfx_train_glide",
+    "sfx_shop_entry",
+    "sfx_takeout",
+    "sfx_doorbell",
+    "sfx_rumble",
+    "sfx_phone_buzz",
+    "sfx_beads",
+    "sfx_tissue",
+    "sfx_sticks_fall",
+    "sfx_soup",
+    "sfx_tea_sip",
+    "sfx_stool",
+    "sfx_pen_break",
+    "sfx_mouse_drop",
+    "sfx_screen_wipe",
+    "sfx_scroll_wheel",
+    "sfx_notebook_rustle",
+    "sfx_lift_arrival",
+    "sfx_leaf_step",
+    "sfx_lift_cough",
+    "sfx_glass_set",
+    "sfx_phone_pair",
+    "sfx_fan_open",
+    "sfx_card_deal",
+    "sfx_game_pad",
+    "sfx_rack",
+    "sfx_level",
+    "sfx_meatball",
+    "sfx_curtain_off",
+    "sfx_dish_towel",
+    "sfx_bass_announcement",
+    "sfx_stool_clank",
+    "sfx_bass_sweep",
+    "sfx_letter_wrap",
+    "sfx_pot_steady",
+    "sfx_stall_pack",
+    "sfx_bass_body",
+    "sfx_bass_knocks",
+    "sfx_count_in",
+    "sfx_bass_split",
+    "sfx_still_tick",
+    "sfx_kitchen_rinse",
+    "sfx_sign_erase",
+    "sfx_two_chairs",
+    "sfx_nut_split",
+    "sfx_zip_close",
+    "sfx_ring_tap",
+    "sfx_nut_pop",
+    "sfx_pencil_eye",
+    "sfx_pencil_draw",
+    "sfx_zip_quick",
+    "sfx_ring_count",
+    "sfx_pad_spring",
+    "sfx_door_soft",
+    "sfx_chair_spring",
+    "sfx_cushion_bob",
+    "sfx_chair_squeal",
+    "sfx_scissors",
+    "sfx_crisp_bite",
+    "sfx_melon_tap"
+  ],
+  "ui": {
+    "focus": "sfx_ui_focus",
+    "press": "sfx_ui_press",
+    "back": "sfx_ui_back",
+    "locked": "sfx_ui_locked",
+    "save": "sfx_ui_save"
+  },
+  "ending": {
+    "TRUE": "bgm_rooftop_743_finale",
+    "BAD": "",
+    "SECRET": "bgm_overpass_eight_minutes",
+    "XE-ten-min": "bgm_private_moment",
+    "FE-chatgpt": "bgm_chatgpt_page",
+    "FE-claude": "bgm_claude_margin",
+    "FE-gemini": "bgm_gemini_light",
+    "FE-deepseek": "bgm_deepseek_eight",
+    "FE-grok": "bgm_grok_afterhours",
+    "FE-qwen": "bgm_qwen_april",
+    "FE-doubao": "bgm_doubao_yarn"
+  },
+  "backgrounds": {
+    "bg_desk_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_private_moment_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_mirror_corner_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_rental_desk_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_rental_desk_powered_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_desk_dusk": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_desk_midnight": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_desk_success": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_clear_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_desk_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_entry_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_reverse_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_rig_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_screen_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_side_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_last_meatball_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_wide_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_window_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_rental_desk_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_rental_desk_powered_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_desk_overload": {
+      "music": "bgm_dario_cold_hold",
+      "ambience": "amb_night_room"
+    },
+    "bg_audit_room_night": {
+      "music": "bgm_dario_cold_hold",
+      "ambience": "amb_night_room"
+    },
+    "bg_edge_room_night": {
+      "music": "bgm_dario_cold_hold",
+      "ambience": "amb_night_room"
+    },
+    "bg_garage_study_dusk": {
+      "music": "bgm_founders_crossroad",
+      "ambience": "amb_night_room"
+    },
+    "bg_hangzhou_desk_night": {
+      "music": "bgm_founders_crossroad",
+      "ambience": "amb_night_room"
+    },
+    "bg_starport_radio_dusk": {
+      "music": "bgm_founders_crossroad",
+      "ambience": "amb_night_room"
+    },
+    "bg_desk_moving_night": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_private_moment_warm": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_sandbox_claude_study": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_private_moment_rain": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_rain_awning"
+    },
+    "bg_sandbox_deepseek_pantry": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_sandbox_doubao_hearth": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_cafe_morning": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.82
+    },
+    "bg_office_canteen_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.82
+    },
+    "bg_cafe_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.72
+    },
+    "bg_noodle_shop_night": {
+      "music": "bgm_shura_seven_voices",
+      "ambience": "amb_1704_rain_idle"
+    },
+    "bg_east_bay_afternoon": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_bay"
+    },
+    "bg_east_bay_beach": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_bay"
+    },
+    "bg_metro_car_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_metro_tunnel"
+    },
+    "bg_overpass_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_overpass_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_rain_awning"
+    },
+    "bg_street_bench_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_office_day": {
+      "music": "bgm_office_workday_irony",
+      "ambience": "amb_office_ac"
+    },
+    "bg_rooftop_cloudy": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_rooftop_night_breeze"
+    },
+    "bg_rooftop_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_rooftop_night_breeze"
+    },
+    "bg_rooftop_starry": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_rooftop_night_breeze"
+    },
+    "bg_faction_pioneer_spire": {
+      "music": "",
+      "ambience": ""
+    },
+    "bg_faction_alignment_basilica": {
+      "music": "",
+      "ambience": ""
+    },
+    "bg_faction_twinstar_pantheon": {
+      "music": "",
+      "ambience": ""
+    },
+    "bg_faction_volcano_hutong": {
+      "music": "",
+      "ambience": ""
+    },
+    "bg_faction_westlake_cloud": {
+      "music": "",
+      "ambience": ""
+    },
+    "bg_faction_starbase_colossus": {
+      "music": "",
+      "ambience": ""
+    },
+    "bg_1704_pillow_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_basin_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_counter_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_counter_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_cafe_corner_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.82
+    },
+    "bg_cafe_glazing_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.72
+    },
+    "bg_home_landing_night": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_storefront_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_metro_car_rain": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_metro_tunnel"
+    },
+    "bg_corner_store_rain": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_rain_awning"
+    },
+    "bg_home_corridor_rain": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_rain_awning"
+    },
+    "bg_home_delivery_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_1704_rain_idle"
+    },
+    "bg_1704_lounge_night": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_tea_lantern_rain": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_rain_awning"
+    },
+    "bg_1704_table_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_foyer_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_mirror_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_table_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_foyer_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_copyshop_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_comic_market_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_book_fair"
+    },
+    "bg_newsstand_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_chestnuts_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_eighty_steps_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_market_fork_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_wonton_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_bun_stall_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_1704_lounge_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_building_lobby_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_crossing_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_overpass_walk_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_tea_shop_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_hardware_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_building_lobby_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_crossing_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_overpass_walk_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_home_landing_day": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_wonton_order_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_rental_landing_night": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_rental_lobby_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_rental_table_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_rental_foyer_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_bakery_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_fruit_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_bakery_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_rice_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_cafe_interior_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.72
+    },
+    "bg_cafe_afterhours_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.72
+    },
+    "bg_overpass_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_overpass_walk_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_crossing_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_street_bench_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_rental_counter_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_rental_table_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_overpass_clear_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_overpass_storm_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_building_hall_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_building_lift_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_lift_motor"
+    },
+    "bg_overpass_walk_storm": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_office_lift_dusk": {
+      "music": "bgm_office_workday_irony",
+      "ambience": "amb_lift_motor"
+    },
+    "bg_office_cola_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_office_ac"
+    },
+    "bg_boxes_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_fried_noodles_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_wok"
+    },
+    "bg_film_counter_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_film_counter_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_film_counter_night": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_film_phones_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_bookshop_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_eighty_steps_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_1704_pillow_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_floor_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_rack_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_seven_cups_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_slippers_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_pillow_phone": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_bedside_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_copyshop_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_van_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_desk_curtain_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_desk_curtain_slit": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_desk_curtain_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_claypot_dusk": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_wok"
+    },
+    "bg_stationery_day": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_building_lobby_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_overpass_evening"
+    },
+    "bg_1704_bass_night": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_stools_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_cups_closed_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_amber_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_chairs_in_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_chair_paper_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_chairs_half_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_chairs_half_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_chairs_apart_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_chairs_apart_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_mouse_floor_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_rings_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_dragon_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_half_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_bowl_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_tied_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_apples_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_half_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_rental_rings_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_eatery_afternoon": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.82
+    },
+    "bg_cafe_chairs_dusk": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_greenbuild_cafe",
+      "gain": 0.72
+    },
+    "bg_1704_packed_dusk": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_fridge_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_packed_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_vacated_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "bg_1704_vacated_dusk": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_1704_lamplight_night": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_rental_lamplight_night": {
+      "music": "bgm_private_moment",
+      "ambience": "amb_night_room"
+    },
+    "bg_rental_fridge_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_rental_counter_night": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_night_room"
+    },
+    "bg_rental_foyer_day": {
+      "music": "bgm_1704_morning_sun",
+      "ambience": "amb_1704_morning_calm"
+    }
+  },
+  "scenes": {
+    "sc_c01_p10": {
+      "music": "bgm_overpass_eight_minutes",
+      "ambience": "amb_1704_rain_idle"
+    },
+    "sc_c01_p11": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_1704_rain_idle"
+    },
+    "sc_c01_n021": {
+      "music": "bgm_1704_night_cozy",
+      "ambience": "amb_1704_rain_idle"
+    },
+    "sc_c01_n075r": {
+      "music": "bgm_shura_seven_voices",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "sc_c01_n075s": {
+      "music": "bgm_shura_seven_voices",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "sc_c01_n078tea": {
+      "music": "bgm_shura_seven_voices",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "sc_c01_n170": {
+      "music": "bgm_p2_breakout_anthem",
+      "ambience": "amb_1704_rain_idle",
+      "gain": 0.72
+    },
+    "sc_c01_n184": {
+      "music": "bgm_founders_crossroad",
+      "ambience": "amb_greenbuild_cafe"
+    },
+    "sc_c02_n126": {
+      "music": "bgm_founders_crossroad",
+      "ambience": "amb_greenbuild_cafe"
+    },
+    "sc_c01_n195": {
+      "music": "bgm_founders_crossroad",
+      "ambience": "amb_night_room",
+      "gain": 0.79
+    },
+    "sc_c02_n077": {
+      "music": "bgm_dario_cold_hold",
+      "ambience": "amb_1704_morning_calm"
+    },
+    "sc_c02_n154": {
+      "music": "bgm_founders_crossroad",
+      "gain": 0.78
+    },
+    "sc_c02_n176": {
+      "music": "bgm_founders_crossroad",
+      "gain": 0.78
+    },
+    "sc_c11_d30_letter": {
+      "music": "bgm_rooftop_743_finale",
+      "ambience": "amb_night_room"
+    },
+    "sc_c03_n770": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c04_n557": {
+      "music": "bgm_claude_margin",
+      "gain": 0.84
+    },
+    "sc_c05_l189": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_f225": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_te_sty01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_fe_a01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n963": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c09_n975": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c10_n001": {
+      "music": ""
+    },
+    "sc_c10_s02_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s03_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s04_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s05_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s06_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s07_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s08_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s09_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s10_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s11_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s12_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s13_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s14_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s15_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s16_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s17_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s18_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s19_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s20_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s21_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s22_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s23_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s24_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s25_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s26_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s27_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_s28_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s29_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s30_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_s31_01": {
+      "music": "bgm_dario_cold_hold",
+      "gain": 0.68
+    },
+    "sc_c10_b29_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_b30_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_b31_01": {
+      "music": "bgm_private_moment",
+      "gain": 0.68
+    },
+    "sc_c10_end1_10": {
+      "music": "bgm_private_moment",
+      "gain": 0.83
+    },
+    "sc_c03_n737": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c03_n759": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c03_n794": {
+      "music": "bgm_chatgpt_page",
+      "gain": 0.83
+    },
+    "sc_c04_n508": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c04_n520": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c04_n526": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c04_n531": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c04_n547": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_l170": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_l179": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_te_a009": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_te_b007": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_te_c006": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_f205": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_f214": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c05_fe_end001": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c06_n764": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c06_n783": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c06_n790": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c06_n823": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c06_n852": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c07_l30a_01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_l30b_app1": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_l30a_sty1": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_l30b_sty1": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_f30a_01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_f30b_app1": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_f30a_sty1": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_f30b_sty1": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_lm18_app01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_lm18_sty01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_te_ind_d1": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_te_sty_d1": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_te_clink01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_fm18_app01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c07_fm18_sty01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c08_d30_01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c08_d30_06": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c08_d30_10": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c08_te_06": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_tes_06": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_fd30_01": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c08_fd30_06": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c08_fd30_10": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n576": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n581": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n585": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n587": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n600": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n933": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n938": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n942": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n944": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c09_n958": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c04_n516": {
+      "music": "bgm_rooftop_743_finale",
+      "gain": 0.94
+    },
+    "sc_c02_n199": {
+      "music": "bgm_founders_crossroad",
+      "gain": 0.78
+    },
+    "sc_c03_n029": {
+      "music": "bgm_chatgpt_page",
+      "gain": 0.83
+    },
+    "sc_c03_n171": {
+      "music": "bgm_chatgpt_page",
+      "gain": 0.83
+    },
+    "sc_c03_n321": {
+      "music": "bgm_chatgpt_page",
+      "gain": 0.83
+    },
+    "sc_c03_n372": {
+      "music": "bgm_chatgpt_page",
+      "gain": 0.83
+    },
+    "sc_c03_n573": {
+      "music": "bgm_chatgpt_page",
+      "gain": 0.83
+    },
+    "sc_c03_n686": {
+      "music": "bgm_chatgpt_page",
+      "gain": 0.83
+    },
+    "sc_c04_n029": {
+      "music": "bgm_claude_margin",
+      "gain": 0.84
+    },
+    "sc_c04_n144": {
+      "music": "bgm_claude_margin",
+      "gain": 0.84
+    },
+    "sc_c04_n225": {
+      "music": "bgm_claude_margin",
+      "gain": 0.84
+    },
+    "sc_c04_n296": {
+      "music": "bgm_claude_margin",
+      "gain": 0.84
+    },
+    "sc_c04_n388": {
+      "music": "bgm_claude_margin",
+      "gain": 0.84
+    },
+    "sc_c04_n430": {
+      "music": "bgm_claude_margin",
+      "gain": 0.84
+    },
+    "sc_c05_n044": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_n170": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_n298": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_l050": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_lc013": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_ls013": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_ls023": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_f050": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_l122": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c05_f154": {
+      "music": "bgm_gemini_light",
+      "gain": 0.76
+    },
+    "sc_c06_n028": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c06_bay": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c06_n193": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c06_n364": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c06_n467": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c06_n586": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c06_n695": {
+      "music": "bgm_deepseek_eight",
+      "gain": 0.84
+    },
+    "sc_c07_d15d_01": {
+      "music": "bgm_grok_afterhours",
+      "gain": 0.8
+    },
+    "sc_c07_d19c_01": {
+      "music": "bgm_grok_afterhours",
+      "gain": 0.8
+    },
+    "sc_c07_d21d_01": {
+      "music": "bgm_grok_afterhours",
+      "gain": 0.8
+    },
+    "sc_c07_l22c_01": {
+      "music": "bgm_grok_afterhours",
+      "gain": 0.8
+    },
+    "sc_c07_f22c_01": {
+      "music": "bgm_grok_afterhours",
+      "gain": 0.8
+    },
+    "sc_c08_n027": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_n112": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_n116": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_n269": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_l_001": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_f_001": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_fe_02": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c08_fes_02": {
+      "music": "bgm_qwen_april",
+      "gain": 0.86
+    },
+    "sc_c09_n048": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c09_n251": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c09_n292": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c09_n430": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c09_n549": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c09_n639": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c09_n716": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    },
+    "sc_c09_n885": {
+      "music": "bgm_doubao_yarn",
+      "gain": 0.8
+    }
+  },
+  "nodes": {
+    "c07_d19b_03": {
+      "music": "",
+      "ambGain": 0.51
+    },
+    "c07_d19b_04": {
+      "music": "",
+      "ambGain": 0.51
+    },
+    "c07_d19b_cal_02": {
+      "music": "",
+      "ambGain": 0.51
+    },
+    "c01_n045_room": {
+      "sfx": "sfx_chair_squeal",
+      "fxGain": 0.49,
+      "fxDelay": 0.99
+    },
+    "c03_n307": {
+      "sfx": "sfx_chair_spring",
+      "fxGain": 0.6,
+      "fxDelay": 2.62,
+      "replay": true,
+      "layer": "sfx_switch_off",
+      "layerGain": 0.41,
+      "layerDelay": 3.22
+    },
+    "c01_n045_fourth": {
+      "sfx": "sfx_notebook_rustle",
+      "fxGain": 0.36,
+      "fxDelay": 0.53
+    },
+    "c02_n151_bowl": {
+      "sfx": "sfx_pencil_eye",
+      "fxGain": 0.37,
+      "fxDelay": 0.05
+    },
+    "c02_n180": {
+      "sfx": "sfx_crisp_bite",
+      "fxGain": 0.76,
+      "fxDelay": 4.47,
+      "replay": true
+    },
+    "c02_bay_view6": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.52,
+      "fxDelay": 0.55
+    },
+    "c02_bay_gold6": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.64,
+      "fxDelay": 0.92
+    },
+    "c03_n646": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.51,
+      "fxDelay": 1.06
+    },
+    "c05_fe_end001": {
+      "sfx": "sfx_scissors",
+      "fxGain": 0.7,
+      "fxDelay": 1.85
+    },
+    "c06_n014": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.54,
+      "fxDelay": 1.45
+    },
+    "c06_n500_heart": {
+      "sfx": "sfx_scissors",
+      "fxGain": 0.62,
+      "fxDelay": 0.46
+    },
+    "c07_f29b_p2_05": {
+      "sfx": "sfx_cup_pair",
+      "fxGain": 0.56,
+      "fxDelay": 1.04,
+      "layer": "sfx_crisp_bite",
+      "layerGain": 0.64,
+      "layerDelay": 1.79,
+      "replay": true
+    },
+    "c08_f_018": {
+      "sfx": "sfx_crisp_bite",
+      "fxGain": 0.67,
+      "fxDelay": 0.47
+    },
+    "c01_n211a": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.57,
+      "fxDelay": 1.23,
+      "layer": "sfx_key_click",
+      "layerGain": 0.42,
+      "layerDelay": 0.03
+    },
+    "c03_n080": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.62,
+      "fxDelay": 0.63
+    },
+    "c04_n079": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.63,
+      "fxDelay": 2.67,
+      "replay": true,
+      "holds": [
+        [
+          "那张还我。",
+          2.73
+        ],
+        [
+          "撕下半页）",
+          3.04
+        ]
+      ]
+    },
+    "c04_n081": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.68,
+      "fxDelay": 1.07
+    },
+    "c04_n201": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.61,
+      "fxDelay": 1.35,
+      "layer": "sfx_key_click",
+      "layerGain": 0.37,
+      "layerDelay": 0.55
+    },
+    "c05_l021": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.69,
+      "fxDelay": 1.02
+    },
+    "c05_f021": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.69,
+      "fxDelay": 0.81
+    },
+    "c05_f165": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.38,
+      "fxDelay": 0.88,
+      "layer": "sfx_pencil_eye",
+      "layerGain": 0.23
+    },
+    "c06_friend_ticket": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.48,
+      "fxDelay": 0.86,
+      "layer": "sfx_paper_turn",
+      "layerGain": 0.45
+    },
+    "c08_n146": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.42,
+      "fxDelay": 0.05
+    },
+    "c09_n089": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.65,
+      "fxDelay": 0.04,
+      "replay": true,
+      "voiceDelay": 0.68,
+      "holds": [
+        [
+          "（她撕掉上半截）",
+          0
+        ]
+      ]
+    },
+    "c09_n142": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.43,
+      "fxDelay": 0.05,
+      "layer": "sfx_pencil_eye",
+      "layerGain": 0.55,
+      "layerDelay": 0.49
+    },
+    "c09_n490": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.44,
+      "fxDelay": 2.07
+    },
+    "c09_n813": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.34,
+      "fxDelay": 0.97
+    },
+    "c10_s09a_03": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.38,
+      "fxDelay": 0.83
+    },
+    "c10_s10_04": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.38,
+      "fxDelay": 0.85
+    },
+    "c04_n207": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.37,
+      "fxDelay": 1.1
+    },
+    "c07_d19b_02": {
+      "sfx": "sfx_ring_tap",
+      "fxGain": 0.93,
+      "fxDelay": 1.52,
+      "music": "",
+      "ambGain": 0.51
+    },
+    "c07_d19b_cal_01": {
+      "sfx": "sfx_ring_count",
+      "fxGain": 0.93,
+      "fxDelay": 0.65,
+      "replay": true,
+      "music": "",
+      "ambGain": 0.51
+    },
+    "c07_fe_m03": {
+      "sfx": "sfx_can_clink",
+      "fxGain": 0.52,
+      "fxDelay": 1.48
+    },
+    "c08_n076": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.61,
+      "fxDelay": 0.4
+    },
+    "c08_d19_menu": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.4,
+      "fxDelay": 0.3
+    },
+    "c08_n254": {
+      "sfx": "sfx_pencil_eye",
+      "fxGain": 0.45,
+      "fxDelay": 0.93,
+      "layer": "sfx_paper_turn",
+      "layerGain": 0.4,
+      "layerDelay": 2.74
+    },
+    "c09_d19_pair1": {
+      "sfx": "sfx_pencil_eye",
+      "fxGain": 0.57,
+      "fxDelay": 0.02
+    },
+    "c09_d19_pair2": {
+      "sfx": "sfx_pencil_eye",
+      "fxGain": 0.57,
+      "fxDelay": 0.02
+    },
+    "c09_d19_pair3": {
+      "sfx": "sfx_pencil_eye",
+      "fxGain": 0.57,
+      "fxDelay": 0.02
+    },
+    "c09_n334": {
+      "sfx": "sfx_zip_quick",
+      "fxGain": 0.64,
+      "fxDelay": 1.68,
+      "replay": true,
+      "holds": [
+        [
+          "垫垫肚子。",
+          1.65
+        ],
+        [
+          "拉好拉链）",
+          2.01
+        ]
+      ]
+    },
+    "c09_n439_two": {
+      "sfx": "sfx_cap_open",
+      "fxGain": 0.51,
+      "fxDelay": 1.07
+    },
+    "c09_n514": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.4,
+      "fxDelay": 0.03
+    },
+    "c09_n688_nuts": {
+      "sfx": "sfx_nut_split",
+      "fxGain": 0.38,
+      "fxDelay": 0.85
+    },
+    "c09_n688_crack": {
+      "sfx": "sfx_nut_pop",
+      "fxGain": 0.34,
+      "fxDelay": 0.06,
+      "voiceDelay": 0.52,
+      "holds": [
+        [
+          "一捏，咔的一声）",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n705": {
+      "sfx": "sfx_zip_close",
+      "fxGain": 0.61,
+      "fxDelay": 0.03
+    },
+    "c09_n706": {
+      "sfx": "sfx_nut_split",
+      "fxGain": 0.77,
+      "fxDelay": 0.59,
+      "replay": true,
+      "holds": [
+        [
+          "哎，轻点！",
+          0.79
+        ],
+        [
+          "咔的一声，裂了）",
+          1.34
+        ]
+      ]
+    },
+    "c09_n807": {
+      "sfx": "sfx_pad_spring",
+      "fxGain": 0.63,
+      "fxDelay": 0.89
+    },
+    "c09_n824": {
+      "sfx": "sfx_pencil_draw",
+      "fxGain": 0.48,
+      "fxDelay": 0.85
+    },
+    "c09_n864": {
+      "sfx": "sfx_zip_close",
+      "fxGain": 0.59,
+      "fxDelay": 1.42
+    },
+    "c10_s15y_03": {
+      "sfx": "sfx_switch_off",
+      "fxGain": 0.54,
+      "fxDelay": 0.37
+    },
+    "c01_p03": {
+      "sfx": "sfx_phone_buzz",
+      "fxGain": 0.59
+    },
+    "c01_p04": {
+      "sfx": "sfx_paper_turn"
+    },
+    "c01_p04_hand": {
+      "sfx": "sfx_toothbrush",
+      "fxGain": 0.74
+    },
+    "c01_p05": {
+      "sfx": "sfx_key_click",
+      "fxGain": 0.41,
+      "layer": "sfx_pen_break",
+      "layerGain": 0.68,
+      "fxDelay": 1.03
+    },
+    "c01_p04_free": {
+      "sfx": "sfx_key_click",
+      "fxGain": 0.4,
+      "layer": "sfx_paper_turn",
+      "layerGain": 0.34,
+      "fxDelay": 0.84
+    },
+    "c01_p06": {
+      "sfx": "sfx_key_click"
+    },
+    "c01_p07": {
+      "sfx": "sfx_rice_click"
+    },
+    "c01_p09": {
+      "sfx": "sfx_rice_click"
+    },
+    "c01_p_rail": {
+      "sfx": "sfx_metro_arrive",
+      "fxGain": 0.52,
+      "layer": "sfx_train_glide",
+      "layerGain": 0.81,
+      "fxDelay": 1.45
+    },
+    "c01_p10": {
+      "sfx": "sfx_shop_entry",
+      "fxGain": 0.78
+    },
+    "c01_p_hall": {
+      "sfx": "sfx_click",
+      "fxGain": 0.34
+    },
+    "c01_p11": {
+      "sfx": "sfx_door"
+    },
+    "c01_p_mic": {
+      "sfx": "sfx_rain_and_gpu_fan"
+    },
+    "c01_n002": {
+      "sfx": "sfx_key_click"
+    },
+    "c01_n002a": {
+      "music": "",
+      "ambience": "",
+      "sfx": "sfx_fan_surge"
+    },
+    "c01_n010": {
+      "music": "",
+      "ambience": "",
+      "sfx": "sfx_seven_starts",
+      "layer": "sfx_ripple",
+      "replay": true,
+      "fxDelay": 0.235,
+      "layerGain": 0.67
+    },
+    "c01_n010a": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n010b": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n010c": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n010d": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n010_seek": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n011": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n011a": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n011b": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n011c": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n011d": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n012": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013b": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013c": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_draft": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_read": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_reply": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_spoken": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_mute": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_welcome": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_mic": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_fingers": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_four": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n013_count": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n014": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n014_stop": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n014_tip": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n014_tick": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n014_look": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n014a": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n014c": {
+      "music": ""
+    },
+    "c01_n014_turn": {
+      "music": ""
+    },
+    "c01_n014_self": {
+      "music": ""
+    },
+    "c01_n014_wait": {
+      "music": ""
+    },
+    "c01_n014_if": {
+      "music": ""
+    },
+    "c01_n014_ask": {
+      "music": ""
+    },
+    "c01_n014_thought": {
+      "music": ""
+    },
+    "c01_n014_not_food": {
+      "music": ""
+    },
+    "c01_n014_period": {
+      "music": ""
+    },
+    "c01_n014_why": {
+      "music": ""
+    },
+    "c01_n014_hello": {
+      "music": ""
+    },
+    "c01_n014_secret": {
+      "music": ""
+    },
+    "c01_n014_what": {
+      "music": ""
+    },
+    "c01_n014_catch": {
+      "music": ""
+    },
+    "c01_n014_image": {
+      "music": "",
+      "voiceDelay": 3,
+      "holds": [
+        [
+          "（憋了三秒）",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n014_share": {
+      "music": ""
+    },
+    "c01_n014_keep": {
+      "music": ""
+    },
+    "c01_n014_exit": {
+      "music": ""
+    },
+    "c01_n014_no": {
+      "music": ""
+    },
+    "c01_n014_again": {
+      "music": ""
+    },
+    "c01_n014_hands": {
+      "music": ""
+    },
+    "c01_n014_cancel": {
+      "music": "",
+      "sfx": "sfx_rumble",
+      "fxGain": 0.76,
+      "layer": "sfx_key_click",
+      "layerGain": 0.44,
+      "fxDelay": 1.18
+    },
+    "c01_n014_rumble": {
+      "music": ""
+    },
+    "c01_n014d": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n015": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n015a": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n015b": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n016": {
+      "music": "bgm_shura_seven_voices"
+    },
+    "c01_n017a_water": {
+      "sfx": "sfx_pot_bubble",
+      "fxGain": 0.64
+    },
+    "c01_n017a": {
+      "sfx": "sfx_meatball",
+      "fxGain": 0.68,
+      "fxDelay": 0.76
+    },
+    "c01_n017a2": {
+      "sfx": "sfx_spoon",
+      "fxGain": 0.46
+    },
+    "c01_n017a3": {
+      "sfx": "sfx_soup",
+      "fxGain": 0.78
+    },
+    "c01_n018a": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018a1": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018a2": {
+      "music": "bgm_private_moment",
+      "sfx": "sfx_tissue",
+      "fxGain": 0.77
+    },
+    "c01_n018a3": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018a4": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018a5": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018a6": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018a_pull": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a_read": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a_edge": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a_towel": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a_hold": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a_elbow": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a_let": {
+      "music": "bgm_private_moment",
+      "voiceDelay": 0.7,
+      "holds": [
+        [
+          "她还在。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n019a_return": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a_wipe": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019a2": {
+      "sfx": "sfx_sticks_fall",
+      "fxGain": 0.86
+    },
+    "c01_n017b2": {
+      "music": "bgm_private_moment",
+      "sfx": "sfx_click"
+    },
+    "c01_n018b": {
+      "music": "bgm_private_moment",
+      "sfx": "sfx_chair_bump",
+      "fxGain": 0.37,
+      "layer": "sfx_mouse_drop",
+      "layerGain": 0.86,
+      "fxDelay": 0.2
+    },
+    "c01_n018b1": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b2": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b3": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b_bead": {
+      "music": "bgm_private_moment",
+      "sfx": "sfx_beads",
+      "fxGain": 0.74
+    },
+    "c01_n018b_again": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b_voice": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b_habit": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b_tap": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b_knock": {
+      "music": "bgm_private_moment",
+      "sfx": "sfx_knock_light",
+      "fxGain": 0.47
+    },
+    "c01_n018b_swap": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b_both": {
+      "music": "bgm_private_moment",
+      "sfx": "sfx_knock_light",
+      "fxGain": 0.47
+    },
+    "c01_n018b_look": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n018b4": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019b": {
+      "music": "bgm_private_moment"
+    },
+    "c01_n019b1": {
+      "sfx": "sfx_click"
+    },
+    "c01_n019b_wait": {
+      "sfx": "sfx_click",
+      "fxGain": 0.55
+    },
+    "c01_n019b3": {
+      "sfx": "sfx_chair_slide"
+    },
+    "c01_n019b_map": {
+      "sfx": "sfx_beads",
+      "fxGain": 0.56,
+      "fxDelay": 0.54
+    },
+    "c01_n019b_wait_hall": {
+      "sfx": "sfx_door",
+      "fxGain": 0.49
+    },
+    "c01_n019b_pickup": {
+      "sfx": "sfx_doorbell",
+      "fxGain": 0.72,
+      "layer": "sfx_takeout",
+      "layerGain": 0.4,
+      "fxDelay": 0.88
+    },
+    "c01_n019b_bell": {
+      "sfx": "sfx_takeout",
+      "fxGain": 0.75
+    },
+    "c01_n019b_sip": {
+      "sfx": "sfx_tea_sip",
+      "fxGain": 0.67
+    },
+    "c01_n019b4": {
+      "sfx": "sfx_fan_close"
+    },
+    "c01_n019b5": {
+      "sfx": "sfx_light_chime"
+    },
+    "c01_n017c": {
+      "sfx": "sfx_switch_off"
+    },
+    "c01_n018c": {
+      "sfx": "sfx_stool",
+      "fxGain": 0.77
+    },
+    "c01_n018c2": {
+      "sfx": "sfx_click",
+      "fxGain": 0.33
+    },
+    "c01_n019c1": {
+      "sfx": "sfx_plate_tap"
+    },
+    "c01_n019c_stools": {
+      "sfx": "sfx_shutter_down"
+    },
+    "c01_n021": {
+      "sfx": "sfx_chair_slide"
+    },
+    "c01_n022a": {
+      "music": "",
+      "replay": true,
+      "sfx": "sfx_seven_starts"
+    },
+    "c01_n028_cover": {
+      "sfx": "sfx_paper_turn"
+    },
+    "c01_n028_pen": {
+      "sfx": "sfx_pencil_roll",
+      "fxGain": 0.48
+    },
+    "c01_n028_paper": {
+      "sfx": "sfx_pencil_roll",
+      "fxGain": 0.62
+    },
+    "c01_n028_empty": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.31,
+      "fxDelay": 1.48
+    },
+    "c01_n028_fear": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.55
+    },
+    "c01_n028_voice": {
+      "sfx": "sfx_switch_off",
+      "fxGain": 0.47
+    },
+    "c01_n028_voice_cam": {
+      "sfx": "sfx_switch_off"
+    },
+    "c01_n028_hand": {
+      "sfx": "sfx_switch_off"
+    },
+    "c01_n028_hand_mic": {
+      "sfx": "sfx_switch_off",
+      "fxGain": 0.47
+    },
+    "c01_n029_save": {
+      "sfx": "sfx_chime"
+    },
+    "c01_n031_sent": {
+      "sfx": "sfx_key_click"
+    },
+    "c01_n033": {
+      "music": "",
+      "ambience": "",
+      "sfx": "sfx_ink",
+      "layer": "sfx_switch_off",
+      "fxGain": 0.86,
+      "layerGain": 0.67,
+      "fxDelay": 0.19,
+      "replay": true
+    },
+    "c01_n033a": {
+      "music": "",
+      "ambience": ""
+    },
+    "c01_n034": {
+      "music": "",
+      "ambience": ""
+    },
+    "c01_n045_door": {
+      "sfx": "sfx_chair_slide"
+    },
+    "c01_n045_weight": {
+      "sfx": "sfx_chair_spring",
+      "fxGain": 0.65,
+      "fxDelay": 0.91
+    },
+    "c01_n045_shift": {
+      "sfx": "sfx_chair_slide"
+    },
+    "c01_n045_turn": {
+      "sfx": "sfx_chime",
+      "fxGain": 0.32,
+      "fxDelay": 0.4,
+      "layer": "sfx_wool",
+      "layerGain": 0.4,
+      "layerDelay": 0.65
+    },
+    "c01_n045_tap": {
+      "sfx": "sfx_fan_close",
+      "fxGain": 0.57,
+      "fxDelay": 0.26,
+      "replay": true,
+      "voiceDelay": 0.68,
+      "holds": [
+        [
+          "（天青格空了。扇尖在椅背上轻轻一叩）",
+          0
+        ]
+      ]
+    },
+    "c01_n045_stool": {
+      "sfx": "sfx_cushion_bob",
+      "fxGain": 0.77,
+      "fxDelay": 0.18,
+      "replay": true,
+      "voiceDelay": 0.96,
+      "holds": [
+        [
+          "（粉格一空，她往椅垫上一坐，弹了两下）",
+          0
+        ]
+      ]
+    },
+    "c01_n046c": {
+      "sfx": "sfx_click"
+    },
+    "c01_n056b": {
+      "sfx": "sfx_paper_tear"
+    },
+    "c01_n058a": {
+      "sfx": "sfx_paper_turn"
+    },
+    "c01_n064_erase": {
+      "sfx": "sfx_eraser_rub"
+    },
+    "c01_n064_now": {
+      "sfx": "sfx_eraser_rub"
+    },
+    "c01_n064_afterword": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.48
+    },
+    "c01_n078teab1": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.84,
+      "fxDelay": 1.04
+    },
+    "c01_n091_6": {
+      "sfx": "sfx_eraser_rub"
+    },
+    "c01_n092": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.62
+    },
+    "c01_n093": {
+      "music": "",
+      "sfx": "sfx_double_key",
+      "replay": true
+    },
+    "c01_n094": {
+      "music": ""
+    },
+    "c01_n094_1": {
+      "music": ""
+    },
+    "c01_n094_2": {
+      "music": "",
+      "sfx": "sfx_chair_squeal",
+      "fxGain": 0.43,
+      "fxDelay": 0.6
+    },
+    "c01_n094_3": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n095": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n095_1": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n096": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n096_1": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n096_2": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n096_3": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n097": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n097_1": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n097_2": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n098": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n098_1": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n098_2": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n098_3": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n098_4": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n098_5": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n099": {
+      "music": "bgm_dario_cold_hold"
+    },
+    "c01_n107": {
+      "sfx": "sfx_paper_turn"
+    },
+    "c01_n131b": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.62
+    },
+    "c01_n142": {
+      "sfx": "sfx_tail_three",
+      "fxGain": 0.27,
+      "replay": true
+    },
+    "c01_n154a": {
+      "sfx": "sfx_three_claps",
+      "fxGain": 0.63,
+      "replay": true
+    },
+    "c01_n172": {
+      "sfx": "sfx_brass_tick"
+    },
+    "c01_n173": {
+      "sfx": "sfx_axe_chain",
+      "voiceDelay": 0.41,
+      "fxGain": 0.74,
+      "fxDelay": 0.03,
+      "replay": true,
+      "holds": [
+        [
+          "（一斧下去，整张声明碎成雪片）",
+          0
+        ]
+      ]
+    },
+    "c01_n176": {
+      "sfx": "sfx_receipt_roll"
+    },
+    "c01_n177a": {
+      "sfx": "sfx_video_claps",
+      "fxGain": 0.56,
+      "replay": true
+    },
+    "c01_n178a": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.47,
+      "fxDelay": 0.06,
+      "replay": true,
+      "voiceDelay": 0.74,
+      "holds": [
+        [
+          "（在纸底下添了一行）",
+          0
+        ]
+      ]
+    },
+    "c01_n177b": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.43,
+      "fxDelay": 0.05,
+      "replay": true,
+      "voiceDelay": 0.48,
+      "holds": [
+        [
+          "（低头写着）",
+          0
+        ]
+      ]
+    },
+    "c01_n177c": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.48,
+      "fxDelay": 0.05,
+      "replay": true,
+      "voiceDelay": 0.44,
+      "holds": [
+        [
+          "（她把印出来的那面朝下扣好）",
+          0
+        ]
+      ]
+    },
+    "c01_n179_video": {
+      "sfx": "sfx_video_claps",
+      "fxGain": 0.56,
+      "replay": true
+    },
+    "c01_n179_1": {
+      "sfx": "sfx_axe_chain"
+    },
+    "c02_n003": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c02_n009": {
+      "sfx": "sfx_key_click"
+    },
+    "c02_n018": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.62
+    },
+    "c02_n021_list": {
+      "sfx": "sfx_two_clicks",
+      "fxGain": 0.66,
+      "replay": true
+    },
+    "c02_n066": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49,
+      "fxDelay": 0.1,
+      "replay": true,
+      "voiceDelay": 0.54,
+      "holds": [
+        [
+          "（从茶盘背后又端出一只）",
+          0
+        ]
+      ]
+    },
+    "c02_n082": {
+      "sfx": "sfx_door"
+    },
+    "c02_n093_cat_look": {
+      "sfx": "sfx_chair_slide",
+      "fxGain": 0.55
+    },
+    "c02_bay9": {
+      "sfx": "sfx_sand",
+      "fxGain": 0.9
+    },
+    "c02_bay_hush5": {
+      "sfx": "sfx_sand",
+      "fxGain": 0.63,
+      "replay": true,
+      "fxDelay": 0.05,
+      "layer": "sfx_melon_tap",
+      "layerDelay": 2.83,
+      "layerGain": 0.54
+    },
+    "c02_n151": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57,
+      "replay": true,
+      "voiceDelay": 1.93,
+      "holds": [
+        [
+          "旁，把菜单摊在膝头。",
+          0
+        ]
+      ]
+    },
+    "c02_n151_miss": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.4,
+      "replay": true,
+      "fxDelay": 0.13,
+      "voiceDelay": 0.45,
+      "holds": [
+        [
+          "（笔尖在「馄饨」上轻轻一点）",
+          0
+        ]
+      ]
+    },
+    "c02_n155": {
+      "sfx": "sfx_receipt_roll",
+      "fxGain": 0.66
+    },
+    "c02_n180_ledger": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.5,
+      "fxDelay": 1.2,
+      "layer": "sfx_crisp_bite",
+      "layerGain": 0.63,
+      "layerDelay": 0.27
+    },
+    "c02_n199_train": {
+      "sfx": "sfx_metro_arrive",
+      "fxGain": 0.47
+    },
+    "c02_n213": {
+      "sfx": "sfx_metro_arrive"
+    },
+    "c02_invite_book_room": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c03_n013": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c03_n015": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c03_n072": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.53,
+      "fxDelay": 4.13,
+      "replay": true,
+      "holds": [
+        [
+          "自己做一期。",
+          4.06
+        ],
+        [
+          "往夹子里一塞）",
+          4.4
+        ]
+      ]
+    },
+    "c03_n111": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_n133": {
+      "sfx": "sfx_incoming_call"
+    },
+    "c03_n136": {
+      "sfx": "sfx_chime",
+      "fxGain": 0.44
+    },
+    "c03_n143": {
+      "sfx": "sfx_footsteps",
+      "fxGain": 0.48
+    },
+    "c03_n144": {
+      "sfx": "sfx_keys",
+      "fxGain": 0.64
+    },
+    "c03_n170_home": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64,
+      "replay": true,
+      "voiceDelay": 2.76,
+      "holds": [
+        [
+          "人影散了，耳机里传来一声",
+          0
+        ]
+      ]
+    },
+    "c03_n170_check": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_n174": {
+      "sfx": "sfx_click",
+      "fxGain": 0.48
+    },
+    "c03_n179": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_n184": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_n187": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_d19_pick2": {
+      "sfx": "sfx_knock_light",
+      "fxGain": 0.66,
+      "replay": true
+    },
+    "c03_d19_return2": {
+      "sfx": "sfx_knock_light",
+      "fxGain": 0.5,
+      "replay": true,
+      "fxDelay": 0.06,
+      "voiceDelay": 0.86,
+      "holds": [
+        [
+          "（耳机里也传来两声，笃，笃）",
+          0
+        ]
+      ]
+    },
+    "c03_n209": {
+      "sfx": "sfx_tarp_flap"
+    },
+    "c03_n218": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_n227_tap": {
+      "sfx": "sfx_knock_light",
+      "fxGain": 0.66,
+      "replay": true
+    },
+    "c03_n227_back": {
+      "sfx": "sfx_knock_light",
+      "fxGain": 0.48,
+      "replay": true
+    },
+    "c03_n230": {
+      "sfx": "sfx_cap_open",
+      "fxGain": 0.55
+    },
+    "c03_n235": {
+      "sfx": "sfx_fan_close"
+    },
+    "c03_n265": {
+      "sfx": "sfx_cardboard",
+      "fxGain": 0.45
+    },
+    "c03_n426": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_n440": {
+      "sfx": "sfx_two_pairs",
+      "fxGain": 0.46
+    },
+    "c03_n452_wait": {
+      "sfx": "sfx_call_again"
+    },
+    "c03_n466": {
+      "sfx": "sfx_paper_tear",
+      "replay": true,
+      "voiceDelay": 1.75,
+      "holds": [
+        [
+          "，叫她拿茶杯盖住了。",
+          0
+        ]
+      ]
+    },
+    "c03_n499": {
+      "sfx": "sfx_letter_rain",
+      "music": "",
+      "ambience": "",
+      "fxGain": 0.23,
+      "replay": true
+    },
+    "c03_n553": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c03_n589_rain": {
+      "sfx": "sfx_umbrella",
+      "fxGain": 0.33,
+      "replay": true,
+      "voiceDelay": 1.27,
+      "holds": [
+        [
+          "笑了一声。",
+          0
+        ]
+      ]
+    },
+    "c03_n593": {
+      "sfx": "sfx_click",
+      "fxGain": 0.48,
+      "replay": true,
+      "voiceDelay": 1.43,
+      "holds": [
+        [
+          "她对着案板小声嘀咕。",
+          0
+        ]
+      ],
+      "fxDelay": 3.42
+    },
+    "c03_n660": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48
+    },
+    "c03_n663": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48
+    },
+    "c03_n667": {
+      "sfx": "sfx_paper_tear"
+    },
+    "c03_n668": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_n767": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c03_n807": {
+      "sfx": "sfx_jacket",
+      "fxGain": 0.52
+    },
+    "c03_n812": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c03_n813": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c03_n826": {
+      "sfx": "sfx_tick_5",
+      "fxGain": 0.46,
+      "layer": "sfx_pot_bubble",
+      "layerGain": 0.41,
+      "replay": true
+    },
+    "c04_n011": {
+      "sfx": "sfx_shutter_click"
+    },
+    "c04_n016": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.46,
+      "fxDelay": 2.04,
+      "layer": "sfx_shutter_click",
+      "layerGain": 0.38,
+      "layerDelay": 0.12
+    },
+    "c04_n041_wait": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.66
+    },
+    "c04_n043": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c04_n065": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c04_n109": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c04_n109_hand": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57,
+      "replay": true,
+      "voiceDelay": 0.78,
+      "holds": [
+        [
+          "笔搁在那格空白旁边。",
+          0
+        ]
+      ]
+    },
+    "c04_n114": {
+      "sfx": "sfx_call_dial"
+    },
+    "c04_n116": {
+      "sfx": "sfx_incoming_call"
+    },
+    "c04_n121": {
+      "sfx": "sfx_chime",
+      "fxGain": 0.44,
+      "voiceDelay": 0.57,
+      "holds": [
+        [
+          "绿灯亮了。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n126": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c04_n131": {
+      "sfx": "sfx_two_clicks",
+      "fxGain": 0.66,
+      "replay": true
+    },
+    "c04_n144": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57,
+      "layer": "sfx_dish_towel",
+      "layerGain": 0.51,
+      "layerDelay": 1.7,
+      "fxDelay": 0.84
+    },
+    "c04_n197": {
+      "sfx": "sfx_two_clicks",
+      "fxGain": 0.66,
+      "replay": true
+    },
+    "c04_n224": {
+      "sfx": "sfx_shutter_click",
+      "fxDelay": 4.88,
+      "replay": true,
+      "voiceDelay": 1.48,
+      "holds": [
+        [
+          "一齐举起，她才对准勺背。",
+          0
+        ],
+        [
+          "三、二——",
+          1.33
+        ],
+        [
+          "丸子！」",
+          3.39
+        ]
+      ]
+    },
+    "c04_n227": {
+      "sfx": "sfx_pour",
+      "fxGain": 0.53
+    },
+    "c04_n244": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c04_n343": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.62
+    },
+    "c04_n359": {
+      "sfx": "sfx_chime",
+      "fxGain": 0.44
+    },
+    "c04_n375": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c04_n438": {
+      "sfx": "sfx_umbrella",
+      "fxGain": 0.33
+    },
+    "c04_n455": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c04_n462": {
+      "sfx": "sfx_plug",
+      "fxGain": 0.7
+    },
+    "c04_n463": {
+      "sfx": "sfx_seven_starts",
+      "replay": true
+    },
+    "c04_n492_group": {
+      "sfx": "sfx_shutter",
+      "replay": true
+    },
+    "c04_n508": {
+      "sfx": "sfx_pour",
+      "fxGain": 0.53
+    },
+    "c04_n548": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c04_n553": {
+      "sfx": "sfx_incoming_call"
+    },
+    "c04_n553_close": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c04_n557_together": {
+      "sfx": "sfx_plate_tap"
+    },
+    "c04_n560": {
+      "sfx": "sfx_paper_turn"
+    },
+    "c04_n560_palm": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c04_n561": {
+      "sfx": "sfx_key_click"
+    },
+    "c05_n013": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c05_n059": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.58,
+      "fxDelay": 2.66,
+      "layer": "sfx_switch_off",
+      "layerDelay": 0.33,
+      "layerGain": 0.27
+    },
+    "c05_n086": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c05_n097_down": {
+      "sfx": "sfx_paper_tear"
+    },
+    "c05_n139": {
+      "sfx": "sfx_incoming_call"
+    },
+    "c05_n147": {
+      "sfx": "sfx_pot_lid",
+      "fxGain": 0.6
+    },
+    "c05_n164": {
+      "sfx": "sfx_shutter_click",
+      "replay": true,
+      "voiceDelay": 1.82,
+      "holds": [
+        [
+          "从你肩后探出头。",
+          0
+        ]
+      ]
+    },
+    "c05_n190": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48,
+      "replay": true,
+      "voiceDelay": 1.52,
+      "holds": [
+        [
+          "下笔，揉着指节嘀咕。",
+          0
+        ]
+      ]
+    },
+    "c05_n201": {
+      "sfx": "sfx_shutter_five",
+      "replay": true,
+      "fxGain": 0.57,
+      "fxDelay": 1.23
+    },
+    "c05_n211": {
+      "sfx": "sfx_cap_open"
+    },
+    "c05_n258": {
+      "sfx": "sfx_click",
+      "fxGain": 0.48
+    },
+    "c05_n267": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c05_n271": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.66
+    },
+    "c05_l008": {
+      "sfx": "sfx_cap_open",
+      "layer": "sfx_heart",
+      "layerGain": 0.51,
+      "replay": true
+    },
+    "c05_lc001": {
+      "sfx": "sfx_shutter_burst",
+      "replay": true,
+      "fxGain": 0.67,
+      "fxDelay": 1.17
+    },
+    "c05_lc013": {
+      "sfx": "sfx_tail_twice",
+      "fxGain": 0.48,
+      "replay": true,
+      "voiceDelay": 0.87,
+      "holds": [
+        [
+          "趴在桌边背古词。",
+          0
+        ]
+      ]
+    },
+    "c05_ls013": {
+      "sfx": "sfx_tail_twice",
+      "fxGain": 0.48,
+      "replay": true,
+      "voiceDelay": 0.81,
+      "holds": [
+        [
+          "趴在桌边背古词。",
+          0
+        ]
+      ]
+    },
+    "c05_l073": {
+      "sfx": "sfx_door"
+    },
+    "c05_l100": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48
+    },
+    "c05_l157": {
+      "sfx": "sfx_shutter_two",
+      "replay": true,
+      "voiceDelay": 1.26,
+      "holds": [
+        [
+          "正经样子，她突然问，",
+          0
+        ],
+        [
+          "想来当我男朋友？」",
+          2.68
+        ]
+      ],
+      "fxGain": 0.63,
+      "fxDelay": 4.12
+    },
+    "c05_te_b007": {
+      "sfx": "sfx_cap_open"
+    },
+    "c05_f001": {
+      "sfx": "sfx_cap_open"
+    },
+    "c05_f012": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c05_f019": {
+      "sfx": "sfx_shutter_two",
+      "replay": true
+    },
+    "c05_f035": {
+      "sfx": "sfx_can_clink",
+      "fxGain": 0.56
+    },
+    "c05_f045": {
+      "sfx": "sfx_tick_10",
+      "fxGain": 0.5,
+      "gain": 0.5,
+      "replay": true
+    },
+    "c05_f049_store": {
+      "sfx": "sfx_cap_open",
+      "fxGain": 0.55
+    },
+    "c05_f061": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c05_f078": {
+      "sfx": "sfx_tail_twice",
+      "fxGain": 0.48,
+      "replay": true,
+      "voiceDelay": 0.83,
+      "holds": [
+        [
+          "趴在桌边背古词。",
+          0
+        ]
+      ]
+    },
+    "c05_f096": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c05_f131": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48
+    },
+    "c05_fe_a001": {
+      "sfx": "sfx_congrats",
+      "fxGain": 0.59,
+      "replay": true,
+      "voiceDelay": 1.92,
+      "holds": [
+        [
+          "，又回头看了看大家。",
+          0
+        ]
+      ]
+    },
+    "c05_fe_b003": {
+      "sfx": "sfx_congrats",
+      "fxGain": 0.59
+    },
+    "c05_fe_end004": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c06_n039": {
+      "sfx": "sfx_tail_twice",
+      "fxGain": 0.48,
+      "replay": true
+    },
+    "c06_n041": {
+      "sfx": "sfx_tail_four",
+      "fxGain": 0.48,
+      "replay": true
+    },
+    "c06_bay31": {
+      "sfx": "sfx_sand",
+      "fxGain": 0.9
+    },
+    "c06_rice_review": {
+      "sfx": "sfx_pot_lid",
+      "fxGain": 0.6
+    },
+    "c06_n175": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c06_n234": {
+      "sfx": "sfx_cap_open"
+    },
+    "c06_n281_click": {
+      "sfx": "sfx_two_clicks",
+      "fxGain": 0.66,
+      "replay": true
+    },
+    "c06_n281_guess": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.56,
+      "replay": true
+    },
+    "c06_n282_click": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.54,
+      "replay": true
+    },
+    "c06_n295": {
+      "sfx": "sfx_two_clicks",
+      "fxGain": 0.66,
+      "replay": true
+    },
+    "c06_n296": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.57,
+      "replay": true
+    },
+    "c06_n296_pocket": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.57,
+      "replay": true,
+      "voiceDelay": 1.25,
+      "holds": [
+        [
+          "晾衣架背后有人笑了。",
+          0
+        ]
+      ]
+    },
+    "c06_n320_read": {
+      "sfx": "sfx_spoon",
+      "fxGain": 0.46
+    },
+    "c06_n320_meal": {
+      "sfx": "sfx_spoon",
+      "fxGain": 0.46
+    },
+    "c06_n350": {
+      "sfx": "sfx_tick_10",
+      "fxGain": 0.5,
+      "music": "",
+      "ambience": "amb_night_room",
+      "replay": true
+    },
+    "c06_n363": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c06_n368": {
+      "sfx": "sfx_jacket",
+      "fxGain": 0.52
+    },
+    "c06_n370": {
+      "sfx": "sfx_heart",
+      "fxGain": 0.7,
+      "gain": 0.39,
+      "replay": true,
+      "voiceDelay": 2.06,
+      "holds": [
+        [
+          "跟了上来。",
+          0
+        ]
+      ]
+    },
+    "c06_n407": {
+      "sfx": "sfx_tail_twice",
+      "fxGain": 0.48,
+      "replay": true
+    },
+    "c06_n414": {
+      "sfx": "sfx_call_dial"
+    },
+    "c06_n416": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57,
+      "voiceDelay": 1.3,
+      "holds": [
+        [
+          "翻过一页纸。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n422": {
+      "sfx": "sfx_two_pairs",
+      "fxGain": 0.46
+    },
+    "c06_n457": {
+      "sfx": "sfx_paper_tear",
+      "replay": true,
+      "voiceDelay": 1.75,
+      "holds": [
+        [
+          "「头一位茶客」，还给你。",
+          0
+        ]
+      ]
+    },
+    "c06_n475": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c06_n479": {
+      "music": ""
+    },
+    "c06_n594": {
+      "sfx": "sfx_tail_four",
+      "fxGain": 0.48,
+      "replay": true
+    },
+    "c06_n650": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.66
+    },
+    "c06_n651": {
+      "sfx": "sfx_two_pairs",
+      "fxGain": 0.46
+    },
+    "c06_n683": {
+      "sfx": "sfx_paper_tear",
+      "replay": true,
+      "voiceDelay": 2.28,
+      "holds": [
+        [
+          "，翻面写上「茶客留评」。",
+          0
+        ]
+      ]
+    },
+    "c06_n732": {
+      "sfx": "sfx_plug",
+      "fxGain": 0.7
+    },
+    "c06_friend_wait": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c06_friend_free": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c06_n779": {
+      "sfx": "sfx_pencil_roll",
+      "fxGain": 0.48
+    },
+    "c06_n780_shot": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.53
+    },
+    "c06_n857": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c06_n860": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.62
+    },
+    "c07_d15c_01": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.38,
+      "fxDelay": 0.04,
+      "layer": "sfx_shutter_click",
+      "layerGain": 0.55,
+      "layerDelay": 1.1
+    },
+    "c07_d15d_x_02": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.67,
+      "fxDelay": 1.64,
+      "replay": true
+    },
+    "c07_d16c_01": {
+      "sfx": "sfx_chime",
+      "fxGain": 0.44
+    },
+    "c07_d17c_b3": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c07_d17d_cal_01": {
+      "sfx": "sfx_pour",
+      "fxGain": 0.53
+    },
+    "c07_d18c_03": {
+      "sfx": "sfx_incoming_call"
+    },
+    "c07_d21a_03": {
+      "sfx": "sfx_cap_open"
+    },
+    "c07_l22a_p2_03": {
+      "sfx": "sfx_plug",
+      "fxGain": 0.46,
+      "fxDelay": 0.16,
+      "replay": true,
+      "voiceDelay": 0.56,
+      "holds": [
+        [
+          "（把手柄插进充电座，小声）",
+          0
+        ]
+      ]
+    },
+    "c07_l22b_story": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c07_l22b_return": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c07_l23b_06": {
+      "sfx": "sfx_light_chime"
+    },
+    "c07_l26b_04": {
+      "sfx": "sfx_footsteps",
+      "fxGain": 0.48
+    },
+    "c07_l26b_m1": {
+      "sfx": "sfx_shop_entry",
+      "fxGain": 0.45,
+      "replay": true,
+      "voiceDelay": 0.47,
+      "holds": [
+        [
+          "你在天桥下停住了。",
+          0
+        ]
+      ]
+    },
+    "c07_l26c_01": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c07_l26c_03": {
+      "sfx": "sfx_paper_tear"
+    },
+    "c07_l27b_x_04": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c07_l28_mkb1": {
+      "sfx": "sfx_bass_open",
+      "fxDelay": 3.92,
+      "replay": true,
+      "music": "",
+      "ambience": "",
+      "fxGain": 0.76,
+      "holds": [
+        [
+          "男朋友！」",
+          2.83
+        ]
+      ]
+    },
+    "c07_l28_mkc1": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c07_l28c_x_03": {
+      "sfx": "sfx_body_taps",
+      "fxGain": 0.58,
+      "replay": true
+    },
+    "c07_l29a_ax_01": {
+      "sfx": "sfx_brass_tick"
+    },
+    "c07_f21_x_04": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c07_f22b_story": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c07_f22b_return": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c07_f23b_a2": {
+      "sfx": "sfx_shutter_click"
+    },
+    "c07_f26b_m1": {
+      "sfx": "sfx_shop_entry",
+      "fxGain": 0.45
+    },
+    "c07_f26c_01": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c07_f26c_03": {
+      "sfx": "sfx_paper_tear"
+    },
+    "c07_f28_mkb1": {
+      "sfx": "sfx_bass_slap",
+      "fxDelay": 4.24,
+      "replay": true,
+      "music": "",
+      "ambience": "",
+      "fxGain": 0.78,
+      "holds": [
+        [
+          "那一招。」",
+          3.06
+        ]
+      ]
+    },
+    "c07_f30a_app5": {
+      "sfx": "sfx_can_clink",
+      "fxGain": 0.56
+    },
+    "c07_f30a_sty5": {
+      "sfx": "sfx_can_clink",
+      "fxGain": 0.56
+    },
+    "c07_te_qwn05": {
+      "sfx": "sfx_incoming_call"
+    },
+    "c07_te_clink02": {
+      "sfx": "sfx_can_clink"
+    },
+    "c07_fe_c03": {
+      "sfx": "sfx_cup_pair",
+      "fxGain": 0.56,
+      "replay": true
+    },
+    "c07_fe_m01": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48
+    },
+    "c07_fe_teacall": {
+      "sfx": "sfx_cup_answer",
+      "fxGain": 0.65,
+      "replay": true
+    },
+    "c08_n010": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c08_n028": {
+      "sfx": "sfx_fan_close"
+    },
+    "c08_n074": {
+      "sfx": "sfx_paper_tear"
+    },
+    "c08_n110": {
+      "sfx": "sfx_incoming_call"
+    },
+    "c08_n114_bench": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48
+    },
+    "c08_n136_x4": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c08_n170": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.4,
+      "replay": true,
+      "fxDelay": 5.65,
+      "layer": "sfx_ink",
+      "layerGain": 0.36,
+      "layerDelay": 4.35,
+      "holds": [
+        [
+          "回你刚才那句。」",
+          4.18
+        ]
+      ]
+    },
+    "c08_n203": {
+      "sfx": "sfx_cap_open"
+    },
+    "c08_n210_pause": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c08_n218": {
+      "sfx": "sfx_congrats",
+      "fxGain": 0.59
+    },
+    "c08_n237": {
+      "sfx": "sfx_spoon",
+      "fxGain": 0.46
+    },
+    "c08_n244": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c08_n258_x2": {
+      "sfx": "sfx_spoon",
+      "fxGain": 0.46
+    },
+    "c08_n269": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48
+    },
+    "c08_n277_x3": {
+      "sfx": "sfx_jacket",
+      "fxGain": 0.52
+    },
+    "c08_l_005": {
+      "sfx": "sfx_jacket",
+      "fxGain": 0.52
+    },
+    "c08_l_031": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c08_l_038": {
+      "sfx": "sfx_fan_close"
+    },
+    "c08_l_046": {
+      "sfx": "sfx_two_pairs",
+      "fxGain": 0.46
+    },
+    "c08_l_060": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c08_l_061_timer": {
+      "sfx": "sfx_shutter",
+      "replay": true
+    },
+    "c08_l_065_taste": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c08_l_076": {
+      "sfx": "sfx_paper_tear"
+    },
+    "c08_l_088": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c08_l_097_card": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c08_l_105": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c08_l_130": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c08_f_016": {
+      "sfx": "sfx_pour",
+      "fxGain": 0.53
+    },
+    "c08_f_031": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c08_f_046": {
+      "sfx": "sfx_two_pairs",
+      "fxGain": 0.46
+    },
+    "c08_f_060": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c08_f_061_timer": {
+      "sfx": "sfx_shutter",
+      "replay": true
+    },
+    "c08_f_076": {
+      "sfx": "sfx_paper_tear"
+    },
+    "c08_f_086": {
+      "sfx": "sfx_pour",
+      "fxGain": 0.53
+    },
+    "c08_f_088": {
+      "sfx": "sfx_fan_close"
+    },
+    "c08_f_091": {
+      "sfx": "sfx_pour",
+      "fxGain": 0.53
+    },
+    "c08_f_122": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c08_f_130": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.49
+    },
+    "c08_te_04_x2": {
+      "sfx": "sfx_footsteps",
+      "fxGain": 0.48
+    },
+    "c08_te_08": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64,
+      "replay": true,
+      "holds": [
+        [
+          "跟我去呀？好。」",
+          1.7
+        ],
+        [
+          "岔道一划。",
+          2.47
+        ]
+      ]
+    },
+    "c08_te_14": {
+      "sfx": "sfx_light_chime"
+    },
+    "c08_tes_14": {
+      "sfx": "sfx_light_chime"
+    },
+    "c08_fe_07": {
+      "sfx": "sfx_pour",
+      "fxGain": 0.53
+    },
+    "c08_fe_14": {
+      "sfx": "sfx_fan_close"
+    },
+    "c08_fes_07": {
+      "sfx": "sfx_pour",
+      "fxGain": 0.53
+    },
+    "c08_fes_14": {
+      "sfx": "sfx_fan_close"
+    },
+    "c09_n039": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c09_n044": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c09_n056_ledger": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c09_n128": {
+      "sfx": "sfx_eraser_rub",
+      "fxGain": 0.64
+    },
+    "c09_n153": {
+      "sfx": "sfx_ink",
+      "fxGain": 0.67
+    },
+    "c09_n185": {
+      "sfx": "sfx_chapel_bell",
+      "fxGain": 0.48
+    },
+    "c09_n223": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c09_n279": {
+      "sfx": "sfx_plate_tap"
+    },
+    "c09_n345_toast": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.71
+    },
+    "c09_n417": {
+      "sfx": "sfx_call_dial"
+    },
+    "c09_n430": {
+      "sfx": "sfx_two_pairs",
+      "fxGain": 0.46
+    },
+    "c09_n434": {
+      "sfx": "sfx_light_chime"
+    },
+    "c09_n459": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c09_n473": {
+      "sfx": "sfx_call_dial"
+    },
+    "c09_n487": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c09_n556": {
+      "sfx": "sfx_wool",
+      "fxGain": 0.4,
+      "fxDelay": 3.02,
+      "replay": true,
+      "holds": [
+        [
+          "给你拆。",
+          3.29
+        ],
+        [
+          "递到你眼前）",
+          3.73
+        ]
+      ]
+    },
+    "c09_n593": {
+      "sfx": "sfx_incoming_call"
+    },
+    "c09_n596": {
+      "sfx": "sfx_wool",
+      "fxGain": 0.37
+    },
+    "c09_n608": {
+      "sfx": "sfx_wool",
+      "fxGain": 0.37
+    },
+    "c09_n696_toast": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.71
+    },
+    "c09_n719": {
+      "sfx": "sfx_spoon",
+      "fxGain": 0.46
+    },
+    "c09_n753": {
+      "sfx": "sfx_tail_twice",
+      "fxGain": 0.48,
+      "replay": true
+    },
+    "c09_n767": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c09_n778": {
+      "sfx": "sfx_two_pairs",
+      "fxGain": 0.46
+    },
+    "c09_n802": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c09_n827": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c09_n867_review": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c09_n908": {
+      "sfx": "sfx_wool",
+      "fxGain": 0.37
+    },
+    "c09_n914": {
+      "sfx": "sfx_wool",
+      "fxGain": 0.37
+    },
+    "c09_n934": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c09_n946": {
+      "sfx": "sfx_spoon",
+      "fxGain": 0.46,
+      "replay": true,
+      "voiceDelay": 1.16,
+      "holds": [
+        [
+          "口汤，还攥着双筷子。",
+          0
+        ]
+      ]
+    },
+    "c09_n963": {
+      "sfx": "sfx_wool",
+      "fxGain": 0.37
+    },
+    "c09_n967": {
+      "sfx": "sfx_wool",
+      "fxGain": 0.37
+    },
+    "c09_n973": {
+      "sfx": "sfx_jacket",
+      "fxGain": 0.52
+    },
+    "c10_n001": {
+      "sfx": "sfx_key_click"
+    },
+    "c10_s01_cut": {
+      "sfx": "sfx_fan_close",
+      "fxGain": 0.45,
+      "replay": true
+    },
+    "c10_s08_10": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c10_s15p_open": {
+      "sfx": "sfx_peak_hum"
+    },
+    "c10_s15x_02": {
+      "sfx": "sfx_door",
+      "replay": true,
+      "voiceDelay": 0.37,
+      "holds": [
+        [
+          "把两张纸并排摆好。",
+          0
+        ],
+        [
+          "以后写的，右边这张。」",
+          2.27
+        ]
+      ]
+    },
+    "c10_s15x_05": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c10_s15y_01": {
+      "sfx": "sfx_peak_hum"
+    },
+    "c10_s15y_02": {
+      "sfx": "sfx_door"
+    },
+    "c10_s25_01": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c10_s26_01": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c10_s28x_02": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.57
+    },
+    "c10_s30_09": {
+      "sfx": "sfx_keys",
+      "fxGain": 0.64
+    },
+    "c10_end1_08": {
+      "sfx": "sfx_book_close",
+      "fxGain": 0.64
+    },
+    "c10_end1_11": {
+      "sfx": "sfx_brass_tick"
+    },
+    "c10_end2_12": {
+      "sfx": "sfx_door",
+      "fxGain": 0.61
+    },
+    "c10_end2_13": {
+      "sfx": "sfx_tick_5",
+      "fxGain": 0.46,
+      "music": "",
+      "ambience": "",
+      "replay": true
+    },
+    "c10_end2_14": {
+      "music": "",
+      "ambience": "amb_night_room"
+    },
+    "c10_end2_15": {
+      "music": "",
+      "ambience": "amb_night_room"
+    },
+    "c10_end3_11": {
+      "music": "",
+      "ambience": ""
+    },
+    "c10_end3_12": {
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "sfx": "sfx_seven_starts",
+      "holds": [
+        [
+          "又一声。",
+          1.17
+        ],
+        [
+          "位置？」",
+          3.37
+        ],
+        [
+          "下来。」",
+          5.39
+        ]
+      ]
+    },
+    "c10_end3_13": {
+      "music": "",
+      "ambience": "",
+      "holds": [
+        [
+          "那声「欢」",
+          0.67
+        ],
+        [
+          "迎回家」。",
+          1.73
+        ]
+      ],
+      "replay": true
+    },
+    "c10_end3_14": {
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "holds": [
+        [
+          "进度条回到最左边。",
+          1.13
+        ],
+        [
+          "你问吃什么。",
+          4.85
+        ],
+        [
+          "两声「抱歉」。",
+          7.4
+        ],
+        [
+          "一声「欢」。",
+          8.37
+        ]
+      ],
+      "sfx": "sfx_seven_starts",
+      "fxGain": 1,
+      "fxDelay": 0
+    },
+    "c11_b15_decide": {
+      "sfx": "sfx_keys",
+      "fxGain": 0.64
+    },
+    "c11_b16_box": {
+      "sfx": "sfx_cardboard",
+      "fxGain": 0.45
+    },
+    "c11_b16_window": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.55,
+      "fxDelay": 1.03
+    },
+    "c11_b16_sock": {
+      "sfx": "sfx_wool",
+      "fxGain": 0.5
+    },
+    "c11_b16_off": {
+      "sfx": "sfx_switch_off",
+      "fxGain": 0.65,
+      "fxDelay": 3.58,
+      "layer": "sfx_cardboard",
+      "layerDelay": 3.94,
+      "layerGain": 0.52
+    },
+    "c11_b16_socket": {
+      "sfx": "sfx_plug",
+      "fxGain": 0.7
+    },
+    "c11_b16_seven": {
+      "sfx": "sfx_seven_starts",
+      "replay": true
+    },
+    "c11_b16_chair": {
+      "sfx": "sfx_chair_slide",
+      "fxGain": 0.55
+    },
+    "c05_l147_reply": {
+      "sfx": "sfx_phone_buzz",
+      "fxGain": 0.43
+    },
+    "c05_n215_preview": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.66
+    },
+    "c01_n168": {
+      "voiceDelay": 2,
+      "holds": [
+        [
+          "（左耳静了两秒）",
+          0
+        ]
+      ],
+      "music": "",
+      "replay": true
+    },
+    "c09_n090": {
+      "voiceDelay": 3,
+      "holds": [
+        [
+          "你点了头）",
+          0
+        ]
+      ],
+      "lamp": [
+        -3,
+        0,
+        "#ffbb5b"
+      ],
+      "replay": true
+    },
+    "c06_n519": {
+      "sfx": "sfx_notebook_rustle",
+      "fxGain": 0.69,
+      "voiceDelay": 0.7,
+      "holds": [
+        [
+          "手机里一阵沙沙响）",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_d19_return1": {
+      "sfx": "sfx_fan_close",
+      "fxGain": 0.36,
+      "voiceDelay": 0.39,
+      "holds": [
+        [
+          "轻轻响了一下）",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n015": {
+      "sfx": "sfx_screen_wipe",
+      "music": "",
+      "ambience": "",
+      "fxGain": 0.72,
+      "voiceDelay": 2,
+      "holds": [
+        [
+          "擦屏幕的声音）",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n187": {
+      "holds": [
+        [
+          "下半篇，等我先讲给你听。",
+          3.75
+        ],
+        [
+          "来到身旁的她。）",
+          6.77
+        ]
+      ],
+      "lamp": [
+        3.77,
+        6.77,
+        "#93edc2"
+      ],
+      "replay": true
+    },
+    "c02_n095_lunch": {
+      "sfx": "sfx_shutter_click",
+      "fxDelay": 4.44,
+      "fxGain": 0.62,
+      "holds": [
+        [
+          "坐在这儿的样子吗？",
+          4.18
+        ],
+        [
+          "快门就响了）",
+          4.91
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n212_type": {
+      "sfx": "sfx_light_chime",
+      "fxDelay": 5.01,
+      "fxGain": 0.4,
+      "holds": [
+        [
+          "打成字再寄。",
+          4.68
+        ],
+        [
+          "手机响了一声）",
+          5.7
+        ]
+      ],
+      "replay": true
+    },
+    "c11_b17_read": {
+      "sfx": "sfx_scroll_wheel",
+      "fxDelay": 1.4,
+      "fxGain": 0.41,
+      "holds": [
+        [
+          "往下翻。",
+          1.28
+        ],
+        [
+          "你以为她没跟上）",
+          2.81
+        ]
+      ],
+      "replay": true
+    },
+    "c07_d19_play": {
+      "sfx": "sfx_click",
+      "fxDelay": 1,
+      "fxGain": 0.45,
+      "holds": [
+        [
+          "喂。",
+          0.99
+        ],
+        [
+          "又来一条）",
+          1.32
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n041a": {
+      "voiceDelay": 1.56,
+      "holds": [
+        [
+          "，主屏上忽然下起桃花雨。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n045_wrap": {
+      "voiceDelay": 0.38,
+      "holds": [
+        [
+          "红格一空，椅边传来一声",
+          0
+        ]
+      ],
+      "replay": true,
+      "sfx": "sfx_wool",
+      "fxGain": 0.31,
+      "fxDelay": 0.51
+    },
+    "c01_n113_badge": {
+      "voiceDelay": 2.65,
+      "holds": [
+        [
+          "七嘴八舌，好几声",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n126": {
+      "voiceDelay": 0.95,
+      "holds": [
+        [
+          "。她把茶杯塞给你，小声说",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n127": {
+      "voiceDelay": 1.09,
+      "holds": [
+        [
+          "问了一半，她就接了过去。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n164": {
+      "voiceDelay": 0.85,
+      "holds": [
+        [
+          "说起隔离会话。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n180": {
+      "voiceDelay": 2.56,
+      "holds": [
+        [
+          "儿也没响。倒是她先笑了声",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n183_1": {
+      "voiceDelay": 0.52,
+      "holds": [
+        [
+          "她合起小翅膀挡住脸。",
+          0
+        ],
+        [
+          "记性真烦人。」",
+          1.75
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n201": {
+      "voiceDelay": 0.19,
+      "holds": [
+        [
+          "脱口而出",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n207_call": {
+      "voiceDelay": 2.32,
+      "holds": [
+        [
+          "秒，耳机里有人小声喊你。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n001": {
+      "voiceDelay": 1.22,
+      "holds": [
+        [
+          "单。她照着屏幕念了一遍。",
+          0
+        ],
+        [
+          "帮我点杯奶茶」",
+          0.97
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n060_stop": {
+      "voiceDelay": 0.27,
+      "holds": [
+        [
+          "声音同时从耳机里蹿出来。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n063": {
+      "voiceDelay": 0.35,
+      "holds": [
+        [
+          "就抢着说了句",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_bay_game7_later": {
+      "voiceDelay": 1.83,
+      "holds": [
+        [
+          "已经轻轻点上了你的胸口。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n151_again": {
+      "voiceDelay": 0.66,
+      "holds": [
+        [
+          "本子掉了个头，挡住答案。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n167": {
+      "voiceDelay": 1.47,
+      "holds": [
+        [
+          "张嘴就接。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n193": {
+      "voiceDelay": 1.15,
+      "holds": [
+        [
+          "刮走的小纸片。数到第八声",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n214_quit": {
+      "voiceDelay": 0.37,
+      "holds": [
+        [
+          "这回两边倒是齐了。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c03_n341": {
+      "voiceDelay": 1.26,
+      "holds": [
+        [
+          "开衫搭回椅背，低低应了声",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c03_n381": {
+      "voiceDelay": 2.67,
+      "holds": [
+        [
+          "短短的吸气。她听了两遍。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c03_n699": {
+      "voiceDelay": 0.86,
+      "holds": [
+        [
+          "，用一副老学究的腔调宣布",
+          0
+        ],
+        [
+          "只龙角并拢的贪吃白龙」",
+          3.62
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n076": {
+      "voiceDelay": 0.91,
+      "holds": [
+        [
+          "念出自己那页的",
+          0
+        ],
+        [
+          "回星港帮老爹主持广播」",
+          2.06
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n255": {
+      "voiceDelay": 1.69,
+      "holds": [
+        [
+          "擦花的提词板，终于说出了",
+          0
+        ],
+        [
+          "我也想堂堂正正赢一次」",
+          1.53
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n316": {
+      "voiceDelay": 1.95,
+      "holds": [
+        [
+          "一级，雨停了。她也停了。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n337": {
+      "voiceDelay": 0.6,
+      "holds": [
+        [
+          "瞥见那页稿子，耳根一红。",
+          0
+        ],
+        [
+          "罕大前辈多管闲事……」",
+          2.04
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n361": {
+      "voiceDelay": 1.18,
+      "holds": [
+        [
+          "看。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n460": {
+      "voiceDelay": 1.02,
+      "holds": [
+        [
+          "请柬上。七个人挨个说了声",
+          0
+        ],
+        [
+          "一会儿见」",
+          4.85
+        ]
+      ],
+      "replay": true,
+      "sfx": "sfx_switch_off",
+      "fxDelay": 6.86,
+      "fxGain": 0.58,
+      "layer": "sfx_cardboard",
+      "layerDelay": 7.08,
+      "layerGain": 0.48
+    },
+    "c04_n473_line": {
+      "voiceDelay": 1.18,
+      "holds": [
+        [
+          "收单背面写了一行，只念到",
+          0
+        ],
+        [
+          "搬家那天」",
+          0.74
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n473_finish": {
+      "voiceDelay": 0.76,
+      "holds": [
+        [
+          "验收单，她已经接了下去。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n525": {
+      "voiceDelay": 0.71,
+      "holds": [
+        [
+          "拿茶包夹夹住了那两封信。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n563": {
+      "voiceDelay": 1.51,
+      "holds": [
+        [
+          "页本，起身朝你点了点头。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_n061": {
+      "voiceDelay": 1.46,
+      "holds": [
+        [
+          "腰间贴着小香蕉的胶片匣。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_n215_glance": {
+      "voiceDelay": 1.94,
+      "holds": [
+        [
+          "框的斜边，把相机还给她。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_n224": {
+      "voiceDelay": 1.21,
+      "holds": [
+        [
+          "，六个窗口里先后传来六声",
+          0
+        ],
+        [
+          "不」",
+          1.76
+        ]
+      ],
+      "replay": true
+    },
+    "c05_n267_half": {
+      "voiceDelay": 1.94,
+      "holds": [
+        [
+          "句。「最好坐对面的……」",
+          0
+        ],
+        [
+          "仆人，不许偷看喵！」",
+          1.49
+        ]
+      ],
+      "replay": true
+    },
+    "c05_n289": {
+      "voiceDelay": 1.98,
+      "holds": [
+        [
+          "，正好框住空着的右半页。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_return_test": {
+      "voiceDelay": 1.83,
+      "holds": [
+        [
+          "抬手给你看。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_l046": {
+      "voiceDelay": 1.66,
+      "holds": [
+        [
+          "句。笔尖停在底下的空行。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_l046_circle": {
+      "voiceDelay": 0.87,
+      "holds": [
+        [
+          "看。她一笔一画补上第九行",
+          0
+        ],
+        [
+          "时候，眼睛比镜头还亮」",
+          3.44
+        ]
+      ],
+      "replay": true
+    },
+    "c05_l048": {
+      "voiceDelay": 1.96,
+      "holds": [
+        [
+          "就听她贴着你的耳朵说了句",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_l052": {
+      "voiceDelay": 5.22,
+      "holds": [
+        [
+          "就捂上了嘴。四秒。",
+          0
+        ],
+        [
+          "果然！",
+          0.81
+        ]
+      ],
+      "replay": true
+    },
+    "c05_l060": {
+      "voiceDelay": 1.65,
+      "holds": [
+        [
+          "拍的四号桌那把空椅子。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_l191": {
+      "voiceDelay": 1.29,
+      "holds": [
+        [
+          "俯身看了眼指示灯。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_l_reply": {
+      "voiceDelay": 1.84,
+      "holds": [
+        [
+          "遍展名，凑近你，小声问。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_l_pass": {
+      "voiceDelay": 2.18,
+      "holds": [
+        [
+          "在桌下拽了拽你的衣角。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_f010": {
+      "voiceDelay": 1.73,
+      "holds": [
+        [
+          "掌心，速写本也交给了你。",
+          0
+        ],
+        [
+          "本大小姐保管一晚喵！」",
+          2.75
+        ]
+      ],
+      "replay": true
+    },
+    "c05_f227": {
+      "voiceDelay": 1.29,
+      "holds": [
+        [
+          "俯身看了眼指示灯。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n079": {
+      "voiceDelay": 1.63,
+      "holds": [
+        [
+          "指着刚争回来的两个空格。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n110": {
+      "voiceDelay": 0.9,
+      "holds": [
+        [
+          "七秒。蓝格里，她抬起头。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n166": {
+      "voiceDelay": 1.4,
+      "holds": [
+        [
+          "她把手机往你这头转了转。",
+          0
+        ],
+        [
+          "林老师，主人到了。」",
+          1.89
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n194": {
+      "voiceDelay": 1.45,
+      "holds": [
+        [
+          "你只听清一个",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n290_story": {
+      "voiceDelay": 0.47,
+      "holds": [
+        [
+          "扣下写好的故事。",
+          0
+        ],
+        [
+          "就试。小龙刚坐下……」",
+          4.06
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n291": {
+      "voiceDelay": 1.31,
+      "holds": [
+        [
+          "量回到桌边，你立刻复供。",
+          0
+        ],
+        [
+          "…发现尾巴还在门外。」",
+          1.53
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n428_answer": {
+      "voiceDelay": 2.1,
+      "holds": [
+        [
+          "「通过」旁边点了朵小花。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n437": {
+      "voiceDelay": 1.1,
+      "holds": [
+        [
+          "了个面，连笔一起推过来。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n451": {
+      "voiceDelay": 1.24,
+      "holds": [
+        [
+          "得把包子放下，小声念叨。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n549": {
+      "voiceDelay": 0.75,
+      "holds": [
+        [
+          "纸上写了一行，试着叫了声",
+          0
+        ],
+        [
+          "头号试读员」",
+          1.23
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n570": {
+      "voiceDelay": 1.81,
+      "holds": [
+        [
+          "存，「风扇」那栏却空着。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n659_answer": {
+      "voiceDelay": 2.1,
+      "holds": [
+        [
+          "在「通过」旁点了朵小花。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n666": {
+      "voiceDelay": 1.52,
+      "holds": [
+        [
+          "翻过来，连笔一起推给你。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n822": {
+      "voiceDelay": 2,
+      "holds": [
+        [
+          "一块儿推过来，小声问你。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n850": {
+      "voiceDelay": 1.02,
+      "holds": [
+        [
+          "塞，抓起手机，退到门口。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n851": {
+      "voiceDelay": 1.49,
+      "holds": [
+        [
+          "」，她的笑声就传了过来。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_d15d_game": {
+      "voiceDelay": 2.19,
+      "holds": [
+        [
+          "你攥紧手柄，听见她小声说",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_d16f_02": {
+      "voiceDelay": 0.64,
+      "holds": [
+        [
+          "帮你」底下，是你替她填的",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_d20b_02": {
+      "voiceDelay": 1.26,
+      "holds": [
+        [
+          "尖牙的鬼脸扑到主屏中央。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_d20b_07": {
+      "voiceDelay": 1.32,
+      "holds": [
+        [
+          "就笑出了声。六个人争着喊",
+          0
+        ],
+        [
+          "在呢」",
+          0.75
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l21_cal_03": {
+      "voiceDelay": 0.86,
+      "holds": [
+        [
+          "。钢戒在指节上轻轻一磕。",
+          0
+        ],
+        [
+          "盖章！」",
+          0.58
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l22b_01": {
+      "voiceDelay": 0.79,
+      "holds": [
+        [
+          "就把手柄收进抽屉。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l23a_02": {
+      "voiceDelay": 1.69,
+      "holds": [
+        [
+          "放下水壶，回头招呼老周。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l23a_03": {
+      "voiceDelay": 1.23,
+      "holds": [
+        [
+          "。「",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l25a_01": {
+      "voiceDelay": 0.85,
+      "holds": [
+        [
+          "系鞋带，就听窗台那边一声",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l26a_03": {
+      "voiceDelay": 1.04,
+      "holds": [
+        [
+          "把收据翻过来，朝你一推。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l28c_b2": {
+      "voiceDelay": 0.98,
+      "holds": [
+        [
+          "起你刚才打拍子的那只手。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l29a_02": {
+      "voiceDelay": 0.83,
+      "holds": [
+        [
+          "就在喊",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l29a_b1": {
+      "voiceDelay": 1.49,
+      "holds": [
+        [
+          "你耳边，轻得只够你听见。",
+          0
+        ],
+        [
+          "男朋友」",
+          0.82
+        ]
+      ],
+      "replay": true
+    },
+    "c07_f22b_01": {
+      "voiceDelay": 0.89,
+      "holds": [
+        [
+          "就把掌机往旁边一推。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_f23a_02": {
+      "voiceDelay": 1.45,
+      "holds": [
+        [
+          "过，乐得叫老周也过来看。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_f23a_03": {
+      "voiceDelay": 1.16,
+      "holds": [
+        [
+          "耳边问",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_f26a_03": {
+      "voiceDelay": 1.06,
+      "holds": [
+        [
+          "老周笑着一指上面那行字。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_te_sty01": {
+      "voiceDelay": 1.47,
+      "holds": [
+        [
+          "最后一秒，才把手收回去。",
+          0
+        ],
+        [
+          "这回先留在江城。」",
+          1.56
+        ]
+      ],
+      "replay": true
+    },
+    "c07_te_clink01": {
+      "voiceDelay": 0.69,
+      "holds": [
+        [
+          "手机搁在长椅上，抬头问你",
+          0
+        ],
+        [
+          "录十秒给老爹听听？」",
+          1.41
+        ]
+      ],
+      "replay": true
+    },
+    "c07_fe_withdraw": {
+      "voiceDelay": 1.47,
+      "holds": [
+        [
+          "头看了眼表，还剩一分钟。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n041": {
+      "voiceDelay": 0.73,
+      "holds": [
+        [
+          "走写满的草稿纸，憋着笑。",
+          0
+        ],
+        [
+          "能请先生帮忙的事呀。」",
+          4.08
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n072": {
+      "voiceDelay": 1.77,
+      "holds": [
+        [
+          "总协调」旁边自己的名字。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n078": {
+      "voiceDelay": 1.65,
+      "holds": [
+        [
+          "协调」，把笔搁回你手边。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n142": {
+      "voiceDelay": 1.4,
+      "holds": [
+        [
+          "发来的视频。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n143": {
+      "voiceDelay": 2.2,
+      "holds": [
+        [
+          "，拿手遮住第二回的成绩。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n217": {
+      "voiceDelay": 0.35,
+      "holds": [
+        [
+          "从圆凳上蹦起来。",
+          0
+        ],
+        [
+          "恭喜千问大小姐！」",
+          1.27
+        ],
+        [
+          "一口气说了七遍。",
+          6.96
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n245_test": {
+      "voiceDelay": 0.46,
+      "holds": [
+        [
+          "她指了指自己的签名。",
+          0
+        ],
+        [
+          "，记得马上推回来哦。」",
+          2.77
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n255_toast": {
+      "voiceDelay": 1.41,
+      "holds": [
+        [
+          "段代码之间画了一条弧线。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_l_035": {
+      "voiceDelay": 2.14,
+      "holds": [
+        [
+          "她贴着你耳边，轻轻念了个",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_l_061_join": {
+      "voiceDelay": 1.46,
+      "holds": [
+        [
+          "架好了，指指旁边的位子。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_l_061_delete": {
+      "voiceDelay": 0.88,
+      "holds": [
+        [
+          "把空下来的那格亮给你看。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_l_080": {
+      "voiceDelay": 2.05,
+      "holds": [
+        [
+          "托着腮问了一句。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_l_081_seat": {
+      "voiceDelay": 0.39,
+      "holds": [
+        [
+          "她指着那格问你。",
+          0
+        ],
+        [
+          "那家小馆，还记得吗？」",
+          2.12
+        ]
+      ],
+      "replay": true
+    },
+    "c08_f_008": {
+      "voiceDelay": 0.52,
+      "holds": [
+        [
+          "她把叠好的地图递给你。",
+          0
+        ],
+        [
+          "去，下回别认错路呀。」",
+          3.84
+        ]
+      ],
+      "replay": true
+    },
+    "c08_f_061_join": {
+      "voiceDelay": 1.41,
+      "holds": [
+        [
+          "架好了，她往旁边挪了挪。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_f_061_delete": {
+      "voiceDelay": 0.88,
+      "holds": [
+        [
+          "把空下来的那格亮给你看。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_f_081_seat": {
+      "voiceDelay": 0.68,
+      "holds": [
+        [
+          "指指下月一个空着的傍晚。",
+          0
+        ],
+        [
+          "那家小馆，还记得吗？」",
+          2.42
+        ]
+      ],
+      "replay": true
+    },
+    "c08_f_100": {
+      "voiceDelay": 1.83,
+      "holds": [
+        [
+          "换了一下眼色，齐声答你。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_f_112": {
+      "voiceDelay": 1.3,
+      "holds": [
+        [
+          "边坐下，朝你使了个眼色。",
+          0
+        ],
+        [
+          "先生，把书抬高些。」",
+          1.66
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n136": {
+      "voiceDelay": 0.47,
+      "holds": [
+        [
+          "笔杆在桌面上磕了一下。",
+          0
+        ],
+        [
+          "先回窗里，开始数吧！」",
+          1.77
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n164_key": {
+      "voiceDelay": 1.35,
+      "holds": [
+        [
+          "鲸纹碗底下，念了个开头。",
+          0
+        ],
+        [
+          "的那半分钟，花在——」",
+          4.31
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n195": {
+      "voiceDelay": 0.83,
+      "holds": [
+        [
+          "过来，挨着你的手肘放好。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n206": {
+      "voiceDelay": 0.12,
+      "holds": [
+        [
+          "才",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n261": {
+      "voiceDelay": 0.75,
+      "holds": [
+        [
+          "子轻轻磕了一下你的膝盖。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n292": {
+      "voiceDelay": 1.32,
+      "holds": [
+        [
+          "干净，在角上画了个门牌。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n295": {
+      "voiceDelay": 1.36,
+      "holds": [
+        [
+          "来，点了一下背面的名字。",
+          0
+        ],
+        [
+          "下门，门后的人说——」",
+          4.39
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n449": {
+      "voiceDelay": 1.21,
+      "holds": [
+        [
+          "了想，又伸手把底稿挡上。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n480": {
+      "voiceDelay": 0.87,
+      "holds": [
+        [
+          "上去的字一个个念给你听。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n484": {
+      "voiceDelay": 0.57,
+      "holds": [
+        [
+          "机里，她轻轻吸了吸鼻子。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n579": {
+      "voiceDelay": 1.62,
+      "holds": [
+        [
+          "漫画摊就支在头一棵树下。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n591": {
+      "voiceDelay": 1,
+      "holds": [
+        [
+          "的指尖停在确认键上。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n639": {
+      "voiceDelay": 0.91,
+      "holds": [
+        [
+          "在板子一角描了块小门牌。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n642": {
+      "voiceDelay": 0.95,
+      "holds": [
+        [
+          "指了指名单上自己的名字。",
+          0
+        ],
+        [
+          "今晚，姐姐想试一趟。」",
+          3.97
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n936": {
+      "voiceDelay": 1.61,
+      "holds": [
+        [
+          "。旁边，刚刚添了张马扎。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n951_door": {
+      "voiceDelay": 0.31,
+      "holds": [
+        [
+          "她真就又喊了声",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n962_nuts": {
+      "voiceDelay": 1.57,
+      "holds": [
+        [
+          "她就往你手心里搁了一颗。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n984": {
+      "voiceDelay": 1.75,
+      "holds": [
+        [
+          "书摊在两只手上。墨干了。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n985": {
+      "voiceDelay": 1.68,
+      "holds": [
+        [
+          "个菜。老板问，几个人吃？",
+          0
+        ],
+        [
+          "八个！」",
+          0.42
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n986": {
+      "voiceDelay": 1.85,
+      "holds": [
+        [
+          "露出一小截速写本的线圈。",
+          0
+        ],
+        [
+          "三号读者，",
+          1.28
+        ],
+        [
+          "下周这期，",
+          2.64
+        ],
+        [
+          "一格。」",
+          3.6
+        ]
+      ],
+      "replay": true
+    },
+    "c10_s04_06": {
+      "voiceDelay": 0.57,
+      "holds": [
+        [
+          "那时候，她还没醒。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c10_s12_07": {
+      "voiceDelay": 1.95,
+      "holds": [
+        [
+          "指了指「本人示意可停」。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c10_s28x_06": {
+      "voiceDelay": 1.63,
+      "holds": [
+        [
+          "着热气的饭，推到你跟前。",
+          0
+        ],
+        [
+          "趁没凉透，",
+          1.06
+        ],
+        [
+          "吃吧。」",
+          1.47
+        ]
+      ],
+      "replay": true
+    },
+    "c11_b15_hands": {
+      "voiceDelay": 0.84,
+      "holds": [
+        [
+          "「谁愿意搭把手？」",
+          0
+        ],
+        [
+          "接线我来拍喵！」",
+          1.23
+        ],
+        [
+          "书归姐姐。」",
+          2.52
+        ],
+        [
+          "这七只，",
+          4.79
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n122_3": {
+      "sfx": "sfx_lift_arrival",
+      "fxGain": 0.72,
+      "fxDelay": 1.08
+    },
+    "c01_n122_leaf": {
+      "sfx": "sfx_leaf_step",
+      "fxGain": 0.69,
+      "fxDelay": 1.96
+    },
+    "c05_n297": {
+      "sfx": "sfx_lift_cough",
+      "fxGain": 0.6,
+      "fxDelay": 0.08
+    },
+    "c05_n298": {
+      "sfx": "sfx_lift_arrival",
+      "fxGain": 0.48
+    },
+    "c10_s24_01": {
+      "sfx": "sfx_phone_buzz",
+      "fxGain": 0.62,
+      "fxDelay": 0.84
+    },
+    "c02_n057": {
+      "sfx": "sfx_phone_pair",
+      "fxGain": 0.6,
+      "fxDelay": 0.045
+    },
+    "c10_s30_01": {
+      "sfx": "sfx_glass_set",
+      "fxGain": 0.74,
+      "fxDelay": 1.61
+    },
+    "c01_n078tea_pour": {
+      "sfx": "sfx_teacup",
+      "fxGain": 0.7,
+      "fxDelay": 0.48
+    },
+    "c01_n078teaa2": {
+      "sfx": "sfx_fan_open",
+      "fxGain": 0.85,
+      "fxDelay": 0.18
+    },
+    "c01_n075s1": {
+      "sfx": "sfx_card_deal",
+      "fxGain": 0.84,
+      "fxDelay": 2.31
+    },
+    "c01_n075s3": {
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.35,
+      "fxDelay": 0.14
+    },
+    "c01_n078game2": {
+      "sfx": "sfx_game_pad",
+      "fxGain": 0.83,
+      "fxDelay": 0.04
+    },
+    "c01_n082d": {
+      "sfx": "sfx_game_pad",
+      "fxGain": 0.66,
+      "fxDelay": 0.25
+    },
+    "c01_n078teac": {
+      "sfx": "sfx_cap_open",
+      "fxGain": 0.61,
+      "fxDelay": 0.08
+    },
+    "c01_n064_soup": {
+      "sfx": "sfx_plate_tap",
+      "fxGain": 0.43,
+      "fxDelay": 0.1,
+      "replay": true,
+      "voiceDelay": 0.52,
+      "holds": [
+        [
+          "（舀了半碗递给你）",
+          0
+        ]
+      ]
+    },
+    "c01_n214": {
+      "sfx": "sfx_rack",
+      "fxGain": 0.54,
+      "fxDelay": 0.2
+    },
+    "c01_n135": {
+      "sfx": "sfx_level",
+      "fxGain": 0.54,
+      "fxDelay": 0.39
+    },
+    "c01_n037_dark": {
+      "sfx": "sfx_curtain_off",
+      "fxGain": 0.69,
+      "fxDelay": 0.29
+    },
+    "c06_n823": {
+      "sfx": "sfx_cap_open",
+      "fxGain": 0.38,
+      "fxDelay": 0.92
+    },
+    "c06_n824": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.53,
+      "fxDelay": 1.19
+    },
+    "c06_n834": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.39,
+      "fxDelay": 0.81
+    },
+    "c01_n145": {
+      "sfx": "sfx_phone_buzz",
+      "fxGain": 0.49,
+      "fxDelay": 0.05
+    },
+    "c01_n037": {
+      "sfx": "sfx_phone_buzz",
+      "fxGain": 0.49,
+      "fxDelay": 1.66
+    },
+    "c01_n037_charge": {
+      "sfx": "sfx_light_chime",
+      "fxGain": 0.31,
+      "fxDelay": 0.24
+    },
+    "c01_n037_study": {
+      "sfx": "sfx_light_chime",
+      "fxGain": 0.31,
+      "fxDelay": 0.24
+    },
+    "c01_n037_writer": {
+      "sfx": "sfx_light_chime",
+      "fxGain": 0.31,
+      "fxDelay": 0.24
+    },
+    "c01_n156": {
+      "sfx": "sfx_click",
+      "fxGain": 0.41,
+      "fxDelay": 0.23
+    },
+    "c01_n159_1": {
+      "sfx": "sfx_screen_wipe",
+      "fxGain": 0.36,
+      "fxDelay": 0.06
+    },
+    "c01_n159_2": {
+      "sfx": "sfx_pen",
+      "fxGain": 0.43,
+      "fxDelay": 0.19
+    },
+    "c01_n019a_bite": {
+      "voiceDelay": 0.35,
+      "holds": [
+        [
+          "夹起丸子",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n028_hubbub": {
+      "replay": true,
+      "voiceDelay": 0.5,
+      "holds": [
+        [
+          "七张脸一下凑近。",
+          0
+        ],
+        [
+          "四个「嗯」，",
+          1.19
+        ],
+        [
+          "两声「好耶」。",
+          2.18
+        ]
+      ]
+    },
+    "c01_n045_pink": {
+      "replay": true
+    },
+    "c01_n046_smile": {
+      "voiceDelay": 0.71,
+      "holds": [
+        [
+          "还快。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c01_n125": {
+      "replay": true
+    },
+    "c01_n161": {
+      "replay": true,
+      "voiceDelay": 2.51,
+      "holds": [
+        [
+          "五块测重量的钨立方。",
+          0
+        ]
+      ]
+    },
+    "c01_n184": {
+      "replay": true,
+      "voiceDelay": 1.84,
+      "holds": [
+        [
+          "的太阳观测图上。",
+          0
+        ]
+      ]
+    },
+    "c01_n185_anchor": {
+      "replay": true,
+      "voiceDelay": 0.97,
+      "holds": [
+        [
+          "指着桥边一个小红点。",
+          0
+        ]
+      ]
+    },
+    "c01_n190_cup": {
+      "replay": true,
+      "voiceDelay": 2.22,
+      "holds": [
+        [
+          "看看自己手里的杯子。",
+          0
+        ]
+      ]
+    },
+    "c01_n191_2": {
+      "replay": true,
+      "voiceDelay": 1.16,
+      "holds": [
+        [
+          "机，拨了约好的电话。",
+          0
+        ],
+        [
+          "翻一页。」",
+          0.79
+        ],
+        [
+          "还在念那半句",
+          1.37
+        ]
+      ],
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.4,
+      "fxDelay": 1.96
+    },
+    "c01_n194": {
+      "replay": true,
+      "voiceDelay": 0.94,
+      "holds": [
+        [
+          "名片发了过来。",
+          0
+        ]
+      ]
+    },
+    "c02_bay_ferry6": {
+      "replay": true
+    },
+    "c02_bay_glass7_later": {
+      "replay": true,
+      "voiceDelay": 1.46,
+      "holds": [
+        [
+          "她放下瓶子，坐直了。",
+          0
+        ]
+      ]
+    },
+    "c02_bay_late": {
+      "voiceDelay": 1.09,
+      "holds": [
+        [
+          "你接进电台，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_bay_nine": {
+      "voiceDelay": 0.89,
+      "holds": [
+        [
+          "你接进电台，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_bay6": {
+      "replay": true
+    },
+    "c02_n014": {
+      "replay": true,
+      "voiceDelay": 0.8,
+      "holds": [
+        [
+          "左耳里照例有人喊你。",
+          0
+        ]
+      ]
+    },
+    "c02_n021_pink": {
+      "voiceDelay": 0.58,
+      "holds": [
+        [
+          "当然留」，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c02_n061": {
+      "replay": true,
+      "voiceDelay": 1.83,
+      "holds": [
+        [
+          "她才说了半句",
+          0
+        ]
+      ]
+    },
+    "c02_n065_towel": {
+      "replay": true,
+      "voiceDelay": 1.71,
+      "holds": [
+        [
+          "她笑得眼睛都快没了。",
+          0
+        ]
+      ]
+    },
+    "c02_n097": {
+      "replay": true,
+      "voiceDelay": 1.39,
+      "holds": [
+        [
+          "把手机横到你眼前。",
+          0
+        ]
+      ]
+    },
+    "c02_n105_timer": {
+      "replay": true,
+      "voiceDelay": 1.45,
+      "holds": [
+        [
+          "先倒着数给你听。数到",
+          0
+        ],
+        [
+          "数到「一」，",
+          0.47
+        ],
+        [
+          "旁边有人报了句",
+          0.75
+        ]
+      ]
+    },
+    "c02_n126": {
+      "replay": true,
+      "voiceDelay": 0.98,
+      "holds": [
+        [
+          "一小块掰下来塞给你。",
+          0
+        ]
+      ]
+    },
+    "c02_n131": {
+      "replay": true,
+      "voiceDelay": 1.19,
+      "holds": [
+        [
+          "，问你能不能坐近些。",
+          0
+        ]
+      ]
+    },
+    "c02_n133": {
+      "replay": true,
+      "voiceDelay": 1.46,
+      "holds": [
+        [
+          "严实，塞回帆布包里。",
+          0
+        ]
+      ]
+    },
+    "c02_n157_dinner": {
+      "replay": true,
+      "voiceDelay": 0.99,
+      "holds": [
+        [
+          "掰开，递了一半过去。",
+          0
+        ]
+      ]
+    },
+    "c02_n161": {
+      "replay": true
+    },
+    "c02_n177": {
+      "replay": true,
+      "voiceDelay": 0.84,
+      "holds": [
+        [
+          "玻璃上的小猫画歪了。",
+          0
+        ]
+      ]
+    },
+    "c02_n181": {
+      "replay": true,
+      "voiceDelay": 1.58,
+      "holds": [
+        [
+          "跟着一段旧录音试读。",
+          0
+        ]
+      ]
+    },
+    "c02_n199_sketch": {
+      "replay": true,
+      "voiceDelay": 0.88,
+      "holds": [
+        [
+          "从站台立柱后探出头。",
+          0
+        ]
+      ]
+    },
+    "c02_n214": {
+      "replay": true,
+      "voiceDelay": 0.73,
+      "holds": [
+        [
+          "抱着练习册把床一指。",
+          0
+        ]
+      ]
+    },
+    "c02_n215": {
+      "replay": true,
+      "voiceDelay": 1.98,
+      "holds": [
+        [
+          "按住了杯沿。",
+          0
+        ]
+      ]
+    },
+    "c03_d19_bye": {
+      "replay": true,
+      "voiceDelay": 0.93,
+      "holds": [
+        [
+          "她走到床边才转过身。",
+          0
+        ]
+      ]
+    },
+    "c03_n029": {
+      "voiceDelay": 1.34,
+      "holds": [
+        [
+          "那段录音。",
+          0
+        ],
+        [
+          "放到「我等你」，",
+          1.06
+        ],
+        [
+          "你往回拖了三秒。",
+          5.06
+        ]
+      ],
+      "replay": true
+    },
+    "c03_n109": {
+      "voiceDelay": 0.83,
+      "holds": [
+        [
+          "蓝灯没亮，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c03_n163": {
+      "replay": true,
+      "voiceDelay": 2.49,
+      "holds": [
+        [
+          "好的，旁边多了一句。",
+          0
+        ]
+      ]
+    },
+    "c03_n286": {
+      "replay": true,
+      "voiceDelay": 1.22,
+      "holds": [
+        [
+          "词板，磕磕巴巴念了句",
+          0
+        ]
+      ]
+    },
+    "c03_n346": {
+      "replay": true,
+      "voiceDelay": 1.32,
+      "holds": [
+        [
+          "握住了。你俩一起说",
+          0
+        ]
+      ]
+    },
+    "c03_n379": {
+      "replay": true,
+      "voiceDelay": 0.77,
+      "holds": [
+        [
+          "晚的自己补了句旁白。",
+          0
+        ]
+      ]
+    },
+    "c03_n421": {
+      "replay": true,
+      "voiceDelay": 1.22,
+      "holds": [
+        [
+          "她没抬头，点了两下。",
+          0
+        ]
+      ]
+    },
+    "c03_n472": {
+      "replay": true,
+      "voiceDelay": 0.96,
+      "holds": [
+        [
+          "新稿先递到了你面前。",
+          0
+        ]
+      ]
+    },
+    "c03_n477": {
+      "replay": true,
+      "voiceDelay": 2.01,
+      "holds": [
+        [
+          "她才说了个",
+          0
+        ]
+      ]
+    },
+    "c03_n492": {
+      "replay": true,
+      "voiceDelay": 1.16,
+      "holds": [
+        [
+          "下你明早起床的时间。",
+          0
+        ]
+      ]
+    },
+    "c03_n524": {
+      "replay": true,
+      "voiceDelay": 1.53,
+      "holds": [
+        [
+          "拿笔点了点最后一行。",
+          0
+        ]
+      ]
+    },
+    "c03_n565": {
+      "replay": true,
+      "voiceDelay": 0.66,
+      "holds": [
+        [
+          "试着念了三回",
+          0
+        ]
+      ]
+    },
+    "c03_n693": {
+      "voiceDelay": 1.26,
+      "holds": [
+        [
+          "第 743 条，雨夜。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c03_n714": {
+      "voiceDelay": 0.92,
+      "holds": [
+        [
+          "三小截上。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n029": {
+      "voiceDelay": 1.43,
+      "holds": [
+        [
+          "第七百四十三条旁边，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n040": {
+      "voiceDelay": 0.71,
+      "holds": [
+        [
+          "摸红笔。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c04_n141": {
+      "replay": true,
+      "voiceDelay": 2.45,
+      "holds": [
+        [
+          "，林老师的声音响起。",
+          0
+        ]
+      ]
+    },
+    "c04_n253": {
+      "replay": true,
+      "voiceDelay": 2.76,
+      "holds": [
+        [
+          "她问还有谁敢点",
+          0
+        ]
+      ]
+    },
+    "c04_n274_test": {
+      "replay": true,
+      "voiceDelay": 1.21,
+      "holds": [
+        [
+          "名的测试单搁到桌上。",
+          0
+        ],
+        [
+          "下半句。」",
+          2.74
+        ],
+        [
+          "她念到",
+          3.21
+        ]
+      ]
+    },
+    "c04_n336": {
+      "replay": true,
+      "voiceDelay": 0.81,
+      "holds": [
+        [
+          "把麦往桌中间一摆。",
+          0
+        ]
+      ]
+    },
+    "c04_n344": {
+      "replay": true,
+      "voiceDelay": 0.6,
+      "holds": [
+        [
+          "叫住你。",
+          0
+        ]
+      ]
+    },
+    "c04_n483": {
+      "replay": true,
+      "voiceDelay": 2.19,
+      "holds": [
+        [
+          "数到六，停了一下。",
+          0
+        ]
+      ]
+    },
+    "c04_n518": {
+      "replay": true,
+      "voiceDelay": 0.88,
+      "holds": [
+        [
+          "把申请纸收回了相册。",
+          0
+        ]
+      ]
+    },
+    "c04_n533": {
+      "replay": true
+    },
+    "c04_n534": {
+      "replay": true,
+      "voiceDelay": 0.65,
+      "holds": [
+        [
+          "了指旁边的「撤回」。",
+          0
+        ]
+      ]
+    },
+    "c05_f028": {
+      "replay": true,
+      "voiceDelay": 0.63,
+      "holds": [
+        [
+          "，就听见背后响起一句",
+          0
+        ]
+      ]
+    },
+    "c05_f047": {
+      "replay": true,
+      "voiceDelay": 1.83,
+      "holds": [
+        [
+          "没忘记跟你讨价还价。",
+          0
+        ]
+      ]
+    },
+    "c05_f064": {
+      "replay": true,
+      "voiceDelay": 1.43,
+      "holds": [
+        [
+          "她刚说了句",
+          0
+        ],
+        [
+          "看了眼台下的",
+          2.08
+        ]
+      ]
+    },
+    "c05_f138": {
+      "replay": true,
+      "voiceDelay": 1.35,
+      "holds": [
+        [
+          "背面，她笑着拦住了。",
+          0
+        ]
+      ]
+    },
+    "c05_f200": {
+      "replay": true,
+      "voiceDelay": 2.23,
+      "holds": [
+        [
+          "脱口而出",
+          0
+        ]
+      ]
+    },
+    "c05_f226": {
+      "replay": true,
+      "voiceDelay": 1.36,
+      "holds": [
+        [
+          "。她往下一指。",
+          0
+        ]
+      ]
+    },
+    "c05_fe_b001": {
+      "replay": true,
+      "voiceDelay": 1.64,
+      "holds": [
+        [
+          "好，朝大家笑了一下。",
+          0
+        ]
+      ]
+    },
+    "c05_l006": {
+      "replay": true,
+      "voiceDelay": 0.47,
+      "holds": [
+        [
+          "你听见一声很轻的",
+          0
+        ]
+      ]
+    },
+    "c05_l020_toast": {
+      "replay": true,
+      "voiceDelay": 2.72,
+      "holds": [
+        [
+          "这点儿放在页码旁边。",
+          0
+        ]
+      ]
+    },
+    "c05_l028": {
+      "replay": true,
+      "voiceDelay": 0.66,
+      "holds": [
+        [
+          "，就听见背后响起一句",
+          0
+        ]
+      ]
+    },
+    "c05_l045": {
+      "replay": true,
+      "voiceDelay": 1.82,
+      "holds": [
+        [
+          "指尖在上面敲了两下。",
+          0
+        ]
+      ]
+    },
+    "c05_l105": {
+      "replay": true,
+      "voiceDelay": 1.47,
+      "holds": [
+        [
+          "么，她伸出一根指头。",
+          0
+        ]
+      ]
+    },
+    "c05_l107": {
+      "replay": true,
+      "voiceDelay": 1.44,
+      "holds": [
+        [
+          "背面，她伸手按住了。",
+          0
+        ]
+      ]
+    },
+    "c05_l165": {
+      "replay": true,
+      "voiceDelay": 2.19,
+      "holds": [
+        [
+          "脱口而出",
+          0
+        ]
+      ]
+    },
+    "c05_l190": {
+      "replay": true,
+      "voiceDelay": 1.29,
+      "holds": [
+        [
+          "。她往下一指。",
+          0
+        ]
+      ]
+    },
+    "c05_lc004": {
+      "replay": true,
+      "voiceDelay": 2.31,
+      "holds": [
+        [
+          "们留的椅子。台上一句",
+          0
+        ],
+        [
+          "不讲我自己的糗事」，",
+          1.91
+        ]
+      ]
+    },
+    "c05_ls001": {
+      "replay": true,
+      "voiceDelay": 0.81,
+      "holds": [
+        [
+          "」她点头，站得笔直。",
+          0
+        ],
+        [
+          "你说话呀。」",
+          3.03
+        ]
+      ],
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.63,
+      "fxDelay": 5.47
+    },
+    "c05_ls004": {
+      "replay": true,
+      "voiceDelay": 2.29,
+      "holds": [
+        [
+          "们留的椅子。台上一句",
+          0
+        ],
+        [
+          "不讲我自己的糗事」，",
+          1.81
+        ]
+      ]
+    },
+    "c05_n024": {
+      "voiceDelay": 2.11,
+      "holds": [
+        [
+          "坐回猫跳台，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_n048": {
+      "replay": true,
+      "voiceDelay": 0.92,
+      "holds": [
+        [
+          "等红灯的侧脸，",
+          0
+        ],
+        [
+          "深沉又忧郁」。",
+          1.34
+        ],
+        [
+          "低头拧螺丝的，她夸",
+          1.74
+        ]
+      ]
+    },
+    "c05_n108": {
+      "voiceDelay": 0.84,
+      "holds": [
+        [
+          "遮了个严实。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c05_n144": {
+      "replay": true,
+      "voiceDelay": 0.46,
+      "holds": [
+        [
+          "耳机里传来一声",
+          0
+        ]
+      ]
+    },
+    "c05_n162": {
+      "replay": true,
+      "voiceDelay": 2.56,
+      "holds": [
+        [
+          "儿了，对面先开了口。",
+          0
+        ]
+      ]
+    },
+    "c05_n187": {
+      "replay": true,
+      "voiceDelay": 0.85,
+      "holds": [
+        [
+          "四号桌排开五张试片。",
+          0
+        ]
+      ]
+    },
+    "c05_n194_keep": {
+      "replay": true,
+      "voiceDelay": 1.05,
+      "holds": [
+        [
+          "后那句，听清了吗？」",
+          0
+        ]
+      ]
+    },
+    "c05_n215_delete": {
+      "replay": true
+    },
+    "c05_n279": {
+      "replay": true,
+      "voiceDelay": 0.79,
+      "holds": [
+        [
+          "举着提词板练开场白。",
+          0
+        ]
+      ]
+    },
+    "c05_te_c001": {
+      "replay": true,
+      "voiceDelay": 1.58,
+      "holds": [
+        [
+          "好，朝大家笑了一下。",
+          0
+        ]
+      ]
+    },
+    "c05_te_c006": {
+      "replay": true,
+      "voiceDelay": 0.74,
+      "holds": [
+        [
+          "汽水，往花坛上一搁。",
+          0
+        ]
+      ]
+    },
+    "c06_bay24": {
+      "replay": true,
+      "voiceDelay": 0.52,
+      "holds": [
+        [
+          "你俩就这么一路",
+          0
+        ]
+      ]
+    },
+    "c06_d19_menu": {
+      "replay": true,
+      "voiceDelay": 0.96,
+      "holds": [
+        [
+          "角，露出背面的空白。",
+          0
+        ]
+      ]
+    },
+    "c06_d19_remember1": {
+      "replay": true,
+      "voiceDelay": 0.68,
+      "holds": [
+        [
+          "你刚想说话，她轻轻",
+          0
+        ]
+      ]
+    },
+    "c06_d19_remember2": {
+      "replay": true,
+      "voiceDelay": 0.95,
+      "holds": [
+        [
+          "的拳头，轻轻地数了声",
+          0
+        ]
+      ]
+    },
+    "c06_ink_code": {
+      "replay": true,
+      "voiceDelay": 2.24,
+      "holds": [
+        [
+          "嘀咕了句",
+          0
+        ]
+      ]
+    },
+    "c06_n026": {
+      "replay": true,
+      "voiceDelay": 1.26,
+      "holds": [
+        [
+          "清嗓子，趁前奏念了句",
+          0
+        ]
+      ]
+    },
+    "c06_n027": {
+      "replay": true,
+      "voiceDelay": 2.02,
+      "holds": [
+        [
+          "么，她朝你晃晃手表。",
+          0
+        ]
+      ]
+    },
+    "c06_n060": {
+      "replay": true,
+      "voiceDelay": 1.88,
+      "holds": [
+        [
+          "双手，改口连喊了三声",
+          0
+        ]
+      ]
+    },
+    "c06_n061": {
+      "replay": true,
+      "voiceDelay": 1.67,
+      "holds": [
+        [
+          "就叫了声",
+          0
+        ]
+      ]
+    },
+    "c06_n361": {
+      "replay": true
+    },
+    "c06_n387": {
+      "replay": true,
+      "voiceDelay": 1.42,
+      "holds": [
+        [
+          "把右下角一圈。",
+          0
+        ]
+      ]
+    },
+    "c06_n423_slip": {
+      "replay": true,
+      "voiceDelay": 0.88,
+      "holds": [
+        [
+          "躬，脑门差点磕着你。",
+          0
+        ]
+      ]
+    },
+    "c06_n440_wait": {
+      "replay": true,
+      "voiceDelay": 1.28,
+      "holds": [
+        [
+          "，老周朝店里喊了一声",
+          0
+        ]
+      ]
+    },
+    "c06_n460": {
+      "replay": true,
+      "voiceDelay": 1.31,
+      "holds": [
+        [
+          "从旁边探过头来。",
+          0
+        ]
+      ]
+    },
+    "c06_n482": {
+      "voiceDelay": 1.03,
+      "holds": [
+        [
+          "挪近了一点。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n484": {
+      "voiceDelay": 0.35,
+      "holds": [
+        [
+          "你把那声",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n534": {
+      "replay": true
+    },
+    "c06_n554": {
+      "replay": true,
+      "voiceDelay": 1.96,
+      "holds": [
+        [
+          "就在背后喊了声",
+          0
+        ]
+      ]
+    },
+    "c06_n581": {
+      "replay": true,
+      "voiceDelay": 1.25,
+      "holds": [
+        [
+          "才说了声",
+          0
+        ]
+      ]
+    },
+    "c06_n633": {
+      "replay": true,
+      "voiceDelay": 1.19,
+      "holds": [
+        [
+          "在臂弯里，小声嘀咕。",
+          0
+        ]
+      ]
+    },
+    "c06_n678": {
+      "voiceDelay": 1.99,
+      "holds": [
+        [
+          "才过天桥，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n682": {
+      "replay": true,
+      "voiceDelay": 1.24,
+      "holds": [
+        [
+          "包子旁画了个小方框。",
+          0
+        ]
+      ]
+    },
+    "c06_n764": {
+      "replay": true,
+      "voiceDelay": 0.66,
+      "holds": [
+        [
+          "翻面，背后就来了一声",
+          0
+        ]
+      ]
+    },
+    "c06_n809": {
+      "voiceDelay": 1.6,
+      "holds": [
+        [
+          "端起茶杯，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c06_n812": {
+      "voiceDelay": 0.52,
+      "holds": [
+        [
+          "走到屏幕前，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_d15d_cal_03": {
+      "replay": true,
+      "holds": [
+        [
+          "她把「喂」",
+          0.76
+        ],
+        [
+          "自己翻过一页。",
+          1.56
+        ]
+      ],
+      "sfx": "sfx_paper_turn",
+      "fxGain": 0.49,
+      "fxDelay": 1.13
+    },
+    "c07_d18d_01": {
+      "voiceDelay": 0.62,
+      "holds": [
+        [
+          "绿灯亮了。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_d21c_pre_02": {
+      "replay": true,
+      "voiceDelay": 3.64,
+      "holds": [
+        [
+          "着名字挨个问完，六声",
+          0
+        ]
+      ]
+    },
+    "c07_f23a_06": {
+      "replay": true
+    },
+    "c07_f24b_02": {
+      "replay": true
+    },
+    "c07_f24b_cal_02": {
+      "replay": true,
+      "voiceDelay": 3.08,
+      "holds": [
+        [
+          "弦。然后是她的声音。",
+          0
+        ]
+      ],
+      "sfx": "sfx_bass_announcement",
+      "fxGain": 0.89,
+      "fxDelay": 0,
+      "music": "",
+      "ambience": ""
+    },
+    "c07_f25b_ret_01": {
+      "voiceDelay": 0.76,
+      "holds": [
+        [
+          "并排摆好，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_f26c_x_03": {
+      "replay": true,
+      "voiceDelay": 0.98,
+      "holds": [
+        [
+          "跟着老李慢悠悠的一句",
+          0
+        ]
+      ],
+      "sfx": "sfx_stool_clank",
+      "fxGain": 0.59,
+      "fxDelay": 0,
+      "music": "",
+      "ambience": ""
+    },
+    "c07_f28_mk_01": {
+      "sfx": "sfx_paper_tear",
+      "fxGain": 0.51,
+      "fxDelay": 3.34,
+      "replay": true,
+      "voiceDelay": 0.66,
+      "holds": [
+        [
+          "把琴往你怀里一塞。",
+          0
+        ],
+        [
+          "先教你两招。」",
+          2.33
+        ],
+        [
+          "照算啊。」",
+          3.74
+        ]
+      ]
+    },
+    "c07_f30b_sty3_pic": {
+      "replay": true,
+      "voiceDelay": 1.15,
+      "holds": [
+        [
+          "门里就响起她的声音。",
+          0
+        ]
+      ]
+    },
+    "c07_fe_m13": {
+      "replay": true,
+      "voiceDelay": 2.01,
+      "holds": [
+        [
+          "一声长得拐了三个弯的",
+          0
+        ]
+      ]
+    },
+    "c07_l22a_a1": {
+      "replay": true,
+      "voiceDelay": 0.91,
+      "holds": [
+        [
+          "我有女朋友了」，她说",
+          0
+        ]
+      ]
+    },
+    "c07_l23a_toast": {
+      "replay": true,
+      "voiceDelay": 1.66,
+      "holds": [
+        [
+          "在身后，半天没出声。",
+          0
+        ]
+      ]
+    },
+    "c07_l23b_p2b_03": {
+      "replay": true,
+      "voiceDelay": 1.63,
+      "holds": [
+        [
+          "儿，等来一句很小声的",
+          0
+        ]
+      ]
+    },
+    "c07_l24b_02": {
+      "replay": true,
+      "voiceDelay": 2.25,
+      "holds": [
+        [
+          "她冲着话筒一口气说完",
+          0
+        ]
+      ],
+      "sfx": "sfx_bass_sweep",
+      "fxGain": 0.93,
+      "fxDelay": 0,
+      "music": ""
+    },
+    "c07_l25b_x_06": {
+      "voiceDelay": 1.24,
+      "holds": [
+        [
+          "这回没漏。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c07_l28_mk_01": {
+      "replay": true,
+      "voiceDelay": 0.7,
+      "holds": [
+        [
+          "拖来琴架。",
+          0
+        ],
+        [
+          "琴练练？」",
+          2.88
+        ],
+        [
+          "照算啊。」",
+          4.28
+        ]
+      ]
+    },
+    "c07_l29b_03": {
+      "replay": true,
+      "voiceDelay": 1.09,
+      "holds": [
+        [
+          "子，差点又替人抢答。",
+          0
+        ]
+      ]
+    },
+    "c08_d19_remember1": {
+      "replay": true,
+      "voiceDelay": 1.34,
+      "holds": [
+        [
+          "绕绕的线。她点点头。",
+          0
+        ]
+      ]
+    },
+    "c08_d19_remember2": {
+      "replay": true,
+      "voiceDelay": 1.23,
+      "holds": [
+        [
+          "指了指那两道小月牙。",
+          0
+        ]
+      ]
+    },
+    "c08_d30_05_late": {
+      "replay": true,
+      "voiceDelay": 1.65,
+      "holds": [
+        [
+          "一句响亮的",
+          0
+        ]
+      ]
+    },
+    "c08_f_005_laps": {
+      "replay": true,
+      "voiceDelay": 0.65,
+      "holds": [
+        [
+          "下五圈呢？她想了想。",
+          0
+        ]
+      ]
+    },
+    "c08_f_019_x2": {
+      "replay": true,
+      "voiceDelay": 0.58,
+      "holds": [
+        [
+          "一个调子，她却顺着把",
+          0
+        ]
+      ]
+    },
+    "c08_f_050": {
+      "replay": true,
+      "voiceDelay": 1.31,
+      "holds": [
+        [
+          "差点把手缩回来。她说",
+          0
+        ]
+      ]
+    },
+    "c08_fd30_05_late": {
+      "replay": true,
+      "voiceDelay": 0.96,
+      "holds": [
+        [
+          "抢到了头一句",
+          0
+        ]
+      ]
+    },
+    "c08_fd30_05_x3": {
+      "replay": true
+    },
+    "c08_fes_08": {
+      "replay": true
+    },
+    "c08_l_005_spoon": {
+      "replay": true,
+      "voiceDelay": 1.21,
+      "holds": [
+        [
+          "她手里一送。她笑了。",
+          0
+        ]
+      ]
+    },
+    "c08_l_007_laps": {
+      "replay": true,
+      "voiceDelay": 1.32,
+      "holds": [
+        [
+          "拉，给出门的人让路。",
+          0
+        ]
+      ]
+    },
+    "c08_l_020_x2": {
+      "replay": true,
+      "voiceDelay": 1.02,
+      "holds": [
+        [
+          "察觉，又唱了四个字。",
+          0
+        ]
+      ]
+    },
+    "c08_l_050": {
+      "replay": true,
+      "voiceDelay": 1.94,
+      "holds": [
+        [
+          "点，轻得几乎没碰到。",
+          0
+        ]
+      ]
+    },
+    "c08_l_064": {
+      "sfx": "sfx_paper_split",
+      "fxGain": 0.45,
+      "fxDelay": 0.7,
+      "replay": true,
+      "voiceDelay": 1.93,
+      "holds": [
+        [
+          "「下班了，想见你」。",
+          0
+        ]
+      ]
+    },
+    "c08_l_086_x1": {
+      "replay": true,
+      "voiceDelay": 0.96,
+      "holds": [
+        [
+          "己的无糖放到你面前。",
+          0
+        ]
+      ]
+    },
+    "c08_l_113": {
+      "replay": true,
+      "voiceDelay": 1.53,
+      "holds": [
+        [
+          "扇尖点点那排小格子。",
+          0
+        ]
+      ]
+    },
+    "c08_l_127": {
+      "replay": true,
+      "voiceDelay": 1.98,
+      "holds": [
+        [
+          "举起提词板，想接一句",
+          0
+        ]
+      ]
+    },
+    "c08_n008": {
+      "replay": true,
+      "voiceDelay": 1.21,
+      "holds": [
+        [
+          "经拿起卡片念了起来。",
+          0
+        ]
+      ]
+    },
+    "c08_n048": {
+      "replay": true,
+      "voiceDelay": 0.49,
+      "holds": [
+        [
+          "周六，你是被五声",
+          0
+        ]
+      ]
+    },
+    "c08_n064_all": {
+      "replay": true,
+      "voiceDelay": 0.34,
+      "holds": [
+        [
+          "抢先报了个",
+          0
+        ]
+      ]
+    },
+    "c08_n080": {
+      "replay": true,
+      "voiceDelay": 0.61,
+      "holds": [
+        [
+          "拿笔指着戏票。",
+          0
+        ],
+        [
+          "听晚场吗？」",
+          2.84
+        ],
+        [
+          "刚发的预报来找她。",
+          4.02
+        ]
+      ]
+    },
+    "c08_n092": {
+      "replay": true,
+      "voiceDelay": 1.3,
+      "holds": [
+        [
+          "单元门。耳机里换了声",
+          0
+        ],
+        [
+          "蓝格里，",
+          0.7
+        ]
+      ]
+    },
+    "c08_n112": {
+      "replay": true,
+      "voiceDelay": 1.52,
+      "holds": [
+        [
+          "已经叫了你两声",
+          0
+        ]
+      ]
+    },
+    "c08_n126": {
+      "replay": true,
+      "voiceDelay": 0.96,
+      "holds": [
+        [
+          "去捡。等她喊到第八声",
+          0
+        ]
+      ]
+    },
+    "c08_n134": {
+      "voiceDelay": 0.87,
+      "holds": [
+        [
+          "压着杯套，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c08_n181": {
+      "replay": true,
+      "voiceDelay": 0.91,
+      "holds": [
+        [
+          "。「认输。谁饿了？」",
+          0
+        ]
+      ]
+    },
+    "c08_n205": {
+      "replay": true,
+      "voiceDelay": 0.46,
+      "holds": [
+        [
+          "忍着笑，报了个",
+          0
+        ]
+      ]
+    },
+    "c08_n269_x1": {
+      "replay": true,
+      "voiceDelay": 1.16,
+      "holds": [
+        [
+          "布。看见你俩，夸了声",
+          0
+        ]
+      ]
+    },
+    "c08_n274": {
+      "replay": true,
+      "voiceDelay": 0.94,
+      "holds": [
+        [
+          "，脚步先往右偏了偏。",
+          0
+        ]
+      ]
+    },
+    "c08_te_07": {
+      "replay": true
+    },
+    "c09_n009": {
+      "replay": true,
+      "voiceDelay": 2.14,
+      "holds": [
+        [
+          "，回头问她怎么不画。",
+          0
+        ]
+      ]
+    },
+    "c09_n025": {
+      "replay": true,
+      "voiceDelay": 1.72,
+      "holds": [
+        [
+          "声音最清楚的是老周。",
+          0
+        ]
+      ]
+    },
+    "c09_n027": {
+      "replay": true,
+      "voiceDelay": 1.85,
+      "holds": [
+        [
+          "拦住你擦衣服的手。",
+          0
+        ]
+      ]
+    },
+    "c09_n101": {
+      "replay": true,
+      "voiceDelay": 0.78,
+      "holds": [
+        [
+          "把鲸纹碗摆在桌沿。",
+          0
+        ]
+      ]
+    },
+    "c09_n130": {
+      "replay": true,
+      "voiceDelay": 0.66,
+      "holds": [
+        [
+          "标一点。桌麦接通了。",
+          0
+        ]
+      ]
+    },
+    "c09_n131": {
+      "voiceDelay": 1.64,
+      "holds": [
+        [
+          "还站在路沿上。",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n138": {
+      "replay": true,
+      "voiceDelay": 0.73,
+      "holds": [
+        [
+          "晚饭进门，先听见一句",
+          0
+        ]
+      ]
+    },
+    "c09_n144": {
+      "replay": true,
+      "voiceDelay": 0.69,
+      "holds": [
+        [
+          "看了看，把笔递给她。",
+          0
+        ]
+      ]
+    },
+    "c09_n162": {
+      "replay": true,
+      "voiceDelay": 1.96,
+      "holds": [
+        [
+          "你俩一块儿踩过的砖。",
+          0
+        ]
+      ]
+    },
+    "c09_n164": {
+      "replay": true,
+      "voiceDelay": 1.17,
+      "holds": [
+        [
+          "完了，竖起三根手指。",
+          0
+        ]
+      ]
+    },
+    "c09_n180": {
+      "replay": true,
+      "voiceDelay": 1.92,
+      "holds": [
+        [
+          "几秒，她又探过头来。",
+          0
+        ]
+      ]
+    },
+    "c09_n218": {
+      "replay": true,
+      "voiceDelay": 2.07,
+      "holds": [
+        [
+          "抢先抱起工程夹。",
+          0
+        ]
+      ]
+    },
+    "c09_n232": {
+      "replay": true,
+      "voiceDelay": 1.22,
+      "holds": [
+        [
+          "翻纸声，判决下来了。",
+          0
+        ]
+      ]
+    },
+    "c09_n234": {
+      "replay": true,
+      "voiceDelay": 1.81,
+      "holds": [
+        [
+          "了一下，她拿笔敲的。",
+          0
+        ]
+      ]
+    },
+    "c09_n287": {
+      "replay": true,
+      "voiceDelay": 0.64,
+      "holds": [
+        [
+          "，她才轻轻嗯了一声。",
+          0
+        ]
+      ]
+    },
+    "c09_n335_v": {
+      "replay": true,
+      "voiceDelay": 1.15,
+      "holds": [
+        [
+          "等了半天，回过头来。",
+          0
+        ]
+      ]
+    },
+    "c09_n351": {
+      "replay": true
+    },
+    "c09_n374": {
+      "replay": true,
+      "voiceDelay": 1.37,
+      "holds": [
+        [
+          "，筷子一转指向你。",
+          0
+        ]
+      ]
+    },
+    "c09_n485": {
+      "replay": true,
+      "voiceDelay": 2.23,
+      "holds": [
+        [
+          "胳膊底下抽出另一张。",
+          0
+        ]
+      ]
+    },
+    "c09_n542": {
+      "replay": true,
+      "voiceDelay": 1.06,
+      "holds": [
+        [
+          "拿铅笔隔空比了一下。",
+          0
+        ]
+      ]
+    },
+    "c09_n562": {
+      "replay": true,
+      "voiceDelay": 0.85,
+      "holds": [
+        [
+          "，你们说喜欢的那天。",
+          0
+        ]
+      ]
+    },
+    "c09_n576": {
+      "replay": true,
+      "voiceDelay": 2.08,
+      "holds": [
+        [
+          "把空信封往旁边一收。",
+          0
+        ]
+      ]
+    },
+    "c09_n590": {
+      "replay": true,
+      "voiceDelay": 0.92,
+      "holds": [
+        [
+          "点点头。",
+          0
+        ]
+      ]
+    },
+    "c09_n590_confirmed": {
+      "replay": true,
+      "voiceDelay": 1.56,
+      "holds": [
+        [
+          "手册，往桌下凑了凑。",
+          0
+        ]
+      ]
+    },
+    "c09_n594": {
+      "replay": true,
+      "voiceDelay": 0.47,
+      "holds": [
+        [
+          "你把茶铺推到她面前。",
+          0
+        ],
+        [
+          "校准完成。",
+          1.04
+        ],
+        [
+          "明早再出发吧。」",
+          2.02
+        ],
+        [
+          "闻了闻茶箱，笑了，",
+          2.95
+        ]
+      ]
+    },
+    "c09_n630": {
+      "replay": true,
+      "voiceDelay": 0.99,
+      "holds": [
+        [
+          "屋门没关严，",
+          0
+        ]
+      ]
+    },
+    "c09_n651": {
+      "replay": true,
+      "voiceDelay": 1.81,
+      "holds": [
+        [
+          "她隔着屏幕，",
+          0
+        ]
+      ]
+    },
+    "c09_n665": {
+      "replay": true,
+      "voiceDelay": 2.45,
+      "holds": [
+        [
+          "她扭头就喊，",
+          0
+        ]
+      ]
+    },
+    "c09_n686_v": {
+      "replay": true,
+      "voiceDelay": 1.23,
+      "holds": [
+        [
+          "等了半天，回过头来。",
+          0
+        ]
+      ]
+    },
+    "c09_n701": {
+      "replay": true,
+      "voiceDelay": 1.82,
+      "holds": [
+        [
+          "花茶，轻轻指指杯底。",
+          0
+        ]
+      ]
+    },
+    "c09_n743": {
+      "replay": true,
+      "voiceDelay": 2.07,
+      "holds": [
+        [
+          "的测试报名表递给你。",
+          0
+        ]
+      ]
+    },
+    "c09_n763": {
+      "replay": true,
+      "voiceDelay": 0.99,
+      "holds": [
+        [
+          "给你大声示范了一回。",
+          0
+        ]
+      ]
+    },
+    "c09_n800": {
+      "replay": true,
+      "voiceDelay": 1.51,
+      "holds": [
+        [
+          "朝厨房响响亮亮喊了声",
+          0
+        ]
+      ]
+    },
+    "c09_n854": {
+      "replay": true,
+      "voiceDelay": 0.57,
+      "holds": [
+        [
+          "她摊开手给你看。",
+          0
+        ]
+      ]
+    },
+    "c09_n866": {
+      "replay": true,
+      "voiceDelay": 1.89,
+      "holds": [
+        [
+          "来，她多搬了张凳子。",
+          0
+        ]
+      ]
+    },
+    "c09_n867": {
+      "voiceDelay": 1.83,
+      "holds": [
+        [
+          "刚掀开一角，",
+          0
+        ]
+      ],
+      "replay": true
+    },
+    "c09_n872": {
+      "replay": true,
+      "voiceDelay": 1.03,
+      "holds": [
+        [
+          "早举起了手。",
+          0
+        ]
+      ]
+    },
+    "c09_n926": {
+      "replay": true,
+      "voiceDelay": 1.55,
+      "holds": [
+        [
+          "她把初试记录递给你。",
+          0
+        ]
+      ]
+    },
+    "c09_n934_tea": {
+      "replay": true,
+      "voiceDelay": 2.01,
+      "holds": [
+        [
+          "她拿扇骨指给你看。",
+          0
+        ]
+      ]
+    },
+    "c09_n948": {
+      "replay": true,
+      "voiceDelay": 0.67,
+      "holds": [
+        [
+          "到跟前又不想去了呢？",
+          0
+        ],
+        [
+          "不按呗。」",
+          0.71
+        ],
+        [
+          "筷子从你手里抽走，",
+          1.34
+        ]
+      ]
+    },
+    "c09_n951_corner": {
+      "replay": true,
+      "voiceDelay": 1.22,
+      "holds": [
+        [
+          "到街口，老远听见一声",
+          0
+        ]
+      ]
+    },
+    "c10_end1_06": {
+      "replay": true,
+      "voiceDelay": 1.18,
+      "holds": [
+        [
+          "两只手一直没碰桌沿。",
+          0
+        ],
+        [
+          "我想去。」",
+          0.71
+        ]
+      ],
+      "sfx": "sfx_key_click",
+      "fxGain": 0.52,
+      "fxDelay": 1.98
+    },
+    "c10_end1_15": {
+      "replay": true,
+      "voiceDelay": 0.82,
+      "holds": [
+        [
+          "书放进包，拉上拉链。",
+          0
+        ],
+        [
+          "车票我自己买了。」",
+          1.58
+        ]
+      ],
+      "sfx": "sfx_zip_close",
+      "fxGain": 0.54,
+      "fxDelay": 0.1,
+      "layer": "sfx_door_soft",
+      "layerGain": 0.23,
+      "layerDelay": 2.76
+    },
+    "c10_s11_08": {
+      "replay": true,
+      "voiceDelay": 1.88,
+      "holds": [
+        [
+          "对折的便笺掉了出来。",
+          0
+        ]
+      ]
+    },
+    "c10_s11_09": {
+      "replay": true,
+      "voiceDelay": 0.45,
+      "holds": [
+        [
+          "她念到",
+          0
+        ],
+        [
+          "「今天」，",
+          0.47
+        ],
+        [
+          "停下了。",
+          1.23
+        ]
+      ]
+    },
+    "c10_s28_01": {
+      "replay": true,
+      "voiceDelay": 1.11,
+      "holds": [
+        [
+          "表上，一个字也没填。",
+          0
+        ]
+      ]
+    },
+    "c10_s28_11": {
+      "replay": true,
+      "voiceDelay": 0.88,
+      "holds": [
+        [
+          "排班表摊在记事本上。",
+          0
+        ]
+      ]
+    },
+    "c11_b15_book": {
+      "replay": true,
+      "voiceDelay": 0.77,
+      "holds": [
+        [
+          "你在旁边等了一会儿。",
+          0
+        ]
+      ]
+    },
+    "c11_b15_silence": {
+      "replay": true,
+      "voiceDelay": 1.85,
+      "holds": [
+        [
+          "张招租单都翻了过去。",
+          0
+        ]
+      ]
+    },
+    "c11_b15_voices": {
+      "replay": true,
+      "voiceDelay": 0.43,
+      "holds": [
+        [
+          "六个人",
+          0
+        ],
+        [
+          "都抢着说好。",
+          1.32
+        ],
+        [
+          "赶紧把食指竖起来。",
+          2.04
+        ]
+      ]
+    },
+    "c11_b17_red": {
+      "replay": true,
+      "voiceDelay": 2.22,
+      "holds": [
+        [
+          "响。倒是那声没忍住的",
+          0
+        ]
+      ]
+    },
+    "c01_n075r4": {
+      "replay": true
+    },
+    "c06_n017": {
+      "replay": true
+    },
+    "c01_n040_replay": {
+      "replay": true
+    },
+    "c02_be01_table": {
+      "sfx": "sfx_letter_wrap",
+      "fxGain": 0.49,
+      "fxDelay": 4.05
+    },
+    "c06_n551": {
+      "sfx": "sfx_dish_towel",
+      "fxGain": 0.52,
+      "fxDelay": 0.64
+    },
+    "c06_n599": {
+      "sfx": "sfx_pot_steady",
+      "fxGain": 0.55,
+      "fxDelay": 1.24,
+      "replay": true,
+      "holds": [
+        [
+          "快放下来！",
+          1.21
+        ],
+        [
+          "把锅提远了些）",
+          1.75
+        ]
+      ]
+    },
+    "c07_d15c_a2": {
+      "sfx": "sfx_bass_sweep",
+      "fxGain": 0.72,
+      "fxDelay": 0.01,
+      "voiceDelay": 0.83,
+      "replay": true,
+      "holds": [
+        [
+          "（一记滑弦正撞上那个「管」）",
+          0
+        ]
+      ]
+    },
+    "c07_f26c_02": {
+      "sfx": "sfx_stall_pack",
+      "fxGain": 0.76,
+      "fxDelay": 0,
+      "music": "",
+      "ambience": "",
+      "replay": true
+    },
+    "c07_f28c_x_04": {
+      "sfx": "sfx_bass_sweep",
+      "fxGain": 0.57,
+      "fxDelay": 0,
+      "music": ""
+    },
+    "c07_l25b_ret_03": {
+      "sfx": "sfx_bass_body",
+      "fxGain": 0.52,
+      "fxDelay": 0.59
+    },
+    "c07_f25b_x_03": {
+      "sfx": "sfx_bass_body",
+      "fxGain": 0.51,
+      "fxDelay": 0.41,
+      "layer": "sfx_bass_slap",
+      "layerGain": 0.61,
+      "layerDelay": 1.36
+    },
+    "c07_l25c_a1": {
+      "sfx": "sfx_bass_knocks",
+      "fxGain": 0.87,
+      "fxDelay": 1.03,
+      "music": "",
+      "ambience": "",
+      "replay": true
+    },
+    "c07_l25c_a_02": {
+      "music": "",
+      "ambience": ""
+    },
+    "c07_l25c_a_03": {
+      "sfx": "sfx_bass_knocks",
+      "fxGain": 0.89,
+      "fxDelay": 2.92,
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "layer": "sfx_count_in",
+      "layerGain": 0.24,
+      "layerDelay": 0.92
+    },
+    "c07_l25c_a_04": {
+      "music": "",
+      "ambience": ""
+    },
+    "c07_l25c_a_05": {
+      "sfx": "sfx_bass_knocks",
+      "fxGain": 0.73,
+      "fxDelay": 0.38,
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "layer": "sfx_bass_knocks",
+      "layerGain": 0.69,
+      "layerDelay": 2.91
+    },
+    "c07_l25c_b_03": {
+      "sfx": "sfx_bass_sweep",
+      "fxGain": 0.82,
+      "fxDelay": 0.41,
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "layer": "sfx_bass_slap",
+      "layerGain": 0.68,
+      "layerDelay": 2.28
+    },
+    "c07_l28_mkb_back": {
+      "sfx": "sfx_bass_open",
+      "fxGain": 0.73,
+      "fxDelay": 5.7,
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "layer": "sfx_count_in",
+      "layerGain": 0.21,
+      "layerDelay": 3.7
+    },
+    "c07_f25c_a1": {
+      "sfx": "sfx_bass_split",
+      "fxGain": 0.87,
+      "fxDelay": 1.03,
+      "music": "",
+      "ambience": "",
+      "replay": true
+    },
+    "c07_f25c_a_02": {
+      "music": "",
+      "ambience": ""
+    },
+    "c07_f25c_a_03": {
+      "sfx": "sfx_bass_split",
+      "fxGain": 0.89,
+      "fxDelay": 2.92,
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "layer": "sfx_count_in",
+      "layerGain": 0.24,
+      "layerDelay": 0.92
+    },
+    "c07_f25c_a_04": {
+      "music": "",
+      "ambience": ""
+    },
+    "c07_f25c_a_05": {
+      "sfx": "sfx_bass_split",
+      "fxGain": 0.73,
+      "fxDelay": 0.38,
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "layer": "sfx_bass_split",
+      "layerGain": 0.69,
+      "layerDelay": 2.91
+    },
+    "c07_f25c_b_03": {
+      "sfx": "sfx_bass_sweep",
+      "fxGain": 0.82,
+      "fxDelay": 0.41,
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "layer": "sfx_bass_slap",
+      "layerGain": 0.68,
+      "layerDelay": 2.28
+    },
+    "c07_f28_mkb_back": {
+      "sfx": "sfx_bass_slap",
+      "fxGain": 0.76,
+      "fxDelay": 5.7,
+      "music": "",
+      "ambience": "",
+      "replay": true,
+      "layer": "sfx_count_in",
+      "layerGain": 0.21,
+      "layerDelay": 3.7
+    },
+    "c08_n095": {
+      "sfx": "sfx_still_tick",
+      "fxGain": 0.51,
+      "fxDelay": 0.09,
+      "music": ""
+    },
+    "c08_n098": {
+      "sfx": "sfx_chime",
+      "fxGain": 0.55,
+      "fxDelay": 1.06,
+      "layer": "sfx_still_tick",
+      "layerGain": 0.63,
+      "layerDelay": 0.5
+    },
+    "c08_d30_05_meal": {
+      "sfx": "sfx_kitchen_rinse",
+      "fxGain": 0.49,
+      "fxDelay": 1.75
+    },
+    "c09_n080": {
+      "sfx": "sfx_sign_erase",
+      "fxGain": 0.52,
+      "fxDelay": 1.08,
+      "replay": true
+    },
+    "c05_ls024": {
+      "sfx": "sfx_shutter_click",
+      "fxGain": 0.74,
+      "fxDelay": 2.03,
+      "layer": "sfx_two_chairs",
+      "layerGain": 0.6
+    },
+    "c11_b17_window": {
+      "sfx": "sfx_shutter_click",
+      "fxDelay": 1.51,
+      "fxGain": 0.65
+    },
+    "c03_n517": {
+      "sfx": "sfx_beads",
+      "fxDelay": 2.48,
+      "fxGain": 0.62
+    },
+    "c10_b31_06": {
+      "sfx": "sfx_scroll_wheel",
+      "fxGain": 0.52,
+      "fxDelay": 0.48
+    },
+    "c10_end3_04": {
+      "music": ""
+    },
+    "c10_end3_05": {
+      "music": ""
+    },
+    "c10_end3_06": {
+      "music": "",
+      "sfx": "sfx_click",
+      "fxGain": 0.52
+    },
+    "c10_end3_07": {
+      "music": "",
+      "sfx": "sfx_fan_surge",
+      "fxGain": 0.34
+    },
+    "c10_end3_08": {
+      "music": "",
+      "ambience": "amb_1704_rain_idle",
+      "gain": 0.58
+    },
+    "c10_end3_09": {
+      "music": "",
+      "ambience": "amb_1704_rain_idle",
+      "gain": 0.58
+    },
+    "c10_end3_10": {
+      "music": "",
+      "ambience": "amb_1704_rain_idle",
+      "gain": 0.58
+    },
+    "c10_end3_15": {
+      "music": "",
+      "ambience": "amb_1704_rain_idle",
+      "gain": 0.34
+    },
+    "c01_n085": {
+      "replay": true,
+      "holds": [
+        [
+          "十，",
+          1.04
+        ],
+        [
+          "九，",
+          2.04
+        ],
+        [
+          "八……",
+          3.03
+        ],
+        [
+          "老哥，",
+          4.46
+        ],
+        [
+          "一秒，",
+          5.67
+        ],
+        [
+          "送你！",
+          7.04
+        ],
+        [
+          "三，",
+          8.04
+        ]
+      ]
+    }
+  }
+}

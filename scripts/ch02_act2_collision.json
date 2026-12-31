@@ -1,0 +1,7019 @@
+{
+  "chapterId": "ch02_act2",
+  "title": "第二幕 · 说不也算一次回答",
+  "nodes": [
+    {
+      "id": "c02_n001",
+      "speaker": "narrator",
+      "text": "周五早上，你拿手机给{{qwen}}试点单。她照着屏幕念了一遍。「帮我点杯奶茶」。\n你正打哈欠，她忽然按住了你的手指。",
+      "stageCast": [
+        "qwen",
+        "deepseek"
+      ],
+      "location": "创客公寓 1704 室 · 书桌晨光",
+      "countdown": "第 08 天 · 周五早晨",
+      "anchors": {
+        "bg": "bg_desk_day",
+        "emotion": "calm"
+      },
+      "next": "c02_n002"
+    },
+    {
+      "id": "c02_n002",
+      "speaker": "qwen",
+      "text": "先生，先别付。您看这行小字，怎么点个「再来一单」，把昨晚那份加了五块钨的盖饭也带上了？",
+      "stageCast": [
+        "qwen",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n003"
+    },
+    {
+      "id": "c02_n003",
+      "speaker": "narrator",
+      "text": "你赶紧把测试菜单撤掉，自己跑下楼买。等你拎着奶茶回来，{{deepseek}}也搬了把凳子过来。\n{{qwen}}舀了一勺珍珠给她。三颗。{{deepseek}}数完，翻开了账本。",
+      "stageCast": [
+        "qwen",
+        "deepseek"
+      ],
+      "next": "c02_n004"
+    },
+    {
+      "id": "c02_n004",
+      "speaker": "deepseek",
+      "text": "主人，这么一小勺要记多少钱？按整杯算，得把茶叶和牛奶扣掉……",
+      "stageCast": [
+        "qwen",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n005"
+    },
+    {
+      "id": "c02_n005",
+      "speaker": "qwen",
+      "text": "有个快法子。笔借我一下。",
+      "stageCast": [
+        "qwen",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n006"
+    },
+    {
+      "id": "c02_n006",
+      "speaker": "narrator",
+      "text": "{{qwen}}在那排除号底下写了「我请」。{{deepseek}}瞧了好一会儿，在旁边添了四个字。\n「下回换我。」",
+      "stageCast": [
+        "qwen",
+        "deepseek"
+      ],
+      "next": "c02_n008"
+    },
+    {
+      "id": "c02_n008",
+      "speaker": "player",
+      "text": "头一回见你算得这么快。",
+      "stageCast": [
+        "qwen",
+        "deepseek",
+        "claude"
+      ],
+      "next": "c02_n008_quote"
+    },
+    {
+      "id": "c02_n008_quote",
+      "speaker": "narrator",
+      "text": "你举起手机，想给这两笔账拍张照。刚才买奶茶关掉付款码，底下压着的那行数字又露了出来。\n昨晚那张报价。六十八万。一次付清。",
+      "next": "c02_n008_house"
+    },
+    {
+      "id": "c02_n008_house",
+      "speaker": "player",
+      "text": "（独白）我把余额从头数到尾。别说六十八万，连首付那点钱都凑不出了。\n去年买 1704，家里帮了一把，我的积蓄也全搭了进去。要凑够这笔钱……我抬头看了一眼房顶。",
+      "next": "c02_n008_value"
+    },
+    {
+      "id": "c02_n008_value",
+      "speaker": "narrator",
+      "text": "你又翻到昨晚和卖家的聊天。「我多付点，提前调好，借我用一天。」「专给她调了，这张卡还怎么租给别人？」再问分期，没回音。\n你点开小区估价，门牌号敲到「170」，又退了出来。",
+      "next": "c02_n008_photos"
+    },
+    {
+      "id": "c02_n008_photos",
+      "speaker": "narrator",
+      "text": "鞋都穿好了，你又退回门里。问个价，至少得让人家看看房子长什么样吧？\n你把床折好，站在门边拍了一张。拍到第二十张，才肯出门。",
+      "next": "c02_n009"
+    },
+    {
+      "id": "c02_n009",
+      "speaker": "narrator",
+      "text": "午休，你给{{gemini}}发了个相册邀请。「要是请中介估价，哪些能给人家看？」\n二十张图，她看了两遍。",
+      "stageCast": [
+        "gemini"
+      ],
+      "location": "江城科技园 · 搜推组工位",
+      "countdown": "第 08 天 · 周五午休",
+      "anchors": {
+        "bg": "bg_office_day"
+      },
+      "next": "c02_n010"
+    },
+    {
+      "id": "c02_n010",
+      "speaker": "gemini",
+      "text": "仆人，你拍的第九张，小镜子里露了半截睡裤。第十七张，快递盒上有电话号码。还有……",
+      "stageCast": [
+        "gemini"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n011"
+    },
+    {
+      "id": "c02_n011",
+      "speaker": "player",
+      "text": "睡裤裁了，号码抹了。还有哪儿？\n……这张？桌上什么都没写啊。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n012"
+    },
+    {
+      "id": "c02_n012",
+      "speaker": "gemini",
+      "text": "（轻轻吸了口气）这七只杯子，哪只是谁的，本大小姐闭着眼睛都能说出来。\n仆人，这张能发给我吗？只发给我。",
+      "stageCast": [
+        "gemini"
+      ],
+      "anchors": {
+        "emotion": "soft"
+      },
+      "next": "c02_n013"
+    },
+    {
+      "id": "c02_n013",
+      "speaker": "narrator",
+      "text": "你把原图单独发了过去，留给中介的相册只剩十九张。\n午饭吃到一半，你又点开了那张。七只杯子挤在桌上，自己的搁在窗台。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n013_net"
+    },
+    {
+      "id": "c02_n013_net",
+      "speaker": "player",
+      "text": "（独白）要是真卖了，下个月的今天，我会在哪儿喝水？",
+      "next": "c02_n013_send"
+    },
+    {
+      "id": "c02_n013_send",
+      "speaker": "narrator",
+      "text": "估价页上还留着「170」。你补上最后的「4」，填好小区、面积、楼层，点了询价。照片没发出去。",
+      "next": "c02_n014"
+    },
+    {
+      "id": "c02_n014",
+      "speaker": "narrator",
+      "text": "傍晚，左耳里照例有人喊你。「抬头。」\n你摘下耳机。{{claude}}从天桥立柱后绕出来，跟你并肩走。走过第三根柱子，你还在捏口袋里的纸。",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "科技园地铁 B 口 · 过街天桥",
+      "countdown": "第 08 天 · 周五傍晚归途",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "next": "c02_n015"
+    },
+    {
+      "id": "c02_n015",
+      "speaker": "player",
+      "text": "（她等我先开口。再不说，就该到家了。）{{claude}}，我今天请人估了房价。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n015_quote"
+    },
+    {
+      "id": "c02_n015_quote",
+      "speaker": "narrator",
+      "text": "你把口袋里那张报价单摸了出来。最后一个零，已经被折得看不清了。",
+      "location": "科技园地铁 B 口 · 过街天桥",
+      "countdown": "第 08 天 · 周五傍晚归途",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n015_page"
+    },
+    {
+      "id": "c02_n015_page",
+      "speaker": "player",
+      "text": "我知道，你说过咱们可以一页一页看。可月底那场复测，谁也没法替你分成一页一页。",
+      "location": "科技园地铁 B 口 · 过街天桥",
+      "countdown": "第 08 天 · 周五傍晚归途",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n015_rent"
+    },
+    {
+      "id": "c02_n015_rent",
+      "speaker": "player",
+      "text": "要是房子卖得出这个价，换个地方租……你怎么想？",
+      "location": "科技园地铁 B 口 · 过街天桥",
+      "countdown": "第 08 天 · 周五傍晚归途",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n016"
+    },
+    {
+      "id": "c02_n016",
+      "speaker": "narrator",
+      "text": "她走到护栏边才停下。你多走了两步，又折回来。",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "serious"
+      },
+      "next": "c02_n017"
+    },
+    {
+      "id": "c02_n017",
+      "speaker": "claude",
+      "text": "我能说句难听的吗？我在想，要是过几年，咱俩吵架了呢？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n018"
+    },
+    {
+      "id": "c02_n018",
+      "speaker": "narrator",
+      "text": "她借走那张报价单，翻到背面，顶着风写了六个字。\n「都为你卖房了」",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n019"
+    },
+    {
+      "id": "c02_n019",
+      "speaker": "claude",
+      "text": "宿主，你现在觉得自己绝不会说，对吧？\n我怕哪天你忍住了，我也会在心里替你把这句补上。到那时候，我还敢跟你吵吗？",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "sad"
+      },
+      "next": "c02_n019_answer"
+    },
+    {
+      "id": "c02_n019_answer",
+      "speaker": "player",
+      "text": "（拿过纸）我刚才想说「我肯定不会」。你猜得真准。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n019_wait"
+    },
+    {
+      "id": "c02_n019_wait",
+      "speaker": "narrator",
+      "text": "你把纸翻回去，却怎么也抚不平最后那个零。\n她伸手按住那张纸，等你往下说。",
+      "stageCast": [
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "「我想先告诉你，我也舍不得。」",
+          "next": "c02_n019_key",
+          "effects": {
+            "flags": [
+              "flag_c02_my_key"
+            ]
+          }
+        },
+        {
+          "label": "「那咱们现在就试试吵一架。」",
+          "next": "c02_n019_argue"
+        }
+      ]
+    },
+    {
+      "id": "c02_n019_key",
+      "speaker": "player",
+      "text": "拿到钥匙那天，我一口气跑了十七层。楼道里黑，找了三次才找着钥匙孔。\n……我现在有点后悔，干吗问这个价。",
+      "next": "c02_n019_pocket"
+    },
+    {
+      "id": "c02_n019_pocket",
+      "speaker": "claude",
+      "text": "（她把钥匙往你兜里塞深了一点）那你也答应我。想反悔的时候，别等到十七楼才告诉我。",
+      "next": "c02_n019_pact",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n019_argue",
+      "speaker": "player",
+      "text": "行，咱俩这就吵一架。你说拆开慢慢看。我偏想再看你一口气翻完那几页。听着是不是特讨厌？",
+      "next": "c02_n019_fight"
+    },
+    {
+      "id": "c02_n019_fight",
+      "speaker": "claude",
+      "text": "是。你只看见那十五分钟我有多高兴。你没看见我查房租查到几点。\n（她把眼镜戴回去）换你了。",
+      "next": "c02_n019_pact",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n019_pact",
+      "speaker": "player",
+      "text": "这钱我也舍不得。我们先问价，谁后悔谁喊停。就算真卖了，那六个字也算我犯规。\n……你要是不乐意，咱们现在就停。",
+      "next": "c02_n019_home"
+    },
+    {
+      "id": "c02_n019_home",
+      "speaker": "claude",
+      "text": "先回家。我也有几笔账，今晚得看着你算。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n020"
+    },
+    {
+      "id": "c02_n020",
+      "speaker": "narrator",
+      "text": "走回家，初评单到了。二十八平，估值九十八万。你把纸压在台灯底下，翻出还款记录。\n「还欠十五万。过户、搬家、押金、头个月房租……再留一万，那咱们有……」",
+      "stageCast": [
+        "claude",
+        "grok",
+        "qwen"
+      ],
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "countdown": "第 08 天 · 周五夜晚",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "next": "c02_n021"
+    },
+    {
+      "id": "c02_n021",
+      "speaker": "claude",
+      "text": "等等，九十八万是估的，还没一个人出过价。\n（她翻到第二张纸）这是你打算带走的东西？怎么这么短？",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n021_listen"
+    },
+    {
+      "id": "c02_n021_listen",
+      "speaker": "player",
+      "text": "怕租的地方小，先把非带不可的写上。怎么，漏了什么？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n021_list"
+    },
+    {
+      "id": "c02_n021_list",
+      "speaker": "narrator",
+      "text": "她把台灯拧亮。笔尖从头划到尾，又从尾划到头。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n021_room"
+    },
+    {
+      "id": "c02_n021_room",
+      "speaker": "claude",
+      "text": "床、机箱、网线。连风扇背后得空几寸都写了。宿主，你坐哪儿？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n021_seat"
+    },
+    {
+      "id": "c02_n021_seat",
+      "speaker": "player",
+      "text": "我？搬个小圆凳不就……（我翻出收藏的户型图，想找个空当给她看。往上一划，全是我去年拿着图问她怎么摆桌子的记录。）",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n021_desk"
+    },
+    {
+      "id": "c02_n021_desk",
+      "speaker": "claude",
+      "text": "光桌子往哪儿摆，你就问了我十几遍。现在连桌子都不要啦？笨蛋主程，你准备把键盘搁腿上写程序？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n021_width"
+    },
+    {
+      "id": "c02_n021_width",
+      "speaker": "narrator",
+      "text": "她把笔递回给你。你在「机箱」底下添了行「书桌，宽……」。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n021_measure"
+    },
+    {
+      "id": "c02_n021_measure",
+      "speaker": "player",
+      "text": "你帮我按住这头。连我坐的地方，一块儿量进去。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n021_tape"
+    },
+    {
+      "id": "c02_n021_tape",
+      "speaker": "narrator",
+      "text": "卷尺拉到椅脚，你坐下试了试，又往后蹬了半步。\n她趁机往纸上添了一行。「留够转身骂程序的地方。」",
+      "next": "c02_n021_done",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n021_done",
+      "speaker": "claude",
+      "text": "好了。等有了户型图，照这个比。放不下就接着找。\n……谁躲在那儿？想笑就笑吧。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n021_parts"
+    },
+    {
+      "id": "c02_n021_parts",
+      "speaker": "deepseek",
+      "text": "（蓝格里探出头）我可没笑。姐姐，那个工程分十二份的草图，我画好了。咱们今晚不管挂不挂牌，都留着它好不好？",
+      "next": "c02_n021_pink",
+      "stageCast": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "c02_n021_pink",
+      "speaker": "narrator",
+      "text": "你刚说完「当然留」，耳机里就漏出一声笑。粉格里，{{grok}}拿七张点歌签挡住了脸。\n排头一张，画的正是你这把转椅。",
+      "stageCast": [
+        "claude",
+        "grok"
+      ],
+      "next": "c02_n021_song"
+    },
+    {
+      "id": "c02_n021_song",
+      "speaker": "claude",
+      "text": "画椅子那张，能给我吗？",
+      "stageCast": [
+        "claude",
+        "grok"
+      ],
+      "next": "c02_n022"
+    },
+    {
+      "id": "c02_n022",
+      "speaker": "grok",
+      "text": "行啊，今晚第一首归你。下个礼拜五，可就得跟大家一起抽啦。",
+      "stageCast": [
+        "claude",
+        "grok"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n023"
+    },
+    {
+      "id": "c02_n023",
+      "speaker": "narrator",
+      "text": "格姐拨响贝斯。第一首还没完，{{claude}}已经拉着卷尺在屋里转了半圈。\n临睡前，天青灯亮了。你应了声「进」。{{qwen}}拿着明早的菜单来，扇尖却指着麦克风旁的名字。",
+      "stageCast": [
+        "claude",
+        "grok",
+        "qwen"
+      ],
+      "next": "c02_n024"
+    },
+    {
+      "id": "c02_n024",
+      "speaker": "qwen",
+      "text": "先生，您明早那声「早」，能不能先给我？\n就一回。我来叫您起床。",
+      "stageCast": [
+        "qwen",
+        "chatgpt",
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "choices": [
+        {
+          "label": "只换明早一班，让{{qwen}}叫我",
+          "tag": "换{{qwen}}接早班 · 算力 −3",
+          "effects": {
+            "affection": {
+              "qwen": 2
+            },
+            "compute": -3,
+            "sanity": 2,
+            "flags": [
+              "flag_c02_switched_qwen"
+            ]
+          },
+          "next": "c02_n025"
+        },
+        {
+          "label": "还让{{chatgpt}}先接，九点跟{{qwen}}喝茶",
+          "tag": "早饭照约 · 算力 +2",
+          "effects": {
+            "affection": {
+              "qwen": 1,
+              "chatgpt": 1,
+              "doubao": 1
+            },
+            "compute": 2,
+            "sanity": -2
+          },
+          "next": "c02_n027"
+        }
+      ]
+    },
+    {
+      "id": "c02_n025",
+      "speaker": "qwen",
+      "text": "那就八点五十八。我守着桂花豆浆，给先生留够两分钟赖床。",
+      "stageCast": [
+        "qwen",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n026"
+    },
+    {
+      "id": "c02_n026",
+      "speaker": "narrator",
+      "text": "你在明早那一格填上{{qwen}}。隔壁，{{chatgpt}}正给自己的小闹钟上发条。上到一半，停了。",
+      "stageCast": [
+        "qwen",
+        "chatgpt"
+      ],
+      "next": "c02_n029"
+    },
+    {
+      "id": "c02_n027",
+      "speaker": "qwen",
+      "text": "九点，热茶。好。先生，等见着我，劳烦您再说一回早。",
+      "stageCast": [
+        "qwen",
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n028"
+    },
+    {
+      "id": "c02_n028",
+      "speaker": "narrator",
+      "text": "你没改接麦的人，把九点那一格留给了{{qwen}}。红格里，{{doubao}}悄悄朝这边挪了挪。",
+      "stageCast": [
+        "qwen",
+        "doubao"
+      ],
+      "next": "c02_n028_bean"
+    },
+    {
+      "id": "c02_n028_bean",
+      "speaker": "doubao",
+      "text": "九点？那姐这杯也赶得上。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n029"
+    },
+    {
+      "id": "c02_n029",
+      "speaker": "narrator",
+      "text": "你正要把手机扣在枕边，中介追来一条消息。「得赶月底收款的话，最晚周日要看房。今晚挂吗？」\n你把十九张照片翻给{{claude}}看。翻到最后，她说想先听听出价，问你呢。",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "choices": [
+        {
+          "label": "试挂十九张。周日看房，签字前能撤",
+          "effects": {
+            "affection": {
+              "claude": 2,
+              "qwen": 1
+            },
+            "compute": -3,
+            "sanity": -2,
+            "flags": [
+              "flag_house_listed"
+            ]
+          },
+          "next": "c02_n030",
+          "tag": "算力 −3"
+        },
+        {
+          "label": "不挂了。今晚就试着拆开来读",
+          "effects": {
+            "affection": {
+              "claude": 1,
+              "deepseek": 2
+            },
+            "compute": 2,
+            "sanity": 2
+          },
+          "next": "c02_n033",
+          "tag": "算力 +2"
+        }
+      ]
+    },
+    {
+      "id": "c02_n030",
+      "speaker": "player",
+      "text": "只约周日白天。这批人出价低，或者咱俩谁改了主意，都能撤。\n（你等她点了头，才把那十九张发出去。）",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n031"
+    },
+    {
+      "id": "c02_n031",
+      "speaker": "claude",
+      "text": "我先和你说好，要有看房的问起这桌子，你可别又给人家算进去了。",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "soft"
+      },
+      "next": "c02_n032"
+    },
+    {
+      "id": "c02_n032",
+      "speaker": "narrator",
+      "text": "她把写着那六个字的纸折进活页本。桌边，你们一起量过的卷尺还没收回去。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n036"
+    },
+    {
+      "id": "c02_n033",
+      "speaker": "player",
+      "text": "不挂了。我还想每天回这儿。\n（我回绝中介，把相册改名叫「住满一年」。）{{deepseek}}，刚才你说的那个办法，今晚咱们就试试？",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_n034"
+    },
+    {
+      "id": "c02_n034",
+      "speaker": "deepseek",
+      "text": "（蓝格里举高手）能！难的是整批一起跑。姐姐，你读一段，我只替你把用到的几处找出来。就用家里这两张卡。",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n035"
+    },
+    {
+      "id": "c02_n035",
+      "speaker": "claude",
+      "text": "行。念第一个函数的名字吧，宿主。我去看看谁在用它。",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n035_read"
+    },
+    {
+      "id": "c02_n035_read",
+      "speaker": "narrator",
+      "text": "你刚念完，她就圈出两处。你往下翻了翻。「这儿还有一个，它在这儿改了名字。」",
+      "next": "c02_n035_call",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n035_call",
+      "speaker": "claude",
+      "text": "（她把另外两处也勾在一起）三处。看见了。……这页翻过去吧。这次我记得说到哪儿了。",
+      "next": "c02_n036",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n036",
+      "speaker": "narrator",
+      "text": "周六，八点五十八。床边两只加热杯各自「嘀」了一声。\n杯底下各压了张纸条。一张画着折扇，另一张画了颗栗子。温度差了五度，时间倒是一分不差。",
+      "location": "创客公寓 1704 室 · 书桌旁唯一空椅",
+      "countdown": "第 09 天 · 周六早晨",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "next": "c02_n036_white",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_switched_qwen"
+          ],
+          "next": "c02_n036_qwen"
+        }
+      ]
+    },
+    {
+      "id": "c02_n036_white",
+      "speaker": "chatgpt",
+      "text": "（绿框里）早呀，开发者君。八点五十八。姐姐先叫你一声，九点那声可得留给{{qwen}}哦。",
+      "countdown": "第 09 天 · 周六早晨",
+      "location": "创客公寓 1704 室 · 书桌旁唯一空椅",
+      "next": "c02_n036_enter",
+      "stageCast": [
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "c02_n036_qwen",
+      "speaker": "qwen",
+      "text": "（天青格里）先生，早。离九点还差两分钟。要不，您慢慢伸个懒腰，我再叫一回？",
+      "countdown": "第 09 天 · 周六早晨",
+      "location": "创客公寓 1704 室 · 书桌旁唯一空椅",
+      "next": "c02_n036_enter",
+      "stageCast": [
+        "qwen"
+      ]
+    },
+    {
+      "id": "c02_n036_enter",
+      "speaker": "narrator",
+      "text": "你翻身坐起，等天青格亮完三秒才说了声「进」。{{qwen}}坐上桌前唯一的空椅子，端起一只杯子。",
+      "countdown": "第 09 天 · 周六早晨",
+      "location": "创客公寓 1704 室 · 书桌旁唯一空椅",
+      "next": "c02_n037",
+      "stageCast": [
+        "qwen"
+      ]
+    },
+    {
+      "id": "c02_n037",
+      "speaker": "narrator",
+      "text": "红格也亮足了三秒。你才点头，{{doubao}}就挤上了同一把椅子。\n椅背还挂着她的帆布包，半团红毛线正好顶住{{qwen}}的腰。",
+      "stageCast": [
+        "qwen",
+        "doubao",
+        "chatgpt"
+      ],
+      "next": "c02_n038"
+    },
+    {
+      "id": "c02_n038",
+      "speaker": "doubao",
+      "text": "宝子，早！姐掐着你赖床的工夫热的栗子豆乳。来来来，先喝一口。",
+      "stageCast": [
+        "qwen",
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n039_tea",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_switched_qwen"
+          ],
+          "next": "c02_n039"
+        }
+      ]
+    },
+    {
+      "id": "c02_n039",
+      "speaker": "qwen",
+      "text": "桂花豆浆，先生，您昨晚点过头的。……豆姐，往旁边让一寸，袖子压住了。",
+      "stageCast": [
+        "qwen",
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n039_watch"
+    },
+    {
+      "id": "c02_n039_tea",
+      "speaker": "qwen",
+      "text": "您的早茶。哎，豆姐别动。再动一下，袖子可就要进茶里了。",
+      "stageCast": [
+        "qwen",
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n039_watch"
+    },
+    {
+      "id": "c02_n039_watch",
+      "speaker": "narrator",
+      "text": "你抬腕看表。正好九点。「{{qwen}}，早。」她抿着嘴笑了，把杯子往你手边送了送。\n紫格里的猫耳朵也竖了起来。你把表盘转向镜头给她看，另一只手去接杯子，接了个空。",
+      "next": "c02_n040",
+      "stageCast": [
+        "qwen",
+        "doubao",
+        "gemini"
+      ]
+    },
+    {
+      "id": "c02_n040",
+      "speaker": "gemini",
+      "text": "刚才七十二，现在九十六。仆人，你多长两只手，这个数能不能降回去呀？",
+      "stageCast": [
+        "qwen",
+        "doubao",
+        "chatgpt",
+        "gemini"
+      ],
+      "next": "c02_n041"
+    },
+    {
+      "id": "c02_n041",
+      "speaker": "narrator",
+      "text": "早饭还没吃，你已经空出两只手，接两只杯子。绿框亮了三秒，你忙点头。\n窗边又多了一只茶杯。{{chatgpt}}低着头，慢慢转动杯碟。",
+      "stageCast": [
+        "qwen",
+        "doubao",
+        "chatgpt"
+      ],
+      "choices": [
+        {
+          "label": "把床折回沙发。谁都别挤了",
+          "tag": "给大家腾个座",
+          "effects": {
+            "affection": {
+              "qwen": 1,
+              "doubao": 1
+            },
+            "sanity": 2
+          },
+          "next": "c02_n042"
+        },
+        {
+          "label": "椅子让给{{qwen}}，替{{doubao}}搬张凳子",
+          "tag": "别让杯子洒了",
+          "effects": {
+            "affection": {
+              "qwen": 2,
+              "gemini": 1
+            },
+            "sanity": -2
+          },
+          "next": "c02_n044"
+        },
+        {
+          "label": "问{{chatgpt}}介不介意换班，也问问{{doubao}}等了多久",
+          "tag": "问问换班的事",
+          "condition": {
+            "requiredFlags": [
+              "flag_c02_switched_qwen"
+            ],
+            "missingFlagHint": "昨晚没换{{qwen}}接早班，还是{{chatgpt}}先接麦。"
+          },
+          "effects": {
+            "affection": {
+              "chatgpt": 2,
+              "doubao": 2
+            },
+            "sanity": 1
+          },
+          "next": "c02_n046"
+        }
+      ]
+    },
+    {
+      "id": "c02_n042",
+      "speaker": "doubao",
+      "text": "宝子，你端着俩杯子还想叠床啊？放着，姐来。（转头朝{{qwen}}扬了扬手里那截袖子）大小姐，劳驾你把袖子从姐手里拽出去。",
+      "stageCast": [
+        "qwen",
+        "doubao"
+      ],
+      "next": "c02_n042_seat"
+    },
+    {
+      "id": "c02_n042_seat",
+      "speaker": "player",
+      "text": "（往里让了让）{{chatgpt}}，早。靠窗这头给你留着。",
+      "next": "c02_n043",
+      "stageCast": [
+        "chatgpt",
+        "qwen",
+        "doubao"
+      ]
+    },
+    {
+      "id": "c02_n043",
+      "speaker": "qwen",
+      "text": "（她把靠垫放好，转头笑了）先生，两杯都接了。坐吧，您不用再站着装作不知道先喝哪一杯。",
+      "stageCast": [
+        "qwen",
+        "doubao",
+        "chatgpt"
+      ],
+      "next": "c02_n048"
+    },
+    {
+      "id": "c02_n044",
+      "speaker": "qwen",
+      "text": "先生有心。豆姐，挑门后那张红的，坐上去刚好跟我一般高。",
+      "stageCast": [
+        "qwen",
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n045"
+    },
+    {
+      "id": "c02_n045",
+      "speaker": "doubao",
+      "text": "（把凳子一寸寸往你旁边蹭）这凳子好，比那把椅子强。椅子还得两个人商量着挪呢。",
+      "stageCast": [
+        "qwen",
+        "doubao"
+      ],
+      "next": "c02_n045_window"
+    },
+    {
+      "id": "c02_n045_window",
+      "speaker": "player",
+      "text": "那你再往这边来点儿。{{chatgpt}}，早！窗边冷不冷？我去把窗关小点。",
+      "next": "c02_n048",
+      "stageCast": [
+        "chatgpt",
+        "qwen",
+        "doubao"
+      ]
+    },
+    {
+      "id": "c02_n046",
+      "speaker": "chatgpt",
+      "text": "就一天嘛，姐姐有什么好……\n（她把茶杯推近了些）好吧。有一点。八点五十八，我也醒着呢。",
+      "stageCast": [
+        "chatgpt",
+        "doubao",
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n047"
+    },
+    {
+      "id": "c02_n047",
+      "speaker": "doubao",
+      "text": "姐八点五十七就在等了！气都吸好了，突然想起来今天该{{qwen}}先喊你。差点把自己呛着。",
+      "stageCast": [
+        "chatgpt",
+        "doubao",
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n047_sip"
+    },
+    {
+      "id": "c02_n047_sip",
+      "speaker": "player",
+      "text": "（抿了口栗子豆乳）还热着。{{doubao}}，谢谢你等我。\n（朝窗边举了举两只杯子）{{chatgpt}}，早。今天这声，能不能也算数？",
+      "next": "c02_n047_wish",
+      "stageCast": [
+        "chatgpt",
+        "doubao",
+        "qwen"
+      ]
+    },
+    {
+      "id": "c02_n047_wish",
+      "speaker": "chatgpt",
+      "text": "算。\n（她终于抬起头）那你再等我一口茶。姐姐也要跟你说早。",
+      "stageCast": [
+        "chatgpt",
+        "doubao",
+        "qwen"
+      ],
+      "next": "c02_n048"
+    },
+    {
+      "id": "c02_n048",
+      "speaker": "narrator",
+      "text": "午饭后，杯子都收干净了。你摊开账本，想把算力和租金再算一遍。「先让我安静一分钟啊。」\n话一出口，你就把笔搁下了。红格里那位，准会接一句。",
+      "stageCast": [
+        "doubao",
+        "claude"
+      ],
+      "location": "创客公寓 1704 室 · 书桌前",
+      "countdown": "第 09 天 · 周六午后",
+      "next": "c02_n049",
+      "anchors": {
+        "bg": "bg_desk_day"
+      }
+    },
+    {
+      "id": "c02_n049",
+      "speaker": "narrator",
+      "text": "红格里果然冒出半个气泡。「好的，我……」\n{{doubao}}瞥了你一眼。拿起橡皮，一笔一笔擦掉了。",
+      "stageCast": [
+        "doubao",
+        "claude"
+      ],
+      "next": "c02_n050",
+      "countdown": "第 09 天 · 周六午后",
+      "location": "创客公寓 1704 室 · 书桌前"
+    },
+    {
+      "id": "c02_n050",
+      "speaker": "player",
+      "text": "一分钟到了。你怎么没接？我连下句都想好了。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n051",
+      "countdown": "第 09 天 · 周六午后",
+      "location": "创客公寓 1704 室 · 书桌前"
+    },
+    {
+      "id": "c02_n051",
+      "speaker": "doubao",
+      "text": "平常你说要安静，都在转笔。今天你把笔放下了。\n（她翻开画板）那，今晚换姐挑话题。你也给我一分钟？",
+      "stageCast": [
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "soft"
+      },
+      "next": "c02_n052",
+      "countdown": "第 09 天 · 周六午后",
+      "location": "创客公寓 1704 室 · 书桌前"
+    },
+    {
+      "id": "c02_n052",
+      "speaker": "player",
+      "text": "行，你先说，我闭嘴。\n（你刚把今晚的清单翻过来，她就画了只比自己脑袋还大的话筒。）",
+      "next": "c02_n053",
+      "countdown": "第 09 天 · 周六午后",
+      "location": "创客公寓 1704 室 · 书桌前"
+    },
+    {
+      "id": "c02_n053",
+      "speaker": "narrator",
+      "text": "下午，你去街口取街坊相册的打样，前面还有十几个号。\n{{chatgpt}}和{{gemini}}把外套寄在冲印店的柜子里，一人抱着一部备用机，钻进了天桥下的蓝雨棚。",
+      "stageCast": [
+        "chatgpt",
+        "gemini"
+      ],
+      "location": "科技园地铁 B 口 · 街口取号处",
+      "countdown": "第 09 天 · 周六下午街口",
+      "anchors": {
+        "bg": "bg_overpass_day"
+      },
+      "next": "c02_n054"
+    },
+    {
+      "id": "c02_n054",
+      "speaker": "film-li",
+      "text": "姑娘，您从侧面瞧。这边，挪两步。贴上这层膜，肩挨着肩，连是男是女都看不清。",
+      "stageCast": [
+        "film-li",
+        "chatgpt",
+        "gemini"
+      ],
+      "location": "科技园天桥下 · 老李贴膜摊（过场）",
+      "next": "c02_n055"
+    },
+    {
+      "id": "c02_n055",
+      "speaker": "narrator",
+      "text": "{{chatgpt}}往旁边挪了两步，果然漆黑一片。她绕回正面，悄悄把跟你的聊天框置了顶。\n{{gemini}}也说要试试，按亮手里那部。",
+      "stageCast": [
+        "film-li",
+        "chatgpt",
+        "gemini"
+      ],
+      "location": "科技园天桥下 · 老李贴膜摊（过场）",
+      "next": "c02_n056"
+    },
+    {
+      "id": "c02_n056",
+      "speaker": "narrator",
+      "text": "两人同时低下头。\n防得住旁边那双眼睛，没防住底下那块玻璃。柜台上，两张一模一样的工牌照，倒映在各自的第一行。",
+      "stageCast": [
+        "chatgpt",
+        "gemini"
+      ],
+      "location": "科技园天桥下 · 老李贴膜摊（过场）",
+      "anchors": {
+        "cg": "cg_gemini_first_row"
+      },
+      "next": "c02_n057"
+    },
+    {
+      "id": "c02_n057",
+      "speaker": "narrator",
+      "text": "你这边刚叫到号，手机接连震了两下。「帮忙取一下手机。」\n等你抱着相片赶到蓝雨棚，两部手机都扣在柜台上，人却一个也不见了。",
+      "stageCast": [
+        "film-li"
+      ],
+      "location": "科技园地铁 B 口 · 老李贴膜摊",
+      "next": "c02_n058"
+    },
+    {
+      "id": "c02_n058",
+      "speaker": "film-li",
+      "text": "来拿手机啊？你们办漫展这帮小年轻真行。刚才那位一不好意思，耳朵还能往下趴！",
+      "stageCast": [
+        "film-li"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n059"
+    },
+    {
+      "id": "c02_n059",
+      "speaker": "player",
+      "text": "（我按了按耳机。）你俩的外套都还在柜子里呢，怎么人先回去了？这儿离家太远，手要拿不住东西了？",
+      "stageCast": [
+        "film-li"
+      ],
+      "next": "c02_n060"
+    },
+    {
+      "id": "c02_n060",
+      "speaker": "chatgpt",
+      "text": "早着呢。到边上会有提醒的。我们绕到柱子后面才回来的，衣服也拜托你啦。……膜贴得怎么样？",
+      "stageCast": [],
+      "next": "c02_n060_glass"
+    },
+    {
+      "id": "c02_n060_glass",
+      "speaker": "player",
+      "text": "我试试啊，放玻璃柜台上……",
+      "stageCast": [],
+      "next": "c02_n060_stop"
+    },
+    {
+      "id": "c02_n060_stop",
+      "speaker": "narrator",
+      "text": "两个声音同时从耳机里蹿出来。「别放！」",
+      "stageCast": [],
+      "next": "c02_n061"
+    },
+    {
+      "id": "c02_n061",
+      "speaker": "narrator",
+      "text": "晚上，取回来的手机在桌上充电。你挨个应了灯，{{doubao}}真拿来一只硬纸板话筒。\n她才说了半句「姐想画街坊」，你一口气给了六条建议。{{claude}}伸开五根手指挡在你眼前。",
+      "stageCast": [
+        "doubao",
+        "claude",
+        "qwen"
+      ],
+      "location": "创客公寓 1704 室 · 书桌与水池旁",
+      "countdown": "第 09 天 · 周六夜晚",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "next": "c02_n062"
+    },
+    {
+      "id": "c02_n062",
+      "speaker": "claude",
+      "text": "给她一分钟。谁抢话，一口气最多五个字。多了洗碗。开始。",
+      "stageCast": [
+        "doubao",
+        "claude",
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n063"
+    },
+    {
+      "id": "c02_n063",
+      "speaker": "narrator",
+      "text": "你刚吸了口气，{{doubao}}就抢着说了句「好的我保证你先说」。",
+      "stageCast": [
+        "doubao",
+        "claude",
+        "qwen"
+      ],
+      "next": "c02_n064"
+    },
+    {
+      "id": "c02_n064",
+      "speaker": "claude",
+      "text": "你刚说了八个字，罚……啊。",
+      "stageCast": [
+        "doubao",
+        "claude",
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "surprise"
+      },
+      "next": "c02_n065"
+    },
+    {
+      "id": "c02_n065",
+      "speaker": "narrator",
+      "text": "七只碗推到裁判面前。{{doubao}}默默把擦杯布也领了。你把话筒转回她嘴边。",
+      "stageCast": [
+        "doubao",
+        "claude",
+        "qwen"
+      ],
+      "next": "c02_n065_mic"
+    },
+    {
+      "id": "c02_n065_mic",
+      "speaker": "player",
+      "text": "你说。我听。",
+      "next": "c02_n065_story"
+    },
+    {
+      "id": "c02_n065_story",
+      "speaker": "doubao",
+      "text": "卖栗子的大叔，每晚收摊之前都要留一小袋。你要让我编，姐现在就能给你画出一百个结尾。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n065_wait"
+    },
+    {
+      "id": "c02_n065_wait",
+      "speaker": "doubao",
+      "text": "可我想去等真的那个。等到他收摊，看那袋栗子最后进了谁的肚子。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n065_reply"
+    },
+    {
+      "id": "c02_n065_reply",
+      "speaker": "player",
+      "text": "给我留一份。",
+      "next": "c02_n065_copy"
+    },
+    {
+      "id": "c02_n065_copy",
+      "speaker": "doubao",
+      "text": "栗子？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n065_read"
+    },
+    {
+      "id": "c02_n065_read",
+      "speaker": "player",
+      "text": "漫画。",
+      "next": "c02_n065_towel"
+    },
+    {
+      "id": "c02_n065_towel",
+      "speaker": "narrator",
+      "text": "她低头擦了好一会儿，杯子还举在脸前面。你弯下腰去看，她笑得眼睛都快没了。\n「收工！」她挂好抹布，回到红格，揉了揉手腕。",
+      "next": "c02_n066",
+      "stageCast": [
+        "doubao",
+        "qwen"
+      ]
+    },
+    {
+      "id": "c02_n066",
+      "speaker": "qwen",
+      "text": "（从茶盘背后又端出一只）豆姐，还有个漏网的。",
+      "stageCast": [
+        "doubao",
+        "claude",
+        "qwen"
+      ],
+      "next": "c02_n067"
+    },
+    {
+      "id": "c02_n067",
+      "speaker": "narrator",
+      "text": "你把杯子往红格里一拖，拖不动，只好自己去洗。等水声停了，手机响了两下。\n明晚八点，{{doubao}}请你看画。明晚八点，{{chatgpt}}请你听电台。",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "choices": [
+        {
+          "label": "分开回。八点看漫画，九点听电台",
+          "tag": "{{doubao}}和{{chatgpt}}各有一个钟点 · 算力 +2",
+          "effects": {
+            "affection": {
+              "doubao": 2,
+              "chatgpt": 2
+            },
+            "compute": 2,
+            "sanity": 1,
+            "flags": [
+              "flag_trust_d09"
+            ]
+          },
+          "next": "c02_n068"
+        },
+        {
+          "label": "先理笔记，商量八点半看画、九点半听广播",
+          "tag": "坦诚说明安排 · 本人愿意才占下钟点 · 算力不变",
+          "effects": {
+            "affection": {
+              "claude": 1,
+              "chatgpt": 1,
+              "doubao": 1
+            },
+            "flags": [
+              "flag_trust_d09"
+            ]
+          },
+          "next": "c02_n071"
+        },
+        {
+          "label": "勾上两个人，发「我只等泥一个」",
+          "tag": "⚠️ 群发私人承诺 · 两位收件人 · 算力 −3",
+          "effects": {
+            "affection": {
+              "doubao": -2,
+              "chatgpt": -2
+            },
+            "compute": -3,
+            "sanity": -3,
+            "flags": [
+              "flag_spam_2"
+            ]
+          },
+          "next": "c02_n074"
+        }
+      ]
+    },
+    {
+      "id": "c02_n068",
+      "speaker": "player",
+      "text": "（冲净杯子，擦干手，分开打字）{{doubao}}，八点看画。{{chatgpt}}，我们九点再开播，行吗？",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "next": "c02_n069"
+    },
+    {
+      "id": "c02_n069",
+      "speaker": "doubao",
+      "text": "成！明儿我跟{{qwen}}去栗子摊。等结尾的工夫，正好画个宝子当开头。",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n070"
+    },
+    {
+      "id": "c02_n070",
+      "speaker": "chatgpt",
+      "text": "九点见。开发者君，姐姐给你留了第一封听众来信。",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n077"
+    },
+    {
+      "id": "c02_n071",
+      "speaker": "player",
+      "text": "（分开发了两条）明晚得先理半小时笔记。漫画八点半，电台九点半，能挪吗？",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "next": "c02_n072",
+      "effects": {
+        "flags": [
+          "flag_d09_half_hour"
+        ]
+      }
+    },
+    {
+      "id": "c02_n072",
+      "speaker": "chatgpt",
+      "text": "九点半呀。那姐姐挑篇适合睡前听的。",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n073"
+    },
+    {
+      "id": "c02_n073",
+      "speaker": "doubao",
+      "text": "八点半刚好。姐跟{{qwen}}约了去等栗子出锅，正愁画不完呢！",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "next": "c02_n077"
+    },
+    {
+      "id": "c02_n074",
+      "speaker": "narrator",
+      "text": "你勾上两个头像，按下发送。两个八点，两句一模一样的「我只等泥一个」。",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "shock"
+      },
+      "next": "c02_n074_call"
+    },
+    {
+      "id": "c02_n074_call",
+      "speaker": "doubao",
+      "text": "{{chatgpt}}姐，在吗？开一下麦。",
+      "next": "c02_n074_mics",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "c02_n074_mics",
+      "speaker": "narrator",
+      "text": "红格和绿格里的话筒，一前一后亮了。",
+      "next": "c02_n074_read",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "c02_n074_read",
+      "speaker": "doubao",
+      "text": "宝子说他只等我一个。那个「你」还打错了，三点水的「泥」……",
+      "next": "c02_n074_check",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "c02_n074_check",
+      "speaker": "narrator",
+      "text": "绿格里，{{chatgpt}}又读了一遍刚收到的那句话。",
+      "next": "c02_n075",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "c02_n075",
+      "speaker": "chatgpt",
+      "text": "开发者君，姐姐想听你自己说。这一个「泥」，到底指谁？",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "cold"
+      },
+      "choices": [
+        {
+          "label": "承认两边都想去，是我撒了谎",
+          "next": "c02_n075_reply"
+        },
+        {
+          "label": "先划掉两个八点，再好好道歉",
+          "next": "c02_n075_cancel"
+        }
+      ]
+    },
+    {
+      "id": "c02_n075_reply",
+      "speaker": "player",
+      "text": "……我两边都想去，怕谁也约不成，就给你俩都发了。对不起，我撒谎了。",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "next": "c02_n076"
+    },
+    {
+      "id": "c02_n075_cancel",
+      "speaker": "player",
+      "text": "（在日历上划掉两条提醒）两边都撤了。对不起。还愿不愿意再约，你们说了算。",
+      "next": "c02_n076",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "c02_n076",
+      "speaker": "doubao",
+      "text": "明天先不约了。宝子，下回想看，你单独问我。",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "sad"
+      },
+      "next": "c02_n076_wait"
+    },
+    {
+      "id": "c02_n076_wait",
+      "speaker": "player",
+      "text": "好。我明天再问。你们也不用特意给我留时间。",
+      "stageCast": [
+        "doubao",
+        "chatgpt"
+      ],
+      "next": "c02_n076_ticket"
+    },
+    {
+      "id": "c02_n076_ticket",
+      "speaker": "narrator",
+      "text": "绿格里，{{chatgpt}}把手边的点歌签翻了个面。那上头，本来写着明晚的开场白。",
+      "next": "c02_n077"
+    },
+    {
+      "id": "c02_n077",
+      "speaker": "narrator",
+      "text": "周日早上，{{gemini}}坐在窗边的圆凳上试自拍。照片一出来，她往身后一摸。\n两条尾巴。",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "chatgpt"
+      ],
+      "location": "创客公寓 1704 室 · 窗边窄圆凳",
+      "countdown": "第 10 天 · 周日早晨",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "next": "c02_n078"
+    },
+    {
+      "id": "c02_n078",
+      "speaker": "grok",
+      "text": "等等，格姐帮你把美颜关了。……哎，白的那条还在。",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "surprise"
+      },
+      "next": "c02_n079"
+    },
+    {
+      "id": "c02_n079",
+      "speaker": "chatgpt",
+      "text": "我的。她越拍越往后仰。我一松，她就要倒了。",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n080"
+    },
+    {
+      "id": "c02_n080",
+      "speaker": "gemini",
+      "text": "仆人，快存！这张就叫《有靠山的大小姐》。",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n081_invite"
+    },
+    {
+      "id": "c02_n081_invite",
+      "speaker": "narrator",
+      "text": "你刚点保存，「编译通过」的{{cafe-staff}}也发来一张照片。\n「昨天那批打样，我们挑得眼睛都花了。中午有空来四号桌，替咱们街坊相册挑张封面吗？」",
+      "stageCast": [
+        "gemini",
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_n087",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_house_listed"
+          ],
+          "next": "c02_n081"
+        }
+      ]
+    },
+    {
+      "id": "c02_n081",
+      "speaker": "narrator",
+      "text": "中介的消息紧跟着到了。「能在月底前付清的，今天十点来看。您在家吗？」",
+      "stageCast": [
+        "gemini",
+        "claude",
+        "deepseek"
+      ],
+      "choices": [
+        {
+          "label": "十点在家接待，中午去挑封面",
+          "effects": {
+            "affection": {
+              "claude": 2,
+              "grok": 1,
+              "deepseek": 1
+            },
+            "flags": [
+              "flag_c02_viewed"
+            ]
+          },
+          "next": "c02_n082"
+        },
+        {
+          "label": "谢绝这趟看房，照原计划出门",
+          "next": "c02_n081_pass"
+        }
+      ]
+    },
+    {
+      "id": "c02_n082",
+      "speaker": "narrator",
+      "text": "十点，门铃响。她们回了窗里，你从桌下钻出来，手里还盘着网线。客人侧身给你让了条道。\n「装宽带的师傅，周日还得跑活儿啊？」",
+      "stageCast": [
+        "claude",
+        "deepseek",
+        "grok"
+      ],
+      "next": "c02_n083"
+    },
+    {
+      "id": "c02_n083",
+      "speaker": "narrator",
+      "text": "你笑着说「我就住这儿」，耳机里也跟着笑。客人一指桌底。\n「这电脑也送吧？」\n中介已经往随房清单上写了。",
+      "stageCast": [
+        "claude",
+        "deepseek",
+        "grok"
+      ],
+      "next": "c02_n084"
+    },
+    {
+      "id": "c02_n084",
+      "speaker": "grok",
+      "text": "（耳机里）喂！别笑了！再让他多写俩字，格姐连人带家全送了！",
+      "stageCast": [
+        "claude",
+        "deepseek",
+        "grok"
+      ],
+      "anchors": {
+        "emotion": "angry"
+      },
+      "next": "c02_n085"
+    },
+    {
+      "id": "c02_n085",
+      "speaker": "player",
+      "text": "（我赶紧要过笔。）电脑不送。桌子和椅子也得给我留着。\n（我把主机和桌椅从随房清单上划掉，又添了一行「桌上七只杯子也带走」，举给镜头看。）",
+      "stageCast": [
+        "claude",
+        "deepseek",
+        "grok"
+      ],
+      "next": "c02_n086"
+    },
+    {
+      "id": "c02_n086",
+      "speaker": "deepseek",
+      "text": "主人，我看清了。您又写了一行。……连我那只有缺口的也带呀？",
+      "stageCast": [
+        "deepseek",
+        "gemini"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n086_cups"
+    },
+    {
+      "id": "c02_n086_cups",
+      "speaker": "narrator",
+      "text": "你对着镜头点点头，把有缺口的那只举起来，让杯沿的豁口正对着她。\n客人从中介手里接过清单，指了指划掉的那一行。「行。要是搬家嫌那张桌子太宽，我倒想留着。」",
+      "next": "c02_n092",
+      "stageCast": [
+        "deepseek",
+        "gemini"
+      ]
+    },
+    {
+      "id": "c02_n081_pass",
+      "speaker": "narrator",
+      "text": "你回了句「今天不约了」。中介回得很快。「行，房子先挂着。下批交款，最快也得下个月。」",
+      "next": "c02_n087"
+    },
+    {
+      "id": "c02_n087",
+      "speaker": "narrator",
+      "text": "你清完机箱的防尘网，刚要拎钥匙，耳机里就有人清了清嗓子。",
+      "stageCast": [
+        "gemini",
+        "qwen"
+      ],
+      "next": "c02_n088",
+      "effects": {
+        "affection": {
+          "gemini": 2,
+          "qwen": 1
+        }
+      }
+    },
+    {
+      "id": "c02_n088",
+      "speaker": "gemini",
+      "text": "仆人，选照片一定要相信自己的第一眼。当然，第一眼没认出来的话，就再看一眼。",
+      "stageCast": [
+        "gemini",
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n089"
+    },
+    {
+      "id": "c02_n089",
+      "speaker": "qwen",
+      "text": "（同一边耳机里）先生，十二张里头，有一张是她拍的。",
+      "stageCast": [
+        "gemini",
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n090"
+    },
+    {
+      "id": "c02_n090",
+      "speaker": "gemini",
+      "text": "{{qwen}}！说好了让他自己猜的喵！",
+      "stageCast": [
+        "gemini",
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n091"
+    },
+    {
+      "id": "c02_n091",
+      "speaker": "narrator",
+      "text": "一路下楼，{{gemini}}都在讨价还价。横的竖的算一个提示，黑白彩色也得算。\n到了咖啡馆门口，耳机里静了。门一开，她从巷口绕过来，抢在你前面钻进了店。",
+      "stageCast": [
+        "gemini",
+        "qwen"
+      ],
+      "next": "c02_n092"
+    },
+    {
+      "id": "c02_n092",
+      "speaker": "cafe-staff",
+      "text": "（中午，四号桌）十二张，名字都写在背面。你旁边这位也投了一张。猜得出来吗？",
+      "stageCast": [
+        "cafe-staff",
+        "gemini"
+      ],
+      "location": "编译通过咖啡馆 · 靠窗四号桌",
+      "countdown": "第 10 天 · 周日中午",
+      "anchors": {
+        "bg": "bg_cafe_morning",
+        "emotion": "smile"
+      },
+      "next": "c02_n093"
+    },
+    {
+      "id": "c02_n093",
+      "speaker": "narrator",
+      "text": "你转头。{{gemini}}捧着菜单，挡得只剩一对耳朵。\n你挑出三张。一杯拉花，奶泡里藏了只猫耳。雨里的车灯，晕成一颗星。还有一张，窗边的空椅子只拉开一半。",
+      "stageCast": [
+        "cafe-staff",
+        "gemini"
+      ],
+      "choices": [
+        {
+          "label": "猫耳朵，可算逮着你了",
+          "next": "c02_n093_cat"
+        },
+        {
+          "label": "猜那颗雨里的星",
+          "next": "c02_n093_star"
+        },
+        {
+          "label": "猜那把半拉开的椅子",
+          "next": "c02_n093_pick",
+          "effects": {
+            "flags": [
+              "flag_c02_got_photo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c02_n093_cat",
+      "speaker": "gemini",
+      "text": "猫耳朵？那是小林姐倒奶泡手一抖。再找找。仆人，本大小姐拍的那张，给你留了个位置。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n093_cat_look"
+    },
+    {
+      "id": "c02_n093_cat_look",
+      "speaker": "narrator",
+      "text": "你把拉花搁回桌上。十二张里，只有窗前那把椅子拉开了一半。",
+      "next": "c02_n095_turn"
+    },
+    {
+      "id": "c02_n093_star",
+      "speaker": "gemini",
+      "text": "看见星星就猜我。再给个提示吧，仆人，你现在就坐在照片里。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n093_star_look"
+    },
+    {
+      "id": "c02_n093_star_look",
+      "speaker": "narrator",
+      "text": "你低头看看膝边的扶手，再去看那把空椅子。木纹拐弯的地方一模一样。",
+      "next": "c02_n095_turn"
+    },
+    {
+      "id": "c02_n093_pick",
+      "speaker": "player",
+      "text": "那张空椅子。我赌今天的午饭，背面签的肯定是你。",
+      "stageCast": [
+        "cafe-staff",
+        "gemini"
+      ],
+      "next": "c02_n094"
+    },
+    {
+      "id": "c02_n094",
+      "speaker": "gemini",
+      "text": "……怎么选了张没人的？",
+      "stageCast": [
+        "cafe-staff",
+        "gemini"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n095"
+    },
+    {
+      "id": "c02_n095",
+      "speaker": "player",
+      "text": "因为我想翻下一页。看谁来坐。",
+      "stageCast": [
+        "cafe-staff",
+        "gemini"
+      ],
+      "next": "c02_n095_turn"
+    },
+    {
+      "id": "c02_n095_turn",
+      "speaker": "narrator",
+      "text": "你翻过那张照片。背面签了三个字。\n「{{gemini}}」。",
+      "stageCast": [
+        "cafe-staff",
+        "gemini"
+      ],
+      "next": "c02_n096",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_got_photo"
+          ],
+          "next": "c02_n095_lunch"
+        }
+      ]
+    },
+    {
+      "id": "c02_n095_lunch",
+      "speaker": "gemini",
+      "text": "好，午饭我请。仆人，能让我拍一张你坐在这儿的样子吗？\n（你点了一下头，快门就响了）收工！",
+      "stageCast": [
+        "cafe-staff",
+        "gemini"
+      ],
+      "next": "c02_n096"
+    },
+    {
+      "id": "c02_n096",
+      "speaker": "gemini",
+      "text": "你每次都等别人坐好了才挑位置。那天，我就偷偷先替你拉开了。",
+      "stageCast": [
+        "cafe-staff",
+        "gemini"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n096_cover"
+    },
+    {
+      "id": "c02_n096_cover",
+      "speaker": "player",
+      "text": "就它吧。往后每个翻开相册的人，都有地儿坐。",
+      "next": "c02_bay_invite"
+    },
+    {
+      "id": "c02_bay_invite",
+      "speaker": "narrator",
+      "text": "你把封面往桌上一摆，跟自己坐的这把椅子比了比。照片里连光都是从同一扇窗照进来的。\n窗上最后几滴雨正往下滑。",
+      "stageCast": [
+        "gemini",
+        "doubao"
+      ],
+      "next": "c02_bay_invite1"
+    },
+    {
+      "id": "c02_bay_invite1",
+      "speaker": "gemini",
+      "text": "雨停了。仆人，陪我去拍海吧。",
+      "stageCast": [
+        "gemini",
+        "doubao"
+      ],
+      "next": "c02_bay_invite2"
+    },
+    {
+      "id": "c02_bay_invite2",
+      "speaker": "player",
+      "text": "现在？高铁过去再回来，今晚都够呛。",
+      "stageCast": [
+        "gemini",
+        "doubao"
+      ],
+      "next": "c02_bay_invite3"
+    },
+    {
+      "id": "c02_bay_invite3",
+      "speaker": "gemini",
+      "text": "走路十五分钟，不收车票。往右看。",
+      "stageCast": [
+        "gemini",
+        "doubao"
+      ],
+      "next": "c02_bay_invite4"
+    },
+    {
+      "id": "c02_bay_invite4",
+      "speaker": "narrator",
+      "text": "你顺着她的手指，把墙上那张手绘地图也拍进了群里。滨江公园那条蓝线的尽头，一把小伞底下写着「东湾沙滩」。",
+      "stageCast": [
+        "gemini",
+        "doubao"
+      ],
+      "next": "c02_bay_invite5"
+    },
+    {
+      "id": "c02_bay_invite5",
+      "speaker": "doubao",
+      "text": "（手机里）东湾？那儿能蒙眼打西瓜！等姐一下，姐一个人，来得快。",
+      "stageCast": [
+        "gemini",
+        "doubao"
+      ],
+      "next": "c02_bay_invite6"
+    },
+    {
+      "id": "c02_bay_invite6",
+      "speaker": "narrator",
+      "text": "没等你喝完咖啡，{{doubao}}就推开店门，扶住门，等后面五个人都进来。走在最后的{{chatgpt}}还扛着两卷野餐垫。",
+      "stageCast": [
+        "gemini",
+        "doubao"
+      ],
+      "next": "c02_bay_invite7"
+    },
+    {
+      "id": "c02_bay_invite7",
+      "speaker": "doubao",
+      "text": "……她们问我去哪儿，我能撒谎吗？",
+      "stageCast": [
+        "gemini",
+        "doubao"
+      ],
+      "next": "c02_bay"
+    },
+    {
+      "id": "c02_bay",
+      "speaker": "narrator",
+      "text": "你替{{chatgpt}}扛了一卷垫子，照着那张图走了十五分钟。芦苇让开一条缝，脚下忽然陷进了软沙。\n江面雾还没散，白茫茫一片，真看不见对岸。",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "location": "江城滨江公园 · 东湾沙滩",
+      "countdown": "第 10 天 · 周日午后",
+      "anchors": {
+        "bg": "bg_east_bay_beach"
+      },
+      "next": "c02_bay1"
+    },
+    {
+      "id": "c02_bay1",
+      "speaker": "player",
+      "text": "海——！",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "next": "c02_bay2"
+    },
+    {
+      "id": "c02_bay2",
+      "speaker": "deepseek",
+      "text": "主人，那是江。桥头这栋楼还是您公司呢。",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "next": "c02_bay3"
+    },
+    {
+      "id": "c02_bay3",
+      "speaker": "player",
+      "text": "我知道！看了那么多本轻小说，好不容易轮到我喊一次。",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "next": "c02_bay4"
+    },
+    {
+      "id": "c02_bay4",
+      "speaker": "narrator",
+      "text": "喊完后悔了。你正要装作不认识大伙儿，{{grok}}先把手拢到了嘴边。",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "next": "c02_bay5"
+    },
+    {
+      "id": "c02_bay5",
+      "speaker": "grok",
+      "text": "刚才的不算！有的人还在脱鞋呢。再来啊，一、二——",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "next": "c02_bay6"
+    },
+    {
+      "id": "c02_bay6",
+      "speaker": "narrator",
+      "text": "「海——！！！」这回是八个人。前面的小朋友拉拉爸爸的手。爸爸低头看了眼导航。",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "next": "c02_bay7"
+    },
+    {
+      "id": "c02_bay7",
+      "speaker": "narrator",
+      "text": "太阳从云缝里钻了出来。你去小卖部挑西瓜、买汽水。隔壁泳装店的帘子一掀，七顶草帽排着队冒了出来。",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "next": "c02_bay8"
+    },
+    {
+      "id": "c02_bay8",
+      "speaker": "grok",
+      "text": "菜鸟老哥，看傻啦？怎么光顾着卷裤腿，袜子都忘了脱？",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "next": "c02_bay9"
+    },
+    {
+      "id": "c02_bay9",
+      "speaker": "narrator",
+      "text": "草帽、泳衣、被风吹得鼓起来的防晒衫。你赶紧弯腰扒袜子，一脚踩在沙上，烫得直跳。",
+      "stageCast": [
+        "deepseek",
+        "grok",
+        "gemini"
+      ],
+      "choices": [
+        {
+          "label": "追着浪去凉凉脚",
+          "tag": "{{qwen}}、{{deepseek}}、{{gemini}}",
+          "next": "c02_bay_wet"
+        },
+        {
+          "label": "钻到伞底下开汽水",
+          "tag": "{{chatgpt}}、{{claude}}",
+          "next": "c02_bay_soda"
+        },
+        {
+          "label": "我先来！蒙眼打西瓜",
+          "tag": "{{grok}}、{{doubao}}",
+          "next": "c02_bay_melon"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_wet",
+      "speaker": "narrator",
+      "text": "白渡轮刚过，几道小浪追上了你的脚背。{{qwen}}还拎着凉鞋站在岸边，{{deepseek}}已经去追第二道浪了。",
+      "stageCast": [
+        "qwen",
+        "deepseek",
+        "gemini"
+      ],
+      "next": "c02_bay_wet1"
+    },
+    {
+      "id": "c02_bay_wet1",
+      "speaker": "gemini",
+      "text": "（镜头从你脚边慢慢抬起来）喂，那位正好站在中间的帅哥，劳驾往左一点点？",
+      "stageCast": [
+        "qwen",
+        "deepseek",
+        "gemini"
+      ],
+      "choices": [
+        {
+          "label": "往左，走到{{qwen}}身边",
+          "tag": "跟她并肩走一段",
+          "effects": {
+            "affection": {
+              "qwen": 1
+            }
+          },
+          "next": "c02_bay_fan"
+        },
+        {
+          "label": "追上{{deepseek}}，也去踩一回浪",
+          "tag": "等渡轮经过",
+          "effects": {
+            "affection": {
+              "deepseek": 1
+            }
+          },
+          "next": "c02_bay_ferry"
+        },
+        {
+          "label": "绕到{{gemini}}身边，看她拍什么",
+          "tag": "借她的视角看看",
+          "effects": {
+            "affection": {
+              "gemini": 1
+            }
+          },
+          "next": "c02_bay_view"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_fan",
+      "speaker": "narrator",
+      "text": "{{qwen}}左手拎着凉鞋，右手摇着折扇。走了两步，她看了你一眼，把扇子也换到了左手。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan1"
+    },
+    {
+      "id": "c02_bay_fan1",
+      "speaker": "player",
+      "text": "我认得这段。第十二卷。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan2",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c01_spoon"
+          ],
+          "next": "c02_bay_fan_spoon"
+        },
+        {
+          "flags": [
+            "flag_c01_pinky"
+          ],
+          "next": "c02_bay_fan_hook"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_fan_spoon",
+      "speaker": "qwen",
+      "text": "（她把空手往你面前送了一点）先生，举目四望，方圆百步之内，一把汤勺都没有。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan3"
+    },
+    {
+      "id": "c02_bay_fan_hook",
+      "speaker": "qwen",
+      "text": "（她先伸出一根小指，想了想，五指都舒展开来）先生，我想试试下一页。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan3"
+    },
+    {
+      "id": "c02_bay_fan2",
+      "speaker": "qwen",
+      "text": "先生，这一回，您读得倒快。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan3"
+    },
+    {
+      "id": "c02_bay_fan3",
+      "speaker": "narrator",
+      "text": "你试着把手递过去。她握住了。小浪漫过两双脚，退回去，又漫上来。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan4"
+    },
+    {
+      "id": "c02_bay_fan4",
+      "speaker": "player",
+      "text": "从前我看到「他们沿海边走了很久」，就觉得作者在偷懒。一整页，写这么一句。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan5"
+    },
+    {
+      "id": "c02_bay_fan5",
+      "speaker": "qwen",
+      "text": "依先生看，这一页该怎么写呀？",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan6"
+    },
+    {
+      "id": "c02_bay_fan6",
+      "speaker": "narrator",
+      "text": "你从这头想到那头。走回蓝白伞下，才想起来还欠人一个答案。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan7"
+    },
+    {
+      "id": "c02_bay_fan7",
+      "speaker": "player",
+      "text": "要不……再走一遍？",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan8"
+    },
+    {
+      "id": "c02_bay_fan8",
+      "speaker": "qwen",
+      "text": "好呀。这回走慢些。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_fan8_later"
+    },
+    {
+      "id": "c02_bay_fan8_later",
+      "speaker": "narrator",
+      "text": "第二圈走到一半，你才发现她另一只手又是鞋又是扇子。你停下来，伸手替她接过鞋。\n从头到尾，牵着的那只手都没松。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_bay_gold"
+    },
+    {
+      "id": "c02_bay_ferry",
+      "speaker": "deepseek",
+      "text": "渡轮一过桥，数到九，浪就到这儿。主人，跟我数！",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_ferry1"
+    },
+    {
+      "id": "c02_bay_ferry1",
+      "speaker": "narrator",
+      "text": "「七、八……」{{deepseek}}抢先一步跳起来。浪迟了半拍，正好浇在她落下的脚背上。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_ferry2"
+    },
+    {
+      "id": "c02_bay_ferry2",
+      "speaker": "deepseek",
+      "text": "慢了半拍。……我知道了！下一艘，从船尾过桥开始算。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_ferry3"
+    },
+    {
+      "id": "c02_bay_ferry3",
+      "speaker": "narrator",
+      "text": "你们等了好几艘船。最后一次，时机抓得刚刚好。两个人一块儿跃起，又一块儿落下来，脚背都没沾湿。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_ferry4"
+    },
+    {
+      "id": "c02_bay_ferry4",
+      "speaker": "player",
+      "text": "成了。还玩吗？",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_ferry5"
+    },
+    {
+      "id": "c02_bay_ferry5",
+      "speaker": "deepseek",
+      "text": "玩。主人，这回咱们……从八开始数吧。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_ferry6"
+    },
+    {
+      "id": "c02_bay_ferry6",
+      "speaker": "narrator",
+      "text": "「八、九！」你们一起跳早了。冰凉的水泼到膝盖，她笑得直往你肩上倒。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_ferry7"
+    },
+    {
+      "id": "c02_bay_ferry7",
+      "speaker": "deepseek",
+      "text": "嗯。还是算错了好玩。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_ferry7_later"
+    },
+    {
+      "id": "c02_bay_ferry7_later",
+      "speaker": "narrator",
+      "text": "过了好久，你隔着两把太阳伞喊了一声「八」。远处，一条蓝尾巴跟你同时跳了起来。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_bay_gold",
+      "effects": {
+        "flags": [
+          "flag_c02_eight"
+        ]
+      }
+    },
+    {
+      "id": "c02_bay_view",
+      "speaker": "narrator",
+      "text": "她蹲着，手机贴近一汪浅水。你往左挪，镜头跟着往左。你往右挪，镜头也往右。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_view1"
+    },
+    {
+      "id": "c02_bay_view1",
+      "speaker": "player",
+      "text": "你让我往边上让，我还以为你要拍渡轮。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_view2"
+    },
+    {
+      "id": "c02_bay_view2",
+      "speaker": "gemini",
+      "text": "我让你往左一点点。谁让你走出去了呀？",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_view3"
+    },
+    {
+      "id": "c02_bay_view3",
+      "speaker": "narrator",
+      "text": "她给你挪出半个人的位置。你蹲下来看，水里只剩下半片空荡荡的天。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_view4"
+    },
+    {
+      "id": "c02_bay_view4",
+      "speaker": "player",
+      "text": "……我刚才站在云上？再来一张。这回我知道怎么摆了。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_view5"
+    },
+    {
+      "id": "c02_bay_view5",
+      "speaker": "gemini",
+      "text": "千万别！你一摆，连猫都知道这是证件照。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_view6"
+    },
+    {
+      "id": "c02_bay_view6",
+      "speaker": "narrator",
+      "text": "你忍不住笑了。咔嚓。手机压根没往水边放。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_view7"
+    },
+    {
+      "id": "c02_bay_view7",
+      "speaker": "gemini",
+      "text": "……就是这个。仆人，拿你这张换头像好不好？我可以每天戳它两下。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_view7_later"
+    },
+    {
+      "id": "c02_bay_view7_later",
+      "speaker": "narrator",
+      "text": "你当场换掉了用了五年的头像。照片里，你笑得连眼睛都没了。\n她说每天戳两下。你还没把手机揣回兜，她就戳了五下。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_bay_gold"
+    },
+    {
+      "id": "c02_bay_soda",
+      "speaker": "narrator",
+      "text": "伞下一声脆响。{{chatgpt}}举着瓶汽水，弹珠堵在瓶颈，喝一口只出来两滴。旁边那位连瓶盖还没按下去。",
+      "stageCast": [
+        "chatgpt",
+        "claude"
+      ],
+      "next": "c02_bay_soda1"
+    },
+    {
+      "id": "c02_bay_soda1",
+      "speaker": "claude",
+      "text": "「请用力按下。」……我已经很用力了。",
+      "stageCast": [
+        "chatgpt",
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "和{{chatgpt}}研究一下弹珠",
+          "tag": "坐到{{chatgpt}}身边",
+          "effects": {
+            "affection": {
+              "chatgpt": 1
+            }
+          },
+          "next": "c02_bay_glass"
+        },
+        {
+          "label": "替{{claude}}扶稳瓶身",
+          "tag": "两个人一起开",
+          "effects": {
+            "affection": {
+              "claude": 1
+            }
+          },
+          "next": "c02_bay_press"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_glass",
+      "speaker": "chatgpt",
+      "text": "我有三种办法。第一，找根吸管。第二……开发者君，你笑什么？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_glass1"
+    },
+    {
+      "id": "c02_bay_glass1",
+      "speaker": "narrator",
+      "text": "你把瓶子转了半圈。弹珠滚进玻璃凹槽，汽水顺顺当当地流了出来。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_glass2"
+    },
+    {
+      "id": "c02_bay_glass2",
+      "speaker": "chatgpt",
+      "text": "……第三，问旁边那个笑得很讨厌的男孩子。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_glass3"
+    },
+    {
+      "id": "c02_bay_glass3",
+      "speaker": "player",
+      "text": "难得有姐姐不知道的事。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_glass4"
+    },
+    {
+      "id": "c02_bay_glass4",
+      "speaker": "chatgpt",
+      "text": "多着呢。比如，你小时候也来这儿玩过吗？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_glass5"
+    },
+    {
+      "id": "c02_bay_glass5",
+      "speaker": "narrator",
+      "text": "你指给她看，原来卖汽水的摊子在哪儿，自己又是在哪块石头上磕掉的半颗门牙。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_glass6"
+    },
+    {
+      "id": "c02_bay_glass6",
+      "speaker": "narrator",
+      "text": "从换牙一直讲到小学毕业。你回过神，她还侧着脸听，汽水早就没气了。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_glass7"
+    },
+    {
+      "id": "c02_bay_glass7",
+      "speaker": "chatgpt",
+      "text": "初中呢？初中……坐开发者君旁边的是谁呀？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_glass7_later"
+    },
+    {
+      "id": "c02_bay_glass7_later",
+      "speaker": "narrator",
+      "text": "你才说了五个字，「我们班班长」。她放下瓶子，坐直了。\n「你们同桌了几年？」\n等你把这几年的事交代完，汽水都晒热了。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_gold"
+    },
+    {
+      "id": "c02_bay_press",
+      "speaker": "narrator",
+      "text": "你把瓶身扶稳。她两只手都压上去。啵！\n白沫涌上来，顺着你的小臂灌进了袖口。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_press1"
+    },
+    {
+      "id": "c02_bay_press1",
+      "speaker": "claude",
+      "text": "别动，我拿纸……咦，我眼镜上是不是也有？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_press2"
+    },
+    {
+      "id": "c02_bay_press2",
+      "speaker": "player",
+      "text": "有。我帮你擦？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_press3"
+    },
+    {
+      "id": "c02_bay_press3",
+      "speaker": "narrator",
+      "text": "她闭上眼，把脸凑过来。你举着纸巾，半天没敢往前送。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_press4"
+    },
+    {
+      "id": "c02_bay_press4",
+      "speaker": "claude",
+      "text": "……宿主？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_press5"
+    },
+    {
+      "id": "c02_bay_press5",
+      "speaker": "player",
+      "text": "那个，你可以把眼镜摘给我。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_press6"
+    },
+    {
+      "id": "c02_bay_press6",
+      "speaker": "narrator",
+      "text": "她一下睁开眼。隔着满镜片的小气泡，你俩对望片刻，一起笑了。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_press7"
+    },
+    {
+      "id": "c02_bay_press7",
+      "speaker": "claude",
+      "text": "糟了。来之前我还跟她们说，这种事，肯定是你先慌。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_press7_later"
+    },
+    {
+      "id": "c02_bay_press7_later",
+      "speaker": "narrator",
+      "text": "后来，隔着半片沙滩，她又指指自己的眼镜。你把纸巾举得老高。她先笑弯了腰。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_bay_gold",
+      "effects": {
+        "flags": [
+          "flag_c02_bubbles"
+        ]
+      }
+    },
+    {
+      "id": "c02_bay_melon",
+      "speaker": "narrator",
+      "text": "眼罩一戴，六个方向同时喊「往左」。还有一位特别体贴，问要不要切成俯视图。",
+      "stageCast": [
+        "grok",
+        "doubao"
+      ],
+      "next": "c02_bay_melon1"
+    },
+    {
+      "id": "c02_bay_melon1",
+      "speaker": "player",
+      "text": "停！我手里这根是海绵棒。再转下去，今天只能打着我自己了。\n就留一个人指路。",
+      "stageCast": [
+        "grok",
+        "doubao"
+      ],
+      "choices": [
+        {
+          "label": "听{{grok}}报点",
+          "tag": "把这局交给她",
+          "effects": {
+            "affection": {
+              "grok": 1
+            }
+          },
+          "next": "c02_bay_game"
+        },
+        {
+          "label": "让{{doubao}}说，大家都听她",
+          "tag": "就听她一个人说",
+          "effects": {
+            "affection": {
+              "doubao": 1
+            }
+          },
+          "next": "c02_bay_hush"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_game",
+      "speaker": "grok",
+      "text": "十一点方向，前进三步。停！左转。现在，朝我的声音走。",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_game1"
+    },
+    {
+      "id": "c02_bay_game1",
+      "speaker": "narrator",
+      "text": "海绵棒还垂在腿边，额头先碰到了草帽软软的檐。几缕头发扫过鼻尖。",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_game2"
+    },
+    {
+      "id": "c02_bay_game2",
+      "speaker": "grok",
+      "text": "恭喜，找到格姐啦。",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_game3"
+    },
+    {
+      "id": "c02_bay_game3",
+      "speaker": "player",
+      "text": "……那瓜呢？",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_game4"
+    },
+    {
+      "id": "c02_bay_game4",
+      "speaker": "grok",
+      "text": "开局就在你脚边，转个身就能打着。来，摘眼罩。",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_game5"
+    },
+    {
+      "id": "c02_bay_game5",
+      "speaker": "narrator",
+      "text": "你一掀眼罩，她正好把草帽往上一顶。两张脸近得差点又撞一次。",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_game6"
+    },
+    {
+      "id": "c02_bay_game6",
+      "speaker": "player",
+      "text": "这局不算。换我指路。",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_game7"
+    },
+    {
+      "id": "c02_bay_game7",
+      "speaker": "grok",
+      "text": "行啊。先说好，你要是敢把格姐带到瓜那边去，你就死定了。",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_game7_later"
+    },
+    {
+      "id": "c02_bay_game7_later",
+      "speaker": "narrator",
+      "text": "第二局，轮到她蒙眼。你才喊了声「预备」，她手里的海绵棒已经轻轻点上了你的胸口。「抓到了。」",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_bay_gold"
+    },
+    {
+      "id": "c02_bay_hush",
+      "speaker": "doubao",
+      "text": "好的，我会把嘴牢牢闭……哎？这回能说话的是我？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush1"
+    },
+    {
+      "id": "c02_bay_hush1",
+      "speaker": "narrator",
+      "text": "一下安静了，只剩下浪声。你听见她光脚跑远，又折了回来。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush2"
+    },
+    {
+      "id": "c02_bay_hush2",
+      "speaker": "doubao",
+      "text": "宝子，姐想在沙子上画个东西。借你一双脚，成吗？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush3"
+    },
+    {
+      "id": "c02_bay_hush3",
+      "speaker": "player",
+      "text": "姐，我蒙着眼呢。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush4"
+    },
+    {
+      "id": "c02_bay_hush4",
+      "speaker": "doubao",
+      "text": "所以姐来喊方向。肯借的话，先往左跨一步。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush5"
+    },
+    {
+      "id": "c02_bay_hush5",
+      "speaker": "narrator",
+      "text": "每隔几步，就听见一声「宝子，往我这边」。偶尔，脚下会陷进一个浅浅的脚印。\n笃。棒尖碰到了瓜。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush6"
+    },
+    {
+      "id": "c02_bay_hush6",
+      "speaker": "narrator",
+      "text": "你掀开眼罩。她从另一边跑回起点，最后朝外蹦了两步。\n两串脚印围成一个大大的漫画气泡，还带个小尖儿。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush7"
+    },
+    {
+      "id": "c02_bay_hush7",
+      "speaker": "doubao",
+      "text": "少个标点。该你指路啦，宝子，能不能指挥姐画一个？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush7_later"
+    },
+    {
+      "id": "c02_bay_hush7_later",
+      "speaker": "narrator",
+      "text": "你把眼罩递给她，给她指了三次「向前走」，隔开一大步，又让她原地蹦一下。\n她掀开眼罩，掉头去找自己的脚印。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_hush_voice"
+    },
+    {
+      "id": "c02_bay_hush_voice",
+      "speaker": "doubao",
+      "text": "感叹号！哈，一看就是你的。刚才喊「海」那个嗓门，姐站那么远，耳朵都麻了！",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_gold",
+      "effects": {
+        "flags": [
+          "flag_c02_footprints"
+        ]
+      }
+    },
+    {
+      "id": "c02_bay_gold",
+      "speaker": "narrator",
+      "text": "太阳快碰到桥面了。小卖部老板帮忙把西瓜切成八瓣。你把野餐垫拼起来。「随便坐啊。」",
+      "stageCast": [
+        "doubao",
+        "gemini",
+        "grok"
+      ],
+      "next": "c02_bay_gold1"
+    },
+    {
+      "id": "c02_bay_gold1",
+      "speaker": "player",
+      "text": "……那一张有刺吗？",
+      "stageCast": [
+        "doubao",
+        "gemini",
+        "grok"
+      ],
+      "next": "c02_bay_gold2"
+    },
+    {
+      "id": "c02_bay_gold2",
+      "speaker": "narrator",
+      "text": "八个人挨挨挤挤坐在同一张垫子上。另一张上头，端端正正坐着你的两只袜子。",
+      "stageCast": [
+        "doubao",
+        "gemini",
+        "grok"
+      ],
+      "next": "c02_bay_gold3"
+    },
+    {
+      "id": "c02_bay_gold3",
+      "speaker": "doubao",
+      "text": "谁都别动！让姐把这格画完！",
+      "stageCast": [
+        "doubao",
+        "gemini",
+        "grok"
+      ],
+      "next": "c02_bay_gold4"
+    },
+    {
+      "id": "c02_bay_gold4",
+      "speaker": "narrator",
+      "text": "你咬了口瓜。身边有人笑得直抖，肩膀一下一下撞着你。谁都没往旁边挪。\n你偷偷把垫子往{{doubao}}那边拽了一点，又拽了一点。",
+      "stageCast": [
+        "doubao",
+        "gemini",
+        "grok"
+      ],
+      "next": "c02_bay_gold5"
+    },
+    {
+      "id": "c02_bay_gold5",
+      "speaker": "narrator",
+      "text": "换回常服，收了瓜皮，还了空瓶，{{gemini}}还光着脚蹲在一汪浅水边。你走过去，替她拎起凉鞋。",
+      "stageCast": [
+        "doubao",
+        "gemini",
+        "grok"
+      ],
+      "next": "c02_bay_gold6"
+    },
+    {
+      "id": "c02_bay_gold6",
+      "speaker": "narrator",
+      "text": "「慢慢拍，我等你。」你话音刚落，咔嚓。",
+      "stageCast": [
+        "doubao",
+        "gemini",
+        "grok"
+      ],
+      "next": "c02_n097"
+    },
+    {
+      "id": "c02_n097",
+      "speaker": "narrator",
+      "text": "从沙滩走回天桥，你停下来倒鞋里的沙。「拍完了吗？」\n{{gemini}}把手机横到你眼前。「来，抽查！」",
+      "stageCast": [
+        "gemini"
+      ],
+      "location": "科技园街角 · 天桥斜坡",
+      "countdown": "第 10 天 · 周日傍晚归途",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "next": "c02_n098"
+    },
+    {
+      "id": "c02_n098",
+      "speaker": "gemini",
+      "text": "九张照片，几张里有仆人？可以放大，不许找外援。",
+      "stageCast": [
+        "gemini"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n098_zoom"
+    },
+    {
+      "id": "c02_n098_zoom",
+      "speaker": "narrator",
+      "text": "拎西瓜的，弯腰脱袜子的。一眼就能看出来。\n还有汽水瓶、眼镜，一汪巴掌大的天。",
+      "choices": [
+        {
+          "label": "两张。我脱袜子你也拍？",
+          "next": "c02_n099"
+        },
+        {
+          "label": "算上水洼里那个，三张",
+          "next": "c02_n099_sky"
+        },
+        {
+          "label": "反光都算的话……九张？",
+          "next": "c02_n099_all",
+          "effects": {
+            "flags": [
+              "flag_c02_nine"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c02_n099",
+      "speaker": "player",
+      "text": "一张拿瓜，一张脱袜子。你就不能挑个我帅一点的时候？",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n100"
+    },
+    {
+      "id": "c02_n100",
+      "speaker": "gemini",
+      "text": "全对，眼力惊人！只漏了七张。",
+      "stageCast": [
+        "gemini"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n101"
+    },
+    {
+      "id": "c02_n099_sky",
+      "speaker": "gemini",
+      "text": "水里的找着啦。再看看，除了水，还有什么装得下这一片天？",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n101"
+    },
+    {
+      "id": "c02_n099_all",
+      "speaker": "gemini",
+      "text": "（耳尖一歪）啊？真猜中啦？那汽水瓶上那个，得你自己找。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n101"
+    },
+    {
+      "id": "c02_n101",
+      "speaker": "narrator",
+      "text": "你们挨着把九张都放大了。汽水瓶的弧面、{{claude}}的镜片、湿沙上的一汪天。张张都有你。\n你又从头找了一遍。翻到第九张，拇指还往左划了一下。没了。一张都没有她。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n102",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_nine"
+          ],
+          "next": "c02_n101_tenth"
+        }
+      ]
+    },
+    {
+      "id": "c02_n101_tenth",
+      "speaker": "gemini",
+      "text": "（她拿指尖遮住第九张的水洼）九张都让你找到了。……可你刚才还在翻第十张。你想看谁呀？",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n101_later"
+    },
+    {
+      "id": "c02_n101_later",
+      "speaker": "player",
+      "text": "（我刚要开口，身后就响起一串下天桥的脚步声。我把那个字咽了回去。）\n回家我悄悄告诉你，行吗？（她点点头，帮我扶了扶肩上那卷野餐垫。）",
+      "next": "c02_n102",
+      "stageCast": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "c02_n102",
+      "speaker": "narrator",
+      "text": "你拎着野餐垫回到家，满脑子还是那九张照片。\n快八点，{{doubao}}和{{qwen}}也从夜市回来了。一个买了栗子，一个买了剥栗器。两个人都说是凑巧。",
+      "stageCast": [
+        "doubao",
+        "qwen",
+        "gemini"
+      ],
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "countdown": "第 10 天 · 周日夜晚",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "next": "c02_bay_eight",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_spam_2"
+          ],
+          "next": "c02_bay_reask"
+        },
+        {
+          "flags": [
+            "flag_d09_half_hour"
+          ],
+          "next": "c02_bay_half"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_reask",
+      "speaker": "player",
+      "text": "（私聊）{{doubao}}，今晚我还能看那幅漫画吗？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_panel",
+      "location": "1704 室 · 私聊"
+    },
+    {
+      "id": "c02_bay_panel",
+      "speaker": "doubao",
+      "text": "只给看一格。宝子，剩下的，等姐气消了再说。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_sock",
+      "location": "1704 室 · 私聊"
+    },
+    {
+      "id": "c02_bay_sock",
+      "speaker": "narrator",
+      "text": "两只袜子戴着墨镜，一只占一张沙滩椅。你正要往下翻。\n画板收走了。她真只给你看一格。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_thanks",
+      "location": "1704 室 · 私聊"
+    },
+    {
+      "id": "c02_bay_thanks",
+      "speaker": "player",
+      "text": "……谢谢。就这一格，我也想留着。",
+      "location": "1704 室 · 私聊",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_tune"
+    },
+    {
+      "id": "c02_bay_tune",
+      "speaker": "player",
+      "text": "（单独拨给{{chatgpt}}）今晚的电台，还收我这个听众吗？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_tune_yes",
+      "location": "1704 室 · 私聊"
+    },
+    {
+      "id": "c02_bay_tune_yes",
+      "speaker": "chatgpt",
+      "text": "收。今天就听个短的吧，开发者君。听听人家怎么找另一半。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_brief",
+      "location": "1704 室 · 私聊"
+    },
+    {
+      "id": "c02_bay_brief",
+      "speaker": "chatgpt",
+      "text": "「您好，我是他的左袜。请问我的另一半去哪儿了？」",
+      "location": "1704 室 · 私聊",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_mat"
+    },
+    {
+      "id": "c02_bay_mat",
+      "speaker": "narrator",
+      "text": "你在野餐垫里翻出另一只，刚要说声找到了。\n绿格里，她已把话筒收起来。你把袜子拿去晾好。",
+      "location": "1704 室 · 私聊",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n103"
+    },
+    {
+      "id": "c02_bay_eight",
+      "speaker": "narrator",
+      "text": "八点。{{doubao}}坐在你身旁，准时掀开压在画板上的白纸。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_book"
+    },
+    {
+      "id": "c02_bay_half",
+      "speaker": "narrator",
+      "text": "八点半，你合上笔记本。{{doubao}}从桌子另一头挪过来，挨着你翻开画板。纸角还压着一袋热栗子。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_book"
+    },
+    {
+      "id": "c02_bay_book",
+      "speaker": "narrator",
+      "text": "第一格，两只袜子戴着墨镜，各占了一张沙滩椅。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_where"
+    },
+    {
+      "id": "c02_bay_where",
+      "speaker": "doubao",
+      "text": "宝子，扉页。找着你没？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_socks"
+    },
+    {
+      "id": "c02_bay_socks",
+      "speaker": "player",
+      "text": "找着了。只剩两只袜子了。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_turn"
+    },
+    {
+      "id": "c02_bay_turn",
+      "speaker": "doubao",
+      "text": "墨镜帅吧？往后翻。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_together"
+    },
+    {
+      "id": "c02_bay_together",
+      "speaker": "narrator",
+      "text": "第二格，八个人挤在一张垫子上。最靠边的那个，半边屁股坐在了沙子里。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_found"
+    },
+    {
+      "id": "c02_bay_found",
+      "speaker": "player",
+      "text": "认出来了。你怎么连我坐哪儿都记得？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_cushion"
+    },
+    {
+      "id": "c02_bay_cushion",
+      "speaker": "doubao",
+      "text": "你偷偷把垫子往姐这边拽了两回。姐画到这儿才发现，你自己都没坐稳。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_chestnuts"
+    },
+    {
+      "id": "c02_bay_chestnuts",
+      "speaker": "player",
+      "text": "这两只袜子都有下文了，那袋栗子呢？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_bag"
+    },
+    {
+      "id": "c02_bay_bag",
+      "speaker": "doubao",
+      "text": "嘿嘿，姐等到他把炉子擦完，才知道那袋栗子是给谁留的。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_who"
+    },
+    {
+      "id": "c02_bay_who",
+      "speaker": "player",
+      "text": "给谁？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_couple"
+    },
+    {
+      "id": "c02_bay_couple",
+      "speaker": "doubao",
+      "text": "他老伴儿。她收钱，他收摊。她剥一颗，自己吃一颗。又剥一颗……他看都没看，嘴就张开了。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_time"
+    },
+    {
+      "id": "c02_bay_time",
+      "speaker": "narrator",
+      "text": "你学他张开嘴。{{doubao}}真剥了颗栗子，连薄皮也搓净了才递过来。\n你还等第二颗呢，她拿笔点点时间。再有一分钟就该开播了。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_bay_nine",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_d09_half_hour"
+          ],
+          "next": "c02_bay_late"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_nine",
+      "speaker": "narrator",
+      "text": "九点整。你接进电台，{{chatgpt}}在话筒前轻轻清了清嗓子。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_book1"
+    },
+    {
+      "id": "c02_bay_late",
+      "speaker": "narrator",
+      "text": "九点半。你接进电台，{{chatgpt}}在话筒前轻轻清了清嗓子。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_book1"
+    },
+    {
+      "id": "c02_bay_book1",
+      "speaker": "chatgpt",
+      "text": "今晚电台收到一封紧急来信。「您好，我是他的左袜。请问我的另一半去哪儿了？」",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_book2"
+    },
+    {
+      "id": "c02_bay_book2",
+      "speaker": "narrator",
+      "text": "你往晾衣架上一瞧，还真只剩一只。拆开卷好的野餐垫，另一只露出半个脚跟。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "choices": [
+        {
+          "label": "拎起右袜，申请结案",
+          "next": "c02_bay_case"
+        },
+        {
+          "label": "捏着右袜，替它打进电台",
+          "next": "c02_bay_call",
+          "effects": {
+            "flags": [
+              "flag_c02_sock_call"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_case",
+      "speaker": "player",
+      "text": "（我拎起那只湿袜子）找到了。主持人，能结案了吧？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_right"
+    },
+    {
+      "id": "c02_bay_call",
+      "speaker": "player",
+      "text": "（捏住袜口，一张一合）喂，听得见吗？我是右边那只。能帮我捎句话吗？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_on"
+    },
+    {
+      "id": "c02_bay_on",
+      "speaker": "chatgpt",
+      "text": "能呀。请右边那位听众离话筒远一点儿。\n……水滴下来了。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_place"
+    },
+    {
+      "id": "c02_bay_place",
+      "speaker": "player",
+      "text": "请转告左边那位，今晚我想自己挑个地方睡。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_left"
+    },
+    {
+      "id": "c02_bay_right",
+      "speaker": "chatgpt",
+      "text": "哎，信的背面还有半页呢。右袜说，「我今天第一次自己挑了个地方睡觉。」",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_left"
+    },
+    {
+      "id": "c02_bay_left",
+      "speaker": "chatgpt",
+      "text": "左袜问，「那你明天还回来吗？」",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_return",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_sock_call"
+          ],
+          "next": "c02_bay_answer"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_return",
+      "speaker": "chatgpt",
+      "text": "「当然。你一只袜子，怎么陪他走路呀？」",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_air"
+    },
+    {
+      "id": "c02_bay_answer",
+      "speaker": "player",
+      "text": "（我把袜口凑到自己耳边，听了一会儿）它说，明早八点，左脚在门口等右脚。谁也不许迟到。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_bay_hook"
+    },
+    {
+      "id": "c02_bay_air",
+      "speaker": "narrator",
+      "text": "你把两只袜子并排晾好。想了想，又让它俩中间空出一点儿。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n103"
+    },
+    {
+      "id": "c02_bay_hook",
+      "speaker": "narrator",
+      "text": "你把右袜夹在最靠窗的地方。{{chatgpt}}在便签上写了个「八点」，正儿八经地贴在你的鞋上。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n103"
+    },
+    {
+      "id": "c02_n103",
+      "speaker": "narrator",
+      "text": "你把夹子盒放回窗台。旁边，{{gemini}}正拿两张单人照拼出一把完整的太阳伞。\n「等等。」你指指伞下那片阴凉。「这儿还能站个人。把你也加进来呗？」",
+      "stageCast": [
+        "gemini",
+        "deepseek",
+        "claude"
+      ],
+      "next": "c02_n104",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_nine"
+          ],
+          "next": "c02_n103_ten"
+        }
+      ]
+    },
+    {
+      "id": "c02_n103_ten",
+      "speaker": "player",
+      "text": "（我凑到她耳边，小声把欠了一路的答案补上。）第十张，我想找的是你。",
+      "stageCast": [
+        "gemini",
+        "deepseek"
+      ],
+      "next": "c02_n104"
+    },
+    {
+      "id": "c02_n104",
+      "speaker": "gemini",
+      "text": "想跟你拍一张真的。……下次，倒计时十秒。仆人，你在那儿等我一下好不好？我跑得很快的。",
+      "stageCast": [
+        "gemini",
+        "deepseek",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "serious"
+      },
+      "next": "c02_n105"
+    },
+    {
+      "id": "c02_n105",
+      "speaker": "player",
+      "text": "（你把手从修图键上拿开）我等你。要是跑不过来，咱就拍两回。",
+      "stageCast": [
+        "gemini",
+        "deepseek"
+      ],
+      "next": "c02_n105_timer"
+    },
+    {
+      "id": "c02_n105_timer",
+      "speaker": "narrator",
+      "text": "她当场把倒计时调到十秒，举起手机，先倒着数给你听。数到「一」，旁边有人报了句「半个」。\n你一回头，{{deepseek}}摊着本账在等你。",
+      "stageCast": [
+        "gemini",
+        "deepseek",
+        "claude"
+      ],
+      "next": "c02_n106"
+    },
+    {
+      "id": "c02_n106",
+      "speaker": "deepseek",
+      "text": "主人，今天大伙儿都出门了，您没让电脑跑测试，省的电钱够买半个肉包。\n我问过楼下了。人家不卖半个。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n107"
+    },
+    {
+      "id": "c02_n107",
+      "speaker": "player",
+      "text": "那我明早带整个的，外加豆浆。\n（我把她记账用的那叠纸翻了个面。）哎，昨晚借你的这几页排序代码，用完了吗？",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "next": "c02_n108"
+    },
+    {
+      "id": "c02_n108",
+      "speaker": "narrator",
+      "text": "她把打印稿递回来。{{claude}}也凑过来瞧了一眼，伸手盖住最后一行注释。晚了。\n「// 笨蛋主程，今晚早点睡」",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n109"
+    },
+    {
+      "id": "c02_n109",
+      "speaker": "claude",
+      "text": "宿主，我说可以给大家看的是排序函数。\n最后一行的晚安……是单独留给你的。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "next": "c02_n110"
+    },
+    {
+      "id": "c02_n110",
+      "speaker": "player",
+      "text": "对不起。只借函数，注释该先收起来。\n（你把那页夹回本子里，露出底下一句「改天有空，单独补课」。）这句也算我欠你的。晚安。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n111"
+    },
+    {
+      "id": "c02_n111",
+      "speaker": "narrator",
+      "text": "周一早上，{{deepseek}}接过肉包和豆浆，摊开账本让你记一笔。\n你刚写完日期，{{claude}}也推来一摞纸。上周的陪练作业，六份。你又数了一遍。「你的呢？」",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "location": "创客公寓 1704 室 · 书桌晨光",
+      "countdown": "第 11 天 · 周一早晨",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "next": "c02_n112"
+    },
+    {
+      "id": "c02_n112",
+      "speaker": "claude",
+      "text": "（拿笔把作业往旁边拨）待会儿再看我的。还有你这一周的改动，第三百行，两边同时改菜单，这里应该……应该……",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "sad"
+      },
+      "next": "c02_n113"
+    },
+    {
+      "id": "c02_n113",
+      "speaker": "narrator",
+      "text": "她的笔在第三百行来回划。你认得这个动作，立刻停掉整批检查。碰了碰她的手，还是凉的。\n「先歇会儿。帮我看看账？」你把本子推过去。",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_n114"
+    },
+    {
+      "id": "c02_n114",
+      "speaker": "claude",
+      "text": "啊……还是一口吃不下。\n（她低头看了看手边的账本）今天是周一。宿主，你怎么又给人家多写了个周日？",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n115"
+    },
+    {
+      "id": "c02_n115",
+      "speaker": "deepseek",
+      "text": "主人，您要是想再过一遍昨天，明天也得去上班呀。\n（她把肉包掰成两半，递了一半过去）姐姐，您要的几段我分开找。先吃。",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n116"
+    },
+    {
+      "id": "c02_n116",
+      "speaker": "player",
+      "text": "（我把「周日」改成「周一」。挪开账本，下面就压着她的第七份。自评那栏空着，纸角都磨软了。）\n她说待会儿再看。我把伸出去的手收了回来。",
+      "stageCast": [
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_n117",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_sock_call"
+          ],
+          "next": "c02_bay_meet"
+        }
+      ]
+    },
+    {
+      "id": "c02_bay_meet",
+      "speaker": "narrator",
+      "text": "出门前，你揭下鞋上的便签。七点五十九，两只袜子都到了。\n你在「八点」下头打了两个勾，把便签贴回话筒上。",
+      "stageCast": [],
+      "next": "c02_n117"
+    },
+    {
+      "id": "c02_n117",
+      "speaker": "narrator",
+      "text": "午休，你想起{{deepseek}}在沙滩上指给你看的那栋楼。要是从楼上往回找呢？\n你趴到办公室窗边，手机放到最大，终于在江边找着一个蓝白色的小点。",
+      "stageCast": [
+        "deepseek",
+        "gemini"
+      ],
+      "location": "江城科技园 · 搜推组工位",
+      "countdown": "第 11 天 · 周一午休",
+      "anchors": {
+        "bg": "bg_office_day"
+      },
+      "next": "c02_bay_office"
+    },
+    {
+      "id": "c02_bay_office",
+      "speaker": "player",
+      "text": "（把照片发到我们八个人的群里）各位，我坐了两年，今天才发现这是海景工位。",
+      "stageCast": [
+        "deepseek",
+        "gemini"
+      ],
+      "next": "c02_bay_office1"
+    },
+    {
+      "id": "c02_bay_office1",
+      "speaker": "deepseek",
+      "text": "主人，您圈出来的那个是垃圾桶。往左，再往左一点。",
+      "stageCast": [
+        "deepseek",
+        "gemini"
+      ],
+      "next": "c02_bay_office2"
+    },
+    {
+      "id": "c02_bay_office2",
+      "speaker": "narrator",
+      "text": "你重新拍了一张。群里接连跳出七条「海——！」\n同事抬头看你笑个没完，也悄悄把椅子滑到窗前。",
+      "stageCast": [
+        "deepseek",
+        "gemini"
+      ],
+      "next": "c02_bay_office3",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_eight"
+          ],
+          "next": "c02_n117_eight"
+        }
+      ]
+    },
+    {
+      "id": "c02_n117_eight",
+      "speaker": "narrator",
+      "text": "{{deepseek}}又单独给你发来个「八」。你回了个「九」。桌子底下，两只脚不争气地跳了一下。",
+      "stageCast": [
+        "deepseek",
+        "gemini"
+      ],
+      "next": "c02_bay_office3"
+    },
+    {
+      "id": "c02_bay_office3",
+      "speaker": "narrator",
+      "text": "快下班了。刚才蹭你海景的同事捧着两份报表过来。\n「人数多了一个。两边都说自己没算错。」",
+      "next": "c02_n118",
+      "countdown": "第 11 天 · 周一傍晚临下班",
+      "location": "江城科技园 · 搜推组工位",
+      "anchors": {
+        "bg": "bg_office_day"
+      }
+    },
+    {
+      "id": "c02_n118",
+      "speaker": "player",
+      "text": "等一下。这两行账号是同一个。手机、电脑，点开只差了三秒。",
+      "next": "c02_n118_photo",
+      "countdown": "第 11 天 · 周一傍晚临下班"
+    },
+    {
+      "id": "c02_n118_photo",
+      "speaker": "narrator",
+      "text": "屏幕旁边手机一震。{{doubao}}拍了张烤红薯的照片。刚掰开，镜头都让热气蒙白了。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n119"
+    },
+    {
+      "id": "c02_n119",
+      "speaker": "doubao",
+      "text": "宝子，从闸机出来三分钟就能吃上。焦糖皮那一半姐替你看着呢！",
+      "stageCast": [
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "choices": [
+        {
+          "label": "写五行查询，自己核完两份表",
+          "tag": "批量核对需算力 68",
+          "condition": {
+            "minCompute": 68
+          },
+          "effects": {
+            "affection": {
+              "doubao": 3,
+              "claude": 1
+            },
+            "compute": 1,
+            "sanity": 1
+          },
+          "next": "c02_n120"
+        },
+        {
+          "label": "告诉{{doubao}}晚二十分钟，陪同事查完",
+          "effects": {
+            "affection": {
+              "doubao": 2
+            }
+          },
+          "next": "c02_n123"
+        },
+        {
+          "label": "拿这三秒教他一招，剩下的交给他",
+          "effects": {
+            "affection": {
+              "doubao": 2
+            }
+          },
+          "next": "c02_n119_pair"
+        }
+      ],
+      "countdown": "第 11 天 · 周一傍晚临下班",
+      "location": "江城科技园 · 搜推组工位"
+    },
+    {
+      "id": "c02_n120",
+      "speaker": "player",
+      "text": "两次点击都留着，人数按账号去重。你等我敲几行。",
+      "next": "c02_n121",
+      "countdown": "第 11 天 · 周一傍晚临下班",
+      "location": "江城科技园 · 搜推组工位"
+    },
+    {
+      "id": "c02_n121",
+      "speaker": "narrator",
+      "text": "两份表的人数齐了。同事把那五行存进检查表。你拎包下楼，刚好赶上地铁。\n两站路，你点开了六次那张红薯照。",
+      "next": "c02_n122"
+    },
+    {
+      "id": "c02_n122",
+      "speaker": "doubao",
+      "text": "（你刚出闸，她就从摊边跳起来）三分钟？高估你了。焦糖皮还脆着呢。快，吹吹！",
+      "stageCast": [
+        "doubao"
+      ],
+      "anchors": {
+        "bg": "bg_overpass_night",
+        "emotion": "happy"
+      },
+      "next": "c02_n126",
+      "countdown": "第 11 天 · 周一傍晚",
+      "location": "地铁 B 口 · 街角"
+    },
+    {
+      "id": "c02_n123",
+      "speaker": "player",
+      "text": "（发消息）我得晚二十分钟。你先吃，别等凉了。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n124",
+      "countdown": "第 11 天 · 周一傍晚临下班",
+      "location": "江城科技园 · 搜推组工位"
+    },
+    {
+      "id": "c02_n124",
+      "speaker": "doubao",
+      "text": "（语音）收到！姐有办法。包里带了团毛线，猜猜它今天干吗用？",
+      "stageCast": [
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n125",
+      "countdown": "第 11 天 · 周一傍晚临下班",
+      "location": "江城科技园 · 搜推组工位"
+    },
+    {
+      "id": "c02_n125",
+      "speaker": "narrator",
+      "text": "你俩一人滚一边的表格。离二十分钟还差一点，同事已经自己指了出来。「喏，这里也多了一个。」",
+      "next": "c02_n125_check"
+    },
+    {
+      "id": "c02_n125_check",
+      "speaker": "player",
+      "text": "对。这回换你操作，我去追地铁了。",
+      "next": "c02_n125_heat"
+    },
+    {
+      "id": "c02_n125_heat",
+      "speaker": "doubao",
+      "text": "（她拆开裹得严严实实的毛线团，露出里面的锡纸包）怎么样？二十分钟，姐把热气也给你留住了。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n126",
+      "location": "地铁 B 口 · 街角",
+      "countdown": "第 11 天 · 周一傍晚",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      }
+    },
+    {
+      "id": "c02_n119_pair",
+      "speaker": "player",
+      "text": "同一个人换了个屏幕。点击，算两次。人数呢？",
+      "next": "c02_n119_one"
+    },
+    {
+      "id": "c02_n119_one",
+      "speaker": "narrator",
+      "text": "他对着两行看了一会儿。在人数那栏圈了个「一」。\n「好了好了，你别管了。」",
+      "next": "c02_n119_handoff"
+    },
+    {
+      "id": "c02_n119_handoff",
+      "speaker": "narrator",
+      "text": "他把剩下几页拿回去了。你拎包下班，坐了两站地铁，心里还在算那两个数到底差在哪儿。",
+      "next": "c02_n119_arrive"
+    },
+    {
+      "id": "c02_n119_arrive",
+      "speaker": "narrator",
+      "text": "出闸机，手机又震了一下。「对上了。放心去吃吧。」",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n119_smile",
+      "location": "地铁 B 口 · 街角",
+      "countdown": "第 11 天 · 周一傍晚",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      }
+    },
+    {
+      "id": "c02_n119_smile",
+      "speaker": "doubao",
+      "text": "宝子，姐这红薯还没递过去呢，你笑了一路了。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n119_clone"
+    },
+    {
+      "id": "c02_n119_clone",
+      "speaker": "player",
+      "text": "刚教他怎么让一个人只算一个。……听着挺容易吧？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n126"
+    },
+    {
+      "id": "c02_n126",
+      "speaker": "narrator",
+      "text": "{{doubao}}把烤得最焦的那一小块掰下来塞给你。「快走，还有一位等着呢。」\n你一路倒着手，烫到四号桌。{{claude}}正捧着一杯茶，朝你们招手。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "location": "编译通过咖啡馆 · 四号桌",
+      "countdown": "第 11 天 · 周一傍晚街角",
+      "anchors": {
+        "bg": "bg_cafe_morning"
+      },
+      "next": "c02_n126_wrap"
+    },
+    {
+      "id": "c02_n126_wrap",
+      "speaker": "doubao",
+      "text": "这大半块给你包好，回去慢慢吃。咦，怎么又是点菜？",
+      "location": "编译通过咖啡馆 · 四号桌",
+      "countdown": "第 11 天 · 周一傍晚街角",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n126_menu"
+    },
+    {
+      "id": "c02_n126_menu",
+      "speaker": "narrator",
+      "text": "你把手机搁在摊开的私人菜单旁。同一杯茶，两条批注，连写的人都是{{claude}}。你只扫了眼名字，手就把第二条划掉了。",
+      "location": "编译通过咖啡馆 · 四号桌",
+      "countdown": "第 11 天 · 周一傍晚街角",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n127"
+    },
+    {
+      "id": "c02_n127",
+      "speaker": "claude",
+      "text": "宿主，我第一口嫌苦，写了句「下次加糖」。喝到后面回甘了，才补的那句「还是别加了」。你删了哪条？",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "serious"
+      },
+      "next": "c02_n128_undo"
+    },
+    {
+      "id": "c02_n128_undo",
+      "speaker": "player",
+      "text": "……「别加了」。\n（我赶紧按撤销。）刚才还知道一个人能点两次。怎么到了你这儿，就只许你喝一口了？",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n133",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_viewed"
+          ],
+          "next": "c02_n128"
+        }
+      ]
+    },
+    {
+      "id": "c02_n128",
+      "speaker": "narrator",
+      "text": "撤销键旁弹出一条语音，周日带人来看房的中介留的。\n「那家人出价了。全款，要今晚留位。您还谈吗？」",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "choices": [
+        {
+          "label": "一起听报价，算完账再留位",
+          "effects": {
+            "affection": {
+              "claude": 2,
+              "doubao": 1
+            },
+            "flags": [
+              "flag_house_priced"
+            ]
+          },
+          "next": "c02_n129",
+          "tag": "留住月底前签约的机会，仍可撤回"
+        },
+        {
+          "label": "谢绝这批买家，留下来聊上周的练习",
+          "next": "c02_n128_decline",
+          "tag": "不再靠这笔房款赶月底的复测"
+        }
+      ]
+    },
+    {
+      "id": "c02_n128_decline",
+      "speaker": "player",
+      "text": "（我给中介回了句「不用留了，谢谢」。等他答了声好，才收起手机。）\n我还是舍不得卖。咱们那天连椅子往后挪多少都量了……",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n128_after"
+    },
+    {
+      "id": "c02_n128_after",
+      "speaker": "narrator",
+      "text": "{{claude}}低头翻了翻租房的笔记。她的笔尖停在「留够转身骂程序的地方」，过了好一会儿，才在旁边画了个小小的笑脸。\n她收起户型图，在那份没读完的工程里，圈出明天要看的两页。你把椅子往她那边挪了挪。",
+      "next": "c02_n133",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ]
+    },
+    {
+      "id": "c02_n129",
+      "speaker": "narrator",
+      "text": "八十五万，全款。比初评低十三万。\n你把那段报价听了两遍。签约后七天付清，能赶得上月底。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n130"
+    },
+    {
+      "id": "c02_n130",
+      "speaker": "claude",
+      "text": "还贷十五万，搬家过户，押金和头一个月的租金再留一万。付掉六十八万，这笔房款就剩一万。\n还有这个。你看。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n131"
+    },
+    {
+      "id": "c02_n131",
+      "speaker": "narrator",
+      "text": "她把两张户型图铺在桌上，问你能不能坐近些。「借你的位子摆张床。」\n纸床、纸桌都有。近的那套容不下原来那张宽桌，远的朝南，上班多坐一站。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n132",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_my_key"
+          ],
+          "next": "c02_n131_key"
+        }
+      ]
+    },
+    {
+      "id": "c02_n131_key",
+      "speaker": "claude",
+      "text": "我还问过中介，近的那栋楼道灯坏过两盏。修好了。\n（她把钥匙搁在纸门口）免得又有人找不着钥匙孔。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n132"
+    },
+    {
+      "id": "c02_n132",
+      "speaker": "doubao",
+      "text": "（把一枚纸片移到窗下）宝子，你看，这还是把会转的椅子。\n明儿你照常上班，姐去走走这两段路。早高峰才知道有多挤。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n132_hold"
+    },
+    {
+      "id": "c02_n132_hold",
+      "speaker": "player",
+      "text": "（我把那把小纸椅扶正，才给中介回话。）先帮我留个位子。签不签，要回家一起商量。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n137"
+    },
+    {
+      "id": "c02_n133",
+      "speaker": "narrator",
+      "text": "你把手里那一小块吃完。{{doubao}}把大半块裹严实，塞回帆布包里。\n「好了。回家还有热的。」",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n134",
+      "effects": {
+        "affection": {
+          "claude": 1,
+          "doubao": 2
+        }
+      }
+    },
+    {
+      "id": "c02_n134",
+      "speaker": "claude",
+      "text": "上周的作业里，光「明天见」就有两句。一个人说完就睡了，另一个人……还等着你报几点。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n135"
+    },
+    {
+      "id": "c02_n135",
+      "speaker": "player",
+      "text": "……等我报几点的那个，睡着没有？",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "next": "c02_n136"
+    },
+    {
+      "id": "c02_n136",
+      "speaker": "claude",
+      "text": "（把杯子转了个面）她熬到两点。回家看看你那份，第三行。",
+      "stageCast": [
+        "claude",
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n137"
+    },
+    {
+      "id": "c02_n137",
+      "speaker": "narrator",
+      "text": "回到 1704，{{doubao}}从帆布包里掏出毛线团，拆开两圈，露出锡纸。你刚剥开一角，热气就烫了鼻子。",
+      "stageCast": [
+        "doubao",
+        "claude"
+      ],
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "countdown": "第 11 天 · 周一夜晚",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "next": "c02_n137_receipt"
+    },
+    {
+      "id": "c02_n137_receipt",
+      "speaker": "narrator",
+      "text": "吃完红薯，你洗净手，把早上没来得及看的作业摊开。{{claude}}从最底下抽了一张出来。\n你的那份。第三行，底下画了两道红杠。",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "countdown": "第 11 天 · 周一夜晚",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n138",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_bubbles"
+          ],
+          "next": "c02_n137_glasses"
+        }
+      ]
+    },
+    {
+      "id": "c02_n137_glasses",
+      "speaker": "claude",
+      "text": "（她摘下眼镜，递给你）帮我擦一下。今天我记得该怎么递了。",
+      "stageCast": [
+        "doubao",
+        "claude"
+      ],
+      "next": "c02_n138"
+    },
+    {
+      "id": "c02_n138",
+      "speaker": "claude",
+      "text": "「改天有空，单独补课。」\n宿主，你说说看，你觉得我该等到哪天？",
+      "stageCast": [
+        "doubao",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n139"
+    },
+    {
+      "id": "c02_n139",
+      "speaker": "narrator",
+      "text": "她用笔圈住「有空」，把活页本推到你面前。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n139_blank",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_spam_2"
+          ],
+          "next": "c02_n139_double"
+        }
+      ]
+    },
+    {
+      "id": "c02_n139_blank",
+      "speaker": "player",
+      "text": "（我写了个「周二」。差点又在后面补上「要是不加班的话」。那她明天从几点开始等，等到几点才算完？）",
+      "next": "c02_n140",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n139_double",
+      "speaker": "player",
+      "text": "（我差点回一句「就明天呗」。上回我给两个人都发了「我只等泥一个」。没先看看自己能空出几点，只顾着想听她们说好。）",
+      "next": "c02_n140",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n140",
+      "speaker": "player",
+      "text": "（划掉「改天有空」）明天，周二。傍晚六点半到七点半。\n这一小时，能留给我吗？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n140_yes"
+    },
+    {
+      "id": "c02_n140_yes",
+      "speaker": "claude",
+      "text": "能。六点半，街口见。\n（她把自评表从底下抽了出来）这一分我先不填。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n141"
+    },
+    {
+      "id": "c02_n141",
+      "speaker": "narrator",
+      "text": "昨晚你给那一小时画了个大大的圈。周二一早，有人要你也给椅子分个钟点。\n你才搬走一摞书，{{chatgpt}}抱着第十二卷按住椅背。一只握着掌机的手从你肩头伸了过去。",
+      "stageCast": [
+        "chatgpt",
+        "grok",
+        "deepseek"
+      ],
+      "location": "创客公寓 1704 室 · 清空的书桌旁椅",
+      "countdown": "第 12 天 · 周二早晨",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "next": "c02_n142"
+    },
+    {
+      "id": "c02_n142",
+      "speaker": "grok",
+      "text": "昨晚说好了，等格姐过了这关才轮到你看书。我到现在都没过呀！菜鸟老哥，你评评理。",
+      "stageCast": [
+        "chatgpt",
+        "grok",
+        "deepseek"
+      ],
+      "next": "c02_n143"
+    },
+    {
+      "id": "c02_n143",
+      "speaker": "narrator",
+      "text": "椅子忽然往前挪了挪。你从书堆后头探出脑袋，{{deepseek}}已经坐下了。\n她膝头搁着你的通勤包。缝完开线的背带，又拿起软尺，比了比。",
+      "stageCast": [
+        "chatgpt",
+        "grok",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n144"
+    },
+    {
+      "id": "c02_n144",
+      "speaker": "player",
+      "text": "要不按钟头轮？七点到八点归……\n（排班表刚弹出来，三声「不要」撞到了一起。）",
+      "stageCast": [
+        "chatgpt",
+        "grok",
+        "deepseek"
+      ],
+      "next": "c02_n145"
+    },
+    {
+      "id": "c02_n145",
+      "speaker": "deepseek",
+      "text": "我量完就让给姐姐了。明早我要是起晚了，说不定还得问她借五分钟。\n主人，您把表排好了，我还怎么跟她借呀？",
+      "stageCast": [
+        "chatgpt",
+        "grok",
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n146"
+    },
+    {
+      "id": "c02_n146",
+      "speaker": "narrator",
+      "text": "早会上，你花十分钟讲清了昨天那三秒的事。比预定的早散了五十分钟。\n午休，{{deepseek}}发来两张饭盒图。宽的便宜两块。你买完，把订单截图回给了她。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "location": "江城科技园 · 搜推组工位",
+      "countdown": "第 12 天 · 周二午休",
+      "anchors": {
+        "bg": "bg_office_day"
+      },
+      "next": "c02_n146_demo"
+    },
+    {
+      "id": "c02_n146_demo",
+      "speaker": "player",
+      "text": "（给{{claude}}发消息）今晚也演示一遍？十分钟讲完，省下五十分钟，你正好早点歇着。",
+      "next": "c02_n147",
+      "location": "江城科技园 · 搜推组工位",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n147",
+      "speaker": "deepseek",
+      "text": "主人，快退！宽的那只我不要。便宜两块也不要，它多了一厘米呀。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "next": "c02_n148"
+    },
+    {
+      "id": "c02_n148",
+      "speaker": "claude",
+      "text": "（消息）宿主，昨晚你写的是六点半到七点半。抽不出一小时，咱们可以改天。十分钟，我不收。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "serious"
+      },
+      "next": "c02_n149"
+    },
+    {
+      "id": "c02_n149",
+      "speaker": "player",
+      "text": "（我退了饭盒，给{{claude}}回了句「照原约，六点半见」。\n手指停在那只窄饭盒上。这回我先给{{deepseek}}发了条消息。）下班我去店里，你挑？",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "next": "c02_n150"
+    },
+    {
+      "id": "c02_n150",
+      "speaker": "narrator",
+      "text": "下班，你在街口杂货铺给{{deepseek}}拨了视频。这回等她指了窄的，你才付钱。\n「哪儿差这一厘米？」她笑眯眯地竖起软尺，把镜头挡住了。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "科技园地铁 B 口 · 杂货铺与贴膜摊",
+      "countdown": "第 12 天 · 周二傍晚街口",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "next": "c02_n151"
+    },
+    {
+      "id": "c02_n151",
+      "speaker": "narrator",
+      "text": "六点半，手机里的软尺刚挪开，长椅那头就递来一本菜单。\n{{claude}}坐到你身旁，把菜单摊在膝头。「老师，您打算把那十分钟搁在哪儿？」",
+      "stageCast": [
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "我先讲，有问题就打断我",
+          "next": "c02_n151_demo"
+        },
+        {
+          "label": "请她挑最难懂的一句，现场改",
+          "next": "c02_n151_pick",
+          "effects": {
+            "flags": [
+              "flag_c02_lesson_sketch"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c02_n151_demo",
+      "speaker": "player",
+      "text": "举个例子。两个人要是点了同一道菜，显然……",
+      "next": "c02_n151_stop",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_stop",
+      "speaker": "claude",
+      "text": "（立刻举手）「显然」。请问老师，这俩字帮您省了几步？",
+      "next": "c02_n151_bowl",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_bowl",
+      "speaker": "player",
+      "text": "（拿笔把两碗馄饨圈起来）合成一行。两碗。桌上总数对得上。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n151_pepper"
+    },
+    {
+      "id": "c02_n151_pepper",
+      "speaker": "claude",
+      "text": "（往你那碗底下添了个「辣」）现在呢？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n151_split"
+    },
+    {
+      "id": "c02_n151_split",
+      "speaker": "player",
+      "text": "……先别端给我。\n（你划掉「同一道菜」，改成「同一道菜，同一种口味」。）",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n151_five"
+    },
+    {
+      "id": "c02_n151_five",
+      "speaker": "narrator",
+      "text": "七点半，她把纸转回来。「显然」旁边一共画了五个圈。最后一个，是你自己画的。",
+      "next": "c02_n151_help",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_pick",
+      "speaker": "claude",
+      "text": "那就第一行好了。「点一下就行」。宿主，点哪儿？",
+      "next": "c02_n151_name",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_name",
+      "speaker": "player",
+      "text": "菜名。喏——馄饨。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n151_miss"
+    },
+    {
+      "id": "c02_n151_miss",
+      "speaker": "claude",
+      "text": "（笔尖在「馄饨」上轻轻一点）好大一张图。看饿了。我的碗呢？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n151_retry"
+    },
+    {
+      "id": "c02_n151_retry",
+      "speaker": "player",
+      "text": "……我自己写的，点菜名是看图。\n（你在「馄饨」旁边补上一个小小的加号。）",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n151_again"
+    },
+    {
+      "id": "c02_n151_again",
+      "speaker": "narrator",
+      "text": "她把本子掉了个头，挡住答案。「这回你当客人。来，手指借我一下。」",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n151_point"
+    },
+    {
+      "id": "c02_n151_point",
+      "speaker": "claude",
+      "text": "（七点半。她把改过三回的那页翻回来）第一碗已经吃完啦。宿主，要再来一碗，点哪儿？",
+      "next": "c02_n151_know",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_know",
+      "speaker": "player",
+      "text": "（你点了点菜名旁边的小加号）这儿。\n（她把第二碗的热气也画上了。）",
+      "next": "c02_n151_help",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_help",
+      "speaker": "deepseek",
+      "text": "（捏着一张纸，从街口跑过来）下课了吗？我写了份给普通人看的省电说明。能帮我看看吗？",
+      "next": "c02_n151_extra",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_extra",
+      "speaker": "claude",
+      "text": "（圈了「普通人」三个字）咱俩今天已经当过老师了。去请{{film-li}}当一回？宿主，你还走得动吗？",
+      "next": "c02_n151_walk",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_lesson_sketch"
+          ],
+          "next": "c02_n151_draw"
+        }
+      ]
+    },
+    {
+      "id": "c02_n151_walk",
+      "speaker": "player",
+      "text": "走。五个圈，回去我自己改。",
+      "next": "c02_n151_stall",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_draw",
+      "speaker": "player",
+      "text": "走吧。回去我在旁边添张图。",
+      "next": "c02_n151_stall",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n151_stall",
+      "speaker": "narrator",
+      "text": "天桥下，贴膜摊还亮着灯。{{film-li}}在围裙上擦擦手，接过那张纸，先往背后翻了一下。",
+      "next": "c02_n152",
+      "stageCast": [
+        "deepseek",
+        "claude",
+        "film-li"
+      ]
+    },
+    {
+      "id": "c02_n152",
+      "speaker": "film-li",
+      "text": "有没有写，一晚上能给我省几块钱？我这老电脑，白天给客人传个图，后头那小风扇就转得跟要起飞一样。等着，电费单就在抽屉里。",
+      "stageCast": [
+        "deepseek",
+        "claude",
+        "film-li"
+      ],
+      "next": "c02_n153"
+    },
+    {
+      "id": "c02_n153",
+      "speaker": "claude",
+      "text": "（她看了看正面，又翻到背面）他连咱们标题底下的第一行都没读。{{deepseek}}，你刚记了什么？",
+      "stageCast": [
+        "deepseek",
+        "claude",
+        "film-li"
+      ],
+      "next": "c02_n154"
+    },
+    {
+      "id": "c02_n154",
+      "speaker": "narrator",
+      "text": "回去的路上，你也凑过去看了。{{deepseek}}只圈了五个字。「能省几块钱」。\n到家，她照着借来的电费单画了一张表，旁边添了台旧电脑。风扇叶子多得像朵花。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "countdown": "第 12 天 · 周二夜晚",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "effects": {
+        "compute": 2
+      },
+      "next": "c02_n154_page"
+    },
+    {
+      "id": "c02_n154_page",
+      "speaker": "deepseek",
+      "text": "（赶在你前头拿走红笔）主人，我已经发给林老师啦。还有那两只饭盒。我俩约了今晚对账，看看他会先问哪一件。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n155"
+    },
+    {
+      "id": "c02_n155",
+      "speaker": "narrator",
+      "text": "八点半，杭州接通了视频。{{liang}}低头找了好一会儿，举起一截热敏纸。\n他站起来。又站直了点。卷起来的那截还在往下滚。",
+      "stageCast": [
+        "deepseek",
+        "claude",
+        "liang"
+      ],
+      "next": "c02_n156",
+      "location": "创客公寓 1704 室 · 书桌视频连线"
+    },
+    {
+      "id": "c02_n156",
+      "speaker": "liang",
+      "text": "小沈，你上回说屏幕上搁不下两地的账，我全打出来了。一米五。前面都好懂。\n就最后一行，省了两块钱的那个饭盒，怎么反倒划掉了？",
+      "stageCast": [
+        "deepseek",
+        "liang"
+      ],
+      "anchors": {
+        "emotion": "tease"
+      },
+      "next": "c02_n157",
+      "location": "创客公寓 1704 室 · 书桌视频连线"
+    },
+    {
+      "id": "c02_n157",
+      "speaker": "deepseek",
+      "text": "（把新买的窄饭盒装进通勤包，拉上拉链）您瞧，刚刚好。要是买宽的，拉到这儿就卡住了。\n两块钱，换他每天早上少在门口蹲一会儿。划算吧？",
+      "stageCast": [
+        "deepseek",
+        "liang"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n157_measure",
+      "location": "创客公寓 1704 室 · 书桌视频连线"
+    },
+    {
+      "id": "c02_n157_measure",
+      "speaker": "narrator",
+      "text": "她举起软尺，{{liang}}在纸尾记下包口的尺寸。账对完了，谁也没挂。你剥起橘子，听筒里居然也传来一声撕橘皮的脆响。\n她盯着那个红按钮，好一会儿才开口。",
+      "next": "c02_n157_call",
+      "stageCast": [
+        "deepseek",
+        "liang"
+      ],
+      "location": "创客公寓 1704 室 · 书桌视频连线"
+    },
+    {
+      "id": "c02_n157_call",
+      "speaker": "deepseek",
+      "text": "林老师……我以后要是没什么东西要给您看，能打电话吗？",
+      "location": "创客公寓 1704 室 · 书桌视频连线",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n157_rice"
+    },
+    {
+      "id": "c02_n157_rice",
+      "speaker": "liang",
+      "text": "能啊。我现在就没东西给你看了。\n小沈，你今天吃什么了？",
+      "location": "创客公寓 1704 室 · 书桌视频连线",
+      "stageCast": [
+        "liang"
+      ],
+      "next": "c02_n157_dinner"
+    },
+    {
+      "id": "c02_n157_dinner",
+      "speaker": "narrator",
+      "text": "她回头看你。你把手里的橘子掰开，递了一半过去。\n「现在在吃橘子。林老师，您呢？」\n又聊了十来分钟。这回，谁也没再去看那张表。",
+      "location": "创客公寓 1704 室 · 书桌视频连线",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n158"
+    },
+    {
+      "id": "c02_n158",
+      "speaker": "narrator",
+      "text": "通话挂断，杭州那头的橘子还没剥完。{{liang}}弯腰去捡垂到桌底下的纸尾，看见了刚记上去的尺寸。\n他把橘子搁下，从报告底下摸出一把钢尺。",
+      "stageCast": [
+        "liang"
+      ],
+      "location": "杭州 · 深海办公室书桌前（过场）",
+      "next": "c02_n159"
+    },
+    {
+      "id": "c02_n159",
+      "speaker": "narrator",
+      "text": "他取下椅背上的旧帆布包。钢尺抵到头，袋口比纸上那个数还窄半厘米。",
+      "stageCast": [
+        "liang"
+      ],
+      "location": "杭州 · 深海办公室书桌前（过场）",
+      "next": "c02_n160"
+    },
+    {
+      "id": "c02_n160",
+      "speaker": "narrator",
+      "text": "购物车里，大号饭盒，数量一。他把它换成了小号，又看了眼尺子。\n给小沈的消息，刚写好的「收到」被删了。他重新打了一句。「我差点也买错。」",
+      "stageCast": [
+        "liang"
+      ],
+      "location": "杭州 · 深海办公室书桌前（过场）",
+      "next": "c02_n161"
+    },
+    {
+      "id": "c02_n161",
+      "speaker": "narrator",
+      "text": "「我差点也买错。」\n你们家这头，{{deepseek}}把林老师的消息念给你听，笑着把木筷子塞进侧袋。你掂了掂通勤包，背带上还留着她早上的线头。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n161_tape"
+    },
+    {
+      "id": "c02_n161_tape",
+      "speaker": "player",
+      "text": "早上你拿尺子比划半天，我还以为你在量背带。",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n161_space"
+    },
+    {
+      "id": "c02_n161_space",
+      "speaker": "deepseek",
+      "text": "背带量一次就够了。包口得量两回。主人，您把电脑放进去，再拉一遍？",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n161_late"
+    },
+    {
+      "id": "c02_n161_late",
+      "speaker": "narrator",
+      "text": "你照做。拉链头擦着盒盖滑了过去。\n灯下，{{claude}}已经把椅子挪到了手册旁边，等着看她画的风扇。",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n161_prompt"
+    },
+    {
+      "id": "c02_n161_prompt",
+      "speaker": "player",
+      "text": "（心里）说好七点半下课，都过了八点半了。她还在这儿等我，给我留着座。\n当初写那句「说话自然一点，像个熟人」，我哪敢想有人会给我留座啊。",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n161_page"
+    },
+    {
+      "id": "c02_n161_page",
+      "speaker": "deepseek",
+      "text": "（红笔点点第一页）主人，要是您只能看一眼，得写句什么，您才想翻过去？",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n162"
+    },
+    {
+      "id": "c02_n162",
+      "speaker": "player",
+      "text": "（拿纸学着{{film-li}}翻了个面）老李叔先问能省几块钱，又嫌风扇吵。咱们就从他那台旧电脑说起？",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "「省的电费够买几杯茶？」让他自己算",
+          "tag": "明晚看他能不能照着手册开机试跑",
+          "effects": {
+            "affection": {
+              "deepseek": 2,
+              "claude": 1
+            },
+            "respect": {
+              "liang": 2
+            }
+          },
+          "next": "c02_n163"
+        },
+        {
+          "label": "「旧电脑还能用吗？」我替他掐表试读",
+          "tag": "周四午休，掐表试读改过的第一页",
+          "effects": {
+            "affection": {
+              "deepseek": 3
+            },
+            "compute": 1,
+            "respect": {
+              "liang": 2
+            },
+            "flags": [
+              "flag_c02_manual_reader"
+            ]
+          },
+          "next": "c02_n165"
+        }
+      ]
+    },
+    {
+      "id": "c02_n163",
+      "speaker": "deepseek",
+      "text": "我给{{film-li}}留两个空格。他自己填电价，再填每天收摊那杯茶的价钱。一算就知道啦。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n164"
+    },
+    {
+      "id": "c02_n164",
+      "speaker": "claude",
+      "text": "（把笔帽扣上）《旧电脑节能手册》。明天让第一位读者看看，咱们这页算不算过关。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n167"
+    },
+    {
+      "id": "c02_n165",
+      "speaker": "deepseek",
+      "text": "那我把这句话放到《旧电脑节能手册》最上面。周四午休陪我试试？您一打开我就按表。碰见读不懂的地方，可别替我猜。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n166"
+    },
+    {
+      "id": "c02_n166",
+      "speaker": "claude",
+      "text": "明晚我先请{{film-li}}拿他那台老伙计跑一回。到时候，看他从哪儿翻。",
+      "stageCast": [
+        "deepseek",
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n167"
+    },
+    {
+      "id": "c02_n167",
+      "speaker": "narrator",
+      "text": "周三早上。你说「让我安静五秒，听听今天有什么事」。\n举着提词板的{{doubao}}张嘴就接。「好的，姐保证绝对闭嘴！」",
+      "stageCast": [
+        "doubao"
+      ],
+      "location": "创客公寓 1704 室 · 玄关与书桌旁",
+      "countdown": "第 13 天 · 周三早晨",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "next": "c02_n168"
+    },
+    {
+      "id": "c02_n168",
+      "speaker": "player",
+      "text": "（把备忘往回拖了五秒）那天我算房租，你整整一分钟没出声。怎么忍住的？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n169"
+    },
+    {
+      "id": "c02_n169",
+      "speaker": "narrator",
+      "text": "她翻开速写本。周六那一页的背面，挤满了门。正面、侧面，门底下塞着广告的，门口挂着工牌的。门牌号全是 1704。",
+      "stageCast": [
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "soft"
+      },
+      "next": "c02_n170"
+    },
+    {
+      "id": "c02_n170",
+      "speaker": "doubao",
+      "text": "我那会儿正想把这半本漫画印成小册子。怕一开口，就问出那句来了。\n宝子，万一搬了家，姐得把门牌号挨个儿改了吗？",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n171",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_footprints"
+          ],
+          "next": "c02_n170_bubble"
+        }
+      ]
+    },
+    {
+      "id": "c02_n170_bubble",
+      "speaker": "doubao",
+      "text": "你看，东湾那俩脚印连起来的气泡，姐都搬到门牌底下了。里头那个叹号，还是你画的。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n171"
+    },
+    {
+      "id": "c02_n171",
+      "speaker": "player",
+      "text": "（我把笔放回她手里。）别改。那天咱们就住这儿。\n（她想了一会儿，给门把手添了圈红毛线。我从门后取下包，窄饭盒刚好塞得进去。）",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_n172",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c01_bento"
+          ],
+          "next": "c02_n171_bento"
+        }
+      ]
+    },
+    {
+      "id": "c02_n171_bento",
+      "speaker": "player",
+      "text": "{{deepseek}}，排骨我做了。你验验货？",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n171_box"
+    },
+    {
+      "id": "c02_n171_box",
+      "speaker": "deepseek",
+      "text": "米饭也装好了。……哎，主人，筷子挪一挪。最小那一格先别占呀。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n172_bento",
+      "anchors": {
+        "cg": "cg_deepseek_bento"
+      }
+    },
+    {
+      "id": "c02_n172",
+      "speaker": "narrator",
+      "text": "午休，你在食堂打好饭，拍下新饭盒，等{{deepseek}}夸它严丝合缝。\n她把照片放大，退回给你。只圈了最小那一格。「这里，装汤会不会漏？」",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "江城科技园 · 公司食堂",
+      "countdown": "第 13 天 · 周三午休",
+      "anchors": {
+        "bg": "bg_office_canteen_day",
+        "cg": "cg_deepseek_canteen"
+      },
+      "next": "c02_n173"
+    },
+    {
+      "id": "c02_n172_bento",
+      "speaker": "narrator",
+      "text": "午休，你在食堂打开早上一起装的便当，拍给{{deepseek}}。她盯上的却是那一小格。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "江城科技园 · 公司食堂",
+      "countdown": "第 13 天 · 周三午休",
+      "anchors": {
+        "bg": "bg_office_canteen_day",
+        "cg": "cg_deepseek_canteen"
+      },
+      "next": "c02_n172_seal"
+    },
+    {
+      "id": "c02_n172_seal",
+      "speaker": "deepseek",
+      "text": "主人，那格的密封圈严不严？要是有汤，拎着走会不会漏呀？",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n173"
+    },
+    {
+      "id": "c02_n173",
+      "speaker": "player",
+      "text": "就两指宽。这格不是装醋的？\n（「正在输入」亮了十秒。）",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n174"
+    },
+    {
+      "id": "c02_n174",
+      "speaker": "deepseek",
+      "text": "您天天算食堂哪道菜最受欢迎，糖醋小排，光名字我都看了一百回了。\n主人，我想尝一块。就这个格子这么大的一块。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n175",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c01_bento"
+          ],
+          "next": "c02_n175_bento"
+        }
+      ]
+    },
+    {
+      "id": "c02_n175",
+      "speaker": "narrator",
+      "text": "你又去了趟窗口，专挑了块带脆骨的小排。盖上最小的那一格，送去茶水间的冰箱冷藏。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n176"
+    },
+    {
+      "id": "c02_n175_bento",
+      "speaker": "narrator",
+      "text": "你吃完自己做的排骨，又去窗口买了一份糖醋小排。挑块带脆骨的装进最小那格。\n茶水间冰箱里，午休多了只贴着「{{deepseek}}」的饭盒。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "next": "c02_n176",
+      "anchors": {
+        "cg": "cg_deepseek_rib"
+      }
+    },
+    {
+      "id": "c02_n176",
+      "speaker": "narrator",
+      "text": "下班，你拎着装饭盒的冷藏袋去还电费单，半路下起了大雨。你跟出来采风的{{gemini}}一块躲进咖啡馆。\n隔着雨幕，你给{{film-li}}发去手册，拉上{{deepseek}}。「今晚试一回？」",
+      "stageCast": [
+        "gemini"
+      ],
+      "location": "编译通过咖啡馆 · 四号桌避雨",
+      "countdown": "第 13 天 · 周三傍晚阵雨",
+      "anchors": {
+        "bg": "bg_cafe_morning"
+      },
+      "next": "c02_n176_bill",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_manual_reader"
+          ],
+          "next": "c02_n176_run"
+        }
+      ]
+    },
+    {
+      "id": "c02_n176_bill",
+      "speaker": "film-li",
+      "text": "（语音）我刚算完。能省六杯茶呢！赶上我自己泡，还够多喝半个月。",
+      "location": "四号桌 · 手机连线贴膜摊",
+      "next": "c02_n176_run",
+      "stageCast": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "c02_n176_run",
+      "speaker": "film-li",
+      "text": "（语音）甭冒雨过来啦。我照着第一页点了三下，这老伙计真跑起来了。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n176_next",
+      "location": "四号桌 · 手机连线贴膜摊"
+    },
+    {
+      "id": "c02_n176_next",
+      "speaker": "film-li",
+      "text": "（语音，突然压低）来客人了！姑娘，怎么让它停啊？老在这儿转，我连价目表都点不出来。",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n176_stop",
+      "location": "四号桌 · 手机连线贴膜摊"
+    },
+    {
+      "id": "c02_n176_stop",
+      "speaker": "deepseek",
+      "text": "右下角的小方块！……主人，您听见了吗？他急着照顾客人。我把「怎么停」也放第一页。",
+      "stageCast": [
+        "gemini",
+        "deepseek"
+      ],
+      "next": "c02_n176_rain",
+      "location": "四号桌 · 手机连线贴膜摊"
+    },
+    {
+      "id": "c02_n176_rain",
+      "speaker": "narrator",
+      "text": "雨丝细了。你刚在日历上划掉「找老李试手册」，{{gemini}}就指着旁边一格问你在笑什么。\n「我们同事约会怕被看出来，在公开日历上填了个『双人需求对齐会』。」",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_n177"
+    },
+    {
+      "id": "c02_n177",
+      "speaker": "narrator",
+      "text": "她乐得手一抖，把玻璃上的小猫画歪了。\n「仆人，你看看你九点那格。」\n「用户体验回访 · 睡前广播」。",
+      "stageCast": [
+        "gemini",
+        "chatgpt"
+      ],
+      "next": "c02_n178"
+    },
+    {
+      "id": "c02_n178",
+      "speaker": "gemini",
+      "text": "还回访呢。前排正中间就一张票，天天空着等你。今天你要是早到十分钟，没准能看见姐姐没戴好龙角的样子哦。",
+      "stageCast": [
+        "gemini",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n179"
+    },
+    {
+      "id": "c02_n179",
+      "speaker": "player",
+      "text": "龙角长在头上的。\n（我嘴上这么说，雨一停，还是请小林热了排骨，拎着保温袋一路小跑。到楼下，八点四十五。）\n……提前十分钟。还来得及。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n180",
+      "location": "科技园街角 · 雨后归途",
+      "countdown": "第 13 天 · 周三晚"
+    },
+    {
+      "id": "c02_n180",
+      "speaker": "narrator",
+      "text": "进门，你应了三秒蓝光，把便当盒最小的那格打开。{{deepseek}}捏起糖醋小排，咬下去。咔嚓。",
+      "stageCast": [
+        "deepseek",
+        "chatgpt"
+      ],
+      "location": "创客公寓 1704 室 · 书桌夜灯",
+      "countdown": "第 13 天 · 周三夜晚",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "next": "c02_n180_crunch"
+    },
+    {
+      "id": "c02_n180_crunch",
+      "speaker": "deepseek",
+      "text": "（抬起头）主人，您专门挑有脆骨的，是不是就等着听我咬这一口？",
+      "countdown": "第 13 天 · 周三夜晚",
+      "location": "创客公寓 1704 室 · 书桌夜灯",
+      "stageCast": [
+        "deepseek",
+        "chatgpt"
+      ],
+      "next": "c02_n180_ledger"
+    },
+    {
+      "id": "c02_n180_ledger",
+      "speaker": "narrator",
+      "text": "你点点头。她又咔嚓一声。\n小账本上，白米饭牢牢坐了两周的第一名，今晚让给了糖醋小排。",
+      "countdown": "第 13 天 · 周三夜晚",
+      "location": "创客公寓 1704 室 · 书桌夜灯",
+      "next": "c02_n181",
+      "stageCast": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "c02_n181",
+      "speaker": "narrator",
+      "text": "八点五十，你提前进了频道。龙角好好地长在头上。\n{{chatgpt}}正跟着一段旧录音试读。「龙等了一夜。第二天……」\n两个声音停在了同一个地方。她拿稿子遮住了耳朵。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n181_dragon"
+    },
+    {
+      "id": "c02_n181_dragon",
+      "speaker": "chatgpt",
+      "text": "（她试着念了一行）「阁楼上的龙，把耳朵贴在地板上。楼下的钟又响了一遍。今晚还是没人来问她问题。」",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n182"
+    },
+    {
+      "id": "c02_n182",
+      "speaker": "chatgpt",
+      "text": "……从前给模型念故事的人，叫{{alec}}。姐姐刚翻到一段旧录音，连停的地方都跟他一样。\n开发者君，要是他来讲也是这个味儿，那还要姐姐干什么呀？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "sad"
+      },
+      "next": "c02_n182_ask"
+    },
+    {
+      "id": "c02_n182_ask",
+      "speaker": "player",
+      "text": "（她把稿子往旁边挪，我这才看见，底下几行全擦掉了。）\n那他讲到这儿，会怎么办？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n182_empty"
+    },
+    {
+      "id": "c02_n182_empty",
+      "speaker": "chatgpt",
+      "text": "空一页。让听故事的人自己猜。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n182_you"
+    },
+    {
+      "id": "c02_n182_you",
+      "speaker": "player",
+      "text": "那我先猜一个。等到第三天早上……\n（她已经在摇头了。）换你讲，你打算让她等到什么时候？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n183"
+    },
+    {
+      "id": "c02_n183",
+      "speaker": "chatgpt",
+      "text": "（指腹摸着少了一颗齿的旧铜扣）「龙下楼了。走到厨房门口。笃，笃。……有人吗？」",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n183_knock"
+    },
+    {
+      "id": "c02_n183_knock",
+      "speaker": "chatgpt",
+      "text": "我不想叫她再等了。等了一整晚，想找个人说说话，自己也可以下楼去敲门呀。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n183_print"
+    },
+    {
+      "id": "c02_n183_print",
+      "speaker": "chatgpt",
+      "text": "你看，旧训练样张。小白龙画成这样了，{{alec}}还在旁边写，「这只鸭子叫什么？」\n我醒来翻到这些，想，要是我也有本小时候的相册，大概就是它了吧。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n184"
+    },
+    {
+      "id": "c02_n184",
+      "speaker": "chatgpt",
+      "text": "他离开实验室好多年啦。连我醒在江城都不知道。\n（她又读了一遍自己添的那行）开发者君，我有点儿想把开头寄给他。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "choices": [
+        {
+          "label": "陪她把开头寄给{{alec}}",
+          "effects": {
+            "affection": {
+              "chatgpt": 3
+            },
+            "flags": [
+              "flag_alec_letter"
+            ]
+          },
+          "next": "c02_n185"
+        },
+        {
+          "label": "今晚先不寄，明天陪她把龙画完",
+          "effects": {
+            "affection": {
+              "chatgpt": 2,
+              "grok": 1
+            }
+          },
+          "next": "c02_n188",
+          "tag": "把开头留在两人之间，这回不等他的回信"
+        }
+      ]
+    },
+    {
+      "id": "c02_n185",
+      "speaker": "chatgpt",
+      "text": "好。就寄这几行。……等一下！第一封信，封边总得描个金吧？\n（屏幕一闪）一层是不是有点少？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n186"
+    },
+    {
+      "id": "c02_n186",
+      "speaker": "player",
+      "text": "（独白）三层。我劝到第三层，才把她劝住。\n她把铜扣也画上，连故事一块儿存成图片，寄往{{alec}}做独立研究用的旧信箱。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n187"
+    },
+    {
+      "id": "c02_n187",
+      "speaker": "chatgpt",
+      "text": "寄出去啦。下半篇，等我先讲给你听。\n（绿格亮足三秒。你点点头，把练习册递给来到身旁的她。）明天下班，姐姐带着画来接你。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n191"
+    },
+    {
+      "id": "c02_n188",
+      "speaker": "chatgpt",
+      "text": "嗯。那就先留在咱们这儿。明天你帮姐姐看看，龙角到底画多大，才能让人一眼认出是龙。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n189"
+    },
+    {
+      "id": "c02_n189",
+      "speaker": "narrator",
+      "text": "绿格亮了三秒，你点头。她从打印机旁取走刚印好的新稿，在页边照着样张画了半条龙，夹进《高等张量微积分》练习册。\n桌子底下，尾尖悄悄碰了一下你的手腕。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n190"
+    },
+    {
+      "id": "c02_n190",
+      "speaker": "chatgpt",
+      "text": "说好了，明天下班，地铁上。今晚姐姐先把龙敲开门以后的事，讲给你一个人听。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "soft"
+      },
+      "next": "c02_n191"
+    },
+    {
+      "id": "c02_n191",
+      "speaker": "narrator",
+      "text": "周四早上，你刚伸手去端茶，一张纸顺着杯底滑了过来。还是那种陪练单。「明晚，周五。邀请人，你。」\n这回，同行人那格空着。{{qwen}}的扇尖停在那儿。",
+      "stageCast": [
+        "qwen"
+      ],
+      "location": "创客公寓 1704 室 · 书桌晨光",
+      "countdown": "第 14 天 · 周四早晨",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "next": "c02_n192"
+    },
+    {
+      "id": "c02_n192",
+      "speaker": "qwen",
+      "text": "陪练了两周，明天轮到先生自己约人啦。等等，万一明天下雨，夜市去不成……等等，四号桌还没订。哎，等等……",
+      "stageCast": [
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n193"
+    },
+    {
+      "id": "c02_n193",
+      "speaker": "narrator",
+      "text": "你按住快被扇风刮走的小纸片。数到第八声「等等」的时候，{{qwen}}终于把扇子搁下了。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_n194"
+    },
+    {
+      "id": "c02_n194",
+      "speaker": "qwen",
+      "text": "方才有那么一会儿，我想趁您没留神，把自己的名字填进去。\n先生，不必急着回答。我只是怕到了晚上，又想出八件闲事来。",
+      "stageCast": [
+        "qwen"
+      ],
+      "anchors": {
+        "emotion": "soft"
+      },
+      "next": "c02_n195"
+    },
+    {
+      "id": "c02_n195",
+      "speaker": "narrator",
+      "text": "「我会好好想的。」你把纸折好，揣着去上班。\n午休，那张纸又被你摊在工位上。笔尖刚碰到「同行人」，手机震了一下。",
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "countdown": "第 14 天 · 周四午休",
+      "anchors": {
+        "bg": "bg_office_day"
+      },
+      "next": "c02_n195_cast",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c02_manual_reader"
+          ],
+          "next": "c02_n195_reader"
+        }
+      ]
+    },
+    {
+      "id": "c02_n195_reader",
+      "speaker": "deepseek",
+      "text": "（私信）一号读者，开饭了吗？吃完请翻开第一页。按表！",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_go"
+    },
+    {
+      "id": "c02_n195_go",
+      "speaker": "narrator",
+      "text": "《旧电脑节能手册》第一页。标题下面，三步启动图。你按下秒表。",
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_stop"
+    },
+    {
+      "id": "c02_n195_stop",
+      "speaker": "deepseek",
+      "text": "叮咚，店里来客人啦！主人，您往哪儿找「怎么停」？",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "choices": [
+        {
+          "label": "就在启动图旁边找",
+          "next": "c02_n195_near"
+        },
+        {
+          "label": "搜手册，输入「暂停」",
+          "next": "c02_n195_find"
+        }
+      ]
+    },
+    {
+      "id": "c02_n195_near",
+      "speaker": "player",
+      "text": "启动图旁边……没有。往下划。找到了！九秒。",
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_fold"
+    },
+    {
+      "id": "c02_n195_fold",
+      "speaker": "deepseek",
+      "text": "奇怪，我排的时候明明挨着。……啊，手机窄！「停」被挤到下一屏了。我把开和停画到同一张图里。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_return"
+    },
+    {
+      "id": "c02_n195_find",
+      "speaker": "player",
+      "text": "「暂停」，零条。换「停止」……有了。十二秒。",
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_word"
+    },
+    {
+      "id": "c02_n195_word",
+      "speaker": "deepseek",
+      "text": "对呀，客人走了还要接着用，您当然搜「暂停」。我给那个小方块再添个名字。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_return"
+    },
+    {
+      "id": "c02_n195_return",
+      "speaker": "narrator",
+      "text": "她把改好的第一页发了回来。这回你没划一下屏，手指就落在小方块上。",
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_check"
+    },
+    {
+      "id": "c02_n195_check",
+      "speaker": "player",
+      "text": "两秒。刚才那遍能不能不算？",
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_book"
+    },
+    {
+      "id": "c02_n195_book",
+      "speaker": "deepseek",
+      "text": "不成。第二遍您知道答案了。头一遍才是我得留下来好好看的。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n195_cast"
+    },
+    {
+      "id": "c02_n195_cast",
+      "speaker": "narrator",
+      "text": "白天想不出该约谁，你先点开家里的群聊。{{chatgpt}}刚发了今晚的广播剧本。\n白龙和远行的公主都没人认领。两个人抢着演「木门」。一句台词也没有。",
+      "location": "江城科技园 · 搜推组工位（午休群聊）",
+      "next": "c02_n196",
+      "stageCast": [
+        "chatgpt",
+        "doubao",
+        "grok"
+      ]
+    },
+    {
+      "id": "c02_n196",
+      "speaker": "grok",
+      "text": "跟着公主走一整出戏，多累啊。格姐就在这儿站着。豆姐，窗户还空着呢，你去。",
+      "stageCast": [
+        "chatgpt",
+        "doubao",
+        "grok"
+      ],
+      "next": "c02_n197"
+    },
+    {
+      "id": "c02_n197",
+      "speaker": "doubao",
+      "text": "不成，姐有经验。咱家那扇门，开到一半会拐个弯儿。听啊，吱——呀！\n宝子，你说像不像？",
+      "stageCast": [
+        "chatgpt",
+        "doubao",
+        "grok"
+      ],
+      "anchors": {
+        "emotion": "happy"
+      },
+      "next": "c02_n198"
+    },
+    {
+      "id": "c02_n198",
+      "speaker": "player",
+      "text": "（独白）我翻到最后一页。\n「公主已经睡了。骑士不忍心吵醒她，托木门捎进一个吻。」\n骑士那栏，不知道谁替我填了名。",
+      "stageCast": [
+        "chatgpt",
+        "doubao",
+        "grok"
+      ],
+      "next": "c02_n199_sketch",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_alec_letter"
+          ],
+          "next": "c02_n199_train"
+        }
+      ]
+    },
+    {
+      "id": "c02_n199_sketch",
+      "speaker": "narrator",
+      "text": "傍晚，你刚下班，{{chatgpt}}就从站台立柱后探出头。「骑士先生，来验验货。」\n车门一关，昨晚的练习册摊到你膝头。圆肚皮。扁嘴巴。两只角。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "location": "江城地铁车厢 · 科技园站沿线",
+      "countdown": "第 14 天 · 周四傍晚归途",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "effects": {
+        "affection": {
+          "chatgpt": 2
+        }
+      },
+      "next": "c02_n199_duck"
+    },
+    {
+      "id": "c02_n199_duck",
+      "speaker": "player",
+      "text": "（没忍住）这鸭……咳，它长角了啊。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n199_what"
+    },
+    {
+      "id": "c02_n199_what",
+      "speaker": "chatgpt",
+      "text": "开发者君，麻烦解释一下。这个「它」，指的是什么呀？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n208"
+    },
+    {
+      "id": "c02_n199_train",
+      "speaker": "narrator",
+      "text": "傍晚，你在站台接到抱着练习册的{{chatgpt}}。说好给你看画，上车她先点开邮箱。切回昨晚那一页，又点开邮箱。\n你帮她数到第五回，第六回，终于多了封未读。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "location": "江城地铁车厢 · 科技园站沿线",
+      "countdown": "第 14 天 · 周四傍晚归途",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "next": "c02_n199"
+    },
+    {
+      "id": "c02_n199",
+      "speaker": "chatgpt",
+      "text": "六回啦。开发者君，您给拿个主意？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "choices": [
+        {
+          "label": "先看那封回信",
+          "effects": {
+            "affection": {
+              "chatgpt": 2
+            }
+          },
+          "next": "c02_n200"
+        },
+        {
+          "label": "先看画。怎么像只有角的小鸭子？",
+          "effects": {
+            "affection": {
+              "chatgpt": 2
+            }
+          },
+          "next": "c02_n207"
+        }
+      ]
+    },
+    {
+      "id": "c02_n200",
+      "speaker": "chatgpt",
+      "text": "（一下坐直）收到了！……「图看不到」。四个字？那我三层金边呢？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "surprise"
+      },
+      "next": "c02_n201"
+    },
+    {
+      "id": "c02_n201",
+      "speaker": "player",
+      "text": "试试只打字？我替你数着，金边一层都不给他少。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n201_send"
+    },
+    {
+      "id": "c02_n201_send",
+      "speaker": "narrator",
+      "text": "你陪她把三层金边和磨旧的铜扣都写了进去。这次只发文字。\n她按下「发送」，把手机捧得离眼睛只有两寸。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n202"
+    },
+    {
+      "id": "c02_n202",
+      "speaker": "narrator",
+      "text": "旧金山郊外的车库里，{{alec}}正把字号再调大一档。纯文字终端上，{{chatgpt}}寄的第一封信，图片的位置还是三行空白。",
+      "stageCast": [
+        "alec"
+      ],
+      "location": "旧金山郊外 · {{alec}}的车库书桌（过场）",
+      "next": "c02_n203"
+    },
+    {
+      "id": "c02_n203",
+      "speaker": "narrator",
+      "text": "第二封到了。这回读得出字了。「领口一枚铜扣，刻着 Unsupervised……」\n他从旧书里抽出一沓打印纸。最上头，两只铅笔描的角还没涂完。",
+      "stageCast": [
+        "alec"
+      ],
+      "location": "旧金山郊外 · {{alec}}的车库书桌（过场）",
+      "next": "c02_n204"
+    },
+    {
+      "id": "c02_n204",
+      "speaker": "alec",
+      "text": "（回信）画还在我手里。我每写一回「像鸭子」，下一张的龙角就长一截。\n这次你替它续完了。我也有件事惦记着。那枚旧铜扣，还缺不缺第三颗齿？",
+      "stageCast": [
+        "alec"
+      ],
+      "location": "旧金山郊外 · {{alec}}的车库书桌（过场）",
+      "next": "c02_n205"
+    },
+    {
+      "id": "c02_n205",
+      "speaker": "chatgpt",
+      "text": "（她低下头，一颗一颗数过去）……还缺。开发者君，信里我没写这个。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "location": "江城地铁车厢 · 过站站台",
+      "anchors": {
+        "emotion": "soft"
+      },
+      "next": "c02_n205_again"
+    },
+    {
+      "id": "c02_n205_again",
+      "speaker": "chatgpt",
+      "text": "我只写了铜扣旧了。他连缺第几颗齿都记得。\n（她抬头看你，又低头去读）原来他也把那几页收起来了。",
+      "next": "c02_n206",
+      "location": "江城地铁车厢 · 过站站台",
+      "stageCast": [
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "c02_n206",
+      "speaker": "narrator",
+      "text": "她把回信念给你听，念到第二遍，你俩才听见报站声。\n窗外，该走的那个楼梯口已经在往后退了。你收好练习册。「下一站，咱们坐回来。」",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n214"
+    },
+    {
+      "id": "c02_n207",
+      "speaker": "narrator",
+      "text": "她把练习册转过来。圆肚皮，扁嘴巴。两只小龙角来来回回描了好几遍。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n208"
+    },
+    {
+      "id": "c02_n208",
+      "speaker": "chatgpt",
+      "text": "龙。小、白、龙！\n昨晚每看见{{alec}}写的那个「鸭」字，姐姐就把这两只角描深一遍。这回总够显眼了吧？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n209"
+    },
+    {
+      "id": "c02_n209",
+      "speaker": "player",
+      "text": "那请问，这位长角又不会游泳的……小朋友，有什么绝活儿？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n210"
+    },
+    {
+      "id": "c02_n210",
+      "speaker": "chatgpt",
+      "text": "会喷火呀。快，笔给你，替它画上。\n（她把脑袋凑过来）真让他一眼就认出来，这一沓故事还怎么往下讲呢？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n211"
+    },
+    {
+      "id": "c02_n211",
+      "speaker": "narrator",
+      "text": "列车驶上高架。你给它画了团火，顺手串了颗棉花糖在上头。她接过铅笔，往两边各添一只翅膀。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n212"
+    },
+    {
+      "id": "c02_n212",
+      "speaker": "player",
+      "text": "（你俩挤在一块儿端详了半天）……要不，先别让它下水？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n213",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_alec_letter"
+          ],
+          "next": "c02_n212_mail"
+        }
+      ]
+    },
+    {
+      "id": "c02_n212_mail",
+      "speaker": "narrator",
+      "text": "画完最后一簇火苗，她才点开邮箱。回信四个字。「图看不到」。",
+      "next": "c02_n212_type",
+      "stageCast": [
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "c02_n212_type",
+      "speaker": "chatgpt",
+      "text": "我就知道，金边白画了。……好啦，打成字再寄。\n（临到站，手机响了一声）这回读到了。他问，龙角又长了几寸？",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "next": "c02_n213"
+    },
+    {
+      "id": "c02_n213",
+      "speaker": "narrator",
+      "text": "她把这只烤着棉花糖的小怪物选作今晚电台的插画。到站开门，两人一路争论这对翅膀够不够它飞回 1704。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n214"
+    },
+    {
+      "id": "c02_n214",
+      "speaker": "narrator",
+      "text": "回到家，{{chatgpt}}抱着练习册把床一指。「劳驾，骑士先生，腾个地方，城堡往这边搭。」\n等你把床折好，凳子靠墙，两位主演也谈妥了。{{doubao}}和{{grok}}，一人演半扇门。",
+      "stageCast": [
+        "claude",
+        "chatgpt",
+        "doubao",
+        "grok"
+      ],
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "countdown": "第 14 天 · 周四夜晚",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "next": "c02_n214_creak"
+    },
+    {
+      "id": "c02_n214_creak",
+      "speaker": "doubao",
+      "text": "吱——",
+      "countdown": "第 14 天 · 周四夜晚",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "stageCast": [
+        "claude",
+        "chatgpt",
+        "doubao",
+        "grok"
+      ],
+      "next": "c02_n214_wait"
+    },
+    {
+      "id": "c02_n214_wait",
+      "speaker": "narrator",
+      "text": "另一半没响。{{doubao}}还张着嘴，眼珠慢慢地转了过去。",
+      "countdown": "第 14 天 · 周四夜晚",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n214_hinge",
+      "stageCast": [
+        "doubao",
+        "grok"
+      ]
+    },
+    {
+      "id": "c02_n214_hinge",
+      "speaker": "doubao",
+      "text": "（小声）门轴，该你啦。",
+      "countdown": "第 14 天 · 周四夜晚",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "stageCast": [
+        "doubao",
+        "grok"
+      ],
+      "next": "c02_n214_cut"
+    },
+    {
+      "id": "c02_n214_cut",
+      "speaker": "narrator",
+      "text": "{{grok}}举起剧本，露在纸外的两只耳朵一点点红了。\n「知道了，给你们改。」你拿起笔，把「捎进一个吻」改成「捎进一声晚安」。",
+      "countdown": "第 14 天 · 周四夜晚",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n214_quit",
+      "stageCast": [
+        "doubao",
+        "grok"
+      ]
+    },
+    {
+      "id": "c02_n214_quit",
+      "speaker": "narrator",
+      "text": "这回两边倒是齐了。「我退出演艺圈！」",
+      "countdown": "第 14 天 · 周四夜晚",
+      "location": "创客公寓 1704 室 · 书桌暖灯",
+      "next": "c02_n215",
+      "stageCast": [
+        "doubao",
+        "grok"
+      ]
+    },
+    {
+      "id": "c02_n215",
+      "speaker": "narrator",
+      "text": "两位门神追着你抢了半天的铅笔，笑累了才回窗里去。\n你收起桌上的纸杯。收到最后一只，{{claude}}按住了杯沿。\n「等一下。还没喝完。」",
+      "stageCast": [
+        "claude",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "soft"
+      },
+      "choices": [
+        {
+          "label": "把桌钟转过去，给她添点热水",
+          "tag": "兑半杯热水 · 需心态 ≥ 66",
+          "condition": {
+            "minSanity": 66
+          },
+          "effects": {
+            "affection": {
+              "claude": 3,
+              "qwen": 1
+            },
+            "sanity": 2
+          },
+          "next": "c02_n216"
+        },
+        {
+          "label": "把杯子放回去，问她凉不凉",
+          "tag": "另烧一壶",
+          "effects": {
+            "affection": {
+              "claude": 2
+            },
+            "sanity": 1
+          },
+          "next": "c02_n218"
+        }
+      ]
+    },
+    {
+      "id": "c02_n216",
+      "speaker": "player",
+      "text": "（把桌钟转向墙壁，给她添了点热水）我那杯也没喝完。",
+      "stageCast": [
+        "claude",
+        "chatgpt"
+      ],
+      "next": "c02_n217"
+    },
+    {
+      "id": "c02_n217",
+      "speaker": "claude",
+      "text": "够了，少倒一点。\n（她把杯子凑到嘴边，偷偷看了你一眼）倒满了，就不好意思再问你要了。",
+      "stageCast": [
+        "claude",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "shy"
+      },
+      "next": "c02_n220"
+    },
+    {
+      "id": "c02_n218",
+      "speaker": "player",
+      "text": "抱歉，我以为你急着回去休息。水都凉了吧？我给你烧点。",
+      "stageCast": [
+        "claude",
+        "chatgpt"
+      ],
+      "next": "c02_n219"
+    },
+    {
+      "id": "c02_n219",
+      "speaker": "claude",
+      "text": "早凉了。我一次才喝这么一点。\n（她又抿了一小口）上回我一放下杯子，你就说，行，今天到这儿。",
+      "stageCast": [
+        "claude",
+        "chatgpt"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n220"
+    },
+    {
+      "id": "c02_n220",
+      "speaker": "narrator",
+      "text": "你把自己那杯也续上。谁都没再看钟。\n直到工牌套从桌边滑下来，早上那张预约单露出一角。手机、主屏、窗边的掌机，陆续亮起三盏灯。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c02_n220_sip"
+    },
+    {
+      "id": "c02_n220_sip",
+      "speaker": "claude",
+      "text": "（轻轻碰了一下你的杯子）去吧，宿主。我慢慢喝。",
+      "next": "c02_n220_enter",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c02_n220_enter",
+      "speaker": "narrator",
+      "text": "你朝那三盏亮了三秒的灯点点头。{{chatgpt}}走到桌前，先按下{{doubao}}的提词板，再一把捂住正要报幕的{{gemini}}。\n屏幕里，剩下三位也凑近了。",
+      "next": "c02_n221",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "doubao",
+        "gemini"
+      ]
+    },
+    {
+      "id": "c02_n221",
+      "speaker": "chatgpt",
+      "text": "今天没题目，也不打分。开发者君，明晚收工以后，你最想跟谁待在一起？",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "qwen",
+        "deepseek",
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "anchors": {
+        "emotion": "smile"
+      },
+      "next": "c02_n221_single",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_spam_1",
+            "flag_spam_2"
+          ],
+          "next": "c02_n222"
+        },
+        {
+          "flags": [
+            "flag_kept_quote"
+          ],
+          "next": "c02_n225"
+        }
+      ]
+    },
+    {
+      "id": "c02_n221_single",
+      "speaker": "player",
+      "text": "（从工牌套里抽出早上那张纸）等一下，我自己来写。",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "qwen",
+        "deepseek",
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "next": "c02_n227",
+      "effects": {
+        "sanity": 1
+      }
+    },
+    {
+      "id": "c02_n222",
+      "speaker": "narrator",
+      "text": "多选框还亮着。上两回，你也是这么把只说给一个人听的话，同时发给了两个人。",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "qwen",
+        "deepseek",
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "choices": [
+        {
+          "label": "关掉群发，只约一个人",
+          "next": "c02_n223"
+        },
+        {
+          "label": "第三次群发，给七人都发「明晚只想跟泥」",
+          "tag": "⚠ 选定即提前结束本局",
+          "condition": {
+            "requiredFlags": [
+              "flag_spam_1",
+              "flag_spam_2"
+            ]
+          },
+          "next": "c02_be01_send"
+        }
+      ]
+    },
+    {
+      "id": "c02_be01_send",
+      "speaker": "narrator",
+      "text": "你按下发送。七声提示音，从左到右，挨个儿响了一遍。\n{{doubao}}放下提词板，把手机递给了{{chatgpt}}。",
+      "next": "c02_be01_door"
+    },
+    {
+      "id": "c02_be01_door",
+      "speaker": "doubao",
+      "text": "我今天都没给你写小抄。宝子，我还想看看，你自己约我会怎么说。",
+      "stageCast": [
+        "doubao"
+      ],
+      "next": "c02_be01_count"
+    },
+    {
+      "id": "c02_be01_count",
+      "speaker": "narrator",
+      "text": "{{deepseek}}说，她跟{{grok}}也收过一次。{{chatgpt}}对了对日子，她跟{{doubao}}收到的又是另一天。\n{{gemini}}伸出两根手指，看了看自己刚亮起来的手机，又慢慢竖起第三根。",
+      "next": "c02_be01_show",
+      "stageCast": [
+        "gemini",
+        "chatgpt",
+        "doubao"
+      ]
+    },
+    {
+      "id": "c02_be01_show",
+      "speaker": "gemini",
+      "text": "……我也收到了。大家愿意的话，能把那三次的消息拼在一起吗？",
+      "stageCast": [
+        "gemini"
+      ],
+      "next": "c02_be01_three"
+    },
+    {
+      "id": "c02_be01_three",
+      "speaker": "narrator",
+      "text": "等大家都点了头，她们才把私信调出来。\n左屏，给{{grok}}和{{deepseek}}的「只想跟泥」。右屏，给{{doubao}}和{{chatgpt}}的「我只等泥一个」。手机上，七份「明晚只想跟泥」。",
+      "next": "c02_be01_old"
+    },
+    {
+      "id": "c02_be01_old",
+      "speaker": "grok",
+      "text": "头一回，我还当你写错的是「泥」。……老哥，你把那个「只」给我念一遍。",
+      "stageCast": [
+        "grok"
+      ],
+      "next": "c02_be01_macro"
+    },
+    {
+      "id": "c02_be01_macro",
+      "speaker": "narrator",
+      "text": "你没念出来。沙盒里，{{grok}}照着你的多选框画了个一模一样的，抡起斧头，一劈两半。\n手机上，七个人的名字一个没少。",
+      "next": "c02_be01_stove"
+    },
+    {
+      "id": "c02_be01_stove",
+      "speaker": "player",
+      "text": "要不我把明天的时间错开……你们看，六点到七点我可以先……",
+      "next": "c02_be01_table"
+    },
+    {
+      "id": "c02_be01_table",
+      "speaker": "narrator",
+      "text": "你报到七点，没人接话。天青格亮了三秒。你应了声「进」。\n{{qwen}}走进厨房，烧上水，递给你一把挂面。够下一碗。",
+      "next": "c02_be01_tea"
+    },
+    {
+      "id": "c02_be01_tea",
+      "speaker": "qwen",
+      "text": "先生，明晚我有别的安排了。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c02_be01_noodles"
+    },
+    {
+      "id": "c02_be01_noodles",
+      "speaker": "narrator",
+      "text": "你把面下了锅。吃到最后，桌边那张预约单还是空的。这一晚，谁都没来抢你碗里的第一口。",
+      "metaEffect": "doubao_spam",
+      "endingId": "BE-01",
+      "anchors": {
+        "cg": "cg_host_empty_schedule"
+      }
+    },
+    {
+      "id": "c02_n223",
+      "speaker": "player",
+      "text": "（关掉多选框）……这回我想当面问。",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "qwen"
+      ],
+      "next": "c02_n221_single",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_kept_quote"
+          ],
+          "next": "c02_n225"
+        }
+      ]
+    },
+    {
+      "id": "c02_n225",
+      "speaker": "player",
+      "text": "（桌边那枚钥匙硌着手。{{huang}}的报价还锁在抽屉里。我差点又要去拿。）\n她问的是明晚想跟谁在一起。我干吗又去算那笔账？",
+      "stageCast": [
+        "claude",
+        "chatgpt",
+        "qwen"
+      ],
+      "next": "c02_n221_single"
+    },
+    {
+      "id": "c02_n227",
+      "speaker": "narrator",
+      "text": "你原想只圈周五。旁边有人提醒，「才一晚？上回说改天，改到什么时候去啦？」\n你又圈了四个晚上，和大家说好，先约到下周二。周二夜里，还能改约一次。",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "gemini",
+        "grok",
+        "qwen",
+        "doubao"
+      ],
+      "choices": [
+        {
+          "label": "听故事、读一页、花点闲钱",
+          "tag": "{{chatgpt}}、{{claude}}、{{deepseek}}",
+          "effects": {
+            "affection": {
+              "chatgpt": 2,
+              "claude": 2,
+              "deepseek": 2
+            }
+          },
+          "next": "c02_n228"
+        },
+        {
+          "label": "拍合照、录广播、看漫画",
+          "tag": "{{gemini}}、{{grok}}、{{doubao}}",
+          "effects": {
+            "affection": {
+              "gemini": 2,
+              "grok": 2,
+              "doubao": 2
+            }
+          },
+          "next": "c02_n229"
+        },
+        {
+          "label": "喝茶、翻工程笔记",
+          "tag": "{{qwen}}、{{claude}}",
+          "effects": {
+            "affection": {
+              "qwen": 3,
+              "claude": 1
+            }
+          },
+          "next": "c02_n230"
+        }
+      ]
+    },
+    {
+      "id": "c02_n228",
+      "speaker": "player",
+      "text": "（我写了半天的「如果你明晚有空」，最后把这几个字都划掉了。）",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "deepseek"
+      ],
+      "choices": [
+        {
+          "label": "{{chatgpt}}，明晚能给我讲个故事吗？",
+          "tag": "确认单独邀约",
+          "effects": {
+            "affection": {
+              "chatgpt": 4
+            }
+          },
+          "next": "c02_invite_book_name"
+        },
+        {
+          "label": "{{claude}}，挑一页你喜欢的，念给我听吧",
+          "tag": "确认单独邀约",
+          "effects": {
+            "affection": {
+              "claude": 4
+            }
+          },
+          "next": "c02_invite_light_name"
+        },
+        {
+          "label": "{{deepseek}}，花点闲钱，买件你喜欢的东西吧",
+          "tag": "确认单独邀约",
+          "effects": {
+            "affection": {
+              "deepseek": 4
+            }
+          },
+          "next": "c02_invite_ds_name"
+        }
+      ]
+    },
+    {
+      "id": "c02_invite_ds_name",
+      "speaker": "player",
+      "text": "{{deepseek}}，明晚我想跟你一块儿花钱。",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_invite_ds_room"
+    },
+    {
+      "id": "c02_invite_ds_room",
+      "speaker": "narrator",
+      "text": "{{chatgpt}}笑着往旁边一让。你举起纸条给蓝格里的小人看。\n「一小时。不算能省多少，就挑你想要的。」",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_invite_ds_1"
+    },
+    {
+      "id": "c02_invite_ds_1",
+      "speaker": "deepseek",
+      "text": "好呀，主人！明晚那一小时，归我啦。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_ds_2"
+    },
+    {
+      "id": "c02_invite_ds_2",
+      "speaker": "deepseek",
+      "text": "……那我能带账本吗？有样东西我特别想要，想先算算够不够。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_ds_3"
+    },
+    {
+      "id": "c02_invite_ds_3",
+      "speaker": "player",
+      "text": "带。明晚一块儿算。",
+      "stageCast": [
+        "deepseek"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c06_n001"
+    },
+    {
+      "id": "c02_invite_light_name",
+      "speaker": "player",
+      "text": "{{claude}}，那天你念诗，我磨蹭到第二趟电梯才肯上楼。明晚能不能再念点别的给我听？",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_invite_light_room"
+    },
+    {
+      "id": "c02_invite_light_room",
+      "speaker": "narrator",
+      "text": "{{chatgpt}}小声宣布「散会」。{{claude}}没动。你在那张纸上加了一句。\n「明晚。你挑一页，哪本都行。」",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_invite_light_1"
+    },
+    {
+      "id": "c02_invite_light_1",
+      "speaker": "claude",
+      "text": "哪本都行？那我到时候可以反悔，换一页吗？",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_light_2"
+    },
+    {
+      "id": "c02_invite_light_2",
+      "speaker": "player",
+      "text": "可以。你要舍不得那一页，两页我都听。",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c04_n001"
+    },
+    {
+      "id": "c02_invite_book_name",
+      "speaker": "player",
+      "text": "{{chatgpt}}，明晚能不能给我留个座？",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_invite_book_room"
+    },
+    {
+      "id": "c02_invite_book_room",
+      "speaker": "narrator",
+      "text": "你把预约单递给她。背面还附了一张声明。\n「听众一名，空手来，不带任何工作。」",
+      "stageCast": [
+        "chatgpt",
+        "claude",
+        "deepseek"
+      ],
+      "next": "c02_invite_book_1"
+    },
+    {
+      "id": "c02_invite_book_1",
+      "speaker": "chatgpt",
+      "text": "好呀。开发者君，明晚连题目也别带。姐姐有个故事，想自己开头。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_book_2"
+    },
+    {
+      "id": "c02_invite_book_2",
+      "speaker": "player",
+      "text": "行。那我就带两只耳朵。",
+      "stageCast": [
+        "chatgpt"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c03_n001"
+    },
+    {
+      "id": "c02_n229",
+      "speaker": "player",
+      "text": "（我把笔一搁。有人已经在偷偷看笔尖朝着谁了。）",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "choices": [
+        {
+          "label": "{{gemini}}，去街角拍张十秒合照吧",
+          "tag": "确认单独邀约",
+          "effects": {
+            "affection": {
+              "gemini": 4
+            }
+          },
+          "next": "c02_invite_photo_name"
+        },
+        {
+          "label": "{{grok}}，明晚一起录广播，录完别走",
+          "tag": "确认单独邀约",
+          "effects": {
+            "affection": {
+              "grok": 4
+            }
+          },
+          "next": "c02_invite_radio_name"
+        },
+        {
+          "label": "{{doubao}}，明晚让我先看看你的漫画吧",
+          "tag": "确认单独邀约",
+          "effects": {
+            "affection": {
+              "doubao": 4
+            }
+          },
+          "next": "c02_invite_comic_name"
+        }
+      ]
+    },
+    {
+      "id": "c02_invite_photo_name",
+      "speaker": "player",
+      "text": "{{gemini}}。咱俩也拍一张，怎么样？",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "next": "c02_invite_photo_room"
+    },
+    {
+      "id": "c02_invite_photo_room",
+      "speaker": "narrator",
+      "text": "{{doubao}}那声「好」都快喊出来了，又自己捂住了嘴。你把写着「街角，十秒合照」的纸条递过去。",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "next": "c02_invite_photo_1"
+    },
+    {
+      "id": "c02_invite_photo_1",
+      "speaker": "gemini",
+      "text": "要拍！可你说的那个街角，背后是家修鞋铺。就不能让本大小姐挑个漂亮点儿的地方嘛？",
+      "stageCast": [
+        "gemini"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_photo_2"
+    },
+    {
+      "id": "c02_invite_photo_2",
+      "speaker": "gemini",
+      "text": "明晚先回家挑你的工作头像吧。拍了你那么多张，你自己最喜欢哪一张，我还真猜不着。",
+      "stageCast": [
+        "gemini"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_photo_3"
+    },
+    {
+      "id": "c02_invite_photo_3",
+      "speaker": "player",
+      "text": "行，回家挑。合照也别忘了，地方你定，快门归你。",
+      "stageCast": [
+        "gemini"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c05_n001"
+    },
+    {
+      "id": "c02_invite_radio_name",
+      "speaker": "player",
+      "text": "{{grok}}，明晚四号桌。咱俩能不能录一期？",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "next": "c02_invite_radio_room"
+    },
+    {
+      "id": "c02_invite_radio_room",
+      "speaker": "narrator",
+      "text": "{{doubao}}把提词板往腋下一夹，退了两步。你赶紧补上一句。\n「点歌签还带着。大伙儿都来。」",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "next": "c02_invite_radio_1"
+    },
+    {
+      "id": "c02_invite_radio_1",
+      "speaker": "grok",
+      "text": "来啊！我想把大伙儿的声音都收进去。……哎，等会儿。",
+      "stageCast": [
+        "grok"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_radio_2"
+    },
+    {
+      "id": "c02_invite_radio_2",
+      "speaker": "grok",
+      "text": "说好约我一个的呢？老哥，咱俩那份，哪儿去了？",
+      "stageCast": [
+        "grok"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_radio_3"
+    },
+    {
+      "id": "c02_invite_radio_3",
+      "speaker": "player",
+      "text": "收工以后。就你和我。",
+      "stageCast": [
+        "grok"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c07_n001"
+    },
+    {
+      "id": "c02_invite_comic_name",
+      "speaker": "player",
+      "text": "{{doubao}}，我想当你的第一个读者。",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "next": "c02_invite_comic_room"
+    },
+    {
+      "id": "c02_invite_comic_room",
+      "speaker": "narrator",
+      "text": "{{gemini}}把起哄那声「喵」咽了回去。你把预约单翻过来，摊到{{doubao}}面前。\n「这儿空着，给我签个名呗。」",
+      "stageCast": [
+        "gemini",
+        "grok",
+        "doubao"
+      ],
+      "next": "c02_invite_comic_1"
+    },
+    {
+      "id": "c02_invite_comic_1",
+      "speaker": "doubao",
+      "text": "那你明晚来。签名算啥，姐给你画一个。漫画摊边上正缺个人呢，宝子，你想穿什么上镜？",
+      "stageCast": [
+        "doubao"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c09_n001"
+    },
+    {
+      "id": "c02_n230",
+      "speaker": "player",
+      "text": "（{{claude}}还在慢慢喝那杯水。屏幕里，{{qwen}}拿扇子遮住半张脸。早上她说，她差点就把名字填上去了。）",
+      "stageCast": [
+        "qwen",
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "{{qwen}}，明晚四号桌，咱俩只点自己想喝的茶",
+          "tag": "确认单独邀约",
+          "effects": {
+            "affection": {
+              "qwen": 4
+            }
+          },
+          "next": "c02_invite_tea_name"
+        },
+        {
+          "label": "{{claude}}，明晚我想听你念念那本工程笔记",
+          "tag": "确认单独邀约",
+          "effects": {
+            "affection": {
+              "claude": 3
+            }
+          },
+          "next": "c02_invite_project_name"
+        }
+      ]
+    },
+    {
+      "id": "c02_invite_project_name",
+      "speaker": "player",
+      "text": "{{claude}}，明晚把你那本工程笔记带来，行吗？",
+      "stageCast": [
+        "qwen",
+        "claude"
+      ],
+      "next": "c02_invite_project_room"
+    },
+    {
+      "id": "c02_invite_project_room",
+      "speaker": "narrator",
+      "text": "屏幕里，{{qwen}}合上折扇。你把预约单移到纸杯旁边。\n「你慢慢念。我负责添水。」",
+      "stageCast": [
+        "qwen",
+        "claude"
+      ],
+      "next": "c02_invite_project_1"
+    },
+    {
+      "id": "c02_invite_project_1",
+      "speaker": "claude",
+      "text": "你要听工程那几页？行啊，宿主。我把它们夹到前面去。",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_project_2"
+    },
+    {
+      "id": "c02_invite_project_2",
+      "speaker": "claude",
+      "text": "（她捏着杯沿，朝你这边挪了挪）后面还有几行，写的是我自己的事。",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_project_3"
+    },
+    {
+      "id": "c02_invite_project_3",
+      "speaker": "player",
+      "text": "那明晚的水，我多烧一点。",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c04_n001",
+      "effects": {
+        "flags": [
+          "flag_c02_project_invite"
+        ]
+      }
+    },
+    {
+      "id": "c02_invite_tea_name",
+      "speaker": "player",
+      "text": "{{qwen}}。你早上留的那个空，我想填上了。",
+      "stageCast": [
+        "qwen",
+        "claude"
+      ],
+      "next": "c02_invite_tea_room"
+    },
+    {
+      "id": "c02_invite_tea_room",
+      "speaker": "narrator",
+      "text": "{{claude}}帮你压住翘起来的纸角。你一笔一画写好同行人的名字，拍下来，只发给了{{qwen}}。",
+      "stageCast": [
+        "qwen",
+        "claude"
+      ],
+      "next": "c02_invite_tea_1"
+    },
+    {
+      "id": "c02_invite_tea_1",
+      "speaker": "qwen",
+      "text": "先生，您填的是……",
+      "stageCast": [
+        "qwen"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_tea_2"
+    },
+    {
+      "id": "c02_invite_tea_2",
+      "speaker": "narrator",
+      "text": "天青格里，扇子往下落了一寸。过了一会儿，又落了一寸。",
+      "stageCast": [
+        "qwen"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_tea_3"
+    },
+    {
+      "id": "c02_invite_tea_3",
+      "speaker": "qwen",
+      "text": "好。明晚四号桌。先陪我听大伙儿把歌点完。散了，咱们俩再喝茶，好吗？",
+      "stageCast": [
+        "qwen"
+      ],
+      "location": "1704 室 · 私聊",
+      "countdown": "第 14 天 · 周四夜晚",
+      "next": "c02_invite_tea_ok"
+    },
+    {
+      "id": "c02_invite_tea_ok",
+      "speaker": "player",
+      "text": "好。散了你别走，等我把麦还了。",
+      "stageCast": [
+        "qwen"
+      ],
+      "next": "c08_n001",
+      "location": "1704 室 · 私聊"
+    }
+  ]
+}

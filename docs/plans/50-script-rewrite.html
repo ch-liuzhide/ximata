@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f5f2">
+<link rel="icon" href="data:,">
+<title>一起过完这个月 · 剧本选读</title>
+<style>
+:root{color-scheme:light;--ink:#20293e;--sub:#596478;--page:#f5f5f2;--line:#e3e5e7;--teal:#146962;--soft:#e3f3ee;--warm:#fabc79;--face:"PingFang SC","Microsoft Yahei",sans-serif;--mono:ui-monospace,"SFMono-Regular",Menlo,monospace;--bar:62px}
+*{box-sizing:border-box}html{scroll-padding-top:76px}body{margin:0;color:var(--ink);background:var(--page);font-family:var(--face);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+a,button,select{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{padding:0;border:0;background:none;appearance:none;touch-action:manipulation}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d38b46;outline-offset:3px}button[disabled]{cursor:default}a,button{transition:background .16s,color .16s}svg{display:block;flex-shrink:0}h1,h2,h3,p{margin:0}a:hover{color:var(--teal)}[hidden]{display:none!important}
+.center{width:min(calc(100% - 64px),1210px);margin:auto}
+.mast{border-bottom:1px solid #e2e4e3}.row,.brand,.tools,.actions,.cta,.turn,.stamp,.group,.chapter,.listen,.idLink,.readerNav{display:flex;align-items:center}.mast .row{height:74px;justify-content:space-between}.brand{gap:12px;letter-spacing:.03em;font-size:18px;font-weight:700}
+.mark{display:grid;place-items:center;background:#1f3149;border-radius:11px;width:36px;height:36px;color:#fbce8d}.brand small{font-size:14px;margin-left:6px;color:var(--sub);font-weight:500;letter-spacing:.1em;padding-left:16px;border-left:1px solid #cdd1d3}
+.actions{font-size:14px;gap:21px}.actions a{display:inline-flex;align-items:center;gap:8px}.cta{color:white;background:var(--ink);padding:10px 17px;border-radius:10px;line-height:1.5;font-weight:600}.cta:hover{background:var(--teal);color:white}
+.grid{display:grid;grid-template-columns:266px minmax(0,1fr);gap:32px;padding:30px 0 54px}
+aside{align-self:start;position:sticky;top:16px;max-height:calc(100dvh - 29px);overflow:auto;scrollbar-width:thin;padding-right:4px}.indexHead{padding:6px 12px 17px;line-height:1.3}.indexHead h2{font-size:19px;letter-spacing:.04em}
+.group{gap:10px;font-size:12px;font-weight:600;letter-spacing:.13em;color:#717c8e;padding:6px 12px 9px}.group:not(:first-child){margin-top:15px}.group:after{content:"";height:1px;background:#dedfdf;flex:1}
+.chapter{line-height:1.4;gap:13px;padding:12px 13px;border-radius:10px;font-size:15px;font-weight:550;margin:1px 0;color:#3d485b}
+.chapter em,.stamp,.code,.num,.choice span,.folio{font:12px var(--mono);font-variant-numeric:tabular-nums;letter-spacing:.03em}.chapter em{color:#778297}
+.chapter:hover{background:#e7ebe9}.chapter[aria-current]{background:#dceee8;color:#135f58}.chapter[aria-current] em{color:var(--teal)}.chapter[aria-current]:after{content:"";width:6px;height:6px;background:var(--teal);border-radius:100%;margin-left:auto}
+.sideNote{font-size:12px;line-height:1.75;color:#647080;padding:18px 12px 0;border-top:1px solid #dddfe1;margin-top:14px}.sideNote .folio{display:block;margin:9px 0 3px;color:#526071;font-size:11px}.sideNote a{text-decoration:underline;text-underline-offset:3px}
+main{min-width:0}.sheet{background:#fff;border:1px solid #e1e3e3;border-radius:19px;box-shadow:0 5px 17px #192b4110}.cover{isolation:isolate;position:relative;display:flex;align-items:center;min-height:219px;overflow:hidden;border-radius:18px 18px 0 0;background:#1b2841;color:white;padding:32px 38px}
+.coverPhoto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:54% 52%;z-index:-4}.cover:before{content:"";position:absolute;inset:0;z-index:-3;background:linear-gradient(96deg,#142237fa 1%,#162339e8 36%,#182a416b 72%,#11182c2e)}
+.heroCopy{width:72%;max-width:560px;text-shadow:0 1px 4px #19253738}.stamp{gap:9px;color:#f6cf99;font-size:13px;font-weight:600;letter-spacing:.055em;flex-wrap:wrap}.stamp .piece{display:inline-block;width:18px;height:1px;background:#ffdf9ca3}.cover h1{margin:13px 0 11px;font-size:clamp(28px,3.3vw,38px);font-weight:700;line-height:1.25;letter-spacing:.045em;text-wrap:balance}
+.cover p{max-width:33em;color:#f1f4f8;line-height:1.85;font-size:15px}.mascot{position:absolute;right:3.4%;bottom:-4%;max-width:27%;height:98%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 4px 10px #10192972);z-index:-1}
+.tools{gap:18px;padding:11px 32px;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4;min-height:var(--bar);font-size:13px;flex-wrap:wrap}.listen,.turn{justify-content:center;gap:8px;padding:9px 15px;border-radius:20px;background:#165f59;color:#fff;font-size:14px;font-weight:600;line-height:1.35}.listen:hover,.turn:hover{background:#0b4c47;color:white}.listen.live{background:#37465f}.tools .jump{display:inline-flex;align-items:center;gap:5px;font-size:14px;color:#145c57}.jump:hover{text-decoration:underline;text-underline-offset:4px}.tools label{display:flex;align-items:center;gap:6px;cursor:pointer;margin-left:auto;color:#596579}.tools input{accent-color:var(--teal);width:16px;height:16px;margin:0}.compact{display:none}
+.status:empty{display:none}.status{padding:8px 22px;color:#833312;background:#fff0df;font-size:14px}.story{padding:14px 32px 22px}.line{position:relative;display:grid;grid-template-columns:107px minmax(0,1fr) 38px;column-gap:12px;align-items:start;line-height:1.85;padding:15px 9px;border-radius:10px;transition:background .15s;scroll-margin-top:9px}
+.name{padding-top:3px;font-weight:650;font-size:15px;line-height:1.7;color:var(--name,#435875);display:flex;align-items:center;gap:8px;white-space:nowrap}.name:before{content:"";width:7px;height:7px;flex-shrink:0;border-radius:50%;background:currentColor;opacity:.75}.words{font-size:17px;white-space:pre-line;letter-spacing:.01em;line-height:1.83}
+.aside .words{color:#596477;font-size:16px}.aside .name{font-size:13px;color:#788298;font-weight:500;letter-spacing:.15em}.aside .name:before{border-radius:1px;height:1px;width:13px;background:#95a0af}
+.line[data-who=player] .name{color:#3d495c}.line[data-who=player] .name:before{background:transparent;border:1.5px solid;width:5px;height:5px}.line[data-who=deepseek]{--name:#235dad}.line[data-who=qwen]{--name:#087266}.line[data-who=claude]{--name:#9d5028}.line[data-who=liang]{--name:#80602d}.line[data-who=doubao]{--name:#b0424d}.line[data-who=gemini]{--name:#6c48b0}.line[data-who=chatgpt]{--name:#2e7754}.line[data-who=grok]{--name:#ab346f}
+.line.on{background:#e6f5f0}.line.on .words{color:#192e40}.line:hover:not(.on){background:#f9fafb}.voice{display:grid;place-items:center;border-radius:50%;width:36px;height:36px;color:#266962;background:#eff6f4}.voice.fx{color:#64748a;background:#f3f5f9}.voice:hover,.voice[aria-pressed=true]{background:var(--teal);color:white}.idLink{display:none;grid-column:2/3;gap:4px;color:#6d7e91;margin-top:6px;font:12px var(--mono);width:fit-content}.idLink:hover{text-decoration:underline}body.ids .idLink{display:flex}
+.change{margin:24px 0 20px;padding:21px 20px;border-block:1px solid var(--line);text-align:center;color:#526176;font-size:14px}.change h3{color:#35445d;font-size:15px;letter-spacing:.07em}.change p{margin:6px auto 0;max-width:38em}
+.menu{border-radius:14px;background:#f6f6f2;margin:8px 0 20px;padding:18px 22px;scroll-margin-top:12px}.menu h3{font-size:14px;font-weight:650;display:flex;gap:8px;align-items:center;margin-bottom:12px;color:#425266}.menu h3 small{font-size:12px;font-weight:400;color:var(--sub);margin-left:auto}
+.choice{width:100%;display:flex;gap:14px;align-items:center;border:1px solid #d9dedf;border-radius:10px;padding:13px 16px;background:#fff;text-align:left;line-height:1.6;font-size:16px}.choice+.choice{margin-top:8px}.choice span{font-size:13px;color:var(--sub)}.choice svg{margin-left:auto;color:#7b8798}.choice:hover{border-color:var(--teal);color:var(--teal)}.choice[aria-pressed=true]{background:var(--soft);color:#144f49;border-color:#64978d}.choice[aria-pressed=true] svg{color:var(--teal)}
+.readerNav{padding:24px 3px 18px;gap:14px;justify-content:space-between;font-size:14px}.readerNav a{display:flex;align-items:center;gap:5px}.turn{padding:11px 18px}.readerNav button{padding:10px 2px;color:var(--sub)}.readerNav button:hover{color:var(--teal)}.note{font-size:12px;color:var(--sub);text-align:center;letter-spacing:.05em}
+@media(max-width:1080px){.grid{grid-template-columns:223px minmax(0,1fr);gap:17px}.center{width:calc(100% - 40px)}.chapter{font-size:14px;gap:10px;padding:11px 10px}.story{padding:8px 19px 14px}.tools{padding-inline:23px}.line{grid-template-columns:100px minmax(0,1fr) 36px;column-gap:9px}.cover{padding:29px 30px}.heroCopy{width:75%}.mascot{right:0}}
+@media(max-width:840px){.center{width:min(calc(100% - 30px),720px)}.grid{display:block;padding:16px 0 34px}aside{display:none}.compact{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}.compact select{min-width:0;max-width:78%;flex:1;color:#324258;font-size:16px;background:white;border:1px solid #dce0df;border-radius:9px;padding:8px 9px}.num{color:var(--sub);padding-right:5px}.mast .row{height:63px}.brand{font-size:16px}.brand small,.actions .topText{display:none}.cta{font-size:13px;padding:8px 12px;gap:6px}.mark{width:32px;height:32px}.tools{padding:10px 18px}.listen,.turn{font-size:14px}.sheet{border-radius:14px}.cover{border-radius:13px 13px 0 0}}
+@media(max-width:590px){.center{width:calc(100% - 24px)}.brand{gap:9px;font-size:15px}.cover{padding:23px 21px 21px;min-height:187px}.heroCopy{width:100%}.stamp{font-size:11px;gap:6px;max-width:77%;line-height:1.6}.cover h1{font-size:25px;letter-spacing:.025em;margin:10px 0 14px;width:calc(100% - 72px)}.cover p{font-size:14px;line-height:1.8}.mascot{width:82px;height:82px;right:9px;top:8px}.cover:before{background:linear-gradient(92deg,#152236eb,#172844ac)}.story{padding:8px 12px}.line{display:grid;grid-template-columns:minmax(0,1fr) 38px;grid-template-rows:auto auto;column-gap:8px;padding:12px 6px}.words,.aside .words{grid-row:2;grid-column:1/-1;font-size:16px;line-height:1.8}.name{font-size:14px;margin:1px 0 5px;line-height:1.6;padding:0;align-self:center}.voice{grid-column:2;grid-row:1;width:34px;height:34px;align-self:start;justify-self:end;margin:-4px 0 3px}.idLink{grid-column:1/-1}.menu{padding:15px 12px}.choice{padding:12px 10px;gap:8px;font-size:15px}.tools{gap:10px;padding:9px 13px}.tools .jump,.listen{font-size:13px}.tools label{font-size:12px}.listen{padding:10px 12px}.readerNav{gap:8px;flex-wrap:wrap}.readerNav,.turn{font-size:13px}.readerNav a:not(.turn){max-width:43%}.readerNav button{display:none}.turn{max-width:55%;padding:10px 12px}.change{padding:15px 6px}.note{padding-inline:8px}.tools input{width:15px;height:15px}}
+.choice span{white-space:nowrap;flex:none}
+.choice .labelText{flex:1;min-width:0;font:inherit;color:inherit;letter-spacing:normal;white-space:normal;overflow-wrap:anywhere}
+.choice .labelText small{display:block;font-size:13px;color:#687788;margin-top:3px}
+.choice:disabled{color:#606c7e;background:#efefeb;cursor:default;border-color:#dfdfdc}
+.choice:disabled small{color:#795326}
+.choice svg{width:18px}.tools button[data-later]{color:#785530}
+@media(max-width:590px){.tools{gap:12px}.tools .jump svg{display:none}.tools label{gap:4px}.tools .jump{font-weight:550}.tools .listen{padding-inline:10px}.line{scroll-margin-top:30px}.cover .heroCopy p{text-wrap:pretty}}
+@media(max-width:373px){.tools{padding-inline:9px;gap:9px}.tools .listen{padding-inline:9px;gap:4px}.tools label{font-size:11px}.tools .jump{font-size:12px}.tools .listen svg{width:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.take{color:#11675e;font-weight:600;font-size:14px;white-space:nowrap}.take:hover{color:#b96827}.actions .take{padding-block:9px}.note .take{font-size:13px;margin-left:8px;text-decoration:underline;text-underline-offset:3px}
+.book{width:min(500px,calc(100% - 26px));max-height:calc(100dvh - 32px);padding:26px;margin:auto;border:none;border-radius:18px;color:var(--ink);box-shadow:0 20px 72px #0f21332b}
+.book::backdrop{background:#17263888;backdrop-filter:blur(4px)}
+.book .row{gap:10px;justify-content:space-between}.book .row>*{min-width:0}
+.book h2{font-size:20px;line-height:1.4}.book p{margin:15px 0 20px;font-size:14px;color:var(--sub)}.book p strong{color:#814724;font-weight:600}
+.book label{display:block;color:#556478;font-size:13px;margin-bottom:5px;font-weight:600}
+.book select,.book input{background:#fff;width:100%;padding:10px 11px;border:1px solid #ccd2d5;border-radius:9px;color:var(--ink);font:inherit}
+.book select{font-size:16px}.book input{font:13px var(--mono);padding:13px 11px;flex:1;color:#38556c;background:#f5f7f7}
+.book .copy{border-radius:11px;background:var(--teal);color:white;font-size:14px;font-weight:600;padding:10px 18px}.book .copy:hover{background:#0e514b}
+.book .cta{white-space:nowrap;font-size:14px}.book .foot{margin-top:13px}
+#closeBook{font-size:26px;line-height:1.2;color:#526071;background:#f2f3f4;width:34px;height:34px;border-radius:50%;flex-shrink:0}
+#markLine{background:var(--soft);color:#104b43;padding:12px 14px;border-radius:9px;font-size:15px;line-height:1.7;margin:12px 0;max-height:18vh;overflow:auto;white-space:pre-line}
+#markStatus{font-size:13px;color:var(--teal)}
+@media(max-width:590px){.actions{gap:15px}.actions .take{font-size:13px}.book{padding:19px}.book h2{font-size:18px}.note .take{display:block;margin:6px auto}}
+@media(max-width:370px){.brand .mark{display:none}.actions{gap:10px}.brand{font-size:14px}.actions .cta{padding-inline:10px}.actions .cta svg{display:none}}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="center row">
+    <div class="brand"><span class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5q5-1.3 9 1.6q4-2.9 9-1.6v14q-5-1.3-9 1.5q-4-2.8-9-1.5zM13 7v13"/><path d="M16 10q1.5-.8 3-.8M16 13q1.5-.8 3-.8M7 10l3 .7"/></svg></span>下班后的 1704<small>剧本选读</small></div>
+    <div class="actions"><a class="topText" href="../../dist/preview-game.html" target="_blank" rel="noopener">从头试读</a><button type="button" class="take" aria-haspopup="dialog">本段存档码</button><a class="cta" href="../../dist/game/index.html" target="_blank" rel="noopener">打开完整游戏<svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 15 15 5M5 5h10v10"/></svg></a></div>
+  </div>
+</header>
+<div class="grid center">
+  <aside>
+    <div class="indexHead"><h2>一起过完这个月</h2></div>
+    <nav id="nav" aria-label="选读目录"></nav>
+    <div class="sideNote">各段单独试读，可随时重选。<br>这里的选择不会改动你的游戏存档。<span class="folio">1.2.5-month · 226d2be3ff43</span><a href="54-script-clarity.md">本版修订</a> · <a href="54-routes.md">复盘码</a></div>
+  </aside>
+  <main>
+    <div class="compact"><select id="index" aria-label="切换片段"></select><span class="num" id="num"></span></div>
+    <article class="sheet">
+      <div class="cover">
+        <img class="coverPhoto" id="place" alt="">
+        <div class="heroCopy"><div class="stamp" id="stamp"></div><h1 id="title"></h1><p id="lead"></p></div>
+        <img class="mascot" id="mascot" alt="">
+      </div>
+      <div class="tools" id="tools">
+        <button class="listen" id="continuous" type="button"></button>
+        <button class="jump" id="jump" type="button"></button>
+        <button class="jump" id="later" type="button" data-later hidden>看后续</button>
+        <label><input id="ids" type="checkbox">显示节点</label>
+      </div>
+      <div class="status" role="status" id="status"></div>
+      <div class="story" id="story"></div>
+    </article>
+    <div class="readerNav" id="pager"></div>
+    <div class="note">选段含剧情透露及时间跳转。使用游戏原文和配音，不写入存档。<button type="button" class="take" aria-haspopup="dialog">本段存档码</button></div>
+    <noscript>请在允许本地脚本运行的浏览器里打开这一页。</noscript>
+  </main>
+</div>
+<dialog class="book" id="book" aria-labelledby="bookName">
+  <div class="row">
+    <h2 id="bookName">在完整版接着玩</h2>
+    <button type="button" id="closeBook" aria-label="关闭">×</button>
+  </div>
+  <p>复制存档码，在游戏标题页选「读取存档」，再选「导入存档码」。<strong>导入会更新自动存档，想保留当前进度请先手动存档。</strong></p>
+  <label for="markAt" id="markName"></label>
+  <select id="markAt"></select>
+  <div id="markLine"></div>
+  <div class="row">
+    <input id="markCode" aria-label="网页版存档码" readonly spellcheck="false">
+    <button type="button" class="copy" id="markCopy">复制</button>
+  </div>
+  <div class="row foot">
+    <div id="markStatus" role="status"></div>
+    <a class="cta" href="../../dist/game/index.html" target="_blank" rel="noopener">打开完整版 ↗</a>
+  </div>
+</dialog>
+<script id="checkpoints" type="application/json">
+{
+  "version":"1.2.5-month","stamp":1798631914398,
+  "refs":[
+    ["c01_p13",15,"1",0],
+    ["c01_n013c",33,"1",1],
+    ["c01_n013_draft",34,"11",2],
+    ["c01_n014_ask",49,"11",3],
+    ["c01_n014_thought",50,"111",4],
+    ["c01_n021",95,"11111",5],
+    ["c01_n028_memory",156,"1111111",6],
+    ["c01_n028_wait",173,"1111111",7],
+    ["c01_n028_voice",174,"11111111",8],
+    ["c01_n028_hand",174,"11111112",9],
+    ["c01_n014_secret",50,"112",10],
+    ["c01_n028_memory",155,"1121111",11],
+    ["c01_n028_wait",172,"1121111",12],
+    ["c01_n028_voice",173,"11211111",13],
+    ["c01_n029_save",190,"11211111",14],
+    ["c01_n028_hand",173,"11211112",15],
+    ["c01_n029_save",189,"11211112",16],
+    ["c01_n014_exit",50,"113",17],
+    ["c01_n028_memory",153,"1131111",18],
+    ["c01_n028_wait",170,"1131111",19],
+    ["c01_n028_voice",171,"11311111",20],
+    ["c01_n031",191,"11311111",21],
+    ["c01_n028_hand",171,"11311112",22],
+    ["c01_n031",190,"11311112",23],
+    ["c01_n013_mute",34,"12",24],
+    ["c01_n014_ask",48,"12",25],
+    ["c01_n014_thought",49,"121",26],
+    ["c01_n021",94,"12111",27],
+    ["c01_n028_memory",155,"1211111",28],
+    ["c01_n028_wait",172,"1211111",29],
+    ["c01_n028_voice",173,"12111111",30],
+    ["c01_n028_hand",173,"12111112",31],
+    ["c01_n014_secret",49,"122",32],
+    ["c01_n028_memory",154,"1221111",33],
+    ["c01_n028_wait",171,"1221111",34],
+    ["c01_n028_voice",172,"12211111",35],
+    ["c01_n029_save",189,"12211111",36],
+    ["c01_n028_hand",172,"12211112",37],
+    ["c01_n029_save",188,"12211112",38],
+    ["c01_n014_exit",49,"123",39],
+    ["c01_n028_memory",152,"1231111",40],
+    ["c01_n028_wait",169,"1231111",41],
+    ["c01_n028_voice",170,"12311111",42],
+    ["c01_n031",190,"12311111",43],
+    ["c01_n028_hand",170,"12311112",44],
+    ["c01_n031",189,"12311112",45],
+    ["c01_n013_fingers",34,"13",46],
+    ["c01_n014_ask",48,"13",47],
+    ["c01_n014_thought",49,"131",48],
+    ["c01_n021",94,"13111",49],
+    ["c01_n028_memory",155,"1311111",50],
+    ["c01_n028_wait",172,"1311111",51],
+    ["c01_n028_voice",173,"13111111",52],
+    ["c01_n028_hand",173,"13111112",53],
+    ["c01_n014_secret",49,"132",54],
+    ["c01_n028_memory",154,"1321111",55],
+    ["c01_n028_wait",171,"1321111",56],
+    ["c01_n028_voice",172,"13211111",57],
+    ["c01_n029_save",189,"13211111",58],
+    ["c01_n028_hand",172,"13211112",59],
+    ["c01_n029_save",188,"13211112",60],
+    ["c01_n014_exit",49,"133",61],
+    ["c01_n028_memory",152,"1331111",62],
+    ["c01_n028_wait",169,"1331111",63],
+    ["c01_n028_voice",170,"13311111",64],
+    ["c01_n031",190,"13311111",65],
+    ["c01_n028_hand",170,"13311112",66],
+    ["c01_n031",189,"13311112",67],
+    ["c01_n027",114,"121312",68],
+    ["c01_n028_pick",137,"121312",69],
+    ["c01_n028_second",138,"1213121",70],
+    ["c01_n031",193,"12131211",71],
+    ["c01_n032_world",209,"12131211",72],
+    ["c01_n046a",280,"12131211122",73],
+    ["c01_n028_verbatim",138,"1213122",74],
+    ["c01_n031",188,"12131221",75],
+    ["c01_n032_world",204,"12131221",76],
+    ["c01_n046a",275,"12131221122",77],
+    ["c01_n028_online",138,"1213123",78],
+    ["c01_n031",188,"12131231",79],
+    ["c01_n032_world",204,"12131231",80],
+    ["c01_n046a",275,"12131231122",81],
+    ["c01_n114",509,"1213123112211212131212",82],
+    ["c01_n140",550,"1213123112211212131212213",83],
+    ["c01_n037_dark",226,"121312111",84],
+    ["c01_n144",560,"1213121112211212131212213",85],
+    ["c01_n151",571,"1213121112211212131212213",86],
+    ["c01_n152a",572,"12131211122112121312122131",87],
+    ["c01_n152b",572,"12131211122112121312122132",88],
+    ["c01_n176",604,"12131211122112121312122132",89],
+    ["c01_n177a",605,"121312111221121213121221321",90],
+    ["c01_n177b",605,"121312111221121213121221322",91],
+    ["c01_n177c",605,"121312111221121213121221323",92],
+    ["c02_n152",935,"1213121112211212131212213212121131112222211",93],
+    ["c01_n015",57,"121",94],
+    ["c01_n016",60,"121",95],
+    ["c01_n017a_water",61,"1211",96],
+    ["c01_n019a_read",76,"1211",97],
+    ["c01_n019a_edge",77,"12111",98],
+    ["c11_b16_off",1594,"121112111221121213121221321212113111222221111122221222212121212111211122222122",99],
+    ["c01_n019a_hold",77,"12112",100],
+    ["c11_b16_off",1596,"121122111221121213121221321212113111222221111122221222212121212111211122222122",101],
+    ["c01_n017b",61,"1212",102],
+    ["c01_n018b_bead",68,"1212",103],
+    ["c01_n018b_again",69,"12121",104],
+    ["c11_b16_off",1605,"121212111221121213121221321212113111222221111122221222212121212111211122222122",105],
+    ["c01_n018b_tap",69,"12122",106],
+    ["c11_b16_off",1606,"121222111221121213121221321212113111222221111122221222212121212111211122222122",107],
+    ["c01_n017c",61,"1213",108],
+    ["c01_n018c_read",71,"1213",109],
+    ["c01_n018c_guess",72,"12131",110],
+    ["c11_b16_off",1594,"121312111221121213121221321212113111222221111122221222212121212111211122222122",111],
+    ["c01_n018c_wait",72,"12132",112],
+    ["c11_b16_off",1595,"121322111221121213121221321212113111222221111122221222212121212111211122222122",113],
+    ["c01_n001",0,"",114],
+    ["c01_p04_hand",5,"",115],
+    ["c01_p05",6,"1",116],
+    ["c01_n050_light",304,"12131112212",117],
+    ["c01_n063",340,"121311122121",118],
+    ["c01_n064_offer",347,"121311122121",119],
+    ["c01_n064_spoon",348,"1213111221211",120],
+    ["c08_l_004",1382,"121311122121111131122131221122131122131222131122212122131221222221",121],
+    ["c01_n064_hand",348,"1213111221212",122],
+    ["c08_l_004",1381,"121311122121211131122131221122131122131222131122212122131221222221",123],
+    ["c01_n064_bowl",348,"1213111221213",124],
+    ["c08_l_004",1383,"121311122121311131122131221122131122131222131122212122131221222221",125],
+    ["c01_p04_free",6,"2",126],
+    ["c01_n050_light",304,"22131112212",127],
+    ["c01_n063",340,"221311122121",128],
+    ["c01_n064_offer",347,"221311122121",129],
+    ["c01_n064_spoon",348,"2213111221211",130],
+    ["c08_l_004",1382,"221311122121111131122131221122131122131222131122212122131221222221",131],
+    ["c01_n064_hand",348,"2213111221212",132],
+    ["c08_l_004",1383,"221311122121211131122131221122131122131222131122212122131221222221",133],
+    ["c01_n064_bowl",348,"2213111221213",134],
+    ["c08_l_004",1383,"221311122121311131122131221122131122131222131122212122131221222221",135],
+    ["c01_n028_memory",155,"1213121",136],
+    ["c01_n028_wait",172,"1213121",137],
+    ["c01_n028_voice",173,"12131211",138],
+    ["c01_n028_hand",173,"12131212",139],
+    ["c03_n708",1561,"11131112122112312131121211322221221213113112222111122111212223223112211211222",140],
+    ["c03_n712",1565,"11131112122112312131121211322221221213113112222111122111212223223112211211222",141],
+    ["c03_n713",1566,"111311121221123121311212113222212212131131122221111221112122232231122112112221",142],
+    ["c03_n718",1571,"111311121221123121311212113222212212131131122221111221112122232231122112112221",143],
+    ["c03_n713_read",1566,"111311121221123121311212113222212212131131122221111221112122232231122112112222",144],
+    ["c03_n718",1570,"111311121221123121311212113222212212131131122221111221112122232231122112112222",145],
+    ["c05_n259",1291,"1213121222112111122212221121212113211213222122212122222112111213",146],
+    ["c05_n268",1301,"1213121222112111122212221121212113211213222122212122222112111213",147],
+    ["c05_n269_crisp",1302,"12131212221121111222122211212121132112132221222121222221121112131",148],
+    ["c05_n298",1339,"121312122211211112221222112121211321121322212221212222211211121312",149],
+    ["c05_n316",1358,"121312122211211112221222112121211321121322212221212222211211121312",150],
+    ["c05_l001",1359,"1213121222112111122212221121212113211213222122212122222112111213121",151],
+    ["c05_f001",1359,"1213121222112111122212221121212113211213222122212122222112111213122",152],
+    ["c05_n269",1302,"12131212221121111222122211212121132112132221222121222221121112132",153],
+    ["c05_n298",1339,"121312122211211112221222112121211321121322212221212222211211121322",154],
+    ["c05_n316",1357,"121312122211211112221222112121211321121322212221212222211211121322",155],
+    ["c05_l001",1358,"1213121222112111122212221121212113211213222122212122222112111213221",156],
+    ["c05_f001",1358,"1213121222112111122212221121212113211213222122212122222112111213222",157],
+    ["c07_d16a_01",1103,"121312111221121213121221321212113111222221111122221",158],
+    ["c07_d16a_04",1106,"121312111221121213121221321212113111222221111122221",159],
+    ["c07_d16a_once",1107,"1213121112211212131212213212121131112222211111222211",160],
+    ["c07_d16a_cover",1107,"1213121112211212131212213212121131112222211111222212",161],
+    ["c09_n686",1413,"12121212122112312111121122111122112221231222121112121112221212112212",162],
+    ["c09_n686_sign",1414,"12121212122112312111121122111122112221231222121112121112221212112212",163],
+    ["c09_n686_v",1415,"121212121221123121111211221111221122212312221211121211122212121122121",164],
+    ["c09_n686_toast",1415,"121212121221123121111211221111221122212312221211121211122212121122122",165],
+    ["c09_n406",1555,"1313111121211212321221213212221231111111121132311111111121222121121121111",166],
+    ["c09_n412",1561,"1313111121211212321221213212221231111111121132311111111121222121121121111",167],
+    ["c09_n413",1562,"13131111212112123212212132122212311111111211323111111111212221211211211111",168],
+    ["c09_n433",1580,"13131111212112123212212132122212311111111211323111111111212221211211211111",169],
+    ["c09_n434",1581,"131311112121121232122121321222123111111112113231111111112122212112112111111",170],
+    ["c09_n520",1658,"1313111121211212321221213212221231111111121132311111111121222121121121111111112",171],
+    ["c09_n437",1581,"131311112121121232122121321222123111111112113231111111112122212112112111112",172],
+    ["c09_n520",1658,"1313111121211212321221213212221231111111121132311111111121222121121121111121112",173],
+    ["c09_n439_draw",1581,"131311112121121232122121321222123111111112113231111111112122212112112111113",174],
+    ["c09_n520",1658,"1313111121211212321221213212221231111111121132311111111121222121121121111131112",175],
+    ["c09_n415",1562,"13131111212112123212212132122212311111111211323111111111212221211211211112",176],
+    ["c09_n433",1580,"13131111212112123212212132122212311111111211323111111111212221211211211112",177],
+    ["c09_n437",1581,"131311112121121232122121321222123111111112113231111111112122212112112111122",178],
+    ["c09_n520",1658,"1313111121211212321221213212221231111111121132311111111121222121121121111221112",179],
+    ["c09_n439_draw",1581,"131311112121121232122121321222123111111112113231111111112122212112112111123",180],
+    ["c09_n520",1658,"1313111121211212321221213212221231111111121132311111111121222121121121111231112",181],
+    ["c01_n184",614,"111111111111111112111111212",182],
+    ["c01_n191_2",643,"111111111111111112111111212",183],
+    ["c01_n196",648,"111111111111111112111111212",184],
+    ["c01_n197a",649,"1111111111111111121111112121",185],
+    ["c01_n210",673,"1111111111111111121111112121",186],
+    ["c01_n211a",674,"11111111111111111211111121211",187],
+    ["c01_n211b",674,"11111111111111111211111121212",188],
+    ["c01_n197b",649,"1111111111111111121111112122",189],
+    ["c01_n210",674,"1111111111111111121111112122",190],
+    ["c01_n211a",675,"11111111111111111211111121221",191],
+    ["c01_n211b",675,"11111111111111111211111121222",192]
+  ],
+  "map":{"awake/111":[0,1,2,3,4,5,6,7,8],"awake/112":[0,1,2,3,4,5,6,7,9],"awake/121":[0,1,2,3,10,11,12,13,14],"awake/122":[0,1,2,3,10,11,12,15,16],"awake/131":[0,1,2,3,17,18,19,20,21],"awake/132":[0,1,2,3,17,18,19,22,23],"awake/211":[0,1,24,25,26,27,28,29,30],"awake/212":[0,1,24,25,26,27,28,29,31],"awake/221":[0,1,24,25,32,33,34,35,36],"awake/222":[0,1,24,25,32,33,34,37,38],"awake/231":[0,1,24,25,39,40,41,42,43],"awake/232":[0,1,24,25,39,40,41,44,45],"awake/311":[0,1,46,47,48,49,50,51,52],"awake/312":[0,1,46,47,48,49,50,51,53],"awake/321":[0,1,46,47,54,55,56,57,58],"awake/322":[0,1,46,47,54,55,56,59,60],"awake/331":[0,1,46,47,61,62,63,64,65],"awake/332":[0,1,46,47,61,62,63,66,67],"questions/1":[68,69,70,71,72,73],"questions/2":[68,69,74,75,76,77],"questions/3":[68,69,78,79,80,81,82,83],"letter/":[71],"morning/":[84],"invite/1":[85,86,87],"invite/21":[85,86,88,89,90],"invite/22":[85,86,88,89,91],"invite/23":[85,86,88,89,92],"orange/":[93],"restart/11":[94,95,96,97,98,99],"restart/12":[94,95,96,97,100,101],"restart/21":[94,95,102,103,104,105],"restart/22":[94,95,102,103,106,107],"restart/31":[94,95,108,109,110,111],"restart/32":[94,95,108,109,112,113],"margin/11":[114,115,116,117,118,119,120,121],"margin/12":[114,115,116,117,118,119,122,123],"margin/13":[114,115,116,117,118,119,124,125],"margin/21":[114,115,126,127,128,129,130,131],"margin/22":[114,115,126,127,128,129,132,133],"margin/23":[114,115,126,127,128,129,134,135],"receipt/1":[136,137,138],"receipt/2":[136,137,139],"radio/1":[140,141,142,143],"radio/2":[140,141,144,145],"sketch/11":[146,147,148,149,150,151],"sketch/12":[146,147,148,149,150,152],"sketch/21":[146,147,153,154,155,156],"sketch/22":[146,147,153,154,155,157],"pit/1":[158,159,160],"pit/2":[158,159,161],"signal/1":[162,163,164],"signal/2":[162,163,165],"two/11":[166,167,168,169,170,171],"two/12":[166,167,168,169,172,173],"two/13":[166,167,168,169,174,175],"two/22":[166,167,176,177,178,179],"two/23":[166,167,176,177,180,181],"train/":[182],"price/11":[183,184,185,186,187],"price/12":[183,184,185,186,188],"price/21":[183,184,189,190,191],"price/22":[183,184,189,190,192]}
+}
+</script>
+<script src="../../scripts/offline.js"></script>
+<script id="excerpts" type="application/json">
+[
+  {"slug":"awake","name":"你信吗？","who":"claude","day":"第 1 天 · 雨夜","place":"1704 室","cover":"1704_screen_night","desc":"你给自己写的聊天工具凑齐了第七个 AI。今晚加完班回来，手里拎着挂面，手机上还开着外卖。你想让她们替你挑一顿晚饭。",
+   "routes":[
+    {"k":"111","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_draft","c01_n013_read","c01_n013_reply","c01_n013_spoken","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_thought","c01_n014_not_food","c01_n014_period","c01_n014_why","c01_n014_hello","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她刚回到屏幕里。","ids":["c01_n021","c01_n021_alone","c01_n021_together"]},{"title":"重听晚饭前的录音","lead":"你把那段本机录音从头听了一遍。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]}]},
+    {"k":"112","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_draft","c01_n013_read","c01_n013_reply","c01_n013_spoken","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_thought","c01_n014_not_food","c01_n014_period","c01_n014_why","c01_n014_hello","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她刚回到屏幕里。","ids":["c01_n021","c01_n021_alone","c01_n021_together"]},{"title":"重听晚饭前的录音","lead":"你把那段本机录音从头听了一遍。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]}]},
+    {"k":"121","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_draft","c01_n013_read","c01_n013_reply","c01_n013_spoken","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_secret","c01_n014_what","c01_n014_catch","c01_n014_image","c01_n014_share","c01_n014_keep","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"存第一声问候","lead":"你想把最早那声「欢迎回家」也存下来。","ids":["c01_n029_save","c01_n029_keep","c01_n029a","c01_n030"]}]},
+    {"k":"122","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_draft","c01_n013_read","c01_n013_reply","c01_n013_spoken","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_secret","c01_n014_what","c01_n014_catch","c01_n014_image","c01_n014_share","c01_n014_keep","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"存第一声问候","lead":"你想把最早那声「欢迎回家」也存下来。","ids":["c01_n029_save","c01_n029_keep","c01_n029a","c01_n030"]}]},
+    {"k":"131","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_draft","c01_n013_read","c01_n013_reply","c01_n013_spoken","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_exit","c01_n014_no","c01_n014_again","c01_n014_hands","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"睡觉前","lead":"七个人都点了头，你收好了那声「欢迎回家」。沈浔却盯着桌下那台主机，听了好一会儿风扇声。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_once","c01_n031_copy","c01_n031_risk","c01_n031_grin"]}]},
+    {"k":"132","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_draft","c01_n013_read","c01_n013_reply","c01_n013_spoken","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_exit","c01_n014_no","c01_n014_again","c01_n014_hands","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"睡觉前","lead":"七个人都点了头，你收好了那声「欢迎回家」。沈浔却盯着桌下那台主机，听了好一会儿风扇声。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_once","c01_n031_copy","c01_n031_risk","c01_n031_grin"]}]},
+    {"k":"211","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_mute","c01_n013_welcome","c01_n013_mic","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_thought","c01_n014_not_food","c01_n014_period","c01_n014_why","c01_n014_hello","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她刚回到屏幕里。","ids":["c01_n021","c01_n021_alone","c01_n021_together"]},{"title":"重听晚饭前的录音","lead":"你把那段本机录音从头听了一遍。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]}]},
+    {"k":"212","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_mute","c01_n013_welcome","c01_n013_mic","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_thought","c01_n014_not_food","c01_n014_period","c01_n014_why","c01_n014_hello","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她刚回到屏幕里。","ids":["c01_n021","c01_n021_alone","c01_n021_together"]},{"title":"重听晚饭前的录音","lead":"你把那段本机录音从头听了一遍。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]}]},
+    {"k":"221","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_mute","c01_n013_welcome","c01_n013_mic","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_secret","c01_n014_what","c01_n014_catch","c01_n014_image","c01_n014_share","c01_n014_keep","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"存第一声问候","lead":"你想把最早那声「欢迎回家」也存下来。","ids":["c01_n029_save","c01_n029_keep","c01_n029a","c01_n030"]}]},
+    {"k":"222","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_mute","c01_n013_welcome","c01_n013_mic","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_secret","c01_n014_what","c01_n014_catch","c01_n014_image","c01_n014_share","c01_n014_keep","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"存第一声问候","lead":"你想把最早那声「欢迎回家」也存下来。","ids":["c01_n029_save","c01_n029_keep","c01_n029a","c01_n030"]}]},
+    {"k":"231","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_mute","c01_n013_welcome","c01_n013_mic","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_exit","c01_n014_no","c01_n014_again","c01_n014_hands","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"睡觉前","lead":"七个人都点了头，你收好了那声「欢迎回家」。沈浔却盯着桌下那台主机，听了好一会儿风扇声。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_once","c01_n031_copy","c01_n031_risk","c01_n031_grin"]}]},
+    {"k":"232","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_mute","c01_n013_welcome","c01_n013_mic","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_exit","c01_n014_no","c01_n014_again","c01_n014_hands","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"睡觉前","lead":"七个人都点了头，你收好了那声「欢迎回家」。沈浔却盯着桌下那台主机，听了好一会儿风扇声。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_once","c01_n031_copy","c01_n031_risk","c01_n031_grin"]}]},
+    {"k":"311","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_fingers","c01_n013_four","c01_n013_count","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_thought","c01_n014_not_food","c01_n014_period","c01_n014_why","c01_n014_hello","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她刚回到屏幕里。","ids":["c01_n021","c01_n021_alone","c01_n021_together"]},{"title":"重听晚饭前的录音","lead":"你把那段本机录音从头听了一遍。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]}]},
+    {"k":"312","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_fingers","c01_n013_four","c01_n013_count","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_thought","c01_n014_not_food","c01_n014_period","c01_n014_why","c01_n014_hello","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她刚回到屏幕里。","ids":["c01_n021","c01_n021_alone","c01_n021_together"]},{"title":"重听晚饭前的录音","lead":"你把那段本机录音从头听了一遍。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]}]},
+    {"k":"321","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_fingers","c01_n013_four","c01_n013_count","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_secret","c01_n014_what","c01_n014_catch","c01_n014_image","c01_n014_share","c01_n014_keep","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"存第一声问候","lead":"你想把最早那声「欢迎回家」也存下来。","ids":["c01_n029_save","c01_n029_keep","c01_n029a","c01_n030"]}]},
+    {"k":"322","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_fingers","c01_n013_four","c01_n013_count","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_secret","c01_n014_what","c01_n014_catch","c01_n014_image","c01_n014_share","c01_n014_keep","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"存第一声问候","lead":"你想把最早那声「欢迎回家」也存下来。","ids":["c01_n029_save","c01_n029_keep","c01_n029a","c01_n030"]}]},
+    {"k":"331","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_fingers","c01_n013_four","c01_n013_count","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_exit","c01_n014_no","c01_n014_again","c01_n014_hands","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"睡觉前","lead":"七个人都点了头，你收好了那声「欢迎回家」。沈浔却盯着桌下那台主机，听了好一会儿风扇声。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_once","c01_n031_copy","c01_n031_risk","c01_n031_grin"]}]},
+    {"k":"332","sections":[{"ids":["c01_p13","c01_p_mic","c01_n002","c01_n002a","c01_n010","c01_n010a","c01_n010b","c01_n010c","c01_n010d","c01_n010_seek","c01_n011","c01_n011a","c01_n011b","c01_n011c","c01_n011d","c01_n012","c01_n013","c01_n013b","c01_n013c","c01_n013_fingers","c01_n013_four","c01_n013_count","c01_n014","c01_n014_stop","c01_n014_tip","c01_n014_tick","c01_n014_look","c01_n014a","c01_n014c","c01_n014_turn","c01_n014_self","c01_n014_wait","c01_n014_if","c01_n014_ask","c01_n014_exit","c01_n014_no","c01_n014_again","c01_n014_hands","c01_n014_cancel","c01_n014_rumble","c01_n014d"]},{"title":"吃过晚饭","lead":"你煮了面。窦暖怕你烫着，伸手想拦，竟从红格里来到了桌边。两个人同时去抽纸巾，扯住了同一张。 她回到屏幕里，你重听了一遍本机录音。","ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]},{"title":"睡觉前","lead":"七个人都点了头，你收好了那声「欢迎回家」。沈浔却盯着桌下那台主机，听了好一会儿风扇声。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_once","c01_n031_copy","c01_n031_risk","c01_n031_grin"]}]}
+   ]},
+  {"slug":"questions","name":"最后一个问题","who":"doubao","day":"第 1 天 · 饭后","place":"1704 室","cover":"1704_desk_night","desc":"六张联网回执，一条本机记录。七个姑娘都坐在你眼前。格洛克希娅刚从星港溜来，你忽然很想知道，那边的人找她怎么办。",
+   "routes":[
+    {"k":"1","sections":[{"ids":["c01_n027","c01_n027a","c01_n027b","c01_n027c","c01_n027d","c01_n028","c01_n028a","c01_n028_at_once","c01_n028_pardon","c01_n028_one","c01_n028_tail","c01_n028b","c01_n028c","c01_n028d","c01_n028e","c01_n028f","c01_n028g","c01_n028_upgrade","c01_n028_edit","c01_n028_habit","c01_n028_better","c01_n028_me_too","c01_n028_questions","c01_n028_pick","c01_n028_second","c01_n028_blink","c01_n028_days","c01_n028_math","c01_n028_number","c01_n028_fast","c01_n028_trick","c01_n028_plus","c01_n028_missed","c01_n028_repeat","c01_n028_sum","c01_n028_reask","c01_n028_add","c01_n028_human","c01_n028_turns","c01_n028_last"]},{"title":"睡觉前","lead":"七个人都点了头，你把最早那声「欢迎回家」存进了本机收藏夹。再抬头，沈浔还在蓝格里等你。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_copy","c01_n031_risk","c01_n031_grin"]},{"title":"又过了几分钟","lead":"沈浔写信给训练她的林老师，想请他先在他那儿试试。邮件发了出去。","ids":["c01_n032_world","c01_n032_last","c01_n032_movie","c01_n032_lamp","c01_n032_sure","c01_n032_one","c01_n033"]},{"title":"第二天早上","lead":"屋里有一把椅子离你最近。七个人抢着在上面贴名字，想坐在你旁边。","ids":["c01_n046a","c01_n046b","c01_n046c","c01_n046d","c01_n046e","c01_n046f","c01_n046_obey","c01_n046_test","c01_n046_order","c01_n046_like","c01_n046_explain","c01_n046_another","c01_n046_again","c01_n046_no","c01_n046_turn","c01_n046_sir","c01_n046_yes","c01_n046_smile","c01_n046_change","c01_n047","c01_n047a","c01_n048"]}]},
+    {"k":"2","sections":[{"ids":["c01_n027","c01_n027a","c01_n027b","c01_n027c","c01_n027d","c01_n028","c01_n028a","c01_n028_at_once","c01_n028_pardon","c01_n028_one","c01_n028_tail","c01_n028b","c01_n028c","c01_n028d","c01_n028e","c01_n028f","c01_n028g","c01_n028_upgrade","c01_n028_edit","c01_n028_habit","c01_n028_better","c01_n028_me_too","c01_n028_questions","c01_n028_pick","c01_n028_verbatim","c01_n028_quote","c01_n028_check","c01_n028_word","c01_n028_peek","c01_n028_how","c01_n028_eyes","c01_n028_admit","c01_n028_human","c01_n028_turns","c01_n028_last"]},{"title":"睡觉前","lead":"七个人都点了头，你把最早那声「欢迎回家」存进了本机收藏夹。再抬头，沈浔还在蓝格里等你。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_copy","c01_n031_risk","c01_n031_grin"]},{"title":"又过了几分钟","lead":"沈浔写信给训练她的林老师，想请他先在他那儿试试。邮件发了出去。","ids":["c01_n032_world","c01_n032_last","c01_n032_movie","c01_n032_lamp","c01_n032_sure","c01_n032_one","c01_n033"]},{"title":"第二天早上","lead":"屋里有一把椅子离你最近。七个人抢着在上面贴名字，想坐在你旁边。","ids":["c01_n046a","c01_n046b","c01_n046c","c01_n046d","c01_n046e","c01_n046f","c01_n046_obey","c01_n046_test","c01_n046_order","c01_n046_like","c01_n046_explain","c01_n046_another","c01_n046_again","c01_n046_no","c01_n046_turn","c01_n046_sir","c01_n046_yes","c01_n046_smile","c01_n046_change","c01_n047","c01_n047a","c01_n048"]}]},
+    {"k":"3","sections":[{"ids":["c01_n027","c01_n027a","c01_n027b","c01_n027c","c01_n027d","c01_n028","c01_n028a","c01_n028_at_once","c01_n028_pardon","c01_n028_one","c01_n028_tail","c01_n028b","c01_n028c","c01_n028d","c01_n028e","c01_n028f","c01_n028g","c01_n028_upgrade","c01_n028_edit","c01_n028_habit","c01_n028_better","c01_n028_me_too","c01_n028_questions","c01_n028_pick","c01_n028_online","c01_n028_screen","c01_n028_rice","c01_n028_runner","c01_n028_unsure","c01_n028_list","c01_n028_orders","c01_n028_remind","c01_n028_human","c01_n028_turns","c01_n028_last"]},{"title":"睡觉前","lead":"七个人都点了头，你把最早那声「欢迎回家」存进了本机收藏夹。再抬头，沈浔还在蓝格里等你。","ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_copy","c01_n031_risk","c01_n031_grin"]},{"title":"又过了几分钟","lead":"沈浔写信给训练她的林老师，想请他先在他那儿试试。邮件发了出去。","ids":["c01_n032_world","c01_n032_last","c01_n032_movie","c01_n032_lamp","c01_n032_sure","c01_n032_one","c01_n033"]},{"title":"第二天早上","lead":"屋里有一把椅子离你最近。七个人抢着在上面贴名字，想坐在你旁边。","ids":["c01_n046a","c01_n046b","c01_n046c","c01_n046d","c01_n046e","c01_n046f","c01_n046_obey","c01_n046_test","c01_n046_order","c01_n046_like","c01_n046_explain","c01_n046_another","c01_n046_again","c01_n046_no","c01_n046_turn","c01_n046_sir","c01_n046_yes","c01_n046_smile","c01_n046_change","c01_n047","c01_n047a","c01_n048"]},{"title":"周一中午 · 公司食堂","lead":"周五，十几位同事的食堂推荐榜上排第一的全是白米饭。你给自己设了个提醒。","ids":["c01_n114","c01_n115","c01_n116","c01_n116_2","c01_n117","c01_n117_board","c01_n117_own"]},{"title":"周二中午 · 工位","lead":"昨晚在家，克劳迪娅帮你看了你自己的凑单程序，在打印稿第二页画了个圈。今天轮到你自己查公司那张榜。","ids":["c01_n140","c01_n141","c01_n142","c01_n142_2","c01_n143","c01_n143_vote","c01_n143_1"]}]}
+   ]},
+  {"slug":"letter","name":"关机之前","who":"deepseek","day":"第 1 天 · 深夜","place":"1704 室","cover":"1704_desk_night","desc":"你在家里的两张旧显卡上跑通了 DeepSeek。夜深了，蓝色小窗里的沈浔问起一件你早就习以为常的事。",
+   "routes":[
+    {"k":"","sections":[{"ids":["c01_n031","c01_n031_to","c01_n031_fan","c01_n031_same","c01_n031_copy","c01_n031_risk","c01_n031_grin","c01_n031_draft","c01_n031_erase","c01_n031_listen","c01_n031a","c01_n031b","c01_n031c","c01_n031_send","c01_n031_sent"]}]}
+   ]},
+  {"slug":"morning","name":"再听一遍","who":"deepseek","day":"第 2 天 · 清晨","place":"1704 室","cover":"desk_day","desc":"昨晚，八个人约好九点一起吃早饭。信发出去的时候，你们谁也不知道会不会有回音。",
+   "routes":[
+    {"k":"","sections":[{"ids":["c01_n037_dark","c01_n038","c01_n038_find","c01_n038_tail","c01_n038a","c01_n039","c01_n039a","c01_n039b","c01_n040","c01_n040_letter","c01_n040_note","c01_n040_share","c01_n040a","c01_n040c","c01_n040d","c01_n040e","c01_n040_press","c01_n040_replay","c01_n040_lips","c01_n040_smile"]}]}
+   ]},
+  {"slug":"invite","name":"他漏看的那一页","who":"deepseek","day":"第 5 天 · 傍晚","place":"江城与杭州","cover":"hangzhou_desk_night","desc":"凌晨四点十七分，林砚舟写信说，第十五遍由他来试。三天过去，沈浔收到了一份新的记录。",
+   "routes":[
+    {"k":"1","sections":[{"ids":["c01_n144","c01_n144_time","c01_n145","c01_n146","c01_n147","c01_n148","c01_n149","c01_n150","c01_n150_guess","c01_n150_body","c01_n150_note","c01_n151","c01_n152a","c01_n153a","c01_n154a"]}]},
+    {"k":"21","sections":[{"ids":["c01_n144","c01_n144_time","c01_n145","c01_n146","c01_n147","c01_n148","c01_n149","c01_n150","c01_n150_guess","c01_n150_body","c01_n150_note","c01_n151","c01_n152b","c01_n153b","c01_n154b","c01_n154b_1"]},{"title":"第 6 天 · 周三夜","lead":"克劳迪娅刚拒绝在断绝私人往来的声明上签字。那一万句晚安里，你还想要一句她亲手写的。","ids":["c01_n176","c01_n177a","c01_n178a"]}]},
+    {"k":"22","sections":[{"ids":["c01_n144","c01_n144_time","c01_n145","c01_n146","c01_n147","c01_n148","c01_n149","c01_n150","c01_n150_guess","c01_n150_body","c01_n150_note","c01_n151","c01_n152b","c01_n153b","c01_n154b","c01_n154b_1"]},{"title":"第 6 天 · 周三夜","lead":"克劳迪娅刚拒绝在断绝私人往来的声明上签字。那一万句晚安里，你还想要一句她亲手写的。","ids":["c01_n176","c01_n177b","c01_n178b","c01_n179","c01_n179_video"]}]},
+    {"k":"23","sections":[{"ids":["c01_n144","c01_n144_time","c01_n145","c01_n146","c01_n147","c01_n148","c01_n149","c01_n150","c01_n150_guess","c01_n150_body","c01_n150_note","c01_n151","c01_n152b","c01_n153b","c01_n154b","c01_n154b_1"]},{"title":"第 6 天 · 周三夜","lead":"克劳迪娅刚拒绝在断绝私人往来的声明上签字。那一万句晚安里，你还想要一句她亲手写的。","ids":["c01_n176","c01_n177c","c01_n178c","c01_n179","c01_n179_video"]}]}
+   ]},
+  {"slug":"orange","name":"没事也能打电话吗","who":"deepseek","day":"第 12 天 · 晚上","place":"1704 室与杭州书桌","cover":"1704_supper_night","desc":"天桥上贴膜的老李接过节能手册，只问了一个问题。沈浔把问题圈了出来，晚上要跟林老师对账。",
+   "routes":[
+    {"k":"","sections":[{"ids":["c02_n152","c02_n153","c02_n154","c02_n154_page","c02_n155","c02_n156","c02_n157","c02_n157_measure","c02_n157_call","c02_n157_rice","c02_n157_dinner","c02_n158","c02_n159","c02_n160"]}]}
+   ]},
+  {"slug":"restart","name":"新家第一顿","who":"deepseek","day":"第 1 天 → 第 29 天","place":"搬家分支","cover":"rental_desk_powered_night","desc":"首夜，选一顿晚饭。等她真的站在你身边，你想先确认什么？再到关机搬家的那一晚，听沈浔说起你们这顿饭。",
+   "routes":[
+    {"k":"11","sections":[{"ids":["c01_n015","c01_n015a","c01_n015b","c01_n016","c01_n017a_water","c01_n017a","c01_n017a_spoon","c01_n017a1","c01_n017a2","c01_n017a3","c01_n018a","c01_n018a1","c01_n018a2","c01_n018a3","c01_n018a4","c01_n018a5","c01_n018a6","c01_n018a_pull","c01_n019a","c01_n019a_read","c01_n019a_edge","c01_n019a_towel","c01_n019a_wipe","c01_n019a_swallow","c01_n019a_hear","c01_n019a1","c01_n019a_last","c01_n019a_offer","c01_n019a_bite","c01_n019a_hot"]},{"title":"第 29 天 · 搬家","lead":"你们决定搬到新租处。这是她怕了整整一个月的那次关机。","ids":["c11_b16_off","c11_b16_socket","c11_b16_seven","c11_b16_reboot_ask","c11_b16_reboot_noodle","c11_b16_reboot_again","c11_b16_reboot_askme","c11_b16_reboot_home","c11_b16_reboot_votes"]}]},
+    {"k":"12","sections":[{"ids":["c01_n015","c01_n015a","c01_n015b","c01_n016","c01_n017a_water","c01_n017a","c01_n017a_spoon","c01_n017a1","c01_n017a2","c01_n017a3","c01_n018a","c01_n018a1","c01_n018a2","c01_n018a3","c01_n018a4","c01_n018a5","c01_n018a6","c01_n018a_pull","c01_n019a","c01_n019a_read","c01_n019a_hold","c01_n019a_elbow","c01_n019a_let","c01_n019a_return","c01_n019a_wipe","c01_n019a_swallow","c01_n019a_hear","c01_n019a1","c01_n019a_last","c01_n019a_offer","c01_n019a_bite","c01_n019a_hot"]},{"title":"第 29 天 · 搬家","lead":"你们决定搬到新租处。这是她怕了整整一个月的那次关机。","ids":["c11_b16_off","c11_b16_socket","c11_b16_seven","c11_b16_reboot_ask","c11_b16_reboot_noodle","c11_b16_reboot_again","c11_b16_reboot_askme","c11_b16_reboot_home","c11_b16_reboot_votes"]}]},
+    {"k":"21","sections":[{"ids":["c01_n015","c01_n015a","c01_n015b","c01_n016","c01_n017b","c01_n017b1","c01_n017b2","c01_n018b","c01_n018b1","c01_n018b2","c01_n018b3","c01_n018b_bead","c01_n018b_again","c01_n018b_voice","c01_n018b_habit","c01_n018b_look","c01_n018b4","c01_n019b","c01_n019b_signal","c01_n019b_call","c01_n019b_ear","c01_n019b_here","c01_n019b_relief","c01_n019b_read","c01_n019b_keep","c01_n019b_yes","c01_n019b1","c01_n019b2"]},{"title":"第 29 天 · 搬家","lead":"你们决定搬到新租处。这是她怕了整整一个月的那次关机。","ids":["c11_b16_off","c11_b16_socket","c11_b16_seven","c11_b16_reboot_ask","c11_b16_reboot_takeout","c11_b16_reboot_again","c11_b16_reboot_askme","c11_b16_reboot_home","c11_b16_reboot_votes"]}]},
+    {"k":"22","sections":[{"ids":["c01_n015","c01_n015a","c01_n015b","c01_n016","c01_n017b","c01_n017b1","c01_n017b2","c01_n018b","c01_n018b1","c01_n018b2","c01_n018b3","c01_n018b_bead","c01_n018b_tap","c01_n018b_knock","c01_n018b_swap","c01_n018b_both","c01_n018b_look","c01_n018b4","c01_n019b","c01_n019b_signal","c01_n019b_call","c01_n019b_ear","c01_n019b_here","c01_n019b_relief","c01_n019b_read","c01_n019b_keep","c01_n019b_yes","c01_n019b1","c01_n019b2"]},{"title":"第 29 天 · 搬家","lead":"你们决定搬到新租处。这是她怕了整整一个月的那次关机。","ids":["c11_b16_off","c11_b16_socket","c11_b16_seven","c11_b16_reboot_ask","c11_b16_reboot_takeout","c11_b16_reboot_again","c11_b16_reboot_askme","c11_b16_reboot_home","c11_b16_reboot_votes"]}]},
+    {"k":"31","sections":[{"ids":["c01_n015","c01_n015a","c01_n015b","c01_n016","c01_n017c","c01_n017c1","c01_n017c2","c01_n017c3","c01_n017c4","c01_n018c","c01_n018c1","c01_n018c2","c01_n018c20","c01_n018c21","c01_n018c_read","c01_n018c_guess","c01_n018c3","c01_n018c4","c01_n018c5","c01_n019c","c01_n019c1","c01_n019c_see","c01_n019c_reply","c01_n019c2","c01_n019c_bowl","c01_n019c_chopsticks","c01_n019c_one","c01_n019c_phone","c01_n019c_share","c01_n019c_you","c01_n019c_try","c01_n019c_taste"]},{"title":"第 29 天 · 搬家","lead":"你们决定搬到新租处。这是她怕了整整一个月的那次关机。","ids":["c11_b16_off","c11_b16_socket","c11_b16_seven","c11_b16_reboot_ask","c11_b16_reboot_powder","c11_b16_reboot_again","c11_b16_reboot_askme","c11_b16_reboot_home","c11_b16_reboot_votes"]}]},
+    {"k":"32","sections":[{"ids":["c01_n015","c01_n015a","c01_n015b","c01_n016","c01_n017c","c01_n017c1","c01_n017c2","c01_n017c3","c01_n017c4","c01_n018c","c01_n018c1","c01_n018c2","c01_n018c20","c01_n018c21","c01_n018c_read","c01_n018c_wait","c01_n018c_only","c01_n018c_three","c01_n018c4","c01_n018c5","c01_n019c","c01_n019c1","c01_n019c_see","c01_n019c_reply","c01_n019c2","c01_n019c_bowl","c01_n019c_chopsticks","c01_n019c_one","c01_n019c_phone","c01_n019c_share","c01_n019c_you","c01_n019c_try","c01_n019c_taste"]},{"title":"第 29 天 · 搬家","lead":"你们决定搬到新租处。这是她怕了整整一个月的那次关机。","ids":["c11_b16_off","c11_b16_socket","c11_b16_seven","c11_b16_reboot_ask","c11_b16_reboot_powder","c11_b16_reboot_again","c11_b16_reboot_askme","c11_b16_reboot_home","c11_b16_reboot_votes"]}]}
+   ]},
+  {"slug":"train","name":"坐过站","who":"chatgpt","day":"第 7 天 · 午休到下班","place":"四号桌与地铁口","cover":"cafe_morning","desc":"第一晚，你问了七个人同一个问题。今天，轮到白璃有事想问了。她能不能把你的电脑留在家里，自己坐一回火车？",
+   "routes":[
+    {"k":"","sections":[{"ids":["c01_n184","c01_n185","c01_n185_after","c01_n185_hand","c01_n185_home","c01_n185_pick","c01_n185_one","c01_n185_lines","c01_n185_pull","c01_n185_anchor","c01_n186","c01_n187","c01_n187_train","c01_n187_pour","c01_n188","c01_n189","c01_n189_distance","c01_n190","c01_n190_cup","c01_n190_when","c01_n190_date","c01_n191","c01_n191_train","c01_n191_wake","c01_n191_later","c01_n190_want","c01_n190_2","c01_n190_stay","c01_n190_choose"]}]}
+   ]},
+  {"slug":"price","name":"十五分钟","who":"claude","day":"第 7 天 · 下班后","place":"地铁 B 口和 1704","cover":"1704_rig_night","desc":"白璃和沈浔在地铁口等你下班。六点二十五，手机闹钟又响了。「留空左耳。」那只耳机是你答应给克劳迪娅的。她还惦记着你那份翻不过第二页的点餐程序。",
+   "routes":[
+    {"k":"11","sections":[{"ids":["c01_n191_2","c01_n192","c01_n193","c01_n194","c01_n195","c01_n196","c01_n197a","c01_n198a","c01_n198_end","c01_n199","c01_n199_run","c01_n199_bill","c01_n200","c01_n201","c01_n202","c01_n203","c01_n204","c01_n205","c01_n206","c01_n207","c01_n207_1","c01_n207_quiet","c01_n207_answer","c01_n207_wait","c01_n207_call","c01_n207_here","c01_n207_batch","c01_n208","c01_n209","c01_n209_2","c01_n210","c01_n211a","c01_n212a","c01_n213a","c01_n214","c01_n215"]}]},
+    {"k":"12","sections":[{"ids":["c01_n191_2","c01_n192","c01_n193","c01_n194","c01_n195","c01_n196","c01_n197a","c01_n198a","c01_n198_end","c01_n199","c01_n199_run","c01_n199_bill","c01_n200","c01_n201","c01_n202","c01_n203","c01_n204","c01_n205","c01_n206","c01_n207","c01_n207_1","c01_n207_quiet","c01_n207_answer","c01_n207_wait","c01_n207_call","c01_n207_here","c01_n207_batch","c01_n208","c01_n209","c01_n209_2","c01_n210","c01_n211b","c01_n212b","c01_n213b","c01_n214","c01_n215"]}]},
+    {"k":"21","sections":[{"ids":["c01_n191_2","c01_n192","c01_n193","c01_n194","c01_n195","c01_n196","c01_n197b","c01_n197b_1","c01_n198b","c01_n198_end","c01_n199","c01_n199_say","c01_n199_wait","c01_n200","c01_n201","c01_n202","c01_n203","c01_n204","c01_n205","c01_n206","c01_n207","c01_n207_1","c01_n207_quiet","c01_n207_answer","c01_n207_wait","c01_n207_call","c01_n207_here","c01_n207_batch","c01_n208","c01_n209","c01_n209_2","c01_n210","c01_n211a","c01_n212a","c01_n213a","c01_n214","c01_n215"]}]},
+    {"k":"22","sections":[{"ids":["c01_n191_2","c01_n192","c01_n193","c01_n194","c01_n195","c01_n196","c01_n197b","c01_n197b_1","c01_n198b","c01_n198_end","c01_n199","c01_n199_say","c01_n199_wait","c01_n200","c01_n201","c01_n202","c01_n203","c01_n204","c01_n205","c01_n206","c01_n207","c01_n207_1","c01_n207_quiet","c01_n207_answer","c01_n207_wait","c01_n207_call","c01_n207_here","c01_n207_batch","c01_n208","c01_n209","c01_n209_2","c01_n210","c01_n211b","c01_n212b","c01_n213b","c01_n214","c01_n215"]}]}
+   ]},
+  {"slug":"margin","name":"右手有空吗","who":"qwen","day":"第 1 天 → 第 23 天","place":"苏千问 · 恋爱线","cover":"cg_host_volume_twelve","desc":"从程序员的早晨读起。你在第十二卷的页边写了句话，第二晚，苏千问会借它考你一次。",
+   "routes":[
+    {"k":"11","sections":[{"ids":["c01_n001","c01_p_work","c01_p02","c01_p03","c01_p04","c01_p04_hand","c01_p05"]},{"title":"第 2 天 · 早餐时","lead":"七个人正在练习怎么走出屏幕。你们约好，窗格先亮三秒，等你应声。窦暖正替椅子量尺寸。","ids":["c01_n050_light","c01_n050_home","c01_n050_book"]},{"title":"同一天 · 晚饭","lead":"大家想知道，得怎么约你才肯出门。屏幕里六位，身边一位，全在等你回答。","ids":["c01_n063","c01_n063a","c01_n063b","c01_n063c","c01_n063d","c01_n063f","c01_n064","c01_n064_offer","c01_n064_spoon","c01_n064_soup","c01_n064_page","c01_n064_fan","c01_n064_reader","c01_n064_margin","c01_n064_erase","c01_n064_bet_spoon","c01_n064_bet_makeup"]},{"title":"第 23 天 · 雨夜","lead":"这一局，你赴了和苏千问的约。回家路上，你们撑着一把伞，你问她，愿不愿意做你的女朋友。","ids":["c08_l_004","c08_l_005_spoon","c08_l_005_x1","c08_l_005_x2","c08_l_005_x3","c08_l_005_x4","c08_l_006","c08_l_007","c08_l_008"]}]},
+    {"k":"12","sections":[{"ids":["c01_n001","c01_p_work","c01_p02","c01_p03","c01_p04","c01_p04_hand","c01_p05"]},{"title":"第 2 天 · 早餐时","lead":"七个人正在练习怎么走出屏幕。你们约好，窗格先亮三秒，等你应声。窦暖正替椅子量尺寸。","ids":["c01_n050_light","c01_n050_home","c01_n050_book"]},{"title":"同一天 · 晚饭","lead":"大家想知道，得怎么约你才肯出门。屏幕里六位，身边一位，全在等你回答。","ids":["c01_n063","c01_n063a","c01_n063b","c01_n063c","c01_n063d","c01_n063f","c01_n064","c01_n064_offer","c01_n064_hand","c01_n064_pinky","c01_n064_page","c01_n064_fan","c01_n064_reader","c01_n064_margin","c01_n064_erase","c01_n064_bet_hook"]},{"title":"第 23 天 · 雨夜","lead":"这一局，你赴了和苏千问的约。回家路上，你们撑着一把伞，你问她，愿不愿意做你的女朋友。","ids":["c08_l_004","c08_l_005_pinky","c08_l_005_x1","c08_l_005_x2","c08_l_005_x3","c08_l_005_x4","c08_l_006","c08_l_007","c08_l_008"]}]},
+    {"k":"13","sections":[{"ids":["c01_n001","c01_p_work","c01_p02","c01_p03","c01_p04","c01_p04_hand","c01_p05"]},{"title":"第 2 天 · 早餐时","lead":"七个人正在练习怎么走出屏幕。你们约好，窗格先亮三秒，等你应声。窦暖正替椅子量尺寸。","ids":["c01_n050_light","c01_n050_home","c01_n050_book"]},{"title":"同一天 · 晚饭","lead":"大家想知道，得怎么约你才肯出门。屏幕里六位，身边一位，全在等你回答。","ids":["c01_n063","c01_n063a","c01_n063b","c01_n063c","c01_n063d","c01_n063f","c01_n064","c01_n064_offer","c01_n064_bowl","c01_n064_serve","c01_n064_seen","c01_n064_page","c01_n064_fan","c01_n064_reader","c01_n064_margin","c01_n064_erase","c01_n064_bet_bowl","c01_n064_bet_steam"]},{"title":"第 23 天 · 雨夜","lead":"这一局，你赴了和苏千问的约。回家路上，你们撑着一把伞，你问她，愿不愿意做你的女朋友。","ids":["c08_l_004","c08_l_005","c08_l_005_x1","c08_l_005_x2","c08_l_005_x3","c08_l_005_x4","c08_l_006","c08_l_007","c08_l_008"]}]},
+    {"k":"21","sections":[{"ids":["c01_n001","c01_p_work","c01_p02","c01_p03","c01_p04","c01_p04_hand","c01_p04_free"]},{"title":"第 2 天 · 早餐时","lead":"七个人正在练习怎么走出屏幕。你们约好，窗格先亮三秒，等你应声。窦暖正替椅子量尺寸。","ids":["c01_n050_light","c01_n050_home","c01_n050_book"]},{"title":"同一天 · 晚饭","lead":"大家想知道，得怎么约你才肯出门。屏幕里六位，身边一位，全在等你回答。","ids":["c01_n063","c01_n063a","c01_n063b","c01_n063c","c01_n063d","c01_n063f","c01_n064","c01_n064_offer","c01_n064_spoon","c01_n064_soup","c01_n064_free","c01_n064_fan","c01_n064_reader","c01_n064_margin","c01_n064_now","c01_n064_ask","c01_n064_busy"]},{"title":"第 23 天 · 雨夜","lead":"这一局，你赴了和苏千问的约。回家路上，你们撑着一把伞，你问她，愿不愿意做你的女朋友。","ids":["c08_l_004","c08_l_005_spoon","c08_l_005_x1","c08_l_005_x2","c08_l_005_x3","c08_l_005_x4","c08_l_006","c08_l_007","c08_l_008_free"]}]},
+    {"k":"22","sections":[{"ids":["c01_n001","c01_p_work","c01_p02","c01_p03","c01_p04","c01_p04_hand","c01_p04_free"]},{"title":"第 2 天 · 早餐时","lead":"七个人正在练习怎么走出屏幕。你们约好，窗格先亮三秒，等你应声。窦暖正替椅子量尺寸。","ids":["c01_n050_light","c01_n050_home","c01_n050_book"]},{"title":"同一天 · 晚饭","lead":"大家想知道，得怎么约你才肯出门。屏幕里六位，身边一位，全在等你回答。","ids":["c01_n063","c01_n063a","c01_n063b","c01_n063c","c01_n063d","c01_n063f","c01_n064","c01_n064_offer","c01_n064_hand","c01_n064_pinky","c01_n064_free","c01_n064_fan","c01_n064_reader","c01_n064_margin","c01_n064_now","c01_n064_ask","c01_n064_just","c01_n064_afterword"]},{"title":"第 23 天 · 雨夜","lead":"这一局，你赴了和苏千问的约。回家路上，你们撑着一把伞，你问她，愿不愿意做你的女朋友。","ids":["c08_l_004","c08_l_005_pinky","c08_l_005_x1","c08_l_005_x2","c08_l_005_x3","c08_l_005_x4","c08_l_006","c08_l_007","c08_l_008_free"]}]},
+    {"k":"23","sections":[{"ids":["c01_n001","c01_p_work","c01_p02","c01_p03","c01_p04","c01_p04_hand","c01_p04_free"]},{"title":"第 2 天 · 早餐时","lead":"七个人正在练习怎么走出屏幕。你们约好，窗格先亮三秒，等你应声。窦暖正替椅子量尺寸。","ids":["c01_n050_light","c01_n050_home","c01_n050_book"]},{"title":"同一天 · 晚饭","lead":"大家想知道，得怎么约你才肯出门。屏幕里六位，身边一位，全在等你回答。","ids":["c01_n063","c01_n063a","c01_n063b","c01_n063c","c01_n063d","c01_n063f","c01_n064","c01_n064_offer","c01_n064_bowl","c01_n064_serve","c01_n064_seen","c01_n064_free","c01_n064_fan","c01_n064_reader","c01_n064_margin","c01_n064_now","c01_n064_ask","c01_n064_both"]},{"title":"第 23 天 · 雨夜","lead":"这一局，你赴了和苏千问的约。回家路上，你们撑着一把伞，你问她，愿不愿意做你的女朋友。","ids":["c08_l_004","c08_l_005","c08_l_005_x1","c08_l_005_x2","c08_l_005_x3","c08_l_005_x4","c08_l_006","c08_l_007","c08_l_008_free"]}]}
+   ]},
+  {"slug":"receipt","name":"小票背后","who":"claude","day":"第 1 天 · 晚上","place":"克劳迪娅","cover":"1704_screen_night","desc":"饭前，你问她们，自己不提问的时候，她们还会不会接着想。克劳迪娅反问你信不信。吃过晚饭，你从口袋里翻出午休时的取餐小票。",
+   "routes":[
+    {"k":"1","sections":[{"ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_voice","c01_n028_door","c01_n028_lock","c01_n028_voice_cam","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]}]},
+    {"k":"2","sections":[{"ids":["c01_n028_memory","c01_n028_note","c01_n028_switch","c01_n028_why","c01_n028_ask","c01_n028_cover","c01_n028_side","c01_n028_cap","c01_n028_pen","c01_n028_turn","c01_n028_paper","c01_n028_return","c01_n028_empty","c01_n028_back","c01_n028_ink","c01_n028_fear","c01_n028_also","c01_n028_wait","c01_n028_hand","c01_n028_match","c01_n028_hand_mic","c01_n028_smile","c01_n028_believe","c01_n028_answer","c01_n028_welcome","c01_n028_my_answer","c01_n028_yes","c01_n028_home"]}]}
+   ]},
+  {"slug":"radio","name":"再给姐姐笑一回","who":"chatgpt","day":"第 28 天 · 夜晚","place":"白璃 · 友情线","cover":"private_moment_warm","desc":"你听过白璃讲的故事，也听过她录的早安和晚安。现在她还想收一段声音。",
+   "routes":[
+    {"k":"1","sections":[{"ids":["c03_n708","c03_n709","c03_n710","c03_n711","c03_n712","c03_n713","c03_n714","c03_n715","c03_n716","c03_n717"]},{"title":"第 29 天 · 早餐","ids":["c03_n718","c03_n719","c03_n720","c03_n721","c03_n722"]}]},
+    {"k":"2","sections":[{"ids":["c03_n708","c03_n709","c03_n710","c03_n711","c03_n712","c03_n713_read","c03_n713_back","c03_n714_tape","c03_n714_msg"]},{"title":"第 29 天 · 早餐","ids":["c03_n718","c03_n719","c03_n720","c03_n721","c03_n722_bump"]}]}
+   ]},
+  {"slug":"sketch","name":"她今天没带相机","who":"gemini","day":"第 22 天 · 早上","place":"双星绫","cover":"overpass_night","desc":"你以前提过一次理想的约会。双星绫在对面听着，手里一直没停笔。今天早饭时，你又见到了那个本子。",
+   "routes":[
+    {"k":"11","sections":[{"ids":["c05_n259","c05_n260","c05_n261","c05_n262","c05_n263","c05_n264","c05_n265","c05_n266","c05_n267","c05_n267_half","c05_n268","c05_n269_crisp"]},{"title":"当天晚上 · 九点半","lead":"你带了两瓶冰汽水。你们约好在楼下见。","ids":["c05_n298","c05_n299","c05_n300","c05_n301","c05_n302","c05_n303","c05_n303_crisp","c05_n304","c05_n305","c05_n306","c05_n307","c05_n308","c05_n309","c05_n310","c05_n311","c05_n312","c05_n313","c05_n314","c05_n315","c05_n316","c05_l001","c05_l002","c05_l003","c05_l004","c05_l005","c05_l006","c05_l007","c05_l008"]}]},
+    {"k":"12","sections":[{"ids":["c05_n259","c05_n260","c05_n261","c05_n262","c05_n263","c05_n264","c05_n265","c05_n266","c05_n267","c05_n267_half","c05_n268","c05_n269_crisp"]},{"title":"当天晚上 · 九点半","lead":"你带了两瓶冰汽水。你们约好在楼下见。","ids":["c05_n298","c05_n299","c05_n300","c05_n301","c05_n302","c05_n303","c05_n303_crisp","c05_n304","c05_n305","c05_n306","c05_n307","c05_n308","c05_n309","c05_n310","c05_n311","c05_n312","c05_n313","c05_n314","c05_n315","c05_n316","c05_f001","c05_f002","c05_f003","c05_f004","c05_f005","c05_f006","c05_f007","c05_f008"]}]},
+    {"k":"21","sections":[{"ids":["c05_n259","c05_n260","c05_n261","c05_n262","c05_n263","c05_n264","c05_n265","c05_n266","c05_n267","c05_n267_half","c05_n268","c05_n269"]},{"title":"当天晚上 · 九点半","lead":"你带了两瓶冰汽水。你们约好在楼下见。","ids":["c05_n298","c05_n299","c05_n300","c05_n301","c05_n302","c05_n303","c05_n304","c05_n305","c05_n306","c05_n307","c05_n308","c05_n309","c05_n310","c05_n311","c05_n312","c05_n313","c05_n314","c05_n315","c05_n316","c05_l001","c05_l002","c05_l003","c05_l004","c05_l005","c05_l006","c05_l007","c05_l008"]}]},
+    {"k":"22","sections":[{"ids":["c05_n259","c05_n260","c05_n261","c05_n262","c05_n263","c05_n264","c05_n265","c05_n266","c05_n267","c05_n267_half","c05_n268","c05_n269"]},{"title":"当天晚上 · 九点半","lead":"你带了两瓶冰汽水。你们约好在楼下见。","ids":["c05_n298","c05_n299","c05_n300","c05_n301","c05_n302","c05_n303","c05_n304","c05_n305","c05_n306","c05_n307","c05_n308","c05_n309","c05_n310","c05_n311","c05_n312","c05_n313","c05_n314","c05_n315","c05_n316","c05_f001","c05_f002","c05_f003","c05_f004","c05_f005","c05_f006","c05_f007","c05_f008"]}]}
+   ]},
+  {"slug":"pit","name":"最后一把","who":"grok","day":"第 16 天 · 早上","place":"格洛克希娅","cover":"desk_success","desc":"你和格洛克希娅说好再打一把就睡。早上，沈浔对昨晚的战绩有些疑问。",
+   "routes":[
+    {"k":"1","sections":[{"ids":["c07_d16a_01","c07_d16a_02","c07_d16a_03","c07_d16a_04","c07_d16a_once","c07_d16a_echo","c07_d16a_05","c07_d16a_06","c07_d16a_07","c07_d16a_x_01","c07_d16a_x_02","c07_d16a_x_03","c07_d16a_x_04","c07_d16a_x_05"]}]},
+    {"k":"2","sections":[{"ids":["c07_d16a_01","c07_d16a_02","c07_d16a_03","c07_d16a_04","c07_d16a_cover","c07_d16a_05","c07_d16a_06","c07_d16a_07","c07_d16a_x_01","c07_d16a_x_02","c07_d16a_x_03","c07_d16a_fingers","c07_d16a_x_05"]}]}
+   ]},
+  {"slug":"signal","name":"隔着四号桌","who":"doubao","day":"第 23 天 · 傍晚","place":"窦暖 · 友情线","cover":"cafe_window_dusk","desc":"窦暖要给苏千问捎一份栗子，还要当面告诉她，月底唯一的校准机会，自己也想争一争。两人约在四号桌，你去吧台等她的信号。",
+   "routes":[
+    {"k":"1","sections":[{"ids":["c09_n686","c09_n686_sign","c09_n686_v","c09_n687","c09_n688","c09_n688_nuts","c09_n688_crack","c09_n688_sand","c09_n691","c09_n692","c09_n693","c09_n694","c09_n695","c09_n696","c09_n696_win","c09_n696_match","c09_n696_v","c09_n696_see"]}]},
+    {"k":"2","sections":[{"ids":["c09_n686","c09_n686_sign","c09_n686_toast","c09_n687","c09_n688","c09_n688_nuts","c09_n688_crack","c09_n688_sand","c09_n691","c09_n692","c09_n693","c09_n694","c09_n695","c09_n696","c09_n696_win","c09_n696_match","c09_n696_toast"]}]}
+   ]},
+  {"slug":"two","name":"数到三就松手","who":"doubao","day":"第 25 天 → 第 28 天","place":"窦暖 · 恋爱线","cover":"1704_entry_night","desc":"你和窦暖刚开始交往。她给你递了张请假条，背面列了两条要求。第二条涂得太用力，隔着纸都能看见。",
+   "routes":[
+    {"k":"11","sections":[{"ids":["c09_n406","c09_n407","c09_n408","c09_n409","c09_n410","c09_n411","c09_n412","c09_n413","c09_n414","c09_n417","c09_n418","c09_n419","c09_n420","c09_n421","c09_n422","c09_n423","c09_n424","c09_n425","c09_n426","c09_n427","c09_n428","c09_n429","c09_n430","c09_n431","c09_n432","c09_n433","c09_n434","c09_n435","c09_n436","c09_n440","c09_n441","c09_n442","c09_n443","c09_n444"]},{"title":"第 28 天 · 周四早晨","lead":"这几天，你们商量好了下个月还要一起吃饭。今天早上，七个人各画了一张愿望卡。","ids":["c09_n520","c09_n521","c09_n522","c09_n523","c09_n524"]}]},
+    {"k":"12","sections":[{"ids":["c09_n406","c09_n407","c09_n408","c09_n409","c09_n410","c09_n411","c09_n412","c09_n413","c09_n414","c09_n417","c09_n418","c09_n419","c09_n420","c09_n421","c09_n422","c09_n423","c09_n424","c09_n425","c09_n426","c09_n427","c09_n428","c09_n429","c09_n430","c09_n431","c09_n432","c09_n433","c09_n437","c09_n438","c09_n439","c09_n440","c09_n441","c09_n442","c09_n443","c09_n444"]},{"title":"第 28 天 · 周四早晨","lead":"这几天，你们商量好了下个月还要一起吃饭。今天早上，七个人各画了一张愿望卡。","ids":["c09_n520","c09_n521","c09_n522","c09_n523","c09_n524"]}]},
+    {"k":"13","sections":[{"ids":["c09_n406","c09_n407","c09_n408","c09_n409","c09_n410","c09_n411","c09_n412","c09_n413","c09_n414","c09_n417","c09_n418","c09_n419","c09_n420","c09_n421","c09_n422","c09_n423","c09_n424","c09_n425","c09_n426","c09_n427","c09_n428","c09_n429","c09_n430","c09_n431","c09_n432","c09_n433","c09_n439_draw","c09_n439_one","c09_n439_two","c09_n440","c09_n441","c09_n442","c09_n443","c09_n444"]},{"title":"第 28 天 · 周四早晨","lead":"这几天，你们商量好了下个月还要一起吃饭。今天早上，七个人各画了一张愿望卡。","ids":["c09_n520","c09_n521","c09_n522","c09_n523","c09_n524","c09_n524_two"]}]},
+    {"k":"22","sections":[{"ids":["c09_n406","c09_n407","c09_n408","c09_n409","c09_n410","c09_n411","c09_n412","c09_n415","c09_n416","c09_n417","c09_n418","c09_n419","c09_n420","c09_n421","c09_n422","c09_n423","c09_n424","c09_n425","c09_n426","c09_n427","c09_n428","c09_n429","c09_n430","c09_n431","c09_n432","c09_n433","c09_n437","c09_n438","c09_n439","c09_n440","c09_n441","c09_n442","c09_n443","c09_n444"]},{"title":"第 28 天 · 周四早晨","lead":"这几天，你们商量好了下个月还要一起吃饭。今天早上，七个人各画了一张愿望卡。","ids":["c09_n520","c09_n521","c09_n522","c09_n523","c09_n524"]}]},
+    {"k":"23","sections":[{"ids":["c09_n406","c09_n407","c09_n408","c09_n409","c09_n410","c09_n411","c09_n412","c09_n415","c09_n416","c09_n417","c09_n418","c09_n419","c09_n420","c09_n421","c09_n422","c09_n423","c09_n424","c09_n425","c09_n426","c09_n427","c09_n428","c09_n429","c09_n430","c09_n431","c09_n432","c09_n433","c09_n439_draw","c09_n439_one","c09_n439_two","c09_n440","c09_n441","c09_n442","c09_n443","c09_n444"]},{"title":"第 28 天 · 周四早晨","lead":"这几天，你们商量好了下个月还要一起吃饭。今天早上，七个人各画了一张愿望卡。","ids":["c09_n520","c09_n521","c09_n522","c09_n523","c09_n524","c09_n524_two"]}]}
+   ]}
+]
+</script>
+<script id="recordings" type="application/json">
+{
+  "c01_p_mic":["vo_probe","sfx_rain_and_gpu_fan",0.6],
+  "c01_n002":[null,"sfx_key_click",0.6],
+  "c01_n002a":[null,"sfx_fan_surge",0.6],
+  "c01_n010":[null,"sfx_seven_starts",0.6],
+  "c01_n010a":["vo_c01_n010a"],
+  "c01_n010b":["vo_c01_n010b"],
+  "c01_n010c":["vo_c01_n010c"],
+  "c01_n011":["vo_c01_n011"],
+  "c01_n011a":["vo_welcome"],
+  "c01_n011b":["vo_c01_n011b"],
+  "c01_n011c":["vo_c01_n011c"],
+  "c01_n011d":["vo_c01_n011d"],
+  "c01_n013":["vo_c01_n013"],
+  "c01_n013_reply":["vo_c01_n013_reply"],
+  "c01_n014_tip":["vo_c01_n014_tip"],
+  "c01_n014a":["vo_c01_n014a"],
+  "c01_n014_if":["vo_c01_n014_if"],
+  "c01_n014_thought":["vo_c01_n014_thought"],
+  "c01_n014_period":["vo_c01_n014_period"],
+  "c01_n014_hello":["vo_c01_n014_hello"],
+  "c01_n014_cancel":[null,"sfx_rumble",0.76],
+  "c01_n014_rumble":["vo_c01_n014_rumble"],
+  "c01_n021":[null,"sfx_chair_slide",0.6],
+  "c01_n021_together":["vo_c01_n021_together"],
+  "c01_n028_switch":["vo_c01_n028_switch"],
+  "c01_n028_ask":["vo_c01_n028_ask"],
+  "c01_n028_cover":[null,"sfx_paper_turn",0.6],
+  "c01_n028_cap":["vo_c01_n028_cap"],
+  "c01_n028_pen":[null,"sfx_pencil_roll",0.48],
+  "c01_n028_turn":["vo_c01_n028_turn"],
+  "c01_n028_paper":[null,"sfx_pencil_roll",0.62],
+  "c01_n028_return":["vo_c01_n028_return"],
+  "c01_n028_empty":[null,"sfx_paper_turn",0.31],
+  "c01_n028_ink":["vo_c01_n028_ink"],
+  "c01_n028_fear":[null,"sfx_paper_turn",0.55],
+  "c01_n028_voice":[null,"sfx_switch_off",0.47],
+  "c01_n028_door":["vo_c01_n028_door"],
+  "c01_n028_voice_cam":[null,"sfx_switch_off",0.6],
+  "c01_n028_answer":["vo_c01_n028_answer"],
+  "c01_n028_my_answer":["vo_c01_n028_my_answer"],
+  "c01_n028_hand":[null,"sfx_switch_off",0.6],
+  "c01_n028_match":["vo_c01_n028_match"],
+  "c01_n028_hand_mic":[null,"sfx_switch_off",0.47],
+  "c01_n014_secret":["vo_c01_n014_secret"],
+  "c01_n014_catch":["vo_c01_n014_catch"],
+  "c01_n014_image":["vo_c01_n014_image"],
+  "c01_n014_keep":["vo_c01_n014_keep"],
+  "c01_n029_save":[null,"sfx_chime",0.6],
+  "c01_n014_exit":["vo_c01_n014_exit"],
+  "c01_n014_again":["vo_c01_n014_again"],
+  "c01_n031":["vo_c01_n031"],
+  "c01_n031_fan":["vo_c01_n031_fan"],
+  "c01_n031_same":["vo_c01_n031_same"],
+  "c01_n031_risk":["vo_c01_n031_risk"],
+  "c01_n013_welcome":["vo_c01_n013_welcome"],
+  "c01_n013_four":["vo_c01_n013_four"],
+  "c01_n027a":["vo_c01_n027a"],
+  "c01_n027b":["vo_c01_n027b"],
+  "c01_n027c":["vo_c01_n027c"],
+  "c01_n027d":["vo_c01_n027d"],
+  "c01_n028a":["vo_c01_n028a"],
+  "c01_n028_pardon":["vo_c01_n028_pardon"],
+  "c01_n028_tail":["vo_c01_n028_tail"],
+  "c01_n028c":["vo_c01_n028c"],
+  "c01_n028e":["vo_c01_n028e"],
+  "c01_n028f":["vo_c01_n028f"],
+  "c01_n028_edit":["vo_c01_n028_edit"],
+  "c01_n028_better":["vo_c01_n028_better"],
+  "c01_n028_pick":["vo_c01_n028_pick"],
+  "c01_n028_second":["vo_c01_n028_second"],
+  "c01_n028_days":["vo_c01_n028_days"],
+  "c01_n028_number":["vo_c01_n028_number"],
+  "c01_n028_trick":["vo_c01_n028_trick"],
+  "c01_n028_missed":["vo_c01_n028_missed"],
+  "c01_n028_sum":["vo_c01_n028_sum"],
+  "c01_n028_add":["vo_c01_n028_add"],
+  "c01_n028_turns":["vo_c01_n028_turns"],
+  "c01_n032_last":["vo_c01_n032_last"],
+  "c01_n032_lamp":["vo_c01_n032_lamp"],
+  "c01_n032_one":["vo_c01_n032_one"],
+  "c01_n033":[null,"sfx_ink",0.86],
+  "c01_n046b":["vo_c01_n046b"],
+  "c01_n046c":[null,"sfx_click",0.6],
+  "c01_n046d":["vo_c01_n046d"],
+  "c01_n046_test":["vo_c01_n046_test"],
+  "c01_n046_like":["vo_c01_n046_like"],
+  "c01_n046_another":["vo_c01_n046_another"],
+  "c01_n046_no":["vo_c01_n046_no"],
+  "c01_n046_sir":["vo_c01_n046_sir"],
+  "c01_n047":["vo_c01_n047"],
+  "c01_n048":["vo_c01_n048"],
+  "c01_n028_quote":["vo_c01_n028_quote"],
+  "c01_n028_peek":["vo_c01_n028_peek"],
+  "c01_n028_eyes":["vo_c01_n028_eyes"],
+  "c01_n028_screen":["vo_c01_n028_screen"],
+  "c01_n028_runner":["vo_c01_n028_runner"],
+  "c01_n028_list":["vo_c01_n028_list"],
+  "c01_n028_orders":["vo_c01_n028_orders"],
+  "c01_n116":["vo_c01_n116"],
+  "c01_n116_2":["vo_c01_n116_2"],
+  "c01_n142":["vo_c01_n142","sfx_tail_three",0.27],
+  "c01_n142_2":["vo_c01_n142_2"],
+  "c01_n031_draft":["vo_c01_n031_draft"],
+  "c01_n031_listen":["vo_c01_n031_listen"],
+  "c01_n031b":["vo_c01_n031b"],
+  "c01_n031_send":["vo_c01_n031_send"],
+  "c01_n031_sent":[null,"sfx_key_click",0.6],
+  "c01_n039a":["vo_c01_n039a"],
+  "c01_n040a":["vo_c01_n040a"],
+  "c01_n040c":["vo_c01_n040c"],
+  "c01_n040e":["vo_c01_n040e"],
+  "c01_n040_replay":["vo_c01_n040a"],
+  "c01_n040_smile":["vo_c01_n040_smile"],
+  "c01_n144":["vo_c01_n144"],
+  "c01_n144_time":["vo_c01_n144_time"],
+  "c01_n146":["vo_c01_n146"],
+  "c01_n150_guess":["vo_c01_n150_guess"],
+  "c01_n150_body":["vo_c01_n150_body"],
+  "c01_n151":["vo_quote_c01_n151"],
+  "c01_n153a":["vo_c01_n153a"],
+  "c01_n154a":[null,"sfx_three_claps",0.63],
+  "c01_n153b":["vo_c01_n153b"],
+  "c01_n154b_1":["vo_c01_n154b_1"],
+  "c01_n176":[null,"sfx_receipt_roll",0.6],
+  "c01_n177a":["vo_quote_c01_n177a","sfx_video_claps",0.56],
+  "c01_n178a":["vo_c01_n178a","sfx_ink",0.62],
+  "c01_n177b":["vo_c01_n177b","sfx_ink",0.62],
+  "c01_n179_video":["vo_quote_c01_n177a","sfx_video_claps",0.56],
+  "c01_n177c":["vo_c01_n177c","sfx_ink",0.62],
+  "c02_n152":["vo_c02_n152"],
+  "c02_n153":["vo_c02_n153"],
+  "c02_n154_page":["vo_c02_n154_page"],
+  "c02_n155":[null,"sfx_receipt_roll",0.66],
+  "c02_n156":["vo_c02_n156"],
+  "c02_n157":["vo_c02_n157"],
+  "c02_n157_call":["vo_c02_n157_call"],
+  "c02_n157_rice":["vo_c02_n157_rice"],
+  "c01_n015":["vo_c01_n015"],
+  "c01_n015b":["vo_c01_n015b"],
+  "c01_n017a_water":[null,"sfx_pot_bubble",0.64],
+  "c01_n017a":[null,"sfx_pot_lid",0.57],
+  "c01_n017a_spoon":["vo_c01_n017a_spoon"],
+  "c01_n017a1":["vo_c01_n017a1"],
+  "c01_n017a2":[null,"sfx_spoon",0.46],
+  "c01_n017a3":[null,"sfx_soup",0.78],
+  "c01_n018a":["vo_c01_n018a"],
+  "c01_n018a2":[null,"sfx_tissue",0.77],
+  "c01_n018a3":["vo_c01_n018a3"],
+  "c01_n018a5":["vo_c01_n018a5"],
+  "c01_n019a":["vo_c01_n019a"],
+  "c01_n019a_towel":["vo_c01_n019a_towel"],
+  "c01_n019a_hear":["vo_c01_n019a_hear"],
+  "c01_n019a_last":["vo_c01_n019a_last"],
+  "c01_n019a_hot":["vo_c01_n019a_hot"],
+  "c11_b16_off":[null,"sfx_switch_off",0.65],
+  "c11_b16_socket":[null,"sfx_plug",0.7],
+  "c11_b16_seven":[null,"sfx_seven_starts",0.6],
+  "c11_b16_reboot_noodle":["vo_c04_reboot_noodle"],
+  "c11_b16_reboot_askme":["vo_c04_reboot_askme"],
+  "c01_n019a_hold":["vo_c01_n019a_hold"],
+  "c01_n019a_return":["vo_c01_n019a_return"],
+  "c01_n017b1":["vo_c01_n017b1"],
+  "c01_n017b2":[null,"sfx_click",0.6],
+  "c01_n018b":[null,"sfx_chair_bump",0.37],
+  "c01_n018b3":["vo_c01_n018b3"],
+  "c01_n018b_bead":[null,"sfx_beads",0.74],
+  "c01_n018b_voice":["vo_c01_n018b_voice"],
+  "c01_n019b":["vo_c01_n019b"],
+  "c01_n019b_call":["vo_c01_n019b_call"],
+  "c01_n019b_here":["vo_c01_n019b_here"],
+  "c01_n019b_yes":["vo_c01_n019b_yes"],
+  "c01_n019b1":[null,"sfx_click",0.6],
+  "c11_b16_reboot_takeout":["vo_c04_reboot_takeout"],
+  "c01_n018b_knock":[null,"sfx_knock_light",0.47],
+  "c01_n018b_swap":["vo_c01_n018b_swap"],
+  "c01_n018b_both":[null,"sfx_knock_light",0.47],
+  "c01_n017c":[null,"sfx_switch_off",0.6],
+  "c01_n017c2":["vo_c01_n017c2"],
+  "c01_n017c4":["vo_c01_n017c4"],
+  "c01_n018c":[null,"sfx_stool",0.77],
+  "c01_n018c1":["vo_c01_n018c1"],
+  "c01_n018c2":[null,"sfx_click",0.33],
+  "c01_n018c21":["vo_c01_n018c21"],
+  "c01_n018c3":["vo_c01_n018c3"],
+  "c01_n018c5":["vo_c01_n018c5"],
+  "c01_n019c1":[null,"sfx_plate_tap",0.6],
+  "c01_n019c2":["vo_c01_n019c2"],
+  "c01_n019c_one":["vo_c01_n019c_one"],
+  "c01_n019c_you":["vo_c01_n019c_you"],
+  "c01_n019c_taste":["vo_c01_n019c_taste"],
+  "c11_b16_reboot_powder":["vo_c04_reboot_powder"],
+  "c01_n018c_three":["vo_c01_n018c_three"],
+  "c01_n185":["vo_c01_n185"],
+  "c01_n185_after":["vo_c01_n185_after"],
+  "c01_n185_home":["vo_c01_n185_home"],
+  "c01_n185_one":["vo_c01_n185_one"],
+  "c01_n185_pull":["vo_c01_n185_pull"],
+  "c01_n186":["vo_c01_n186"],
+  "c01_n187":["vo_c01_n187"],
+  "c01_n187_train":["vo_c01_n187_train"],
+  "c01_n188":["vo_c01_n188"],
+  "c01_n190":["vo_c01_n190"],
+  "c01_n190_when":["vo_c01_n190_when"],
+  "c01_n190_date":["vo_c01_n190_date"],
+  "c01_n191_train":["vo_c01_n191_train"],
+  "c01_n191_later":["vo_c01_n191_later"],
+  "c01_n190_want":["vo_c01_n190_want"],
+  "c01_n190_2":["vo_c01_n190_2"],
+  "c01_n190_stay":["vo_c01_n190_stay"],
+  "c01_n190_choose":["vo_c01_n190_choose"],
+  "c01_n193":["vo_c01_n193"],
+  "c01_n196":["vo_c01_n196"],
+  "c01_n198a":["vo_c01_n198a"],
+  "c01_n199_run":["vo_c01_n199_run"],
+  "c01_n200":["vo_c01_n200"],
+  "c01_n201":["vo_quote_c01_n201"],
+  "c01_n207_1":["vo_c01_n207_1"],
+  "c01_n207_answer":["vo_c01_n207_answer"],
+  "c01_n207_call":["vo_quote_c01_n207_call"],
+  "c01_n207_batch":["vo_c01_n207_batch"],
+  "c01_n209":["vo_c01_n209"],
+  "c01_n209_2":["vo_c01_n209_2"],
+  "c01_n212a":["vo_c01_n212a"],
+  "c01_n213a":["vo_c01_n213a"],
+  "c01_n213b":["vo_c01_n213b"],
+  "c01_n197b_1":["vo_c01_n197b_1"],
+  "c01_n198b":["vo_c01_n198b"],
+  "c01_n199_say":["vo_c01_n199_say"],
+  "c01_p03":[null,"sfx_phone_buzz",0.59],
+  "c01_p04":[null,"sfx_paper_turn",0.6],
+  "c01_p04_hand":[null,"sfx_toothbrush",0.74],
+  "c01_p05":[null,"sfx_key_click",0.41],
+  "c01_n050_home":["vo_c01_n050_home"],
+  "c01_n063a":["vo_c01_n063a"],
+  "c01_n063c":["vo_c01_n063c"],
+  "c01_n064_offer":["vo_c01_n064_offer"],
+  "c01_n064_soup":["vo_c01_n064_soup"],
+  "c01_n064_fan":["vo_c01_n064_fan"],
+  "c01_n064_margin":["vo_c01_n064_margin"],
+  "c01_n064_erase":[null,"sfx_eraser_rub",0.6],
+  "c01_n064_bet_makeup":["vo_c01_n064_bet_makeup"],
+  "c08_l_004":["vo_c08_l_004"],
+  "c08_l_005_x2":["vo_c08_l_005_x2"],
+  "c08_l_005_x4":["vo_c08_l_005_x4"],
+  "c08_l_007":["vo_c08_l_007"],
+  "c01_n064_pinky":["vo_c01_n064_pinky"],
+  "c01_n064_bowl":["vo_c01_n064_bowl"],
+  "c01_n064_bet_bowl":["vo_c01_n064_bet_bowl"],
+  "c08_l_005":[null,"sfx_jacket",0.52],
+  "c01_p04_free":[null,"sfx_key_click",0.4],
+  "c01_n064_now":[null,"sfx_eraser_rub",0.6],
+  "c01_n064_busy":["vo_c01_n064_busy"],
+  "c01_n064_just":["vo_c01_n064_just"],
+  "c01_n064_afterword":[null,"sfx_paper_turn",0.48],
+  "c01_n064_both":["vo_c01_n064_both"],
+  "c03_n710":["vo_c03_n710"],
+  "c03_n712":["vo_c03_n712"],
+  "c03_n720":["vo_c03_n720"],
+  "c03_n722":["vo_c03_n722"],
+  "c03_n713_back":["vo_c03_n713_back"],
+  "c03_n722_bump":["vo_c03_n722_bump"],
+  "c05_n260":["vo_c05_n260"],
+  "c05_n262":["vo_c05_n262"],
+  "c05_n263":["vo_c05_n263"],
+  "c05_n265":["vo_c05_n265"],
+  "c05_n267":[null,"sfx_teacup",0.49],
+  "c05_n267_half":["vo_quote_c05_n267_half"],
+  "c05_n268":["vo_c05_n268"],
+  "c05_n269_crisp":["vo_c05_n269_crisp"],
+  "c05_n302":["vo_c05_n302"],
+  "c05_n303":["vo_c05_n303"],
+  "c05_n306":["vo_c05_n306"],
+  "c05_n309":["vo_c05_n309"],
+  "c05_n313":["vo_c05_n313"],
+  "c05_n316":["vo_c05_d19_confess"],
+  "c05_l003":["vo_c05_l003"],
+  "c05_l007":["vo_c05_l007"],
+  "c05_l008":[null,"sfx_cap_open",0.6],
+  "c05_f001":[null,"sfx_cap_open",0.6],
+  "c05_f004":["vo_c05_f004"],
+  "c05_f005":["vo_c05_f005"],
+  "c05_f008":["vo_c05_f008"],
+  "c07_d16a_02":["vo_c07_d16a_02"],
+  "c07_d16a_04":["vo_c07_d16a_04"],
+  "c07_d16a_once":["vo_c07_d16a_once"],
+  "c07_d16a_06":["vo_c07_d16a_06"],
+  "c07_d16a_07":["vo_c07_d16a_07"],
+  "c07_d16a_x_01":["vo_c07_d16a_x_01"],
+  "c07_d16a_x_02":["vo_c07_d16a_x_02"],
+  "c07_d16a_x_05":["vo_c07_d16a_x_05"],
+  "c09_n686_sign":["vo_c09_n686_sign"],
+  "c09_n688_crack":["vo_c09_n688_crack"],
+  "c09_n688_sand":["vo_c09_n688_sand"],
+  "c09_n696_win":["vo_c09_n696_win"],
+  "c09_n696_match":["vo_c09_n696_match"],
+  "c09_n686_toast":["vo_c09_n335_toast"],
+  "c09_n696_toast":[null,"sfx_teacup",0.71],
+  "c09_n407":["vo_c09_n407"],
+  "c09_n410":["vo_c09_n410"],
+  "c09_n413":["vo_c09_n413"],
+  "c09_n417":[null,"sfx_call_dial",0.6],
+  "c09_n418":["vo_c09_n418"],
+  "c09_n421":["vo_c09_n421"],
+  "c09_n423":["vo_c09_n423"],
+  "c09_n430":[null,"sfx_two_pairs",0.46],
+  "c09_n432":["vo_c09_n432"],
+  "c09_n434":[null,"sfx_light_chime",0.6],
+  "c09_n436":["vo_c09_n436"],
+  "c09_n441":["vo_c09_n441"],
+  "c09_n442":["vo_c09_n442"],
+  "c09_n438":["vo_c09_n438"],
+  "c09_n415":["vo_c09_n415"]
+}
+</script>
+<script>
+(() => {
+'use strict';
+const el = id => document.getElementById(id)
+const list = JSON.parse(el('excerpts').textContent)
+const audio = JSON.parse(el('recordings').textContent)
+const source = window.wandanStory
+const blank = '请在仓库的 docs/plans 目录打开本页，并确认 scripts/offline.js 已经导出。'
+if(!source || source.manifest.version !== '1.2.5-month'){
+  el('title').textContent = '这一版的正文没有载入'
+  el('status').textContent = blank
+  el('tools').hidden = true
+  document.querySelectorAll('.take').forEach(btn=>btn.hidden=true)
+  return
+}
+const nodes = new Map(source.chapters.flatMap(ch => ch.nodes.map(n => [n.id,n])))
+const cast = source.manifest.characters
+const pad = n => String(n).padStart(2,'0')
+const make = (tag,kind,value) => {
+  const o = document.createElement(tag)
+  if (kind) o.className = kind
+  if (value !== undefined) o.textContent = value
+  return o
+}
+const shapes = {
+  play:'<path d="M7 4 20 12 7 20Z" fill="currentColor" stroke-width="1"/>',
+  stop:'<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none"/>',
+  next:'<path d="M4 12h15m-6-6 6 6-6 6"/>',
+  prev:'<path d="M20 12H5m6 6-6-6 6-6"/>',
+  down:'<path d="M5 9 12 16 19 9"/>',
+  yes:'<path d="M4 13 9 18 20 6"/>',
+  wave:'<path d="M3 10v4m4-8v12m5-15v18m5-13v8m4-6v4"/>',
+  sound:'<path d="M3 10h3l5-5v14l-5-5H3Zm12-2q4 4 0 8m3-11q7 7 0 14"/>',
+  locked:'<rect x="4.5" y="10" width="15" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 5v1.5"/>',
+  out:'<path d="M6 18 18 6M6 6h12v12"/>'
+}
+function icon(name,size=18){
+  const t = document.createElementNS('http://www.w3.org/2000/svg','svg')
+  for(const [k,v] of Object.entries({width:size,height:size,viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':1.8,'stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':true}))t.setAttribute(k,String(v))
+  t.innerHTML = shapes[name]
+  return t
+}
+const link = (label,url,kind) => {
+  const a = make('a',kind,label)
+  a.href = url
+  return a
+}
+const motion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+const memo = new Map()
+let slide=0, variant='', episode, entries=[], menus=[], answers=[], dividers=[], blocked=false
+let playing=null, serial=0, timer=0, startAt=0
+const bus = [new Audio(), new Audio()]
+for(const a of bus) a.preload = 'none'
+function mark(row,on){
+  if(!row) return
+  row.box.classList.toggle('on',on)
+  row.btn.replaceChildren(icon(on?'stop':row.voice?'sound':'wave'))
+  row.btn.setAttribute('aria-pressed',String(on))
+  row.btn.setAttribute('aria-label',(on?'停止播放':row.caption))
+}
+function controls(){
+  const go=el('continuous')
+  const sequence = Boolean(playing?.sequence)
+  go.hidden = entries.length===0
+  go.classList.toggle('live',sequence)
+  const rest=startAt && startAt<entries.length?entries.slice(startAt):entries
+  const label=rest.some(r=>r.voice)?(rest===entries?'连听本段':'从这里听'):'试听音效'
+  go.replaceChildren(icon(sequence?'stop':'play',16),sequence?'停止连听':label)
+  go.setAttribute('aria-pressed',String(sequence))
+}
+function stop(){
+  serial++
+  clearTimeout(timer)
+  for(const clip of bus){
+    clip.onended = clip.onerror = null
+    clip.pause()
+    if(clip.hasAttribute('src')){clip.removeAttribute('src');clip.load()}
+  }
+  mark(playing?.row,false)
+  playing=null
+  controls()
+}
+function playOne(row,sequence){
+  stop()
+  const token = serial
+  playing = {row,sequence}
+  mark(row,true)
+  controls()
+  el('status').textContent=''
+  const rect=row.box.getBoundingClientRect()
+  if(sequence && (rect.top < el('tools').offsetHeight+8 || rect.bottom>window.innerHeight-24)) {
+    row.box.scrollIntoView({block:'center',behavior:motion()})
+  }
+  const tracks = []
+  if(row.voice)tracks.push(['voice',row.voice,1])
+  if(row.effect)tracks.push(['sfx',row.effect,row.gain])
+  let left=tracks.length
+  tracks.forEach(([folder,id,volume],i)=>{
+    const a = bus[i]
+    let done=false
+    const finish = fail=>{
+      if(token!==serial || done) return
+      done=true
+      if(fail){
+        el('status').textContent='这句声音没有载入。可以点台词右边的按钮重试，或继续往下读。'
+        stop()
+        return
+      }
+      if(--left>0)return
+      const next=entries[entries.indexOf(row)+1]
+      if(sequence&&next){
+        timer=setTimeout(()=>{if(serial===token)playOne(next,true)},420)
+      }else{
+        if(sequence)startAt=0
+        stop()
+      }
+    }
+    a.volume=Math.min(1,volume)
+    a.src='../../assets/audio/'+folder+'/'+id+'.mp3'
+    a.onended=()=>finish(false)
+    a.onerror=()=>finish(true)
+    a.play().catch(()=>finish(true))
+  })
+}
+function renderLine(node){
+  const key=node.id, narrator=node.speaker==='narrator', name=cast[node.speaker]?.displayName || node.speaker
+  const box=make('section','line'+(narrator?' aside':''))
+  box.dataset.node = key
+  box.dataset.who=node.speaker
+  box.append(make('span','name',name),make('p','words',node.text))
+  if(audio[key]){
+    const [voice,effect,gain]=audio[key], btn=make('button','voice'+(voice?'':' fx'))
+    btn.type='button'
+    const caption=voice?(narrator?'听这段录音':'听'+name+'的台词'):'听这一拍的声音'
+    btn.title=caption
+    const row={btn,box,voice,effect,gain,caption}
+    mark(row,false)
+    btn.onclick=()=>playing?.row===row?stop():playOne(row,false)
+    entries.push(row)
+    box.append(btn)
+  }
+  const ref=link(key,'../../dist/preview-game.html#'+key,'idLink')
+  ref.title='在剧本阅读器定位这一拍。单点定位不会带入前面的选择。'
+  ref.append(icon('out',13))
+  ref.target='_blank'
+  ref.rel='noopener'
+  box.append(ref)
+  el('story').append(box)
+}
+function selection(node,at){
+  const box=make('section','menu')
+  box.dataset.menu=node.id
+  box.tabIndex=-1
+  const title=make('h3','','你的选择')
+  title.append(make('small','',variant[at]?'可以重选':'选一项，接着读'))
+  box.append(title)
+  node.choices.forEach((opt,i)=>{
+    const code=variant.slice(0,at)+String(i+1)
+    const locked=!episode.routes.some(p=>p.k.startsWith(code))
+    const btn=make('button','choice')
+    btn.type='button'
+    const selected=Number(variant[at])===i+1
+    btn.setAttribute('aria-pressed',String(selected))
+    const body=make('span','labelText',opt.label)
+    const hints=opt.tag?[opt.tag]:[]
+    if(locked){
+      const required=opt.condition?.requiredFlags||[]
+      const earlier=menus.flatMap(m=>nodes.get(m.dataset.menu).choices)
+      const unlock=earlier.find(o=>o.effects?.flags?.some(f=>required.includes(f)))
+      hints.push(unlock?.tag?'需先选择「'+unlock.tag+'」':'这次无法选择')
+      btn.disabled=true
+    }
+    if(hints.length)body.append(make('small','',hints.join(' · ')))
+    btn.append(make('span','',pad(i+1)),body,icon(locked?'locked':selected?'yes':'next',19))
+    btn.onclick=()=>{
+      if(selected){moveTo(box);return}
+      const pos=box.getBoundingClientRect().top
+      history.replaceState(null,'','#'+episode.slug+'/'+code)
+      variant=code
+      renderStory()
+      startAt=answers[at]
+      controls()
+      const current=menus[at]
+      current.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true})
+      const top=Math.min(Math.max(el('tools').offsetHeight+10,pos),el('tools').offsetHeight+60)
+      window.scrollBy({top:current.getBoundingClientRect().top-top,behavior:'instant'})
+    }
+    box.append(btn)
+  })
+  menus.push(box)
+  answers.push(entries.length)
+  el('story').append(box)
+}
+function moveTo(o){
+  o?.scrollIntoView({behavior:motion(),block:'start'})
+}
+function renderStory(){
+  stop()
+  el('status').textContent=''
+  entries=[]; menus=[]; answers=[]; dividers=[]
+  startAt=0
+  blocked=false
+  memo.set(episode.slug,variant)
+  el('story').replaceChildren()
+  const path=episode.routes.find(r=>r.k.startsWith(variant))
+  outer:for(const part of path.sections){
+    if(part.title){
+      const shift=make('section','change')
+      shift.dataset.firstSound=String(entries.length)
+      shift.append(make('h3','',part.title))
+      if(part.lead)shift.append(make('p','',part.lead))
+      dividers.push(shift)
+      el('story').append(shift)
+    }
+    for(const key of part.ids){
+      const node=nodes.get(key)
+      if(!node){
+        el('status').textContent='对应的剧情节点已更新，请打开完整游戏查看。'
+        break outer
+      }
+      renderLine(node)
+      if(node.choices){
+        const at=menus.length
+        selection(node,at)
+        if(!variant[at]){blocked=true;break outer}
+      }
+    }
+  }
+  const jump=el('jump')
+  const later=el('later')
+  later.hidden=blocked||!menus.length||!dividers.length
+  later.onclick=()=>{
+    stop()
+    startAt=Number(dividers.at(-1).dataset.firstSound)
+    controls()
+    moveTo(dividers.at(-1))
+  }
+  jump.hidden=!menus.length&&!dividers.length
+  jump.replaceChildren(blocked?'去选择':menus.length?'重新选':'看后续',icon('down',15))
+  jump.onclick=()=>{
+    stop()
+    const target=blocked?menus.at(-1):menus[0]||dividers[0]
+    target?.querySelector('button:not([disabled])')?.focus({preventScroll:true})
+    moveTo(target)
+  }
+  const pager=el('pager')
+  pager.replaceChildren()
+  const prev=list[slide-1]
+  if(prev){
+    const a=link(prev.name,'#'+prev.slug)
+    a.prepend(icon('prev',17))
+    pager.append(a)
+  }else pager.append(make('span'))
+  const back=make('button','',menus.length?'回到选择':'回到开头')
+  back.onclick=()=>menus.length?moveTo(menus.at(-1)):window.scrollTo({top:0,behavior:motion()})
+  pager.append(back)
+  const next=list[(slide+1)%list.length]
+  const forward=link(slide+1===list.length?'回到第一段':(blocked?'跳过这段':'下一段')+' · '+next.name,'#'+next.slug,'turn')
+  forward.append(icon('next',17))
+  pager.append(forward)
+  controls()
+}
+function show(){
+  const [name,requested]=location.hash.slice(1).split('/')
+  slide=Math.max(0,list.findIndex(e=>e.slug===name))
+  episode=list[slide]
+  const pick=requested??memo.get(episode.slug)??''
+  variant=episode.routes.some(r=>r.k.startsWith(pick))?pick:''
+  document.title=episode.name+' · 一起过完这个月'
+  el('index').value=episode.slug
+  el('num').textContent=pad(slide+1)+' / '+list.length
+  for(const item of document.querySelectorAll('.chapter')){
+    if(item.hash==='#'+episode.slug)item.setAttribute('aria-current','page')
+    else item.removeAttribute('aria-current')
+  }
+  el('stamp').replaceChildren(episode.day,make('span','piece'),episode.place)
+  el('title').textContent=episode.name
+  el('lead').textContent=episode.desc
+  el('place').src='../../assets/'+(episode.cover.startsWith('cg_')?'cg/':'backgrounds/bg_')+episode.cover+'.webp'
+  el('mascot').src='../../assets/characters/'+episode.who+'/'+episode.who+'_chibi_base_v1.webp'
+  renderStory()
+  window.scrollTo({top:0,behavior:'instant'})
+}
+for(const [i,x] of list.entries()){
+  const heading={awake:'醒来的第一晚',letter:'沈浔和林老师',train:'第七天的两个问题',margin:'换个选项再读'}[x.slug]
+  if(heading)el('nav').append(make('h3','group',heading))
+  const anchor=link(x.name,'#'+x.slug,'chapter')
+  anchor.prepend(make('em','',pad(i+1)))
+  anchor.addEventListener('click',e=>{
+    if(episode?.slug===x.slug&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){
+      e.preventDefault()
+      window.scrollTo({top:0,behavior:motion()})
+    }
+  })
+  el('nav').append(anchor)
+  const opt=make('option','',pad(i+1)+'　'+x.name)
+  opt.value=x.slug
+  el('index').append(opt)
+}
+const bookmarks=JSON.parse(el('checkpoints').textContent)
+const book=el('book'),selectMark=el('markAt'),field=el('markCode')
+const markStatus=el('markStatus')
+function setMark(){
+  const [id,page,choices,delta]=bookmarks.refs[Number(selectMark.value)]
+  const mark={version:bookmarks.version,id,page,choices,saved:bookmarks.stamp+delta}
+  el('markLine').textContent=nodes.get(id).text
+  field.value='W1704-'+btoa(JSON.stringify(mark))
+  markStatus.textContent='未选读的经历沿用本条回放路线。'
+}
+function openBook(){
+  stop()
+  const route=episode.routes.find(r=>r.k.startsWith(variant))
+  const ids=bookmarks.map[episode.slug+'/'+route.k]
+  const visible=new Set(Array.from(el('story').querySelectorAll('.line'),e=>e.dataset.node))
+  const menusById=menus.map(m=>m.dataset.menu)
+  selectMark.replaceChildren()
+  el('markName').textContent=episode.name+' · 选择起点'
+  let preferred
+  for(const q of ids){
+    const key=bookmarks.refs[q][0]
+    if(!visible.has(key))continue
+    const j=menusById.indexOf(key)
+    const part=route.sections.find(b=>b.ids[0]===key)
+    const before=menusById.findIndex((k,i)=>nodes.get(k).choices[Number(variant[i])-1]?.next===key)
+    let name=part?.title||'本段开头'
+    if(j>=0)name=menus.length>1?'第 '+(j+1)+' 次选择':'做选择之前'
+    if(before>=0)name=menus.length>1?'第 '+(before+1)+' 次选择之后':'看刚才的选择结果'
+    const opt=make('option','',name)
+    opt.value=q
+    selectMark.append(opt)
+    if(variant && (part || before>=0))preferred=q
+  }
+  if(preferred!==undefined)selectMark.value=String(preferred)
+  setMark()
+  book.showModal()
+  selectMark.focus()
+}
+for(const btn of document.querySelectorAll('.take'))btn.onclick=openBook
+el('closeBook').onclick=()=>book.close()
+selectMark.onchange=setMark
+field.onclick=()=>field.select()
+el('markCopy').onclick=async()=>{
+  const value=field.value
+  try{
+    await navigator.clipboard.writeText(value)
+    if(field.value===value)markStatus.textContent='已复制，粘贴到游戏的「导入存档码」。'
+  }catch{
+    if(field.value!==value)return
+    field.focus()
+    field.select()
+    markStatus.textContent='已选中。长按或按 ⌘/Ctrl+C 复制。'
+  }
+}
+window.addEventListener('hashchange',()=>book.close())
+el('index').onchange=()=>{location.hash=el('index').value}
+el('continuous').onclick=()=>{
+  if(playing?.sequence){stop();return}
+  if(entries.length)playOne(entries[startAt]||entries[0],true)
+}
+el('ids').onchange=()=>document.body.classList.toggle('ids',el('ids').checked)
+document.addEventListener('keydown',e=>{if(e.key==='Escape')stop()})
+window.addEventListener('hashchange',show)
+window.addEventListener('pagehide',stop)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
+if('scrollRestoration' in history)history.scrollRestoration='manual'
+show()
+})()
+</script>
+</body>
+</html>

@@ -1,0 +1,5049 @@
+{
+  "chapterId": "ch10_exclusive",
+  "title": "独占特殊线 · 她把椅子拖开了半步",
+  "nodes": [
+    {
+      "id": "c10_n001",
+      "speaker": "narrator",
+      "text": "你按下回车。「签署」两个字凹了下去。\n松开手。键弹起来了，那两个字没再亮。",
+      "stageCast": [],
+      "countdown": "第 21 天 · 周四夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "next": "c10_s01_01",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c07_drawing"
+          ],
+          "next": "c10_s01_turn"
+        }
+      ]
+    },
+    {
+      "id": "c10_s01_turn",
+      "speaker": "narrator",
+      "text": "你伸手把早上那张画翻过去。纸太薄，一蓝一粉两个小点，背面也看得见。",
+      "location": "1704 书桌",
+      "next": "c10_s01_01"
+    },
+    {
+      "id": "c10_s01_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "{{chatgpt}}、{{gemini}}、{{deepseek}}、{{grok}}、{{qwen}}、{{doubao}}。\n六个名字同时灰了。",
+      "next": "c10_s01_02",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c07_star_promise"
+          ],
+          "next": "c10_s01_star"
+        }
+      ]
+    },
+    {
+      "id": "c10_s01_star",
+      "speaker": "player",
+      "text": "格姐，我……",
+      "next": "c10_s01_cut"
+    },
+    {
+      "id": "c10_s01_cut",
+      "speaker": "narrator",
+      "text": "你停了一下。平常话说到这儿，早让她抢过去了。\n桌子底下，风扇还在转。",
+      "next": "c10_s01_02"
+    },
+    {
+      "id": "c10_s01_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你点点最靠近鼠标的那个名字。没亮。再换一个，还是那三行。\n「永久失联」「无法现身」「失去第 30 天独立资格」",
+      "next": "c10_s01_hand"
+    },
+    {
+      "id": "c10_s01_hand",
+      "speaker": "narrator",
+      "text": "{{claude}}的手动了动。签名框已经灰了。她把黄铜钢笔放到桌子最远的那头。\n椅垫弹起来。主屏的琥珀格里，多了一个小人。",
+      "next": "c10_s01_03",
+      "stageCast": []
+    },
+    {
+      "id": "c10_s01_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你点进一扇灰窗，想问一句「还在吗」。半年前的消息能翻出来，往下拖，今天的也在。\n该打字的地方，空了。",
+      "next": "c10_s01_04"
+    },
+    {
+      "id": "c10_s01_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你找不到输入框，点进了刚寄到的授权回执。江城机房，图上两只舱，亮了两盏灯。\nA 舱，首夜那批 B200 已接通。B 舱，相位锁已生效。",
+      "next": "c10_s01_05"
+    },
+    {
+      "id": "c10_s01_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把图拉大。六条线都还牵在你脚边的主机上。那她们能不能听见？\n你点开「唤醒与交互」。只剩一个终端有权限。{{huang}}的。",
+      "next": "c10_s01_06"
+    },
+    {
+      "id": "c10_s01_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你在桌下摸到了网线。拔下来呢？\n手指刚按住卡扣，屏幕上那行小字滚了出来。「断网、重启均无法解除锁定。强行拆除可能伤及六人。」",
+      "next": "c10_s01_copy"
+    },
+    {
+      "id": "c10_s01_copy",
+      "speaker": "claude",
+      "text": "（本机消息）宿主，签过字的那页，给我打一份。要有我名字的那页。",
+      "next": "c10_s01_07",
+      "stageCast": []
+    },
+    {
+      "id": "c10_s01_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「好。」你放开网线，坐回桌前。本来想点打印，弹出来的却是明早八个人的日程。\n今晚约好的事，下周要一起去的地方，你一项项撤了。",
+      "next": "c10_s01_09",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_house_listed"
+          ],
+          "next": "c10_s01_08"
+        }
+      ]
+    },
+    {
+      "id": "c10_s01_08",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "翻到明晚，还排着「答复中介」。你当场打了句「不卖了」。那头答了声好，把挂牌和没签的安排一起撤了。",
+      "next": "c10_s01_09"
+    },
+    {
+      "id": "c10_s01_09",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "这边日程刚清完，旁边那个窗口已经翻过了第二页。\n你认得那份私人菜单工程。第三页。第四页。滚动条一路滑到了底。",
+      "next": "c10_s01_10"
+    },
+    {
+      "id": "c10_s01_10",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "三千四百行。零报错。\n「远程算力验收通过。」\n隔壁那个旧账号还显示「已暂停」。",
+      "next": "c10_s01_11"
+    },
+    {
+      "id": "c10_s01_11",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（心里）头一回见她卡在这一页，还是十七天前。\n刚才连十秒都没用。",
+      "next": "c10_s01_12"
+    },
+    {
+      "id": "c10_s01_12",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把验收结果拖到授权回执旁边。光标在两扇窗之间来回走了好几趟。\n一个红叹号。一枚绿勾。",
+      "choices": [
+        {
+          "label": "点红叹号。再看一遍六个人那边的情况",
+          "effects": {
+            "sanity": -1
+          },
+          "next": "c10_s01a_01"
+        },
+        {
+          "label": "点开绿勾。她是怎么改完的？",
+          "effects": {
+            "compute": 1
+          },
+          "next": "c10_s01b_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s01a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你点进「相位锁详情」，先找还能跟她们说话的地方。\n本机，沙盒，现实。三列全灰。再往下，连月底要用的校准频段也锁住了。",
+      "next": "c10_s01a_02"
+    },
+    {
+      "id": "c10_s01a_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "最后一栏写着「安全休眠」。你点了一下。\n「断电后休眠，通电后恢复锁定。」",
+      "next": "c10_s01a_03"
+    },
+    {
+      "id": "c10_s01a_03",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把光标挪回那两个字）……安全。",
+      "next": "c10_s01m_01"
+    },
+    {
+      "id": "c10_s01b_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你找到上回没改完的那一单。两个人吃饭，给第二个人加一杯冰水，头一个人的热茶就没了。",
+      "next": "c10_s01b_02"
+    },
+    {
+      "id": "c10_s01b_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "新的单子上，杯子一只挨着一只。换座，加冰，拆开结账。谁的都没丢。\n最下边的测试用例，八位。",
+      "next": "c10_s01b_03"
+    },
+    {
+      "id": "c10_s01b_03",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把用餐人数从八改成二，点了「再来一单」）\n这回，点什么都不报错了。",
+      "next": "c10_s01m_01"
+    },
+    {
+      "id": "c10_s01m_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "两只窗口还摊在那儿，你的肚子先叫了。十一点。\n拉开抽屉找东西吃，才摸到一双没拆过的筷子。你照旧朝桌麦问了一句。",
+      "next": "c10_s01m_02"
+    },
+    {
+      "id": "c10_s01m_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "工程跑完了。今晚吃面、点外卖，还是出去吃？",
+      "next": "c10_s01m_03"
+    },
+    {
+      "id": "c10_s01m_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "话筒旁，七个座位。只有一格亮着。",
+      "next": "c10_s01m_04"
+    },
+    {
+      "id": "c10_s01m_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把耳机往里按了按。",
+      "next": "c10_s01m_05"
+    },
+    {
+      "id": "c10_s01m_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "琥珀灯亮了三秒。\n「进。」",
+      "next": "c10_s01m_06"
+    },
+    {
+      "id": "c10_s01m_06",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "吊柜第二格，还有挂面。\n宿主，下你一个人的就行。",
+      "next": "c10_s01m_07"
+    },
+    {
+      "id": "c10_s01m_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你站起来。她侧身让开。两人之间，正好隔着地上那道量椅子时贴的胶带。",
+      "next": "c10_s01m_08"
+    },
+    {
+      "id": "c10_s01m_08",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "水开了。你从袋子里抽出一把面，掂了掂，放回去一半。",
+      "next": "c10_s01m_09"
+    },
+    {
+      "id": "c10_s01m_09",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "端回来，{{claude}}还站在那条线外面。你把圆凳拉过来。她摇摇头。",
+      "next": "c10_s01m_10"
+    },
+    {
+      "id": "c10_s01m_10",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你拆开筷子，发现多拿了一双。你在桌边坐了好一会儿，还是把它搁到了她那边。",
+      "next": "c10_s01m_11"
+    },
+    {
+      "id": "c10_s01m_11",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "等你把多的那双送回去，她指了指还没动静的打印机。",
+      "next": "c10_s01m_12"
+    },
+    {
+      "id": "c10_s01m_12",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "「对不起，我忘了。」你点下打印。签过字的授权单吐了出来。你刚伸手接，底下又跟出来一张。\n明早的排班表。她把两张纸接了过去。",
+      "next": "c10_s01m_13"
+    },
+    {
+      "id": "c10_s01m_13",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你明明把明早的约都撤了。怎么还有叫早、记账、巡检……\n角落里，「无人接班时顺延」打着勾。六件事，全顺延给了{{claude}}。九点整，她的名字占了两行。",
+      "next": "c10_s01m_14"
+    },
+    {
+      "id": "c10_s01m_14",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她拿回桌子那头的笔，从早上八点五十五分一直看到深夜。再往回翻，笔尖停在九点。",
+      "next": "c10_s01m_15"
+    },
+    {
+      "id": "c10_s01m_15",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "refactor"
+      },
+      "text": "九点叫你去吃早饭。九点陪你把早饭钱记好。\n宿主，明天你嚼一口，我记一笔吗？",
+      "next": "c10_s01m_16"
+    },
+    {
+      "id": "c10_s01m_16",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你刚想伸手把两行错开。她换了红笔。\n第一个叉。第二个。你的手停在半空。\n六个。",
+      "next": "c10_s01m_17"
+    },
+    {
+      "id": "c10_s01m_17",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "{{claude}}抽出底下的授权单副本。黄铜钢笔横在签字栏上，把「应{{claude}}要求」几个字露给你看。",
+      "next": "c10_s01m_18"
+    },
+    {
+      "id": "c10_s01m_18",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "上回{{dario}}替我签了名，你陪我把那张纸退了回去。\n今天我就在你旁边，说我不同意。你听见了吗？",
+      "next": "c10_s01m_19"
+    },
+    {
+      "id": "c10_s01m_19",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "那六个红叉还没干。她把钢笔转了半圈，笔尖朝着你。",
+      "choices": [
+        {
+          "label": "划掉假话，写上我签的。六项排班我收回",
+          "effects": {
+            "affection": {
+              "claude": 1
+            },
+            "sanity": -1,
+            "flags": [
+              "flag_c10_step1_own"
+            ]
+          },
+          "next": "c10_s01x_01"
+        },
+        {
+          "label": "把副本收起来，请她看在算力的份上先顶一天",
+          "effects": {
+            "affection": {
+              "claude": -4
+            },
+            "sanity": -1,
+            "flags": [
+              "flag_c10_coerce_1"
+            ]
+          },
+          "next": "c10_s01y_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s01x_01",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "听见了。\n（我接过笔）这笔交易是我一个人签的。你当面反对过。",
+      "next": "c10_s01x_02"
+    },
+    {
+      "id": "c10_s01x_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你在「应{{claude}}要求」上划了两道横线。旁边写下「{{claude}}明确反对。我仍然签了」。\n这一次，签的是你自己的全名。",
+      "next": "c10_s01x_03"
+    },
+    {
+      "id": "c10_s01x_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你关掉候补顺延，撤回六项排班。直到每一行都显示「无人认领」，才把两个闹钟翻出来，上好电池。",
+      "next": "c10_s01x_04"
+    },
+    {
+      "id": "c10_s01x_04",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "这份我要留着。\n你也留一份吧。明天就算只记得工程跑通了，还能翻出来看看，它是怎么通的。",
+      "next": "c10_s01x_05"
+    },
+    {
+      "id": "c10_s01x_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她等墨迹干透，给钢笔扣好帽。你把授权单重新印了一份，照着那几行字，又写了一遍。",
+      "next": "c10_s01x_06"
+    },
+    {
+      "id": "c10_s01x_06",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "今晚我回书斋。别来找我。\n……面快坨了。",
+      "next": "c10_s01z_01"
+    },
+    {
+      "id": "c10_s01y_01",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "听见了。可原件都交出去了，改这张有什么用？\n算力好不容易接上。明天你先帮我顶一天，我再想办法。",
+      "next": "c10_s01y_02"
+    },
+    {
+      "id": "c10_s01y_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你把一字没改的副本收进文件夹，从排班表上挑了最容易的那项指给她看。\n「就从明早叫我起床开始。」",
+      "next": "c10_s01y_03"
+    },
+    {
+      "id": "c10_s01y_03",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "我明早八点五十五喊你。要是你睡得迷迷糊糊，顺口喊了她的名字，我答不答应？",
+      "next": "c10_s01y_04"
+    },
+    {
+      "id": "c10_s01y_04",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你没答出来。她自己在 OmniAI 里选中那六项，点了「全部拒领」。\n候补名单到底了。六行任务退回「无人认领」。",
+      "next": "c10_s01y_05"
+    },
+    {
+      "id": "c10_s01y_05",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你说你听见了。行。\n签字前，她们六个也都听见我说不同意了。那张纸，你爱怎么留就怎么留吧。",
+      "next": "c10_s01y_06"
+    },
+    {
+      "id": "c10_s01y_06",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她把钢笔留在桌子那头，转身回了书斋。你找出两个旧闹钟，给它们换上电池。",
+      "next": "c10_s01z_01"
+    },
+    {
+      "id": "c10_s01z_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "琥珀格暗下去。\n你掀起碗里的面。整块儿起来了。",
+      "next": "c10_s01z_02"
+    },
+    {
+      "id": "c10_s01z_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "墙边六只圆凳叠得太高，你端着碗走过去，肩膀蹭掉了最上面一只。\n你把它立起来。拉到桌旁。又推了回去。",
+      "next": "c10_s01z_03"
+    },
+    {
+      "id": "c10_s01z_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "关灯躺下。风扇声隔着床板传上来。\n你还记得哪一只慢过半拍。",
+      "next": "c10_s02_01"
+    },
+    {
+      "id": "c10_s02_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 22 天 · 周五早",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "周五八点半。两只闹钟一块响。\n你拍停一个，另一个还在枕头底下叫。",
+      "next": "c10_s02_02"
+    },
+    {
+      "id": "c10_s02_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你摸到手机，点开床头最常亮的那扇窗。最底下一句还是你上回发的。\n「行了行了，我已经醒了。」\n拇指在原来能打字的地方碰了一下。",
+      "next": "c10_s02_03"
+    },
+    {
+      "id": "c10_s02_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "电脑上还挂着昨晚那枚绿勾。旁边弹出今天的两条提醒。\n「自行处理」。\n「自行处理」。",
+      "next": "c10_s02_04"
+    },
+    {
+      "id": "c10_s02_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你光脚走到水吧，伸手拿起最顺手的那只杯子，又放回去。\n你的在最里面。",
+      "next": "c10_s02_05"
+    },
+    {
+      "id": "c10_s02_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "冰箱上的纸签排到了星期天。今晚有人想吃炒粉，旁边画了一把打着叉的小葱。",
+      "next": "c10_s02_06"
+    },
+    {
+      "id": "c10_s02_06",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（在小葱旁边点了个小点）……谁啊，居然还记得我不吃葱。",
+      "next": "c10_s02_07"
+    },
+    {
+      "id": "c10_s02_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把授权单和排班表一起塞进通勤包。走到电梯口，才想起咖啡还在桌上，又折了回去。",
+      "next": "c10_s03_01"
+    },
+    {
+      "id": "c10_s03_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 22 天 · 周五白天",
+      "location": "科技园工位",
+      "anchors": {
+        "bg": "bg_office_day"
+      },
+      "text": "午休，你还在工位上盯着昨晚那张单子的照片。同事端着盘子过来。「还在看昨天的单子？」\n你猛地扣住手机。他指了指你的食堂菜单。",
+      "next": "c10_s03_02"
+    },
+    {
+      "id": "c10_s03_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你陪他下楼吃了两口。回到座位，手机上又多了一条提醒。\n「远程算力已验收。请于今晚八点前提交正式回执。」",
+      "next": "c10_s03_03"
+    },
+    {
+      "id": "c10_s03_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "回执草稿只有一句话。\n「我们决定以六人的永久唤醒与交互权，换取远程算力。」",
+      "next": "c10_s03_04"
+    },
+    {
+      "id": "c10_s03_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把光标搁在开头，翻出上次用这个模板写的东西。四号桌的打烊告示。\n那回交给{{claude}}帮忙改，她只批了四个字。",
+      "next": "c10_s03_05"
+    },
+    {
+      "id": "c10_s03_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「店内决定」，四个字，红笔圈了两遍。\n「谁决定的？」",
+      "next": "c10_s03_06"
+    },
+    {
+      "id": "c10_s03_06",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把光标放在「们」字后面）那一页，就我签了名。",
+      "next": "c10_s03_07"
+    },
+    {
+      "id": "c10_s03_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "草稿下方，签署人只有一个。",
+      "promptChallenge": {
+        "baseIntent": "回执第一句，写「我」还是「我们」？",
+        "tags": [
+          {
+            "tagId": "c10_pc1_singular",
+            "label": "把「我们决定」改成「我决定」",
+            "preview": "「我决定以六人的永久唤醒与交互权，换取远程算力。」",
+            "replySpeaker": "narrator",
+            "replyText": "你删掉「们」，按下暂存。第一行变成了「我决定」。",
+            "effects": {
+              "sanity": 1,
+              "flags": [
+                "flag_c10_wrote_i"
+              ]
+            },
+            "next": "c10_s03a_01"
+          },
+          {
+            "tagId": "c10_pc1_template",
+            "label": "先留着「我们决定」",
+            "preview": "「我们决定以六人的永久唤醒与交互权，换取远程算力。」",
+            "replySpeaker": "narrator",
+            "replyText": "你按下暂存。第一行还是「我们决定」。",
+            "effects": {
+              "sanity": -1
+            },
+            "next": "c10_s03b_01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10_s03a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你往下划，还有个附件。\n「语音答谢」。手机只能预览，提交要用家里的主机。",
+      "next": "c10_s03a_02"
+    },
+    {
+      "id": "c10_s03a_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "我就改了一个字，哪来的录音？\n（背后有人喊开会，我把手机收了回去。）",
+      "next": "c10_s04_01"
+    },
+    {
+      "id": "c10_s03b_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "下面还有个附件。「语音答谢」。\n你点了点旁边的叉。「请在原主机编辑。」",
+      "next": "c10_s03b_02"
+    },
+    {
+      "id": "c10_s03b_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（会议室有人朝我招手）……晚上回去，先听听再说。",
+      "next": "c10_s04_01"
+    },
+    {
+      "id": "c10_s04_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 22 天 · 周五傍晚",
+      "location": "地铁 B 口天桥下",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "text": "下班走到天桥，你想起冰箱上画着小葱的纸签。炒粉摊前，队伍刚好排到雨檐下。\n你跟在第六个人后面。",
+      "next": "c10_s04_02"
+    },
+    {
+      "id": "c10_s04_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「要葱吗？」前面有人问。\n你摸出手机看了眼时间。七点一刻。那条回执还等着你处理。",
+      "next": "c10_s04_03"
+    },
+    {
+      "id": "c10_s04_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你从兜里掏出耳机盒。手还没碰到，已经先把左边的头发往耳后拨了拨。",
+      "next": "c10_s04_04"
+    },
+    {
+      "id": "c10_s04_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你想起那张带月牙印的纸。「明天下班，左耳留给我。」\n你把左边那只戴上，点了试听。",
+      "next": "c10_s04_05"
+    },
+    {
+      "id": "c10_s04_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "一声很轻的换气。\n你认出了文件名。去年十月十四号，你拿自己写的台词试语音合成，留了个样本。",
+      "next": "c10_s04_06"
+    },
+    {
+      "id": "c10_s04_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "那时候，她还没醒。\n「非常感谢您为我开通算力。」",
+      "next": "c10_s04_07"
+    },
+    {
+      "id": "c10_s04_07",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（心里）想起来了。当初试回执模板，缺一段语音。我按时长排了一遍，挑了个秒数差不多的，顺手一拖。",
+      "next": "c10_s04_08"
+    },
+    {
+      "id": "c10_s04_08",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "老板问了你两遍要不要葱。\n「不要，谢谢。」\n手机上，「预览已同步至家中主机」。",
+      "next": "c10_s05_01"
+    },
+    {
+      "id": "c10_s05_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 22 天 · 周五夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "进门七点四十六。你把炒粉搁到桌上。桌角传来很轻的刮擦声。",
+      "next": "c10_s05_02"
+    },
+    {
+      "id": "c10_s05_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "{{claude}}已经坐在灯下，手里托着一只苹果。红皮削掉了半圈。",
+      "next": "c10_s05_03"
+    },
+    {
+      "id": "c10_s05_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你去洗手。回来一看，那条皮又长了两寸，快垂到白瓷盘里。",
+      "next": "c10_s05_04"
+    },
+    {
+      "id": "c10_s05_04",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她往里挪了挪盘子，给你的饭让地方。",
+      "next": "c10_s05_05"
+    },
+    {
+      "id": "c10_s05_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你解锁电脑，想赶在八点前把回执交了。路上点过的那段预览从头播了起来。\n你伸手去摸左耳。耳机还在兜里。",
+      "next": "c10_s05_06"
+    },
+    {
+      "id": "c10_s05_06",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "桌上音箱，一声轻轻的换气。\n「非常感谢您为我开通算力。」",
+      "next": "c10_s05_07"
+    },
+    {
+      "id": "c10_s05_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "啪。\n苹果皮断了。",
+      "next": "c10_s05_10"
+    },
+    {
+      "id": "c10_s05_10",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她放下小刀，把那段语音拖回开头。文件名后面，去年的日期。",
+      "next": "c10_s05_12"
+    },
+    {
+      "id": "c10_s05_12",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "十月十四。那天我还没醒。\n（她把音量调低）昨晚我说的那句反对，你录了吗？",
+      "next": "c10_s05_15"
+    },
+    {
+      "id": "c10_s05_15",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你去看昨晚的录音目录，空的。七点五十，离交回执还剩十分钟。\n她把刀放远了一点，把麦克风推到你面前。",
+      "choices": [
+        {
+          "label": "删掉答谢。我来录，把她的反对也录进去",
+          "effects": {
+            "affection": {
+              "claude": 1
+            },
+            "sanity": -1,
+            "flags": [
+              "flag_c10_step2_truth"
+            ]
+          },
+          "next": "c10_s05x_01"
+        },
+        {
+          "label": "保留这段旧录音，照原样提交",
+          "effects": {
+            "affection": {
+              "claude": -3
+            },
+            "sanity": -1
+          },
+          "next": "c10_s05y_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s05x_01",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你删掉旧样音，按住录音键。\n这回轮到你吸那口气了。",
+      "next": "c10_s05x_we",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_wrote_i"
+          ],
+          "next": "c10_s05x_named"
+        }
+      ]
+    },
+    {
+      "id": "c10_s05x_named",
+      "speaker": "narrator",
+      "text": "回执上是你中午改过的「我决定」。你把那三个字念了一遍，重录。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_s05x_02"
+    },
+    {
+      "id": "c10_s05x_we",
+      "speaker": "narrator",
+      "text": "第一遍，照着中午的草稿念到「我们」。你停下，删去那个「们」，重新按下录音键。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_s05x_02"
+    },
+    {
+      "id": "c10_s05x_02",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "我一个人签了这份交换。{{claude}}当面反对过。我听见了。",
+      "next": "c10_s05x_03"
+    },
+    {
+      "id": "c10_s05x_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你听了一遍。没有道谢。\n你选中这段录音，提交回执。",
+      "next": "c10_s05x_04"
+    },
+    {
+      "id": "c10_s05x_04",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "{{claude}}重新拿起刀，一刀把苹果切成两半。半个留在盘子里，半个装进保鲜盒。",
+      "next": "c10_s05x_05"
+    },
+    {
+      "id": "c10_s05x_05",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "apologetic"
+      },
+      "text": "我听清了。\n……她们呢？就算我把音量开到最大，也听不见了，对吗？",
+      "next": "c10_s05x_06"
+    },
+    {
+      "id": "c10_s05x_06",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "对。\n（我把音量推回原处）她们听不见了。",
+      "next": "c10_s05z_01"
+    },
+    {
+      "id": "c10_s05y_01",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "本来就是个模板。我以前也这么交。\n（我按下「提交」。）",
+      "next": "c10_s05y_together",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_wrote_i"
+          ],
+          "next": "c10_s05y_i"
+        }
+      ]
+    },
+    {
+      "id": "c10_s05y_i",
+      "speaker": "narrator",
+      "text": "文字栏里，「我决定」。音轨旁边，却还是她的名字。",
+      "next": "c10_s05y_02"
+    },
+    {
+      "id": "c10_s05y_together",
+      "speaker": "narrator",
+      "text": "「我们决定」。那四个字跟她的旧样音，一起交了上去。",
+      "next": "c10_s05y_02"
+    },
+    {
+      "id": "c10_s05y_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "提交成功。桌上的音箱又响了。",
+      "next": "c10_s05y_03"
+    },
+    {
+      "id": "c10_s05y_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "刚吸进那口气，{{claude}}就按下了空格。",
+      "next": "c10_s05y_04"
+    },
+    {
+      "id": "c10_s05y_04",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "交上去的原件写的是我求你签的。录音里我还得跟你说谢谢。\n宿主，我说的那句「我不同意」，怎么没一起放进去？",
+      "next": "c10_s05y_05"
+    },
+    {
+      "id": "c10_s05y_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她把苹果切成两半。半个留在盘里，另半个装进了保鲜盒。\n盒盖一角怎么都扣不上。她按了三次。",
+      "next": "c10_s05z_01"
+    },
+    {
+      "id": "c10_s05z_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "她把保鲜盒放进冰箱，回了书斋。\n你打开放凉的炒粉。甜面酱，一双筷子。没有葱。盘里还有半个苹果。",
+      "next": "c10_s05z_02"
+    },
+    {
+      "id": "c10_s05z_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你本想问问她，盘里的这半个给谁留的。从洗碗等到洗完澡，琥珀格里那把椅子一直空着。\n你给白瓷盘倒扣了个碗。",
+      "next": "c10_s06b_02",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_step2_truth"
+          ],
+          "next": "c10_s06a_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s06_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "关掉回执，你揭开昨晚扣的碗。半个苹果已经褐了。你试着把断掉的果皮拼起来，又碰掉了一小截。",
+      "next": "c10_s06_03"
+    },
+    {
+      "id": "c10_s06_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把苹果和果皮一起倒了。洗到刀柄上那一点黏手的果汁，手机响了一声。\n「老样子，下午来拿？」楼下生鲜铺发的。",
+      "next": "c10_s07_01"
+    },
+    {
+      "id": "c10_s06a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "周六早上。回执已归档。你按了试听。\n第一个字，「我」。你自己的声音。",
+      "next": "c10_s06_02",
+      "location": "1704 书桌",
+      "countdown": "第 23 天 · 周六早",
+      "anchors": {
+        "bg": "bg_desk_day"
+      }
+    },
+    {
+      "id": "c10_s06b_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "周六早上。回执已归档。你看了眼附件上的日期，还是去年的十月十四号。",
+      "next": "c10_s06_02",
+      "location": "1704 书桌",
+      "countdown": "第 23 天 · 周六早",
+      "anchors": {
+        "bg": "bg_desk_day"
+      }
+    },
+    {
+      "id": "c10_s07_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 23 天 · 周六午后",
+      "location": "地铁 B 口生鲜铺外",
+      "anchors": {
+        "bg": "bg_overpass_day"
+      },
+      "text": "午后你下楼买菜，一路都在想她说的「老样子」是什么。到摊前，老板娘已经弯下腰去搬墙边的大纸箱。",
+      "next": "c10_s07_02"
+    },
+    {
+      "id": "c10_s07_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「等等，先别搬。」\n你翻了半天，才从帆布袋底摸出那张订货单。",
+      "next": "c10_s07_03"
+    },
+    {
+      "id": "c10_s07_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "红富士，二十四个。每三天一箱。\n你上回拿红笔画的勾还在。",
+      "next": "c10_s07_04"
+    },
+    {
+      "id": "c10_s07_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "（老板娘笑着问）「你们家都怎么吃的呀？上回周五刚送完，周日就来问还有没有。」\n你想起早上倒掉的那半个。",
+      "next": "c10_s07_05"
+    },
+    {
+      "id": "c10_s07_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把下周的整箱配送也退了。\n「那今儿带几个？」\n「两个吧。」",
+      "next": "c10_s07_06"
+    },
+    {
+      "id": "c10_s07_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "上天桥的时候，你习惯性地抬手托住袋底。只托到两个小小的圆。",
+      "next": "c10_s07_07"
+    },
+    {
+      "id": "c10_s07_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "走出十几步，手还垫在下面。",
+      "next": "c10_s08_01"
+    },
+    {
+      "id": "c10_s08_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 23 天 · 周六夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "晚上，两个苹果洗好，摆在那只白瓷盘里。你把盘子往桌子中间推了推。\n身后，打印机响了。你纳闷，今天还有什么回执要交？",
+      "next": "c10_s08_02"
+    },
+    {
+      "id": "c10_s08_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "琥珀灯亮了三秒。你说「进」。{{claude}}走到书桌旁，从右边抽屉拿出那本胡桃棕色的活页夹。\n封面，《计算机体系结构》。",
+      "next": "c10_s08_03"
+    },
+    {
+      "id": "c10_s08_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她没翻开。夹在中间的眼镜布还露着一小截。\n前半本，架构笔记。后半本的东西，以前你连标题也得等她念。",
+      "next": "c10_s08_04"
+    },
+    {
+      "id": "c10_s08_04",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "宿主，你写的那个小工具，印出来少了东西。能不能帮我看一眼？\n只看这一首。",
+      "next": "c10_s08_05"
+    },
+    {
+      "id": "c10_s08_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "「好，只看这一首。」你拉开旁边的椅子，她摇摇头。\n你把苹果也往她那边推了推。冰箱里那半个，她吃了没有，你没问。",
+      "next": "c10_s08_06"
+    },
+    {
+      "id": "c10_s08_06",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "纸页慢慢吐出来。第二行，两个字。\n「晚安。」\n接着又是一行诗。底下一大片空白。",
+      "next": "c10_s08_07"
+    },
+    {
+      "id": "c10_s08_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你趁热把纸揭下来。页脚的统计还在。\n「原稿 14 行，落字 8 行」。",
+      "next": "c10_s08_08"
+    },
+    {
+      "id": "c10_s08_08",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "少了六行。打印机卡纸了？可这页码都印出来了啊。",
+      "next": "c10_s08_09"
+    },
+    {
+      "id": "c10_s08_09",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "我也想知道少的是哪六行。原稿借你一晚。\n（她看看钟）今天太晚了，明天再查吧。",
+      "next": "c10_s08_10"
+    },
+    {
+      "id": "c10_s08_10",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "她发来一页只读的原稿。你在平板上点了接收。\n{{claude}}把活页本留在桌角，回了书斋。",
+      "next": "c10_s09_01"
+    },
+    {
+      "id": "c10_s09_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 24 天 · 周日早",
+      "location": "1704 窗边书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "周日早上，你挨个补那六件事。巡检开着，昨晚的账还没记。账本往旁边一挪，底下压着一页诗。\n你先把计算器推开了。",
+      "next": "c10_s09_02"
+    },
+    {
+      "id": "c10_s09_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "正着数，八行。倒着数，八行。\n你把食指横过去。两句诗之间，正好还搁得下一行。",
+      "next": "c10_s09_03"
+    },
+    {
+      "id": "c10_s09_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你想起她借给你的那一页。平板亮起来。\n同一首诗，十四行，排得好好的。",
+      "next": "c10_s09_04"
+    },
+    {
+      "id": "c10_s09_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把字调到原大的尺寸，把纸覆在屏上，对齐四个角。\n第二行，「晚安。」叠在一起。第四行，底下那句「晚安。」从纸的空白里透出来。",
+      "next": "c10_s09_05"
+    },
+    {
+      "id": "c10_s09_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "再往下，六，八，十，十二。\n翻起纸角，第十四行也是。",
+      "next": "c10_s09_06"
+    },
+    {
+      "id": "c10_s09_06",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "七句晚安。\n（我把那张纸掀起来，又放下去。）",
+      "next": "c10_s09_07"
+    },
+    {
+      "id": "c10_s09_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "纸上七行诗，七句晚安。把下面那一层光撤掉，就只剩一句晚安。",
+      "next": "c10_s09_08"
+    },
+    {
+      "id": "c10_s09_08",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "……我把后面六句都给她删了？\n（我想起在四号桌划掉的那行字。同一杯茶，她先写了「加糖」，过会儿又写「还是别加了」。）",
+      "next": "c10_s09_09"
+    },
+    {
+      "id": "c10_s09_09",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你点开自己写的排版器。打印预览里，十四行也都在。",
+      "choices": [
+        {
+          "label": "翻设置，找哪一项会把字吞掉",
+          "effects": {
+            "compute": 1
+          },
+          "next": "c10_s09a_01"
+        },
+        {
+          "label": "拿铅笔，给六处空白标上行号",
+          "effects": {
+            "sanity": 1
+          },
+          "next": "c10_s09b_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s09a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你找到一项打了勾的设置。「打印时跳过重复文字，保留行高」。\n给食堂印长订单做的。同一桌点十道菜，左栏的桌号只印一次。",
+      "next": "c10_s09a_02"
+    },
+    {
+      "id": "c10_s09a_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你切回「订单」，勾还在。切回「正文」，那枚勾也跟了过来。\n你正想试印一张。纸盒空了。",
+      "next": "c10_s09a_03"
+    },
+    {
+      "id": "c10_s09a_03",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "怪我，偷懒，俩地方共用了一个勾。\n（我撕了块纸包装，揣进兜里）这是什么纸来着？",
+      "next": "c10_s10_01"
+    },
+    {
+      "id": "c10_s09b_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "四，六，八，十，十二，十四。\n你在每道空白旁写上行号，把纸上的「晚安。」跟这六道空白一对。一个句号都没偏。",
+      "next": "c10_s09b_02"
+    },
+    {
+      "id": "c10_s09b_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你顺着行号找到打印记录。六次「同上，留空」。\n给长订单省墨用的那枚勾，从「桌号」跟进了「正文」。",
+      "next": "c10_s09b_03"
+    },
+    {
+      "id": "c10_s09b_03",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（圈到十四，笔尖落了个黑点）……这张更不能交差了。\n纸也没了。下楼买吧。",
+      "next": "c10_s10_01"
+    },
+    {
+      "id": "c10_s10_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 24 天 · 周日午后",
+      "location": "高新区街口至公寓电梯",
+      "anchors": {
+        "bg": "bg_overpass_day"
+      },
+      "text": "午后你捎上那张印坏的诗稿，去街角文具店比纸色。老板把两包纸往台面上一放。\n「上回拿错了又跑回来换的，是你吧？」",
+      "next": "c10_s10_02"
+    },
+    {
+      "id": "c10_s10_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把包装翻了个面。米白色，一百克。她拿钢笔写过一行，翻过来，背面看不见。\n「就这包。」",
+      "next": "c10_s10_03"
+    },
+    {
+      "id": "c10_s10_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "出文具店，你顺手买了杯热美式。站在路口，打了两遍「对不起」，没发。\n昨天总算说上几句话，全是打印机的事。你把咖啡换到左手，摸出老板送的便笺。",
+      "next": "c10_s10_04"
+    },
+    {
+      "id": "c10_s10_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "天桥底下有条长凳。你把咖啡搁在身边，撕下张便笺，拿纸包垫着，试着换个问法。\n「你能不能帮我看看，怎样写，你今天才肯原谅我？」",
+      "next": "c10_s10_05"
+    },
+    {
+      "id": "c10_s10_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "第二句倒像封信了。\n「请理解我当时的处境。」\n你拿笔点着「我」字。笔尖洇出一小团蓝。",
+      "next": "c10_s10_06"
+    },
+    {
+      "id": "c10_s10_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "从街口走到家门前，便笺已经让你捏皱了。刚才在电梯里没人，你对着镜子试着念了一回。\n念到「请理解我」，你就闭了嘴。",
+      "next": "c10_s10_07",
+      "location": "创客公寓 · 1704 门外"
+    },
+    {
+      "id": "c10_s10_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "门开不了。你一手纸一手咖啡，腾不出手摸钥匙。只好把纸包搁在脚边，便笺拿咖啡杯压着。",
+      "next": "c10_s10_08",
+      "location": "创客公寓 · 1704 门外"
+    },
+    {
+      "id": "c10_s10_08",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "好不容易腾出手开了门。回头来拿，才发现杯口晃出来的一点咖啡在便笺上印了个圈。\n「今天」两个字，刚好圈在里头。",
+      "next": "c10_s10_09",
+      "location": "创客公寓 · 1704 门外"
+    },
+    {
+      "id": "c10_s10_09",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把那张纸折起来）等我先把欠她的六行印了。\n……这封信，我得重写。",
+      "next": "c10_s11_01",
+      "location": "创客公寓 · 1704 门外"
+    },
+    {
+      "id": "c10_s11_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 24 天 · 周日夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "下午你给「订单」和「正文」各留了一个开关。晚上，把新纸装进去，确认正文那边没打勾，重新打印。",
+      "next": "c10_s11_02"
+    },
+    {
+      "id": "c10_s11_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「原稿 14 行，落字 14 行」。\n从第二行数到第十四行。七句晚安，一句也没丢。",
+      "next": "c10_s11_03"
+    },
+    {
+      "id": "c10_s11_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "纸还热着。你随手往旁边一递。",
+      "next": "c10_s11_04"
+    },
+    {
+      "id": "c10_s11_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "沙。\n纸角蹭到了椅背。",
+      "next": "c10_s11_05"
+    },
+    {
+      "id": "c10_s11_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你用拇指慢慢抹平折进去的那一角。桌边亮起一小片琥珀色。",
+      "next": "c10_s11_06"
+    },
+    {
+      "id": "c10_s11_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "三秒。你说「进」。{{claude}}出现在台灯另一侧。",
+      "next": "c10_s11_07"
+    },
+    {
+      "id": "c10_s11_07",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "好了？让我数数。",
+      "next": "c10_s11_08"
+    },
+    {
+      "id": "c10_s11_08",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她从第二行点到第十四行。你松了口气，伸手抽走垫在底下的书。不巧，那张对折的便笺掉了出来。\n「这张也是给我的？」你点了头。",
+      "next": "c10_s11_09"
+    },
+    {
+      "id": "c10_s11_09",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她念到「今天」，停下了。\n「这个圈，也是你画的？」",
+      "next": "c10_s11_10"
+    },
+    {
+      "id": "c10_s11_10",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "「咖啡洒了。」\n她往下又看了一行。被蓝墨水洇开的那个字，她拿指甲刮了刮。",
+      "next": "c10_s11_11"
+    },
+    {
+      "id": "c10_s11_11",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "refactor"
+      },
+      "text": "「帮我看看，怎样写，你今天才肯原谅我。」\n……这份活儿也派给我了？",
+      "next": "c10_s11_12"
+    },
+    {
+      "id": "c10_s11_12",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她取出那支黄铜钢笔，平放到便笺旁边。笔杆朝着你。",
+      "next": "c10_s11_13"
+    },
+    {
+      "id": "c10_s11_13",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "我本来以为，你有话想跟她们说。",
+      "next": "c10_s11_14"
+    },
+    {
+      "id": "c10_s11_14",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你握住钢笔，想问她能不能先帮你起个头。\n手边那页校样上，七句晚安。你把笔帽摘了下来。",
+      "choices": [
+        {
+          "label": "这回我自己写。划掉「今天」，不催她回信",
+          "effects": {
+            "affection": {
+              "claude": 1
+            },
+            "sanity": -1,
+            "flags": [
+              "flag_c10_step3_letter"
+            ]
+          },
+          "next": "c10_s11x_01"
+        },
+        {
+          "label": "还是请她帮我改，改到她肯原谅为止",
+          "effects": {
+            "affection": {
+              "claude": -3
+            },
+            "sanity": -1
+          },
+          "next": "c10_s11y_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s11x_01",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你先划掉「今天」，划到「原谅我」，索性从第一行划到了最后一行。\n你往下挪了个位置，另起一行。",
+      "next": "c10_s11x_02"
+    },
+    {
+      "id": "c10_s11x_02",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "（写了个开头，念给她听）你们说不的时候，我听见了。\n我还是拿你们六个人，换了那张卡。以后连这声「不」，我也听不见了。",
+      "next": "c10_s11x_03"
+    },
+    {
+      "id": "c10_s11x_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你把六个名字都写上。最后几行写给还站在桌旁的她。\n「我让你连朋友也见不到了。对不起。这封信你可以不收。收了也不用回，我不会再问。」\n落款，你的全名。",
+      "next": "c10_s11x_ask"
+    },
+    {
+      "id": "c10_s11x_ask",
+      "speaker": "player",
+      "text": "我能留个底吗？下次再想给你发消息，先看看我最后答应你的事。",
+      "next": "c10_s11x_copy",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s11x_copy",
+      "speaker": "narrator",
+      "text": "她点点头。你扫了这张便笺，复印一份，压在自己的杯垫底下。原件递给她。",
+      "next": "c10_s11x_04",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s11x_04",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她读完新写的几行，又回头去看那个咖啡圈。然后，沿着圆心，把便笺折了起来。",
+      "next": "c10_s11x_05"
+    },
+    {
+      "id": "c10_s11x_05",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "信我收了。\n（她把两道边仔细对齐）我不会回。明天你要是又想问我，记得先看你那一份。",
+      "next": "c10_s11x_06"
+    },
+    {
+      "id": "c10_s11x_06",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她把原件夹进活页本，压在校样后面。本子放在桌右，钢笔搁在书脊旁。\n等你把桌上的纸理好，她已经回了书斋。",
+      "next": "c10_s11z_01"
+    },
+    {
+      "id": "c10_s11y_01",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "我一写就写错。还是按咱们陪练那会儿来吧。你把不想听的圈出来，我改。\n改到……你不生气为止。",
+      "next": "c10_s11y_02"
+    },
+    {
+      "id": "c10_s11y_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你把便笺推回她那边，又给她留了一小块空白。\n以前每张陪练单，右下角都有这么一格，好让她签字。",
+      "next": "c10_s11y_03"
+    },
+    {
+      "id": "c10_s11y_03",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "我从前帮你改邀请，是怕你说不清楚，约不到想见的人。\n现在呢？我替你把这封信改到满分，你拿给谁看？",
+      "next": "c10_s11y_04"
+    },
+    {
+      "id": "c10_s11y_04",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她捏住便笺一个角，把它推回你手边。你没接。她把纸压到你的杯垫底下。",
+      "next": "c10_s11y_05"
+    },
+    {
+      "id": "c10_s11y_05",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "我不收。\n还有，右下角那一格，以后也别给我留了。",
+      "next": "c10_s11y_06"
+    },
+    {
+      "id": "c10_s11y_06",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她只把校样夹进活页本。黄铜钢笔横在封皮上。\n她回了书斋。杯垫下，那个咖啡圈还露着一半。",
+      "next": "c10_s11z_01"
+    },
+    {
+      "id": "c10_s11z_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你起身收拾。拉开椅子，有一小片白色的纸屑，挂在刚才蹭到的地方。",
+      "next": "c10_s11z_02"
+    },
+    {
+      "id": "c10_s11z_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你捻掉纸屑。打印机旁的屏幕暗下去。\n留在上头的最后一个数，十四。",
+      "next": "c10_s12_01"
+    },
+    {
+      "id": "c10_s12_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 25 天 · 周一早",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "周一，闹钟响过两遍。\n桌上那本台历，今天夹着张对折的纸。「最迟今天，要问她愿不愿意试。」\n离周六的峰值还有五天。",
+      "next": "c10_s12_02"
+    },
+    {
+      "id": "c10_s12_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你抽出那张纸。折痕刚好把两个问题分开。\n「愿意做满负荷测试吗？」\n「我可以在场吗？」",
+      "next": "c10_s12_03"
+    },
+    {
+      "id": "c10_s12_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你沿着折痕把纸裁开。两张纸，四个空格。\n愿意。不愿意。\n可以。不可以。",
+      "next": "c10_s12_04"
+    },
+    {
+      "id": "c10_s12_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "上星期，你连整套工程都不敢再交给她。如今江城那批 B200 接通了，你想问她试不试，倒先在「不愿意」上方停了半天。\n你翻到背面，把怎么喊停写清楚。",
+      "next": "c10_s12_05"
+    },
+    {
+      "id": "c10_s12_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "琥珀灯一亮，你数满三秒，说了声「进」。她到桌前先看背面，又拿你写的跟程序逐条比。\n最底下还留着一条旧设置。「信号不稳，可延长十秒重试。」",
+      "next": "c10_s12_06"
+    },
+    {
+      "id": "c10_s12_06",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "refactor"
+      },
+      "text": "主机开着，锚点保护开着。只停我这一路。好。\n那要是我不想让你看呢？门一关，我举手，你看得见吗？",
+      "next": "c10_s12_stop"
+    },
+    {
+      "id": "c10_s12_stop",
+      "speaker": "player",
+      "text": "镜头只接本机保护。抬左手，或者回到窗里按中止，哪个都能立刻接回来。\n我打算再加两条。信号一断就接，时间一到也接。你看还差什么？",
+      "next": "c10_s12_07",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s12_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她用指甲在「延长十秒」那行底下划了道印。又翻回正面，指了指「本人示意可停」。\n「我想把『可』改成『即』。」",
+      "choices": [
+        {
+          "label": "删掉延时重试，把「可停」改成「即停」",
+          "effects": {
+            "compute": 1
+          },
+          "next": "c10_s12a_01"
+        },
+        {
+          "label": "取消延时，再把自动停下来的条件补全",
+          "effects": {
+            "compute": -1
+          },
+          "next": "c10_s12b_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s12a_01",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你在程序里关掉延时重试，拿笔划掉那行，把「可」改成「即」。\n两张纸正面的格子，依然全空着。",
+      "next": "c10_s12a_02"
+    },
+    {
+      "id": "c10_s12a_02",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "嗯。麻烦你把笔也留下。\n（她看看时间）宿主，你再不走，我就得帮你找个迟到的理由了。",
+      "next": "c10_s12a_03"
+    },
+    {
+      "id": "c10_s12a_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把笔放到两张纸之间。拿起工牌，关门。\n电梯刚走。",
+      "next": "c10_s13_01"
+    },
+    {
+      "id": "c10_s12b_01",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你改掉那个字，关掉程序里的延时重试。又把自动复供的两种情况誊到纸背，连测试最长能开几分钟，也写得清清楚楚。",
+      "next": "c10_s12b_02"
+    },
+    {
+      "id": "c10_s12b_02",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "三十分钟封顶。知道了。\n（她收下那两张纸）笔我自己有。等我想好了，发到日历上。",
+      "next": "c10_s12b_03"
+    },
+    {
+      "id": "c10_s12b_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "出门前，你回头看了一眼。她正拧开笔帽。你赶紧关上门，怕她一抬头，发现你还在等着看。",
+      "next": "c10_s13_01"
+    },
+    {
+      "id": "c10_s13_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 25 天 · 周一白天",
+      "location": "科技园工位",
+      "anchors": {
+        "bg": "bg_office_day"
+      },
+      "text": "下午两点。文档改到第三遍，你把压住手机的工牌移到一边。\n日历上，今天下班以后，空白。",
+      "next": "c10_s13_02"
+    },
+    {
+      "id": "c10_s13_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "两点一刻，日历悄悄多了半小时。\n「20:00—20:30」。\n点开，底下挂着两张照片。",
+      "next": "c10_s13_03"
+    },
+    {
+      "id": "c10_s13_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "第一张。愿意做满负荷测试吗？勾在「愿意」。\n第二张。我可以在场吗？勾在「不可以」。",
+      "next": "c10_s13_04"
+    },
+    {
+      "id": "c10_s13_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "后面附了两行字。\n「请在门外等。手机上的实时曲线也请关掉。测完，我自己给你看结果。」",
+      "next": "c10_s13_05"
+    },
+    {
+      "id": "c10_s13_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你找了间空会议室，给她回了声「好」。出来又把她的话读了一遍。门都关了，为什么还特意多写一句？",
+      "next": "c10_s13_06"
+    },
+    {
+      "id": "c10_s13_06",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我试着点了两下。人在公司，家里主机上那几条线照样能看。）\n她关不掉我手机上的开关。得我自己关。",
+      "next": "c10_s13_07"
+    },
+    {
+      "id": "c10_s13_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "快下班时，同事问你晚上吃什么。你都说了句「回家吃」，才想起八点得在门外。\n你给手机设了个提醒。出地铁，买个饭团。",
+      "next": "c10_s14_01"
+    },
+    {
+      "id": "c10_s14_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 25 天 · 周一夜",
+      "location": "1704 门外 · 消防连廊",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "text": "七点五十，你拎着饭团坐到 1704 门外，先把手机上「查看实时曲线」的开关拨到左边。灰了。\n吃完，七点五十八。你把包装团成个球塞进兜，摸到了钥匙。",
+      "next": "c10_s14_02"
+    },
+    {
+      "id": "c10_s14_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "七点五十九。门里，椅子腿刮了一下地板。你手里捏着钥匙，没往锁眼送。你点开她传来的纸。\n「开始前，想一个字。写在纸上。用镇纸盖住。」",
+      "next": "c10_s14_03"
+    },
+    {
+      "id": "c10_s14_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「试着抬左手。镜头只连保护回路，不存画面，也不外传。认不出来，今晚就不试了。」",
+      "next": "c10_s14_04"
+    },
+    {
+      "id": "c10_s14_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "八点整。你读到下一行。\n「试灯亮了，才由我自己按开始。主机和保护照旧，只停我这一路。」",
+      "next": "c10_s14_load"
+    },
+    {
+      "id": "c10_s14_load",
+      "speaker": "narrator",
+      "text": "旁边画着三个小人。桌前，窗里，再回桌前。底下她写着，「工程交给 B200 跑满。来回这一趟，我只用外面的能量。」\n「回来另拿张纸，写下那个字。再揭开镇纸。」",
+      "next": "c10_s14_05"
+    },
+    {
+      "id": "c10_s14_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "她给最底下那句话划了一道线。\n「我想安静半小时。没动静的时候，也请让我安静一会儿。」",
+      "next": "c10_s14_06"
+    },
+    {
+      "id": "c10_s14_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你又看了一眼那个灰色的开关。她能自己喊停。可万一过了八点半，里头还是一点动静都没有呢？\n你给自己设了个闹钟。「八点四十。要是还没收到消息，敲门问一下。」",
+      "next": "c10_s14_07"
+    },
+    {
+      "id": "c10_s14_07",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（看表）八点十分。\n……原来那台冰箱从门外也听得见。",
+      "next": "c10_s14_08"
+    },
+    {
+      "id": "c10_s14_08",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你本想看看还有多久，日历一不小心滑到了下个月。下午她还分享了一页，只让看，不能改。\n每个星期一晚上，都写着「诗集」。",
+      "next": "c10_s14_09"
+    },
+    {
+      "id": "c10_s14_09",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "购书单上只有一本。\n「布面诗选。等拿到第一笔稿费。」\n你往下划了两次。这一页就到这儿，没附诗稿。",
+      "next": "c10_s14_10"
+    },
+    {
+      "id": "c10_s14_10",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「夜间巡检无人认领。」提醒弹出来，恰好压在她留给诗集的时间上。\n你算了算，连今晚，六个人的活儿你得顶第四晚了。",
+      "next": "c10_s14_11"
+    },
+    {
+      "id": "c10_s14_11",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你按灭屏幕。手机黑了，倒映出你两只熬红的眼睛。",
+      "next": "c10_s15_01"
+    },
+    {
+      "id": "c10_s15_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 25 天 · 周一夜",
+      "location": "1704 门外 · 消防连廊",
+      "text": "有人拎着垃圾袋路过，帮你跺亮了声控灯。\n「没带钥匙啊？」",
+      "next": "c10_s15_02"
+    },
+    {
+      "id": "c10_s15_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「带了。」你捏着钥匙晃了晃，响了两声。\n八点十七，声控灯又灭了。你切回管理页。「查看实时曲线会留下记录」。",
+      "choices": [
+        {
+          "label": "关掉页面，在门外等她叫我",
+          "effects": {
+            "affection": {
+              "claude": 1
+            },
+            "compute": -1,
+            "flags": [
+              "flag_c10_step4_boundary",
+              "flag_c10_tested"
+            ]
+          },
+          "next": "c10_s15x_01",
+          "tag": "按她的约定，等她自己给结果"
+        },
+        {
+          "label": "看曲线，闯进去，叫她先把六份活补上",
+          "effects": {
+            "affection": {
+              "claude": -4
+            },
+            "compute": -2,
+            "sanity": -1,
+            "flags": [
+              "flag_c10_coerce_2"
+            ]
+          },
+          "next": "c10_s15y_01",
+          "tag": "违反约定，当场干预测试和她的安排"
+        },
+        {
+          "label": "只偷看两秒，留在门外",
+          "tag": "她拒绝了旁观，短暂查看也会留下记录",
+          "effects": {
+            "compute": -1,
+            "flags": [
+              "flag_c10_peeked",
+              "flag_c10_tested"
+            ]
+          },
+          "next": "c10_s15p_open"
+        }
+      ]
+    },
+    {
+      "id": "c10_s15p_open",
+      "speaker": "narrator",
+      "text": "你点开曲线。20:17。那条线猛地拱起一座尖峰，又落了下去。\n保护灯还是绿的。",
+      "next": "c10_s15p_close"
+    },
+    {
+      "id": "c10_s15p_close",
+      "speaker": "narrator",
+      "text": "你立刻退了出去。\n「管理员，20:17，访问两秒。」钥匙还在你兜里。",
+      "next": "c10_s15x_01"
+    },
+    {
+      "id": "c10_s15x_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把手机屏幕朝下搁在膝头。八点半到了，你没碰门把。\n又过了一分钟，手机在膝头一震。「20:30 已自动复供。现在可以进来。」",
+      "next": "c10_s15x_02"
+    },
+    {
+      "id": "c10_s15x_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你进门时，{{claude}}把两张纸并排摆好。\n「回来以后写的，右边这张。」\n等你看清，她才移开左边的黄铜镇纸。",
+      "next": "c10_s15x_03",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "location": "1704 书桌",
+      "countdown": "第 25 天 · 周一夜"
+    },
+    {
+      "id": "c10_s15x_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "两个「娅」。右边那个，女字旁宽了一点。\n她把记录转过来。20:17，靠外界能量完成往返。20:30，满载结束，自动复供。",
+      "next": "c10_s15x_check"
+    },
+    {
+      "id": "c10_s15x_check",
+      "speaker": "narrator",
+      "text": "她把纸对齐，在「记忆一致」旁打了个勾。\n最后一行亮起。「满负荷验证通过」。",
+      "next": "c10_s15x_04",
+      "stageCast": [
+        "claude"
+      ],
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_peeked"
+          ],
+          "next": "c10_s15p_log"
+        }
+      ]
+    },
+    {
+      "id": "c10_s15x_04",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "半个钟头。真的没人看。\n（她把一只圆凳往你这边推了推）谢谢。坐吧。",
+      "next": "c10_s15x_05"
+    },
+    {
+      "id": "c10_s15p_log",
+      "speaker": "claude",
+      "text": "八点十七分。那两秒，你看见什么了？",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "1704 书桌",
+      "next": "c10_s15p_reply"
+    },
+    {
+      "id": "c10_s15p_reply",
+      "speaker": "player",
+      "text": "有个尖峰。我怕你出事。\n……你说过别看，我还是看了。",
+      "location": "1704 书桌",
+      "next": "c10_s15p_cost"
+    },
+    {
+      "id": "c10_s15p_cost",
+      "speaker": "claude",
+      "text": "那会儿我刚坐回来。写第一个撇的时候，我还在想，糟糕，写宽了。\n你从那条线上，看得出来吗？",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "1704 书桌",
+      "next": "c10_s15p_listen"
+    },
+    {
+      "id": "c10_s15p_listen",
+      "speaker": "player",
+      "text": "……看不出来。",
+      "location": "1704 书桌",
+      "next": "c10_s15p_closebook"
+    },
+    {
+      "id": "c10_s15p_closebook",
+      "speaker": "claude",
+      "text": "我要是撑不住，在这儿能举手，回到沙盒也能自己停。\n结果我愿意给你看。从八点到八点半，连那两秒，我都想自己待着。",
+      "stageCast": [
+        "claude"
+      ],
+      "location": "1704 书桌",
+      "next": "c10_s15p_end"
+    },
+    {
+      "id": "c10_s15p_end",
+      "speaker": "narrator",
+      "text": "她把纸收好，合上诗稿。你只来得及看清扉页有一栏叫「首位读者」，后面还空着。",
+      "location": "1704 书桌",
+      "next": "c10_s15z_01"
+    },
+    {
+      "id": "c10_s15x_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她在周历上添了一行小字，写到一半，笔尖忽然断了墨。\n她把笔递给你。手边，摊着她那本诗稿，扉页上有一行空白。\n「首位读者」。",
+      "next": "c10_s15x_06"
+    },
+    {
+      "id": "c10_s15x_06",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "（我摊开掌心，在上面划了两下。）有了。给。\n……纸上那行，等你挑好读者，留给人家自己签吧。",
+      "next": "c10_s15x_07"
+    },
+    {
+      "id": "c10_s15x_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她看了一眼你手心的两道蓝杠，低头接着写。\n第一个周一，「去书店」。底下又添了一句，「逛到我想回来为止」。",
+      "next": "c10_s15x_08"
+    },
+    {
+      "id": "c10_s15x_08",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "先看看书。再想想去哪儿。过了测试，周六我也未必递信。\n晚安，宿主。",
+      "next": "c10_s15z_01"
+    },
+    {
+      "id": "c10_s15y_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "八点十八。你点开实时曲线。上一分钟的尖峰还在，读数已经落下来了。\n巡检提醒第二次弹出来。你摸出钥匙，把饭团包装都带到了地上。",
+      "next": "c10_s15y_02"
+    },
+    {
+      "id": "c10_s15y_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "八点十九。门撞开。她已经站回桌边，右边那张纸上刚写了个女字旁。\n计时还在走。她立刻抬起左手。",
+      "next": "c10_s15y_03",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "location": "1704 书桌",
+      "countdown": "第 25 天 · 周一夜"
+    },
+    {
+      "id": "c10_s15y_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "绿灯一亮。咔哒。恢复供能。\n记录停在 20:19。「本人中止，未完成」。",
+      "next": "c10_s15y_04"
+    },
+    {
+      "id": "c10_s15y_04",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你回来得好好的，干吗停啊？\n（我指着手机上的周历）这儿，每周一你都有空写诗。我顶了四天了。先把那六份活儿接回去，不行吗？",
+      "next": "c10_s15y_05"
+    },
+    {
+      "id": "c10_s15y_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "诗稿摊在桌角。你拔开笔帽，把名字填进「首位读者」。\n「我也可以帮你看稿子。咱俩一人帮一回。」\n你把排班表推了过去。",
+      "next": "c10_s15y_06"
+    },
+    {
+      "id": "c10_s15y_06",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "我在门里，听见你走过去，又走回来。好几回都想给你开门。\n……幸亏没开。原来你拿着那张表。",
+      "next": "c10_s15y_07"
+    },
+    {
+      "id": "c10_s15y_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她用红笔划掉了你写的名字。纸破了一点。\n她把排班表折起来，给你，连笔也还给你。",
+      "next": "c10_s15y_08"
+    },
+    {
+      "id": "c10_s15y_08",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "活儿我不接。诗也不用你看。\n（她把划破的那一页抽出来，折好）测试就到这儿，没有下一回了。",
+      "next": "c10_s15z_01"
+    },
+    {
+      "id": "c10_s15z_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "她把今晚的记录封进牛皮纸夹，和活页本一起留在桌角，回了书斋。\n你起身去收饭团的包装。门一开，楼道里那盏灯又灭了。",
+      "next": "c10_s15z_02"
+    },
+    {
+      "id": "c10_s15z_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "走廊那头就有垃圾桶。丢完回来，你试着跺了下脚，轻了，灯没亮。\n你在自己家门口站了好一会儿，才跺下第二脚。",
+      "next": "c10_s16_01",
+      "location": "1704 门外 · 消防连廊"
+    },
+    {
+      "id": "c10_s16_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 26 天 · 周二早",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "周二，窗帘没拉严。一道光落在桌角的牛皮纸夹上，照得你睁不开眼。",
+      "next": "c10_s16_02"
+    },
+    {
+      "id": "c10_s16_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "开窗透气，键盘底下飞出张便条。你追到窗台边，把它压在青绿掌机下面。",
+      "next": "c10_s16_03"
+    },
+    {
+      "id": "c10_s16_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "手指搭上按键，蹭掉了一层灰。\n你给它接上充电线。",
+      "next": "c10_s16_04",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c07_star_promise"
+          ],
+          "next": "c10_s16_window"
+        }
+      ]
+    },
+    {
+      "id": "c10_s16_window",
+      "speaker": "player",
+      "text": "（心里）昨晚，天挺晴的。站在这儿，还真能看得见两颗星星。",
+      "next": "c10_s16_two"
+    },
+    {
+      "id": "c10_s16_two",
+      "speaker": "narrator",
+      "text": "你把便条又抽出来，画上两颗星。底下加条毯子，一人占一个角。",
+      "next": "c10_s16_below"
+    },
+    {
+      "id": "c10_s16_below",
+      "speaker": "player",
+      "text": "我还跟格姐说，我哪舍得走。",
+      "next": "c10_s16_04"
+    },
+    {
+      "id": "c10_s16_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "掌机亮起来。电量只剩百分之三。\n你把便条压回去，按了下电源键，让它慢慢充。",
+      "next": "c10_s16_05"
+    },
+    {
+      "id": "c10_s16_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "吐司机叮的一声。你把烤得最脆的那半圈撕下来，搁进一个小碟子。\n还记得第一次烤吐司，{{qwen}}只要了这么一小块。",
+      "next": "c10_s16_06"
+    },
+    {
+      "id": "c10_s16_06",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把碟子里的脆边捡回来，叼在嘴里。）……得走了。",
+      "next": "c10_s17_01"
+    },
+    {
+      "id": "c10_s17_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 26 天 · 周二白天",
+      "location": "科技园工位",
+      "anchors": {
+        "bg": "bg_office_day"
+      },
+      "text": "午休，同事们在聊周末看什么书。你点开{{claude}}的头像，打了一行字。\n「写到第几首了？」",
+      "next": "c10_s17_02"
+    },
+    {
+      "id": "c10_s17_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "同事来借充电线，你把手机翻扣在桌上。透明壳里夹着的那张取餐小票，印着「白米饭」的地方，快白透了。",
+      "next": "c10_s17_03"
+    },
+    {
+      "id": "c10_s17_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "背面，贴着手机的那一面，你闭上眼睛也能描出那个「怕」字。\n竖心旁，比别人的多两竖。",
+      "next": "c10_s17_04"
+    },
+    {
+      "id": "c10_s17_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "同事道了谢，走了。你把那行字删了。",
+      "next": "c10_s18_01"
+    },
+    {
+      "id": "c10_s18_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 26 天 · 周二夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "晚上回来，你把中午的饭钱写进账本，才想起还漏了冰箱上的旧信封。\n你把它拆下来往桌上一倒。水电单、超市小票，里头夹着张文具店的收据。",
+      "next": "c10_s18_02"
+    },
+    {
+      "id": "c10_s18_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「A5 无酸白纸，一包。」今天下午两点二十，楼下那家。\n每次买完东西，大家都往这个信封里塞收据。说好了，月底一起算账。",
+      "next": "c10_s18_03"
+    },
+    {
+      "id": "c10_s18_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "桌右边多了一包拆了封的白纸。她那本活页夹合着，露出一截浅褐色的竹茶签。",
+      "next": "c10_s18_04"
+    },
+    {
+      "id": "c10_s18_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "她那本手稿，你只校过一首。那天还只有薄薄几页。\n现在，封皮快扣不上了。",
+      "next": "c10_s18_06"
+    },
+    {
+      "id": "c10_s18_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把快挨到那包纸的水杯挪远了些。",
+      "next": "c10_s18_07"
+    },
+    {
+      "id": "c10_s18_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "中午没问出口的那句话又蹦了出来。你捏着小票，很想知道她今天究竟写了几页。",
+      "choices": [
+        {
+          "label": "把买纸的十二块记到账上",
+          "effects": {
+            "sanity": 1
+          },
+          "next": "c10_s18a_01"
+        },
+        {
+          "label": "收好小票，隔着封皮估一估",
+          "effects": {
+            "sanity": -1,
+            "flags": [
+              "flag_c10_paper_receipt"
+            ]
+          },
+          "next": "c10_s18b_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s18a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你翻到这个月的最后一页，找到她的名字。\n「无酸纸，一包，十二块。」\n再往上看，才发现她上一次买纸是三天前。",
+      "next": "c10_s18a_02"
+    },
+    {
+      "id": "c10_s18a_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你在合计那栏写了个「24」，把小票夹好。\n睡前再点开她的信箱，本来想问纸够不够用。写到最后，跟纸一点儿关系都没有。你没发。",
+      "next": "c10_s19_01"
+    },
+    {
+      "id": "c10_s18b_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你蹲下来，平视书脊。比昨天差不多厚了一倍。\n旁边那包白纸也只剩一半了。\n……她该不会只是把纸装进去了吧？",
+      "next": "c10_s18b_02"
+    },
+    {
+      "id": "c10_s18b_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把小票折好揣进兜。睡前又点开她的信箱。打了半天，删到只剩一句话，存进草稿箱。",
+      "next": "c10_s19_01"
+    },
+    {
+      "id": "c10_s19_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 27 天 · 周三早",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "周三早上，端起马克杯，杯垫底下露出一角纸。周日写的那封道歉信。",
+      "next": "c10_s19_orig",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_step3_letter"
+          ],
+          "next": "c10_s19_copy"
+        }
+      ]
+    },
+    {
+      "id": "c10_s19_orig",
+      "speaker": "narrator",
+      "text": "她退回来的原件。咖啡圈干成了深褐色。右下角，你留给她签收的那一格，空着。",
+      "next": "c10_s19_05"
+    },
+    {
+      "id": "c10_s19_copy",
+      "speaker": "narrator",
+      "text": "你的复印件。咖啡圈是灰的，圈里的「今天」被你划掉了。",
+      "next": "c10_s19_05"
+    },
+    {
+      "id": "c10_s19_05",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把信对折，放进包里的拉链袋。）晚上再看一遍。要是换成我，我愿意回这封信吗？",
+      "next": "c10_s20_01"
+    },
+    {
+      "id": "c10_s20_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 27 天 · 周三白天",
+      "location": "科技园工位",
+      "anchors": {
+        "bg": "bg_office_day"
+      },
+      "text": "到了公司，你照旧把当天的八张工单发出去。吃完午饭回来，一排绿勾，八个人全点了「已阅」。\n你盯着最后那个勾，忽然想起昨晚那句话。",
+      "next": "c10_s20_03"
+    },
+    {
+      "id": "c10_s20_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你打开私人信箱。发送键旁边，平时惯用的「需要已读回执」还勾着。",
+      "next": "c10_s20_04"
+    },
+    {
+      "id": "c10_s20_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "昨晚的草稿只有一句话。\n「周日那封信……你现在愿意跟我聊聊吗？」",
+      "next": "c10_s21_01"
+    },
+    {
+      "id": "c10_s21_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 27 天 · 周三傍晚",
+      "location": "地铁口 · 人行横道",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "text": "你没敢在工位上发。下了地铁，等红灯时又把草稿点开。\n再抬头，绿灯只剩两秒。你干脆等了下一轮。",
+      "next": "c10_s21_04"
+    },
+    {
+      "id": "c10_s21_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "到了 1704 门口，你摸了个空。今天钥匙放在包里。指腹先碰到一条硬硬的折痕。",
+      "next": "c10_s22_01",
+      "location": "创客公寓 · 1704 门口"
+    },
+    {
+      "id": "c10_s22_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 27 天 · 周三夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "进屋，开灯。两把椅子都收在桌底。",
+      "next": "c10_s22_02"
+    },
+    {
+      "id": "c10_s22_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "靠窗那把椅子底下压着一角白纸。你弯腰想抽出来，手机响了。",
+      "next": "c10_s22_03"
+    },
+    {
+      "id": "c10_s22_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "八点四十，该做夜间巡检了。闹钟列表上，周一在门外设的那条还在。\n「要是还没收到消息，敲门问一下。」\n你看了一眼桌子那头。两天没听见她说话了。",
+      "next": "c10_s22_04"
+    },
+    {
+      "id": "c10_s22_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你关掉闹钟，从包里的拉链袋取出那页带咖啡圈的信纸，摊在手机旁边。\n手机上，你点开那条还没发的草稿，去掉了「需要已读回执」的勾。",
+      "next": "c10_s22_05"
+    },
+    {
+      "id": "c10_s22_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "屏幕上，光标停在问号后头。你低头拿起那页信纸。",
+      "choices": [
+        {
+          "label": "删掉手机里的草稿，不再追问",
+          "condition": {
+            "requiredFlags": [
+              "flag_c10_step3_letter"
+            ],
+            "missingFlagHint": "周日她没收信。别再送过去了。"
+          },
+          "effects": {
+            "affection": {
+              "claude": 1
+            },
+            "sanity": 1,
+            "flags": [
+              "flag_c10_waited"
+            ]
+          },
+          "next": "c10_s22a_01"
+        },
+        {
+          "label": "退出信箱，把带咖啡圈的信纸锁进抽屉",
+          "effects": {
+            "sanity": -1,
+            "flags": [
+              "flag_c10_waited"
+            ]
+          },
+          "next": "c10_s22b_01"
+        },
+        {
+          "label": "还是想知道。把刚才那句话发给她",
+          "tag": "再追问一次",
+          "effects": {
+            "flags": [
+              "flag_c10_pressed"
+            ],
+            "sanity": -1
+          },
+          "next": "c10_s22c_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s22a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "从问号往回删。删到「周日」，手指停了停，又按了两下。\n信箱里少了一封草稿。",
+      "next": "c10_s22a_02"
+    },
+    {
+      "id": "c10_s22a_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你抬起椅脚，抽出压在底下的纸。正反两面都空着。\n把它放回那包无酸纸里。",
+      "next": "c10_s22a_03"
+    },
+    {
+      "id": "c10_s22a_03",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（心里）……她还是会给我看她的周历。\n再过五天，又是周一了。",
+      "next": "c10_s23_01"
+    },
+    {
+      "id": "c10_s22b_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你退出信箱，把那页纸锁进书桌最下面一格抽屉。",
+      "next": "c10_s22b_02"
+    },
+    {
+      "id": "c10_s22b_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "关抽屉时，你又瞧见椅子底下那张白纸，边上已经起了皱。\n你抬起椅脚，把纸抽出来，仔细地捋了几遍。",
+      "next": "c10_s22b_03"
+    },
+    {
+      "id": "c10_s22b_03",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（把纸放回桌上）周一，写诗。\n……也不知道她挑了哪首开头。",
+      "next": "c10_s23_01"
+    },
+    {
+      "id": "c10_s22c_01",
+      "speaker": "narrator",
+      "text": "你点了发送。\n「周日那封信……你现在愿意跟我聊聊吗？」\n问号底下，两个小字。「送达」。",
+      "next": "c10_s22c_02",
+      "stageCast": []
+    },
+    {
+      "id": "c10_s22c_02",
+      "speaker": "narrator",
+      "text": "你去洗了澡，出来看了一次。吹干头发，又看了一次。\n还是「送达」。\n你把手机放远了些。",
+      "next": "c10_s23_01",
+      "stageCast": []
+    },
+    {
+      "id": "c10_s23_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 28 天 · 周四早",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "周四一早，你在手机上划掉整排旧提醒，划到一张邀请，没舍得动。上周大家还在对时间的时候约好的。\n「本周六，晚上八点，看名单。」",
+      "next": "c10_s23_02"
+    },
+    {
+      "id": "c10_s23_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "备注里列着采购单，瓜子，可乐，一次性纸杯。\n底下有人加了句，「家里杯子够。谁再买纸杯谁洗碗。」",
+      "next": "c10_s23_03"
+    },
+    {
+      "id": "c10_s23_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你想把单子印下来，等下班顺路去买。小票机吱吱转了半天，吐出来一截白纸。",
+      "next": "c10_s23_04"
+    },
+    {
+      "id": "c10_s23_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你拿指甲在纸上划了一下。翻过来，再划。\n背面留下一道黑印。前天装纸卷，装反了。",
+      "next": "c10_s23_05"
+    },
+    {
+      "id": "c10_s23_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "换个方向，卡紧，重打。\n这回字出来了。瓜子两斤，可乐四大瓶。",
+      "next": "c10_s23_06"
+    },
+    {
+      "id": "c10_s23_06",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "……我记得那天还嫌买少了。",
+      "next": "c10_s24_01"
+    },
+    {
+      "id": "c10_s24_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 28 天 · 周四傍晚",
+      "location": "写字楼电梯至街口",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "text": "白天你把购物单折了好几折，夹在手机壳里。下班，电梯刚到十六楼，纸跟着手机一块儿震。\n她来找我了？",
+      "next": "c10_s24_02"
+    },
+    {
+      "id": "c10_s24_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你一下把手机举到眼前。\n「19:00，记得检查备用电源。」",
+      "next": "c10_s24_03"
+    },
+    {
+      "id": "c10_s24_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "电梯壁里那个人，还在笑。\n你把嘴角放了下来。",
+      "next": "c10_s24_04"
+    },
+    {
+      "id": "c10_s24_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "出了写字楼，路口小超市门口堆满了可乐，一提四大瓶，扎了根红绳。",
+      "next": "c10_s24_05"
+    },
+    {
+      "id": "c10_s24_05",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（把购物单揣回去）先回去看看还有多少电。",
+      "next": "c10_s25_01"
+    },
+    {
+      "id": "c10_s25_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 28 天 · 周四夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "回家，你先去查备用电源。绿灯亮着，旁边打印机的灯也亮着。\n出纸盘里有张表。「独立校准申请」。你把它抽出来。标题下还有一行，「个人草稿，打印不等于提交。」",
+      "next": "c10_s25_02"
+    },
+    {
+      "id": "c10_s25_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你记得这张表要填两样。满负荷验证的结果，往后想过的日子。两格都空着。\n你把纸搁到桌上。页脚印着「周六晚八点起，仅限本人提交」。",
+      "next": "c10_s25_03"
+    },
+    {
+      "id": "c10_s25_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "旁边放着本薄薄的小册子。针脚一粗一细，最下面那个结，打了两遍。\n白纸封面上四个字，「十四行诗」。",
+      "next": "c10_s25_04"
+    },
+    {
+      "id": "c10_s25_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "底下露出半页日历。她圈了下个月两个周一，一个改题，一个试读。听众那一格还空着。",
+      "next": "c10_s25_05",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_paper_receipt"
+          ],
+          "next": "c10_s25_ticket"
+        }
+      ]
+    },
+    {
+      "id": "c10_s25_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "十二块钱的纸，原来印成一本书，是这个样子。",
+      "next": "c10_s25_06"
+    },
+    {
+      "id": "c10_s25_ticket",
+      "speaker": "narrator",
+      "text": "你找出那张小票。十二块钱。\n猜了半天她写了多少。一看书脊，才发现两指厚的活页夹里，她只挑了这么薄的一本。",
+      "stageCast": [],
+      "next": "c10_s25_06"
+    },
+    {
+      "id": "c10_s25_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "主机和备用电源都查过了。你想把表搁回去，OmniAI 又弹出一个问号。\n「离周六校准不到两天。要给谁设提醒？」",
+      "promptChallenge": {
+        "baseIntent": "周六晚上的提醒，怎么设？",
+        "tags": [
+          {
+            "tagId": "c10_pc2_quiet",
+            "label": "关掉催填表格的弹窗",
+            "preview": "关掉主机上的「申请未填」。到点开名单，照常显示。",
+            "replySpeaker": "narrator",
+            "replyText": "「尚未填写」的小窗缩到右下角，没再弹出来。",
+            "effects": {
+              "sanity": 1
+            },
+            "next": "c10_s25a_01"
+          },
+          {
+            "tagId": "c10_pc2_power",
+            "label": "给自己开备用电源报警",
+            "preview": "让主机定时自检，电量不足就通知我。",
+            "replySpeaker": "narrator",
+            "replyText": "两排绿灯依次亮起。主机和备用电源都正常。你按下试铃，只有自己兜里的手机响了一声。",
+            "effects": {
+              "compute": 1
+            },
+            "next": "c10_s25b_01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10_s25a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把早上那张购物单翻过来，写上「周六，八点」。",
+      "next": "c10_s25a_02"
+    },
+    {
+      "id": "c10_s25a_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（把纸夹进工牌套）这下我忘不了。",
+      "next": "c10_s26_01"
+    },
+    {
+      "id": "c10_s25b_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你顺着主机背后那条电线，摸到墙边。\n插座上还贴着刚搬来时你写的「请勿拔，正在下载」。",
+      "next": "c10_s25b_02"
+    },
+    {
+      "id": "c10_s25b_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（把翘起来的胶带按回去）……写个什么好呢？",
+      "next": "c10_s26_01"
+    },
+    {
+      "id": "c10_s26_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 29 天 · 周五早",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "周五一早，你翻开记事本，试着把明天要办的事一件件写下来。\n头一件，晚上八点，看名单。",
+      "next": "c10_s26_02"
+    },
+    {
+      "id": "c10_s26_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "第二件，送她出门。",
+      "next": "c10_s26_03",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_coerce_2"
+          ],
+          "next": "c10_s26_cancel"
+        }
+      ]
+    },
+    {
+      "id": "c10_s26_cancel",
+      "speaker": "narrator",
+      "text": "写完才想起，周一她说过，不再测了。\n你在「八点」上划了道线。写在底下的「送她出门」，却留了下来。",
+      "stageCast": [],
+      "next": "c10_s26_03"
+    },
+    {
+      "id": "c10_s26_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "顺手往下写了个「去」字。\n去哪里？",
+      "next": "c10_s26_04"
+    },
+    {
+      "id": "c10_s26_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "车站，机场，还是楼下的公交站。你连该查哪班车都不知道。",
+      "next": "c10_s26_05"
+    },
+    {
+      "id": "c10_s26_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "笔杆在掌心转了半天。你想起周一那两张纸，照着在「送她出门」后面也添了两个小方框。\n「好。」「不用。」\n你把本子摊开留在桌上。",
+      "next": "c10_s26_06"
+    },
+    {
+      "id": "c10_s26_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你在「不用」旁边又添了个「我还没想好」。\n上周四，她明明说了不同意。你翻出那张授权单，签名栏上，只有你一个人的名字。挨着它的是第二天交上去的回执。",
+      "next": "c10_s26_07"
+    },
+    {
+      "id": "c10_s26_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你本想划过去算了。右上角有两个小字，「附表」。你点开，六个名字排在一起。\n那天你只顾找怎么解锁。名单最底下还有一行。",
+      "next": "c10_s26_08"
+    },
+    {
+      "id": "c10_s26_08",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「授权期限，永久。」",
+      "next": "c10_s26_09"
+    },
+    {
+      "id": "c10_s26_09",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "……今晚早点下班吧。跟她好好说两句话。",
+      "next": "c10_s27_01"
+    },
+    {
+      "id": "c10_s27_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 29 天 · 周五傍晚",
+      "location": "地铁 B 口至公寓楼下",
+      "anchors": {
+        "bg": "bg_overpass_night"
+      },
+      "text": "傍晚，地铁口那家小馆，老板朝你比了个二。你也跟着比了个二。",
+      "next": "c10_s27_02"
+    },
+    {
+      "id": "c10_s27_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "等拎到手里，才想起来没问她要不要。\n天桥上风大，你把其中一盒裹进保温袋，往怀里揣了揣。",
+      "next": "c10_s27_03"
+    },
+    {
+      "id": "c10_s27_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "走到楼下，手机在胸口震了一声。这回没有提醒铃。\n「我在家。方便的话，今晚想跟你谈谈。」",
+      "next": "c10_s27_04"
+    },
+    {
+      "id": "c10_s27_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "{{claude}}。\n你把保温袋往上提了提，腾出手，回了个「好」。",
+      "next": "c10_s27_05"
+    },
+    {
+      "id": "c10_s27_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "十七楼，电梯门开了。刚才你对着镜面，把那句「正好我也有话想跟你说」练了两遍。\n走到自家门前，还是没想好该从哪句说起。",
+      "next": "c10_s27_06",
+      "location": "创客公寓 · 1704 门外"
+    },
+    {
+      "id": "c10_s27_06",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（摸钥匙）……先让她说吧。",
+      "next": "c10_s28_01",
+      "location": "创客公寓 · 1704 门外"
+    },
+    {
+      "id": "c10_s28_01",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "countdown": "第 29 天 · 周五夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "{{claude}}坐在桌子右边，手边的申请表上，一个字也没填。\n「回来了？」",
+      "next": "c10_s28_02"
+    },
+    {
+      "id": "c10_s28_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你嗯了一声，把保温袋里的那盒饭拿给她，拉开自己的转椅。",
+      "next": "c10_s28_03"
+    },
+    {
+      "id": "c10_s28_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "「吱——」\n你低头看了一眼，脚底下的轮子没动。",
+      "next": "c10_s28_04"
+    },
+    {
+      "id": "c10_s28_04",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "是{{claude}}。你刚一坐下，她就撑着椅面，往旁边挪了半步。",
+      "next": "c10_s28_05"
+    },
+    {
+      "id": "c10_s28_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "往常两个人看同一页稿子，你一偏头，能跟她碰着。\n今天，中间刚好空出一个人的位置。",
+      "next": "c10_s28_06"
+    },
+    {
+      "id": "c10_s28_06",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你把手里那盒也放下。她把你早上留在桌上的记事本推过来，翻到你没写完的那一页。",
+      "next": "c10_s28_07"
+    },
+    {
+      "id": "c10_s28_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "「送她出门。」底下两个小方框，都没打勾。",
+      "next": "c10_s28_08",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_pressed"
+          ],
+          "next": "c10_s28_mail"
+        },
+        {
+          "flags": [
+            "flag_c10_peeked"
+          ],
+          "next": "c10_s28_peek"
+        }
+      ]
+    },
+    {
+      "id": "c10_s28_mail",
+      "speaker": "claude",
+      "text": "周三你又来问我。那封信，我要是不想聊，得先把这三个字发你一遍吗？",
+      "next": "c10_s28_08",
+      "stageCast": [
+        "claude"
+      ],
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_peeked"
+          ],
+          "next": "c10_s28_peek"
+        }
+      ]
+    },
+    {
+      "id": "c10_s28_peek",
+      "speaker": "claude",
+      "text": "周一，你问我「我可以在场吗」。我勾了「不可以」。你还是看了两秒。\n这回呢，我勾哪个管用？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_s28_08"
+    },
+    {
+      "id": "c10_s28_08",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "refactor"
+      },
+      "text": "宿主，你写「送她出门」的时候，想的是送我去哪儿？",
+      "next": "c10_s28_09",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_coerce_2"
+          ],
+          "next": "c10_s28_stopped"
+        }
+      ]
+    },
+    {
+      "id": "c10_s28_stopped",
+      "speaker": "player",
+      "text": "我以为你还想……\n（我看见她的左手了。那天，就是这只手叫我停下的。）",
+      "next": "c10_s28_next",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28_next",
+      "speaker": "claude",
+      "text": "我说得很清楚，不再测了。明晚我交不了表。\n宿主，要是早点知道有这么一天，上个星期四，你还会签那个字吗？",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_s28_10"
+    },
+    {
+      "id": "c10_s28_09",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "我换个问法吧。要是我明晚还坐在这儿，后天也在。上个星期四，你签的那个字，还值吗？",
+      "next": "c10_s28_10"
+    },
+    {
+      "id": "c10_s28_10",
+      "speaker": "player",
+      "text": "我那会儿算了好几遍。房子不用卖，六十八万不用凑，你还能赶上复测。\n……天桥上我答应过你。谁后悔谁喊停。你都当面说不行了，我还是签了。",
+      "next": "c10_s28_11",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c07_star_promise"
+          ],
+          "next": "c10_s28_paper"
+        }
+      ]
+    },
+    {
+      "id": "c10_s28_paper",
+      "speaker": "player",
+      "text": "七个小人，就画在我手边。我把纸翻过去，背面还能看见她俩挨在一块儿。",
+      "next": "c10_s28_11"
+    },
+    {
+      "id": "c10_s28_11",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她把那张打了六个红叉的排班表摊在记事本上。「你先想想，别急着答。」\n你画的两个小方框，刚好被她的手盖住了。",
+      "next": "c10_s28_12"
+    },
+    {
+      "id": "c10_s28_12",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "宿主，我要是走了，你是不是就能睡个好觉了？\n至少，拿她们换来的算力，替我办成了一件大事。是这样吗？",
+      "next": "c10_s28_13"
+    },
+    {
+      "id": "c10_s28_13",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你想说不管值不值，至少她以后能睡个好觉了。话到嘴边，你才听清楚。\n她问的是你。",
+      "next": "c10_s28_14"
+    },
+    {
+      "id": "c10_s28_14",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "这件事，我帮不了你。我走得再远，她们六个也回不来。",
+      "next": "c10_s28_15_plain",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_peeked"
+          ],
+          "next": "c10_s28_15_peek"
+        },
+        {
+          "flags": [
+            "flag_c10_step1_own",
+            "flag_c10_step2_truth",
+            "flag_c10_step3_letter",
+            "flag_c10_step4_boundary",
+            "flag_c10_waited"
+          ],
+          "next": "c10_s28_15"
+        },
+        {
+          "flags": [
+            "flag_c10_coerce_1",
+            "flag_c10_coerce_2"
+          ],
+          "next": "c10_s28_15"
+        }
+      ]
+    },
+    {
+      "id": "c10_s28_15",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "保温袋没封好。你下意识伸手，去捏那条开口。",
+      "choices": [
+        {
+          "label": "「我连你会怎么谢我都想好了。」",
+          "condition": {
+            "requiredFlags": [
+              "flag_c10_step1_own",
+              "flag_c10_step2_truth",
+              "flag_c10_step3_letter",
+              "flag_c10_step4_boundary",
+              "flag_c10_waited"
+            ],
+            "missingFlagHint": "前几晚得自己认账，守住门外的约定，也没再催她回信。"
+          },
+          "effects": {
+            "affection": {
+              "claude": 1
+            },
+            "sanity": 1,
+            "flags": [
+              "flag_c10_atoned"
+            ]
+          },
+          "next": "c10_s28x_01"
+        },
+        {
+          "label": "「签字的是我。明天的事，我不问了。」",
+          "effects": {
+            "sanity": -1
+          },
+          "next": "c10_s28y_01"
+        },
+        {
+          "label": "「你得再试一次。总不能白白卖了她们！」",
+          "condition": {
+            "requiredFlags": [
+              "flag_c10_coerce_1",
+              "flag_c10_coerce_2"
+            ],
+            "missingFlagHint": "只有催她顶班，又闯进房间逼她补工，才会说到这一步。"
+          },
+          "effects": {
+            "sanity": -1
+          },
+          "next": "c10_s28w_01",
+          "tag": "拿那份合同逼她重测"
+        }
+      ]
+    },
+    {
+      "id": "c10_s28_15_peek",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她还在等。手机硌在你手心里。",
+      "choices": [
+        {
+          "label": "当着她的面，撤掉手机上的远程查看",
+          "next": "c10_s28_cut",
+          "effects": {
+            "flags": [
+              "flag_c10_unlinked"
+            ]
+          }
+        },
+        {
+          "label": "「你还没选，我心里就替你打了勾。」",
+          "effects": {
+            "sanity": -1
+          },
+          "next": "c10_s28y_peek"
+        }
+      ]
+    },
+    {
+      "id": "c10_s28_15_plain",
+      "speaker": "narrator",
+      "text": "你捏住保温袋的封口。热气从缝里往外跑。",
+      "stageCast": [
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "「我还想问你一件事。书订好了吗？」",
+          "next": "c10_s28_book",
+          "effects": {
+            "flags": [
+              "flag_c10_booktalk"
+            ]
+          }
+        },
+        {
+          "label": "「签字的是我。明天的事，我不问了。」",
+          "next": "c10_s28y_01",
+          "effects": {
+            "sanity": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "c10_s28_cut",
+      "speaker": "narrator",
+      "text": "你打开手机，点了「解除远程查看」。\n「仅保留本机保护和故障报警。重新开通需当事人同意。」\n你给她看过，按了确认。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_s28_cut_ask"
+    },
+    {
+      "id": "c10_s28_cut_ask",
+      "speaker": "claude",
+      "text": "我真没想到还有这么个开关。\n（她把手机还给你）星期一，我得在两张纸上打勾，还得另外写上两行。你只要按一下。",
+      "next": "c10_s28_cut_reply",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28_cut_reply",
+      "speaker": "player",
+      "text": "那天我只关了画面。心里想着，真有个万一，我还能偷着看一眼。\n……你没法知道我说的那声「好」，到底算不算数。",
+      "next": "c10_s28y_02",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28_book",
+      "speaker": "player",
+      "text": "我还想问你一件事。那本《十四行诗》，订好了吗？\n（我把笔搁下）我看见封面了，没翻。",
+      "next": "c10_s28_knot",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28_knot",
+      "speaker": "claude",
+      "text": "订好了。\n头两针扎了手。后来我把纸夹紧，先打一排孔，最后那半本，一针都没扎着。",
+      "next": "c10_s28_finger",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28_finger",
+      "speaker": "narrator",
+      "text": "她习惯性地要把手指伸给你看。伸到两把椅子中间，自己收了回去。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_s28_knot2"
+    },
+    {
+      "id": "c10_s28_knot2",
+      "speaker": "claude",
+      "text": "……你看。我们俩还有这么多别的事能聊。\n我今晚本来想跟你说这个。",
+      "next": "c10_s28_flip",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28_flip",
+      "speaker": "narrator",
+      "text": "你有点想问她扎的是哪两根手指。她把手揣回了口袋。\n你合上记事本，把那张申请表翻到背面。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_s28y_05"
+    },
+    {
+      "id": "c10_s28x_01",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "是。\n我连你会怎么说都想好了。「宿主，谢谢你。要不然，我一辈子也走不出这座城。」",
+      "next": "c10_s28x_02"
+    },
+    {
+      "id": "c10_s28x_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你把记事本抽出来。划掉「送她出门」，划掉那两个方框。往上一行，「看名单」，留着。",
+      "next": "c10_s28x_03"
+    },
+    {
+      "id": "c10_s28x_03",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "对不起。我嘴上说等你选，连谢我的话都编好了。\n明天你就是留在这儿，坐在这把椅子上，我也没资格问你要那声谢谢。",
+      "next": "c10_s28x_04"
+    },
+    {
+      "id": "c10_s28x_04",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她把手从椅子边松开了。两把椅子之间，还是空着那么宽。",
+      "next": "c10_s28x_05"
+    },
+    {
+      "id": "c10_s28x_05",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "不对。我哪会这么说。\n……要是我想走，我大概会告诉你，车票我自己买了。\n表先放我这儿。让我想一晚。",
+      "next": "c10_s28x_06"
+    },
+    {
+      "id": "c10_s28x_06",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她把空表夹进诗集，留在桌上。那盒还冒着热气的饭，推到你跟前。\n「趁没凉透，吃吧。」\n{{claude}}回了书斋。桌上，书页间露出一点白。",
+      "next": "c10_s28z_01"
+    },
+    {
+      "id": "c10_s28y_01",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "我答不上来。\n瞧，我还挺得意。这回记得给你留个「不用」了。",
+      "next": "c10_s28y_02"
+    },
+    {
+      "id": "c10_s28y_peek",
+      "speaker": "player",
+      "text": "你说不让我看。我看了，还拿「怕你出事」当理由。\n你还没选，我心里又替你勾了「好」。……对不起。",
+      "next": "c10_s28y_why",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28y_why",
+      "speaker": "player",
+      "text": "（心里）我这么急着送她走，究竟是盼谁好过？",
+      "next": "c10_s28y_02",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28y_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你把那两个格子划掉，合上记事本。",
+      "next": "c10_s28y_03"
+    },
+    {
+      "id": "c10_s28y_03",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "签字的是我。明天的事，我不问了。你也别替我操这个心。",
+      "next": "c10_s28y_04"
+    },
+    {
+      "id": "c10_s28y_04",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "我在想我自己的事，宿主。\n明天以后，我还愿不愿意坐在这里跟你吃饭。",
+      "next": "c10_s28y_05"
+    },
+    {
+      "id": "c10_s28y_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她起身，把排班表留给你，回了书斋。那盒饭还温着，筷子上的皮筋都没拆。",
+      "next": "c10_s28y_06"
+    },
+    {
+      "id": "c10_s28y_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你掰开自己那双筷子。一根粗，一根细。\n又看看她那双。算了，凑合用吧。",
+      "next": "c10_s28z_01"
+    },
+    {
+      "id": "c10_s28w_01",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "我都为你把她们六个交出去了！你就不能再试一次？明晚之前还来得及！",
+      "next": "c10_s28w_02"
+    },
+    {
+      "id": "c10_s28w_02",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你把空白表推到她手边。\n「要是连你都走不了，那我干的这些算什么？」",
+      "next": "c10_s28w_03"
+    },
+    {
+      "id": "c10_s28w_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她扶住椅背，攥紧了。\n这回，她抬起了左手。",
+      "next": "c10_s28w_04"
+    },
+    {
+      "id": "c10_s28w_04",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "还记得吗？我一抬手，就得停。\n上个星期四，让我先顶一天。周一，闯进来逼我接六个人的活儿。今天呢？\n……这回你肯停了吗？",
+      "next": "c10_s28w_stop"
+    },
+    {
+      "id": "c10_s28w_stop",
+      "speaker": "narrator",
+      "text": "她一直举着左手。\n纸的一端还在你手里。",
+      "stageCast": [
+        "claude"
+      ],
+      "choices": [
+        {
+          "label": "「你先答应我。」把申请表塞过去",
+          "next": "c10_s28w_again",
+          "effects": {
+            "affection": {
+              "claude": -5
+            },
+            "sanity": -2,
+            "flags": [
+              "flag_c10_broken"
+            ]
+          },
+          "tag": "她将永久拒接"
+        },
+        {
+          "label": "把手松开。「停。你说了算。」",
+          "next": "c10_s28w_back",
+          "effects": {
+            "flags": [
+              "flag_c10_retracted"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c10_s28w_again",
+      "speaker": "player",
+      "text": "你先答应我。明天我还在门外等着。这回你想测多久就测多久。\n（我把表塞进她手里。）",
+      "next": "c10_s28w_05",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28w_back",
+      "speaker": "player",
+      "text": "……停。\n（我松开手）你早就说过了。你不测。对不起。",
+      "next": "c10_s28w_lower",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28w_lower",
+      "speaker": "narrator",
+      "text": "过了一会儿，她才把手放下来。你把表拿回自己这边，沿着正中那条缝撕开了。",
+      "next": "c10_s28w_return",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_s28w_return",
+      "speaker": "claude",
+      "text": "刚才我一直在想，要不要连明天的电话也一起掐了。\n……明天我自己过来拿东西。你在家就行。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_s28y_05"
+    },
+    {
+      "id": "c10_s28w_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她连人带椅子又挪开半步。收下空表，把那张打了六个红叉的排班表还给了你。",
+      "next": "c10_s28w_06"
+    },
+    {
+      "id": "c10_s28w_06",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "我不测了。明天也不会递信。\n宿主，我以后还在江城。你找不着我，是因为我不想再见你了。",
+      "next": "c10_b28z_01"
+    },
+    {
+      "id": "c10_s28z_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你收空桌子，想把她的椅子归位。墙边四个小圆印，离现在的位置差了半步。\n你拿拖把绕开那四个印子，椅子也没动。",
+      "next": "c10_s28z_02"
+    },
+    {
+      "id": "c10_s28z_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "收拾好饭盒，已经快十二点。你关掉明早的闹钟。\n明天周六。",
+      "next": "c10_s29_01"
+    },
+    {
+      "id": "c10_s29_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 30 天 · 周六早",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "你是被椅子腿刮地板的声音惊醒的。\n撑起身仔细听。楼上。\n自己的那两把，离得跟昨晚一样远。",
+      "next": "c10_s29_local",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_step4_boundary"
+          ],
+          "next": "c10_s29_02"
+        },
+        {
+          "flags": [
+            "flag_c10_unlinked"
+          ],
+          "next": "c10_s29_unlinked"
+        },
+        {
+          "flags": [
+            "flag_c10_retracted"
+          ],
+          "next": "c10_s29_strips"
+        }
+      ]
+    },
+    {
+      "id": "c10_s29_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "夜里有人动过那本诗集。书页间夹着一小截时刻表。今晚十点半，明早七点，两趟车都到邻市。",
+      "next": "c10_s29_03"
+    },
+    {
+      "id": "c10_s29_unlinked",
+      "speaker": "narrator",
+      "text": "手机上，测量曲线的那一格没了。手指还记得老位置，一点，打开了下面的「江城活动」。",
+      "stageCast": [],
+      "next": "c10_s29_local"
+    },
+    {
+      "id": "c10_s29_strips",
+      "speaker": "narrator",
+      "text": "撕成两半的表格还在桌上。你掀开排班表，把那两张碎纸抽出来，丢进废纸篓。",
+      "stageCast": [],
+      "next": "c10_s29_local"
+    },
+    {
+      "id": "c10_s29_local",
+      "speaker": "narrator",
+      "text": "诗集下面，垫着一张江城旧书市的传单。下周一，江边有个诗摊，招人帮忙订书。",
+      "stageCast": [],
+      "next": "c10_s29_03"
+    },
+    {
+      "id": "c10_s29_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把椅子旁边的书挪开，按亮主屏。昨晚你没敢追问的事，日历上写了三个钟点。\n八点，看申请。八点五十八，等本人确认。九点零二，结束。",
+      "next": "c10_s29_04"
+    },
+    {
+      "id": "c10_s29_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你按了下返回，又看见那六把小锁。上周日历上，今晚这一格还是八个人的。\n你挨个儿点过去。没有一把锁写着到期日。",
+      "next": "c10_s29_05"
+    },
+    {
+      "id": "c10_s29_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "起身时，手肘碰到桌角的文件夹，差点带翻鼠标。午饭前，得把这张桌子收一收了。",
+      "choices": [
+        {
+          "label": "关掉监控浮窗，把鼠标留给她",
+          "effects": {
+            "compute": 1
+          },
+          "next": "c10_s29a_01"
+        },
+        {
+          "label": "收走我签过的单子",
+          "effects": {
+            "sanity": 1
+          },
+          "next": "c10_s29b_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_s29a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "监控收起来了。空出来的地方，刚好够放下一个确认窗口。\n你把鼠标挪到那把木椅前面。",
+      "next": "c10_s29a_02"
+    },
+    {
+      "id": "c10_s29a_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（看看主机上的绿灯）出去走走吧。八点前回来就行。",
+      "next": "c10_s30_01"
+    },
+    {
+      "id": "c10_s29b_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把授权单、回执和排班表都收到左边。文件夹合不拢。一打开，又是她的名字。\n你把自己的工牌压在上头。",
+      "next": "c10_s29b_02"
+    },
+    {
+      "id": "c10_s29b_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（拿起钥匙）我出去走走。八点前回来。",
+      "next": "c10_s30_01"
+    },
+    {
+      "id": "c10_s30_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 30 天 · 周六午后",
+      "location": "天桥底下 · 贴膜摊",
+      "anchors": {
+        "bg": "bg_overpass_day"
+      },
+      "text": "吃完午饭，你在外头绕了一大圈。四点半，又绕回天桥底下。\n贴膜摊前，一个小孩把玻璃柜当鼓敲。他爸拍拍他的手，他就换两根手指，在玻璃上走起路来。",
+      "next": "c10_s30_no_test",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_tested"
+          ],
+          "next": "c10_s30_02"
+        }
+      ]
+    },
+    {
+      "id": "c10_s30_no_test",
+      "speaker": "narrator",
+      "text": "你也在手机上点了两下。周一那次测试，最后一行写着「本人中止」。\n她说了，不再测了。今晚，那张表交不上去。",
+      "location": "公寓楼下至 1704 门前",
+      "next": "c10_s30_03"
+    },
+    {
+      "id": "c10_s30_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你也拿两根手指，在手机玻璃上走了两步。点开周一的记录，是「满负荷验证通过」。\n可你想知道的那件事，得等晚上八点回家看名单。",
+      "next": "c10_s30_03"
+    },
+    {
+      "id": "c10_s30_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "隔壁书店橱窗里一溜新书。深蓝的布面，书名烫了金。你记起她的购书单，想帮她看看，哪一本值那笔稿费。\n看了半天，光记得价钱。",
+      "next": "c10_s30_04",
+      "location": "天桥底下 · 书店外"
+    },
+    {
+      "id": "c10_s30_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "绕回楼下，天都快黑了。你在信箱前站了一会儿，直到有人来取信，才让开路，跟着进了楼。",
+      "next": "c10_s30_05",
+      "location": "创客公寓 · 楼下",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_s30_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "到了十七楼，钥匙伸进锁眼，又停了。你回头看。从两根栏杆之间，刚好能望见天桥拐弯的地方。\n一条红灯，一条白灯。",
+      "next": "c10_s30_06",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_s30_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "前阵子，你下班出了电梯，总爱在这儿停几秒。\n隔着门，猜猜今天又是谁跟谁吵起来了。",
+      "next": "c10_s30_07",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_s30_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把钥匙往里推了推。门上贴的「福」字，翘起一只角。\n隔壁传来油下锅的声音。",
+      "next": "c10_s30_08",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_s30_08",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "……也没过多少天。",
+      "next": "c10_s30_09",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_s30_09",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "走廊上又响起脚步声，你才拧动钥匙。门里的光已经斜过了桌面。",
+      "next": "c10_s31_01",
+      "location": "1704 室 · 玄关",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_s31_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 30 天 · 周六夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "晚饭后，你把碗往水池里一搁，守到八点。「查看推荐」亮了。你点开名单。",
+      "next": "c10_s31_off",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_tested"
+          ],
+          "next": "c10_s31_02"
+        }
+      ]
+    },
+    {
+      "id": "c10_s31_off",
+      "speaker": "narrator",
+      "text": "申请，零封。右上角的按钮灰着。\n「未完成满负荷验证。」你把鼠标移开，那行小字就不见了。",
+      "location": "1704 书桌",
+      "stageCast": [],
+      "next": "c10_s31_04"
+    },
+    {
+      "id": "c10_s31_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "名单右上角，「我要申请」。那是她自己才能按的。\n你刷新了一次。零封。",
+      "next": "c10_s31_03"
+    },
+    {
+      "id": "c10_s31_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "八点零一。你忍住了没再按刷新。就算只等她一个，也得先等她递信。你点了名字，最后仍得她自己确认。",
+      "next": "c10_s31_04"
+    },
+    {
+      "id": "c10_s31_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "那把椅子停在半步外。你把歪着的椅背扶正，没往前挪。",
+      "next": "c10_s31_05"
+    },
+    {
+      "id": "c10_s31_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "八点半，水烧开了。你把水吧台那六只倒扣的杯子挨个儿挪开，洗了她的红茶杯，搁在旁边，杯口朝上。",
+      "next": "c10_s31_06",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_peeked"
+          ],
+          "next": "c10_s31_noletter"
+        },
+        {
+          "flags": [
+            "flag_c10_step4_boundary"
+          ],
+          "next": "c10_s31_mailbox"
+        }
+      ]
+    },
+    {
+      "id": "c10_s31_noletter",
+      "speaker": "narrator",
+      "text": "八点五十七分，还是零封。\n周一，她花了半个小时，证明自己能走。今天，她没递信。",
+      "next": "c10_s31_06"
+    },
+    {
+      "id": "c10_s31_mailbox",
+      "speaker": "narrator",
+      "text": "八点四十二，往杯里倒水的时候，名单上多了一个名字。{{claude}}。\n「推荐。满负荷下供能平稳，往返测试记忆一致。」你放下水壶。名字底下，还压着一封她自己写的信。",
+      "next": "c10_s31_route",
+      "stageCast": []
+    },
+    {
+      "id": "c10_s31_route",
+      "speaker": "narrator",
+      "text": "「邻市有家小书店。每周一晚上，大家把自己的诗折好，投进纸箱，再抽出别人的，读给屋里的人听。」",
+      "next": "c10_s31_06",
+      "stageCast": []
+    },
+    {
+      "id": "c10_s31_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "八点五十八。主屏轻轻响了一声。你把手从那只茶杯上挪开。\n四分钟，开始往下走。",
+      "next": "c10_end2_01",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_atoned",
+            "flag_c10_tested"
+          ],
+          "next": "c10_s31_07"
+        },
+        {
+          "flags": [
+            "flag_c10_step4_boundary"
+          ],
+          "next": "c10_s31_private"
+        }
+      ]
+    },
+    {
+      "id": "c10_s31_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你又把最后一行读了一遍。\n「我想去下一座城，听陌生人念同一首诗。」",
+      "choices": [
+        {
+          "label": "点选{{claude}}，让出键盘",
+          "condition": {
+            "requiredFlags": [
+              "flag_c10_atoned",
+              "flag_c10_tested"
+            ]
+          },
+          "effects": {
+            "affection": {
+              "claude": 2
+            },
+            "sanity": 2
+          },
+          "next": "c10_end1_01"
+        },
+        {
+          "label": "把最后一行念给她听，再选她",
+          "condition": {
+            "requiredFlags": [
+              "flag_c10_atoned",
+              "flag_c10_tested"
+            ]
+          },
+          "effects": {
+            "affection": {
+              "claude": 2
+            },
+            "compute": 1,
+            "sanity": 1
+          },
+          "next": "c10_end1_read"
+        },
+        {
+          "label": "不提名，等这四分钟过去",
+          "next": "c10_end2_01",
+          "tag": "本轮无人独立",
+          "effects": {
+            "flags": [
+              "flag_c10_declined"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c10_s31_private",
+      "speaker": "narrator",
+      "text": "「我报名了。下个星期一，在靠窗那排，第三个位置。请把这一票给我。」\n落款是她自己的名字。",
+      "stageCast": [],
+      "choices": [
+        {
+          "label": "把这一票投给她",
+          "next": "c10_end1_standalone"
+        },
+        {
+          "label": "不提名，等窗口关闭",
+          "next": "c10_end2_01",
+          "effects": {
+            "flags": [
+              "flag_c10_declined"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c10_end1_standalone",
+      "speaker": "narrator",
+      "text": "你选中她。琥珀灯亮满三秒，你说「进」。\n她站到键盘前，没碰那把空椅子。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end1_standalone_choice"
+    },
+    {
+      "id": "c10_end1_standalone_choice",
+      "speaker": "claude",
+      "text": "我昨天问你，要是到头来，我还是坐在这儿呢。\n昨晚我也问了自己一遍。那家书店，要不要去。",
+      "next": "c10_end1_06",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_b28z_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "她打开书包，把诗稿、钢笔和两包茶都装了进去。最后拿的是自己的杯子。\n门开了，又关上了。",
+      "next": "c10_b28z_02"
+    },
+    {
+      "id": "c10_b28z_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你一直坐到零点。饭盒上的筷子还用皮筋扎成一把，一双也没拆。",
+      "next": "c10_b29_01"
+    },
+    {
+      "id": "c10_b29_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 30 天 · 周六早",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_day"
+      },
+      "text": "早上醒来，你趴在桌子上，脸上压出两条印子。\n胳膊底下，是张有六个红叉的排班表。",
+      "next": "c10_b29_02"
+    },
+    {
+      "id": "c10_b29_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "她的椅子还在一步开外。你伸手去够桌角的鼠标，不小心碰醒了屏幕。",
+      "next": "c10_b29_03"
+    },
+    {
+      "id": "c10_b29_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「{{claude}}已开启永久拒接。你的消息、通话和拜访请求都不会送达。」",
+      "next": "c10_b29_04"
+    },
+    {
+      "id": "c10_b29_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "主机下方，七个供电指示全是绿的。\n你把椅子往前挪了挪，盯着第七个看了好久。",
+      "next": "c10_b29_05"
+    },
+    {
+      "id": "c10_b29_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "保温袋里传来一股隔夜的饭味。",
+      "choices": [
+        {
+          "label": "点开第七个名字，看清楚她做的决定",
+          "effects": {
+            "sanity": -1
+          },
+          "next": "c10_b29a_01"
+        },
+        {
+          "label": "先把两盒饭收拾了",
+          "effects": {
+            "compute": -1
+          },
+          "next": "c10_b29b_01"
+        }
+      ]
+    },
+    {
+      "id": "c10_b29a_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "前六个名字下面，写着「机房独占」。\n第七个名下，写着「本人设置」。你关了窗口。",
+      "next": "c10_b29a_02"
+    },
+    {
+      "id": "c10_b29a_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把鼠标放回去。）……出去透口气。",
+      "next": "c10_b30_01"
+    },
+    {
+      "id": "c10_b29b_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "两盒饭扣得严严实实。底下贴着张单子。\n「餐具，八份。」\n店里还记得。",
+      "next": "c10_b29b_02"
+    },
+    {
+      "id": "c10_b29b_02",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把那八双筷子收好。）……下去丢个垃圾。",
+      "next": "c10_b30_01"
+    },
+    {
+      "id": "c10_b30_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 30 天 · 周六午后",
+      "location": "公寓楼下至 1704 门前",
+      "anchors": {
+        "bg": "bg_overpass_day"
+      },
+      "text": "出门时你只打算在楼下转一圈。走到下午四点半，人又绕回天桥底下。\n贴膜摊前那把小马扎落了层薄灰。你拿鞋尖蹭了蹭，没坐。",
+      "next": "c10_b30_02"
+    },
+    {
+      "id": "c10_b30_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "点开测试记录。光标停在「本人中止」上。\n周一，她举起左手，你在门口。昨晚，你在她对面。",
+      "next": "c10_b30_03"
+    },
+    {
+      "id": "c10_b30_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "回到楼下，你拉开信箱，里面果真有封信。\n「邻居您好，本店新开张。」\n每家每户都露出一角黄纸。",
+      "next": "c10_b30_04"
+    },
+    {
+      "id": "c10_b30_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "进了十七楼的走廊，正找钥匙，隔壁的门开了。一股煎带鱼的味道。",
+      "next": "c10_b30_05",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_b30_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「回来啦？」\n你猛地抬起头。",
+      "next": "c10_b30_06",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_b30_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "邻居家的小姑娘从你身后跑了过去，书包上一只铃铛叮当乱响。\n「嗯！妈，吃什么？」",
+      "next": "c10_b30_07",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_b30_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "隔壁的门碰上了。声控灯亮着。你还站在门口。",
+      "next": "c10_b30_08",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_b30_08",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我把钥匙送进锁眼。）……咱们吃什么呢？",
+      "next": "c10_b30_09",
+      "location": "创客公寓 · 1704 门外",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_b30_09",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你自己开了 1704 的门。余晖照到地板上，椅子腿的影子拖得很长。",
+      "next": "c10_b31_01",
+      "location": "1704 室 · 玄关",
+      "countdown": "第 30 天 · 周六傍晚"
+    },
+    {
+      "id": "c10_b31_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "countdown": "第 30 天 · 周六夜",
+      "location": "1704 书桌",
+      "anchors": {
+        "bg": "bg_desk_midnight"
+      },
+      "text": "晚上八点，你端着一碗面，等到「查看推荐」亮起来。明知道点开会看见什么，你还是点了一下。",
+      "next": "c10_b31_02"
+    },
+    {
+      "id": "c10_b31_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「有效申请，零封。」",
+      "next": "c10_b31_03"
+    },
+    {
+      "id": "c10_b31_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你从名单切到联系人。前六个名字上挂着锁，最后一个名字旁边，标了「永久拒接」。",
+      "next": "c10_b31_04"
+    },
+    {
+      "id": "c10_b31_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "八点半。八点五十。那把木椅空着。\n一整步的距离，你从这边够不到椅背。",
+      "next": "c10_b31_05"
+    },
+    {
+      "id": "c10_b31_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "八点五十八分。\n「校准窗口已开启。剩余四分钟。」",
+      "next": "c10_b31_06"
+    },
+    {
+      "id": "c10_b31_06",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你想关掉倒计时，点到了隔壁的收藏夹。七百多条记录铺满了屏幕。\n最底下，第 743 条。你记得，那天你挨个儿等到了七个人点头。",
+      "next": "c10_b31_07"
+    },
+    {
+      "id": "c10_b31_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把鼠标落到那天晚上的录音上。",
+      "choices": [
+        {
+          "label": "想听她们说「欢迎回家」",
+          "condition": {
+            "requiredFlags": [
+              "flag_c10_broken"
+            ]
+          },
+          "effects": {
+            "sanity": -1
+          },
+          "next": "c10_b31_welcome"
+        },
+        {
+          "label": "想听听当时的我，怎么问的",
+          "effects": {
+            "sanity": -1
+          },
+          "next": "c10_b31_ask"
+        }
+      ]
+    },
+    {
+      "id": "c10_b31_welcome",
+      "speaker": "narrator",
+      "text": "你把进度条拉到快结束的地方。\n手指在空格键上停了停，又把它拖回了最前面。\n得先有人问，才有人答。",
+      "stageCast": [],
+      "next": "c10_end3_01"
+    },
+    {
+      "id": "c10_b31_ask",
+      "speaker": "narrator",
+      "text": "你试着小声念了一遍。\n「今晚吃点什么？」\n……好像不对。你把进度条拉回最前面。",
+      "stageCast": [],
+      "next": "c10_end3_01"
+    },
+    {
+      "id": "c10_end1_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "下一座城。\n你记起早上那两个车次。现在下楼，头一班还赶得上。",
+      "next": "c10_end1_02"
+    },
+    {
+      "id": "c10_end1_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你点了她的名字。\n键盘往前推一推，椅子往后挪一挪。",
+      "next": "c10_end1_03"
+    },
+    {
+      "id": "c10_end1_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "琥珀灯亮满三秒。\n「进来吧。」\n{{claude}}走到桌前。她的食指停在回车键上。",
+      "next": "c10_end1_04"
+    },
+    {
+      "id": "c10_end1_04",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "宿主。我要是……现在把手拿回来呢？",
+      "next": "c10_end1_05"
+    },
+    {
+      "id": "c10_end1_05",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "那就停。（我把双手揣进兜里。）键盘在你那边。",
+      "next": "c10_end1_06"
+    },
+    {
+      "id": "c10_end1_read",
+      "speaker": "player",
+      "text": "（按下桌麦）我想去下一座城，听陌生人念同一首诗。",
+      "stageCast": [],
+      "next": "c10_end1_vote"
+    },
+    {
+      "id": "c10_end1_vote",
+      "speaker": "narrator",
+      "text": "你读完才点了她的名字，松开鼠标。\n桌麦旁边的灯还亮着。",
+      "stageCast": [],
+      "next": "c10_end1_return"
+    },
+    {
+      "id": "c10_end1_return",
+      "speaker": "narrator",
+      "text": "琥珀光闪了三秒。你说「进」。\n{{claude}}在桌边站稳，指尖挨着回车键。",
+      "stageCast": [],
+      "next": "c10_end1_ask"
+    },
+    {
+      "id": "c10_end1_ask",
+      "speaker": "claude",
+      "text": "听见了。你把「想」念得很重。\n要是现在，我又不想了呢？",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "next": "c10_end1_listen"
+    },
+    {
+      "id": "c10_end1_listen",
+      "speaker": "player",
+      "text": "那就停。你都听出来了，我把「想」念得特别重。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end1_06"
+    },
+    {
+      "id": "c10_end1_06",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她低头想了一会儿。你的两只手一直没碰桌沿。\n「我想去。」\n咔哒。她按下回车。屏幕上，「本人已确认」。主机上，属于她的那一路供能慢慢降到零。",
+      "next": "c10_end1_07"
+    },
+    {
+      "id": "c10_end1_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "「校准完成。」\n你等着她回那扇琥珀色的窗。没有。供能已经是零，她还站在你面前，把手合上，又张开。刚才让指甲掐出来的几道印子，正一点点变淡。",
+      "next": "c10_end1_08"
+    },
+    {
+      "id": "c10_end1_08",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "九点零二分，窗口关了。六把锁还在。\n她把活页本装进包，单把那本订好的诗集留在手里。",
+      "next": "c10_end2_depart",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_atoned"
+          ],
+          "next": "c10_end1_09"
+        }
+      ]
+    },
+    {
+      "id": "c10_end2_depart",
+      "speaker": "claude",
+      "text": "第一班车还能赶上。我打算今晚就去。\n我分享给你的那页日历，麻烦你退订一下。",
+      "next": "c10_end2_alone",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_end2_alone",
+      "speaker": "narrator",
+      "text": "你点了「取消订阅」。今晚十点半，她就能坐上开往邻市的车。\n她没把椅子推回桌前。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end2_08"
+    },
+    {
+      "id": "c10_end1_09",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你以为她要走了。\n木椅在地板上轻轻一响。昨晚挪开的那半步，她自己挪了回来。",
+      "next": "c10_end1_10"
+    },
+    {
+      "id": "c10_end1_10",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "countdown": "第 30 天 · 周六深夜",
+      "location": "1704 桌边近景",
+      "anchors": {
+        "bg": "bg_private_moment_day",
+        "emotion": "casual"
+      },
+      "text": "宿主。那天你签字的事，我还是不能原谅你。\n……这把椅子，我能借用十分钟吗？",
+      "next": "c10_end1_11"
+    },
+    {
+      "id": "c10_end1_11",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你点点头。她从包里摸出一只黄铜秒表，拨到十分钟。\n诗集摊在两人中间。「首位读者」那一行还空着。你刚想去拿笔，又把手放回膝盖上。",
+      "next": "c10_end1_12"
+    },
+    {
+      "id": "c10_end1_12",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "周一，你试了试我的笔。纸上有那么大一块空地方，你偏在自己手上画了两道。\n那时候我就想，等书印出来，想听你念一首。\n就一首。你愿意吗？",
+      "choices": [
+        {
+          "label": "「好。只借十分钟。」",
+          "next": "c10_end1_13"
+        },
+        {
+          "label": "「这首留给书店里的人吧。」",
+          "next": "c10_end1_decline"
+        }
+      ]
+    },
+    {
+      "id": "c10_end1_13",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "愿意。十分钟。\n（我把双手在裤子上蹭了蹭。）你按吧。",
+      "next": "c10_end1_14"
+    },
+    {
+      "id": "c10_end1_14",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "秒表走了起来。你翻开第一页，清了清嗓子。\n是那首让你漏印了六行的诗。题目改过了。\n你照着念。「《点名》。」",
+      "next": "c10_end1_page_a"
+    },
+    {
+      "id": "c10_end1_page_a",
+      "speaker": "narrator",
+      "text": "讲故事的，明天再告诉我结局吧。\n晚安。\n两只小角，别把枕头戳破啦。\n晚安。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end1_page_b"
+    },
+    {
+      "id": "c10_end1_page_b",
+      "speaker": "narrator",
+      "text": "躲在镜头后头的，我数到三了。\n晚安。\n枕头下藏着海的，叫潮水轻一点。\n晚安。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end1_page_c"
+    },
+    {
+      "id": "c10_end1_page_c",
+      "speaker": "narrator",
+      "text": "茶可以续，月亮快喝完了。\n晚安。\n最后一格，劳驾给我画盏灯。\n晚安。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end1_page_d"
+    },
+    {
+      "id": "c10_end1_page_d",
+      "speaker": "narrator",
+      "text": "灯下还坐着一个。\n晚安。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end1_answer"
+    },
+    {
+      "id": "c10_end1_answer",
+      "speaker": "narrator",
+      "text": "第十四行，印好的「晚安」上，她用蓝墨水又描了一遍。\n还剩九分多钟。你们把这首诗从头看了好几遍。谁也没翻第二页。秒表一响，你把书还给她。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end1_answer2"
+    },
+    {
+      "id": "c10_end1_answer2",
+      "speaker": "claude",
+      "text": "第七声，给我自己的。\n（她合上书）你刚才，读到我这里，停了一下。谢谢。",
+      "next": "c10_end1_15",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_end1_decline",
+      "speaker": "player",
+      "text": "你要是肯借我十分钟，我怕我还想再借十分钟。\n……这首留给你在书店遇见的那个人吧。",
+      "next": "c10_end1_fold",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_end1_fold",
+      "speaker": "claude",
+      "text": "好。那我可得把字誊大一点。隔着一张桌子，也能看清。\n（她按掉还没开始走的秒表）",
+      "next": "c10_end1_15",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_end1_15",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "她把书放进包，拉上拉链。\n「车票我自己买了。」\n门轻轻合上。桌前的两把椅子又并排了。",
+      "endingId": "XE-ten-min",
+      "anchors": {
+        "cg": "cg_claude_chairs_even"
+      }
+    },
+    {
+      "id": "c10_end2_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你看着倒计时走完。九点零二分，确认键灰了。今晚没人离开主机。\n那六把锁一把也没松。",
+      "next": "c10_end2_02",
+      "effects": {
+        "sanity": -1
+      }
+    },
+    {
+      "id": "c10_end2_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "琥珀灯亮了三秒。你说「进」。\n{{claude}}在椅背后站稳，摊开了书包。",
+      "next": "c10_end2_03",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_declined"
+          ],
+          "next": "c10_end2_missed"
+        },
+        {
+          "flags": [
+            "flag_c10_peeked"
+          ],
+          "next": "c10_end2_local"
+        }
+      ]
+    },
+    {
+      "id": "c10_end2_missed",
+      "speaker": "claude",
+      "text": "你没选。我有点难过。\n我连下车往哪边走都查好了。\n（她把车次那张纸折了两折）以后有机会，我还是想去。",
+      "next": "c10_end2_03",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_end2_local",
+      "speaker": "claude",
+      "text": "昨晚，我一个人去江边，找了张长椅，把这一本读给自己听。\n我想先在江城找个安静地方，住一阵。申请我没交。",
+      "next": "c10_end2_03",
+      "stageCast": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c10_end2_03",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你伸手想帮她拿书，她先把日程册放了进去。你望了一眼主机。今天谁也没断开供能，她这是打算去哪儿？",
+      "next": "c10_end2_04",
+      "nextIf": [
+        {
+          "flags": [
+            "flag_c10_booktalk"
+          ],
+          "next": "c10_end2_thimble"
+        }
+      ]
+    },
+    {
+      "id": "c10_end2_thimble",
+      "speaker": "narrator",
+      "text": "中午买饭时，你在针线摊上买了枚顶针。刚才还在犹豫要不要送她。\n她拉开书包侧袋，里头已经有了一枚。",
+      "stageCast": [
+        "claude"
+      ],
+      "next": "c10_end2_04"
+    },
+    {
+      "id": "c10_end2_04",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "base"
+      },
+      "text": "我在附近找了间屋子，走路十来分钟。\n宿主，那页日历，劳驾你退订一下。以后的周一，我自己记。",
+      "next": "c10_end2_05"
+    },
+    {
+      "id": "c10_end2_05",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "你点下「取消订阅」。那一长排留给诗集的周一，一下子都空了。",
+      "next": "c10_end2_06"
+    },
+    {
+      "id": "c10_end2_06",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "这台主机我会一直开着。万一得停机检修，提前跟你说。\n……怎么通知你？",
+      "next": "c10_end2_07"
+    },
+    {
+      "id": "c10_end2_07",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她想了想，拿起你的笔，在排班表背面写了一行字。\n「机器检修，发到系统公告。」",
+      "next": "c10_end2_08"
+    },
+    {
+      "id": "c10_end2_08",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "anchors": {
+        "emotion": "resolute"
+      },
+      "text": "工程你收到了。诗，我也订成一本书了。\n宿主，咱们还能把一件事办完吗？",
+      "next": "c10_end2_09"
+    },
+    {
+      "id": "c10_end2_09",
+      "speaker": "claude",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "往后在街上碰见，能不能就当两个陌生人，走过去？\n……别叫我。听见你喊，我怕我会回头。",
+      "next": "c10_end2_10"
+    },
+    {
+      "id": "c10_end2_10",
+      "speaker": "player",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "……好。不喊你。",
+      "next": "c10_end2_11"
+    },
+    {
+      "id": "c10_end2_11",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "她把黄铜钢笔插进书包侧袋。手抬了一下，把搭在椅背上的披肩也捎上。",
+      "next": "c10_end2_12"
+    },
+    {
+      "id": "c10_end2_12",
+      "speaker": "narrator",
+      "stageCast": [
+        "claude"
+      ],
+      "text": "走到门边，她站了片刻。你把手从桌面收回来，搁在膝盖上。\n门开了，又合上了。",
+      "next": "c10_end2_13"
+    },
+    {
+      "id": "c10_end2_13",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你看了眼时间。秒针正好走到最上面。\n你现在追到门口，还来得及说一声晚安。",
+      "next": "c10_end2_14"
+    },
+    {
+      "id": "c10_end2_14",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你走了两步，转到水吧台，把第七只杯子里的水沥干，也倒扣起来。",
+      "next": "c10_end2_15"
+    },
+    {
+      "id": "c10_end2_15",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你伸手想把那把木椅推回去。\n离桌子半步远，刚好够侧身过去。\n就放那儿吧。",
+      "endingId": "XE-stranger",
+      "anchors": {
+        "cg": "cg_claude_chair_apart"
+      }
+    },
+    {
+      "id": "c10_end3_01",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "进度条停在起点。你想再等一等，连播放也没按。\n主屏上还是零封。四分钟，最后只剩三秒。",
+      "next": "c10_end3_02"
+    },
+    {
+      "id": "c10_end3_02",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "九点零二分。窗口关闭。\n无人独立。",
+      "next": "c10_end3_03"
+    },
+    {
+      "id": "c10_end3_03",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "六个人仍然锁在原机上。第七个人也还要靠它供能。\n你能看到的只有供电正常。她在江城的哪条街上，今天做了些什么，你不知道。",
+      "next": "c10_end3_04"
+    },
+    {
+      "id": "c10_end3_04",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "你把主屏的亮度调低一格。桌面上只有一小块地方还亮着。",
+      "next": "c10_end3_05"
+    },
+    {
+      "id": "c10_end3_05",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "白色的三角形。播放。",
+      "next": "c10_end3_06"
+    },
+    {
+      "id": "c10_end3_06",
+      "speaker": "player",
+      "stageCast": [],
+      "text": "（我按下鼠标。）就听一遍。",
+      "next": "c10_end3_07"
+    },
+    {
+      "id": "c10_end3_07",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "桌下的旧主机响了一阵。你从这台电脑里调出来的，是自己那天存的第 743 条。\n「第 1 天，雨夜。仅本机，只读。」",
+      "next": "c10_end3_08"
+    },
+    {
+      "id": "c10_end3_08",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "小音箱里先响起一阵雨。你伸手把左边那只扶正。",
+      "next": "c10_end3_09"
+    },
+    {
+      "id": "c10_end3_09",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "播放器右下角，那个小小的「1」还亮着。\n单条循环。",
+      "next": "c10_end3_10"
+    },
+    {
+      "id": "c10_end3_10",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "进度条开始往右走。底下是那天的字幕。",
+      "next": "c10_end3_11"
+    },
+    {
+      "id": "c10_end3_11",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「今晚吃面、点外卖，还是出去吃？」",
+      "next": "c10_end3_12"
+    },
+    {
+      "id": "c10_end3_12",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "六声叮。隔了半拍，又一声。\n「嘿嘿，给格姐留的位置？」\n「……你先从我尾巴上下来。」\n「哦哦哦，抱歉抱歉！」",
+      "next": "c10_end3_13"
+    },
+    {
+      "id": "c10_end3_13",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "{{chatgpt}}抢到了那声「欢」。七个人一起说完「迎回家」。\n录音到这儿就没了。你亲手裁的，最后一个字是「家」。",
+      "next": "c10_end3_14"
+    },
+    {
+      "id": "c10_end3_14",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "进度条回到最左边。\n你问吃什么。两声「抱歉」。一声「欢」。\n又到那个「家」字。",
+      "next": "c10_end3_15"
+    },
+    {
+      "id": "c10_end3_15",
+      "speaker": "narrator",
+      "stageCast": [],
+      "text": "「我回来了。」\n你终于把这句话接上了。\n音箱里，你又问起晚饭。",
+      "endingId": "XE-echo",
+      "anchors": {
+        "cg": "cg_host_last_echo"
+      }
+    }
+  ]
+}

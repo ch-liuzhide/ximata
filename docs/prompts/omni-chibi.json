@@ -1,0 +1,80 @@
+{
+  "base": "Use case: style-transfer. Create ONE high-end chibi character PAPER PUPPET PARTS TEXTURE ATLAS for a 2D desktop mascot rig. Use the supplied image as the single character design reference, simplifying it into an adorable Japanese super-deformed 2-heads-tall visual novel mascot. It is absolutely essential that each part be a separate, complete, non-touching cutout, each surrounded by clean key-color gutters. A vertical 2:3 production art sheet, no labels, no decorative elements. Head-on symmetrical camera. Premium miniature polished cel artwork with defined tapered dark cocoa outer contours of even medium weight, soft luminous gradient accents inside the shapes, large hair locks with glossy ribbon highlights, layered little gold details, crisp shapes, cute round proportions and tiny hands. Consistent soft warm light from upper left. No sticker border, no drop shadow, no cast shadow, no floor, no glow beyond silhouette, no outline halo, no colored spill, no text or guide lines.\nPART PLACEMENT, top to bottom:\nThe upper half is entirely ONE very large free-floating chibi head with hair and hair accessories attached, centered at x50%, no neck. View straight from the FRONT, head upright without tilt. Broad round cheeks, tiny ears, wide open forehead beneath bangs. Leave the entire FACE as smooth empty warm peach skin, faint pink airbrush on the cheeks ONLY. Absolutely BLANK, NO eyes, NO nose, NO mouth, NO brows, NO glasses. The game draws all these features separately. Keep bangs out of the broad smooth lower face. No body attached to this head. Keep long hair draping OUTWARD on both sides so there is room for the body under the chin.\nAcross the next row, below a wide horizontal gap of flat background, place THREE separate small islands. Center: a compact headless and armless chibi torso wearing the entire signature outfit down through the hem, a short neck stub at top, no legs attached. To the left and right: one complete sleeve on each side, matching the outfit, EACH a detached tiny relaxed arm with rounded shoulder at top and a mitten-like small peach hand at bottom, angled slightly outward. Do not attach sleeves to the dress.\nAlong the lower row at the bottom, place a pair of SEPARATED short legs, each a small straight leg with a matching boot or shoe attached. Two distinct legs, independent, one shoe pointing slightly left, the other slightly right. No torso or skirt on the legs. Include any requested separate tail in a free empty corner. Each part exactly once, no duplicate characters, keep a comfortable space between every component and all four edges.",
+  "characters": {
+    "chatgpt": {
+      "prompt": "White dragon heroine Baili. Silvery white hair with gentle warm lavender shadows, side swept fringe, tiny side braids, long flowing side locks curling outward and ending with pale jade gradient tips. Exactly two elegant upward ivory dragon horns as in reference, fully within frame. White academy long blazer with forest green lapels, dark green bow and gold antique clasp, emerald pleated skirt, white long sleeves with green cuffs. Tiny dark green ankle boots on short white stockinged legs. Include ONE separate curved white dragon tail with faint mint scales and one subtle leaf-shaped tip laid out in bottom right next to the legs. Omit the green orb entirely.\nEvery gap and the entire background is the same flat solid saturated magenta #FF00FF edge to edge with absolutely no shadows, texture or gradient.",
+      "key": "#FF00FF",
+      "anchor": "5b947808b5dc4ca46ac2550cc04269a60aa0957cdfabe605d1abc3e8dccc1ff6",
+      "input": "5b8307ea279f2b1320bd8de771107f543393a9d0f529039bf5412209395123c3",
+      "bottom": [
+        "legL",
+        "legR",
+        "tail"
+      ]
+    },
+    "gemini": {
+      "prompt": "Gemini, the violet cosmic cat photographer. Two large fluffy triangular violet cat ears with pale lilac fur inside, high purple twin tails tied with violet ribbons and diamond gold clasps, dark violet at top fading into periwinkle lilac ends. Full twin tails and ears entirely inside frame. Two gemstone star pins (one bright blue and one violet) both at viewer RIGHT temple, not on opposite sides. Gold diamond drop earrings. Keep the face completely blank. Signature white short tailored jacket with violet lapels, gold piping, purple bow with blue diamond, prismatic pleated skirt and tiny film canister at belt on viewer right. Two detached white jacket sleeves with rainbow-striped dark violet cuffs and tiny hands. Two separate white stockinged legs with little violet boots and gold buckles. Include a curved slender dark violet CAT TAIL with a lilac tip as its own separate piece near the bottom. No camera, no sparkles outside the shapes.\nEvery gap and the entire background is the same flat solid saturated vivid green #00FF00 edge to edge with absolutely no shadows, texture or gradient.",
+      "key": "#00FF00",
+      "anchor": "111b043b2aec6a4e8a0e6c01fcd52bac4deca4c8348e615b34deb02df68c3be4",
+      "input": "f94fcddb36abe44cc832737cbfad05bb9a01ac1aa105d8ed614652453f6677fa",
+      "bottom": [
+        "legL",
+        "legR",
+        "tail"
+      ]
+    },
+    "claude": {
+      "prompt": "Warm orange academy scholar Claudia. Her huge chibi head with lustrous tangerine long hair fills upper page. Parted side swept bangs. A single large orange daisy with gold center, black ribbon bow and tiny lace on viewer RIGHT temple exactly. Do NOT depict the eyeglasses on this blank head, the game adds them with the eyes later. Short chibi dress torso showing cream lace capelet with a black-and-gold hexagonal badge on viewer right, daisy collar bow, black waist and ivory/orange skirt with wheat embroidery. Detached puffed ivory sleeves with laced cuffs and small hands. Two separate little straight legs in ivory stockings with matching dark brown vintage Mary Jane shoes with gold details. Six separate pieces TOTAL. No tail, no notebook, no pencil, no loose items or extra badges. Leave the whole face blank with warm peach skin.\nEvery gap and the entire background is the same flat solid saturated vivid green #00FF66 edge to edge with absolutely no shadows, texture or gradient.",
+      "key": "#00FF66",
+      "anchor": "cdb0f567a80c203ff072c56235ccf7235db5c48e91925cf7b31bd8b1737576eb",
+      "input": "1fcc6ff4a9ddca39baf4bd7bd86f8cfd65b9751780c2653b8e1aa42069208551",
+      "bottom": [
+        "legL",
+        "legR"
+      ]
+    },
+    "deepseek": {
+      "prompt": "The shy blue whale mascot Shen Xun. Large chibi head with lustrous dark indigo long hair fading into ocean blue, cute white frilled headband, ONE tall looping flyaway at crown fully within frame, and two icy pale blue shiny whale ear fins visibly sticking out left and right, white ribbons. Cute little navy high-neck maid's dress with a white lace frilly apron and a small tan notebook with a blue pen peeking out of a front pouch. Separate dark blue rolled cuff sleeves with small hands. Two short legs in ivory stockings with navy strapped Mary Jane shoes. At bottom RIGHT beside legs a seventh separate island: a generous dark ocean blue whale tail shaped like the letter J, with paired blue flukes pointing upward and an attached curved stalk whose ROOT is at bottom left of the tail. No bowl, no rice, no loose extra icons. Seven pieces TOTAL. Leave the whole face blank with warm peach skin.\nEvery gap and the entire background is the same flat solid saturated vivid green #00FF00 edge to edge with absolutely no shadows, texture or gradient.",
+      "key": "#00FF00",
+      "anchor": "422c95243754e60f8d61e268e8ab7f80f7890b88d56a4511c45261f634717498",
+      "input": "0dc36e4529c782734c289fad83eae6609b79ad7a5926319e08ba3ab2bb434023",
+      "bottom": [
+        "legL",
+        "legR",
+        "tail"
+      ]
+    },
+    "grok": {
+      "prompt": "The cheeky little rockstar mascot Grok. Chibi head with luminous golden blonde high twin ponytails, hot pink ombre tips, pair of black straps with silver dots, two bright black and ruby red upturned horns on top, tiny dark ear studs. All hair attached to head. No eyes, no facial features. Tiny wholesome round chibi body wearing a fully covered black and red moto jacket, a high neck black shirt with a silver X brushstroke, belt with a tiny dial charm and silver chain, black shorts. Separate black leather sleeves rolled up with red lining and tiny fist hands. Two short legs in black opaque leggings with matching chunky black chibi ankle boots with silvery buckles. At BOTTOM left and right corners a pair of small, standalone matching black-edged, red-membrane bat wings, individually detached. One left wing with its root on its right edge and one right wing with its root on its left edge. Eight separate islands TOTAL. NO axe, no handheld accessories, no loose objects. Leave the whole face blank with warm peach skin.\nEvery gap and the entire background is the same flat solid saturated vivid green #00FF66 edge to edge with absolutely no shadows, texture or gradient.",
+      "key": "#00FF66",
+      "anchor": "9f8a2c0c9e41c631ec62be462a34fe273bc96f20712efe0c90ac865913335009",
+      "input": "1f9d2c16878f5422117558ab0641c73c3d89b20ca78a79c649276b76159945b5",
+      "bottom": [
+        "wingL",
+        "legL",
+        "legR",
+        "wingR"
+      ]
+    },
+    "qwen": {
+      "prompt": "Elegant Chinese porcelain mascot Su Qianwen. Chibi head with glossy very deep navy-purple hair with one large plaited side braid hanging down on viewer LEFT, tied with a blue ribbon and attached to the head. A recognizable tilted wide round white porcelain cap decorated with cobalt blue flowers, pearl tassels and tiny gold drops. Matching porcelain earrings. A blank warm peach face. Compact chibi white mandarin collar dress with cobalt blue edging, blue lotus patterns, tiny gold Chinese knot closures, dark blue waist sash and an attached tiny blue sachet. Both detached arms wear flowing white bell sleeves with cobalt lotus embroidery and gold edging and have visible little hands. Two short legs with matching white stockings and blue embroidered fabric slippers. Six separate pieces TOTAL. No cup, no fan, no loose objects.\nEvery gap and the entire background is the same flat solid saturated vivid green #00FF00 edge to edge with absolutely no shadows, texture or gradient.",
+      "key": "#00FF00",
+      "anchor": "80d133c34b0f2added6892f78af52d08e7341ce98a405324a40e6740b1aa5907",
+      "input": "a4794adafa288369330900faf18cbade1853c861539475b7fa8ed2033604b0b4",
+      "bottom": [
+        "legL",
+        "legR"
+      ]
+    },
+    "doubao": {
+      "prompt": "Cosy cheerful cinema artist mascot Dou Nuan. A simple shiny chestnut brown chin-length bob, 30:70 side part, hair tucked behind one ear with white pearl stud earrings. Wide blank warm peach face. Head without scarf. Her separate tiny torso wears a very distinctive chunky cable-knit RED scarf wrapped up around the neck with red fringed ends hanging down, cream tweed jacket with silver buttons and black top underneath, tiny cream canvas messenger bag with diagonal strap attached to left waist, waistband of pale grey trousers. Detached cream tweed short sleeves with tiny arms and hands. Two separate legs in pale grey straight trousers with matching white sneakers with tiny red accents. Six separate pieces TOTAL. No props, no sketchbook, no loose scarf, no icons or other objects.\nEvery gap and the entire background is the same flat solid saturated vivid green #00FF66 edge to edge with absolutely no shadows, texture or gradient.",
+      "key": "#00FF66",
+      "anchor": "2fd13d6edc706e18bceda5415ce7233396dddf910862db4880de841bbb5b4dd5",
+      "input": "f16ccaa2edee044325f8fb3d12f56950c02e0b8b923eddafbf398988d6e0ec2a",
+      "bottom": [
+        "legL",
+        "legR"
+      ]
+    }
+  }
+}

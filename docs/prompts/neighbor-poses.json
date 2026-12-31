@@ -1,0 +1,357 @@
+{
+  "film_li_wave": {
+    "actor": "film_li",
+    "mood": "wave",
+    "title": "摊边招手",
+    "file": "assets/characters/film-li/film_li_wave_v1.webp",
+    "png": "assets/characters/film-li/film_li_wave_v1.png",
+    "eyes": [616, 590],
+    "top": 354,
+    "bottom": 1823,
+    "gesture": [857, 1326],
+    "scale": 0.546,
+    "plate": "bg_overpass_night",
+    "visible": "右手举过肩，左手握蓝布。头戴放大镜，左胸口袋有方补丁。",
+    "scene": "c01_n084_2、c05_f196 路过蓝雨布时。",
+    "source": "docs/prompts/requests/film_li_wave_v1.md",
+    "inputs": [
+      "film_li_base_v1"
+    ],
+    "raw": ".raw_assets/characters/film_li_wave_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00FF66 green, flat from edge to edge.\nOld Li, 47-year-old neighborhood phone repairman, short dark hair graying at temples, thin mustache, stubble and expressive creases. The original flip-up headband magnifier and small round work lamp stay HIGH on his forehead, eyes fully visible. His dark blue denim work coat retains the little square mended fabric patch at the bottom of his chest pocket on viewer RIGHT, mustard-colored double topstitching, rolled-up cuffs and oatmeal T-shirt. Keep his kindness and understated wit.\nHe spots a familiar face passing his stall. His EMPTY right hand, on viewer LEFT, waves above shoulder beside his temple, palm toward us, fingers relaxed and spread apart. Lean sideways a little toward viewer LEFT, turn to the passerby and give a genuinely delighted open-mouthed smile with crow's feet. His left hand on viewer RIGHT gathers the soft blue cleaning cloth against his lower chest. The amber squeegee has already been put down. No phone, no card, no tools in either hand.",
+    "sha256": {
+      "raw": "741c7c2bbabd27bbf5eae13aa6ecf5566c71d567a1f2fdd22201dd14c80dc6b4",
+      "base": "fb2a299f64498e1df0944fce0127c687ed908bc1127613b737fcb90ea710250f",
+      "png": "155d235a124587976db9984677800d31eacc3fd735f59654e02f088ef328f366",
+      "webp": "c2709e01bde5c5c56c00d507798ac6f93b3c2cac5ea07cf2266366bcc256a175"
+    }
+  },
+  "film_li_align": {
+    "actor": "film_li",
+    "mood": "align",
+    "title": "赶出气泡",
+    "file": "assets/characters/film-li/film_li_align_v1.webp",
+    "png": "assets/characters/film-li/film_li_align_v1.png",
+    "eyes": [810, 686],
+    "top": 367,
+    "bottom": 1823,
+    "gesture": [892, 1115],
+    "scale": 0.585,
+    "plate": "bg_overpass_night",
+    "visible": "低头朝画右，右手捏牛角刮板贴上横握手机，屏幕只反光。",
+    "scene": "c05_n172、n177 至 n180 推膜时及 c02_n054 演示防窥膜时。",
+    "source": "docs/prompts/requests/film_li_align_v1.md",
+    "inputs": [
+      "film_li_base_v1"
+    ],
+    "raw": ".raw_assets/characters/film_li_align_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00FF66 green, flat from edge to edge.\nOld Li, 47-year-old neighborhood phone repairman, short dark hair graying at temples, thin mustache, stubble and expressive creases. The original flip-up headband magnifier and small round work lamp stay HIGH on his forehead, eyes fully visible. His dark blue denim work coat retains the little square mended fabric patch at the bottom of his chest pocket on viewer RIGHT, mustard-colored double topstitching, rolled-up cuffs and oatmeal T-shirt. Keep his kindness and understated wit.\nCaught in the act of fitting a screen protector. Turn a little toward picture RIGHT and lean down in intense concentration, mouth relaxed and closed, gaze clearly fixed on his hands. His left hand on viewer RIGHT supports one thin dark smartphone horizontally at chest level, its bare unlit glass screen tilted partly upward toward him. His right hand on viewer LEFT pinches the same small flat translucent amber ox-horn squeegee with beveled trapezoid corners. The squeegee's straight lower edge is physically touching the glass, compressing the clear protector film against the glass at a shallow angle as he pushes a bubble toward the far edge. His thumb and index are visible. Make the contact clear in slight overhead perspective. No cloth, no floating film or bubbles, no text or displayed content.",
+    "sha256": {
+      "raw": "6b9b77d6cf5d484a72b67bbb9ae310f51b6955aec04008118df79c8442a013fb",
+      "base": "fb2a299f64498e1df0944fce0127c687ed908bc1127613b737fcb90ea710250f",
+      "png": "953c8a2b49cfa70fbdda0f6ce6ac1be6f8c6ad449b892d62d525a1e6c4985910",
+      "webp": "956bfa8d06cd93265b3b486e858c0bfae044e7cccc8b49b53ae458af1caaf132"
+    }
+  },
+  "film_li_pause": {
+    "actor": "film_li",
+    "mood": "pause",
+    "title": "收摊了",
+    "file": "assets/characters/film-li/film_li_pause_v1.webp",
+    "png": "assets/characters/film-li/film_li_pause_v1.png",
+    "eyes": [783, 620],
+    "top": 350,
+    "bottom": 1823,
+    "gesture": [966, 1031],
+    "scale": 0.61,
+    "plate": "bg_overpass_night",
+    "visible": "放下工具，左手捏住牛仔外套衣襟，右手插袋，朝画右侧看。",
+    "scene": "c05_n181 至 n183 看照片，c07_fe_m06 坐下后或 c09_n055_cart 放稳小车后。",
+    "source": "docs/prompts/requests/film_li_pause_v1.md",
+    "inputs": [
+      "film_li_base_v1"
+    ],
+    "raw": ".raw_assets/characters/film_li_pause_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00FF66 green, flat from edge to edge.\nOld Li, 47-year-old neighborhood phone repairman, short dark hair graying at temples, thin mustache, stubble and expressive creases. The original flip-up headband magnifier and small round work lamp stay HIGH on his forehead, eyes fully visible. His dark blue denim work coat retains the little square mended fabric patch at the bottom of his chest pocket on viewer RIGHT, mustard-colored double topstitching, rolled-up cuffs and oatmeal T-shirt. Keep his kindness and understated wit.\nHe has put all the tools down. A warm, quiet, slightly surprised smile of recognition as he leans in from viewer RIGHT, head tilted down slightly and looking toward a picture just out of frame on his LEFT (viewer RIGHT). His left hand on viewer RIGHT lightly pinches the open denim lapel near his collarbone, right hand relaxed in the front trouser pocket. A little raised eyebrow, closed mouth and visible crow's feet. No picture, cloth, card, phone or tool in his hands. Both hands empty. Preserve the shirt and patch.",
+    "sha256": {
+      "raw": "db4fee17b526444b94b51843ce5b33bd9c3b20cb66b304833331a31f1bd4ebf5",
+      "base": "fb2a299f64498e1df0944fce0127c687ed908bc1127613b737fcb90ea710250f",
+      "png": "de481258e1e5299cdf61882a702aff936c663c850250c189948f2666592523f5",
+      "webp": "a52871765a2a51ceb4970cfd734725c806bff79ab672905b1de79c709a289eb2"
+    }
+  },
+  "rider_qiang_order": {
+    "actor": "rider_qiang",
+    "mood": "order",
+    "title": "核对单号",
+    "file": "assets/characters/rider-qiang/rider_qiang_order_v1.webp",
+    "png": "assets/characters/rider-qiang/rider_qiang_order_v1.png",
+    "eyes": [781, 626],
+    "top": 332,
+    "bottom": 1823,
+    "gesture": [923, 1050],
+    "scale": 0.591,
+    "plate": "bg_cafe_morning",
+    "visible": "低头看手机，屏幕背对玩家。黄盔右耳旁有长斜痕，黑色肩带扣好。",
+    "scene": "c09_n185 进店核单时。",
+    "source": "docs/prompts/requests/rider_qiang_order_v1.md",
+    "inputs": [
+      "rider_qiang_base_v1"
+    ],
+    "raw": ".raw_assets/characters/rider_qiang_order_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00FF66 green, flat from edge to edge.\nWang Qiang, age 31, warm tan complexion, black fringe, brown eyes, athletic delivery rider. Keep his ochre-yellow and navy waterproof jacket with silver reflective chest and arm bands, charcoal T-shirt, black crossbody strap descending from viewer LEFT shoulder to viewer RIGHT hip and black fastened chin strap with red buckle. For this story the entire helmet shell is a bright sunflower YELLOW, with only a narrow navy stripe over its crown, dark rim and visor lifted above his eyes. A single long distinct charcoal gray scuff cuts diagonally down the visible YELLOW side above his own right ear, on the LEFT side of the picture. The slash leans like /, descending from upper right toward lower left and stopping very close to the ear. This scratch must be legible. Keep helmet turned toward picture RIGHT. No dark blue helmet, drink, container, delivery bag, logos or vehicle.\nHe has come in to collect an order. In a three-quarter turn toward viewer RIGHT, head bowed and shoulders slightly rounded, he looks down with intent eyes at a plain dark smartphone held vertically in his left hand, at high chest level. Its back faces the viewer and its screen is completely concealed. The right index finger is about to tap the far side of the phone. Lips pressed together as he checks the number. No rain spatter, no drinks or delivery parcels. Show plenty of the yellow shell on viewer left and its long diagonal scuff near the ear.",
+    "sha256": {
+      "raw": "46af9621b4c0a51d2959414bb26c9f5236bf51342401465337f63e2ee7085c10",
+      "base": "f08ab9e6bcf1b76106a7d98ad4b9d7df97c38448817e0690315fb19ad14c852e",
+      "png": "63488603fb24e4e082bef74da463b8b24f9250982997a44275f50ff631ab7f6a",
+      "webp": "4b43d6b4d12d5b35850ffd79a6cd4c74528a9f0203321aa1ab7257e0311993e4"
+    }
+  },
+  "rider_qiang_ask": {
+    "actor": "rider_qiang",
+    "mood": "ask",
+    "title": "画瘦没",
+    "file": "assets/characters/rider-qiang/rider_qiang_ask_v1.webp",
+    "png": "assets/characters/rider-qiang/rider_qiang_ask_v1.png",
+    "eyes": [845, 601],
+    "top": 337,
+    "bottom": 1823,
+    "gesture": [432, 833],
+    "scale": 0.885,
+    "plate": "bg_cafe_morning",
+    "visible": "眼看画右，笑着抬手。指尖停在右耳旁，离黄盔的斜刮痕只差一点。",
+    "scene": "c09_n185_order 或 n186 开口询问。c07_fe_m06 仅在车已停好、仍戴盔时可用。",
+    "source": "docs/prompts/requests/rider_qiang_ask_v1.md",
+    "inputs": [
+      "rider_qiang_base_v1",
+      "rider_qiang_order_v1"
+    ],
+    "raw": ".raw_assets/characters/rider_qiang_ask_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00FF66 green, flat from edge to edge.\nWang Qiang, age 31, warm tan complexion, black fringe, brown eyes, athletic delivery rider. Keep his ochre-yellow and navy waterproof jacket with silver reflective chest and arm bands, charcoal T-shirt, black crossbody strap descending from viewer LEFT shoulder to viewer RIGHT hip and black fastened chin strap with red buckle. For this story the entire helmet shell is a bright sunflower YELLOW, with only a narrow navy stripe over its crown, dark rim and visor lifted above his eyes. A single long distinct charcoal gray scuff cuts diagonally down the visible YELLOW side above his own right ear, on the LEFT side of the picture. The slash leans like /, descending from upper right toward lower left and stopping very close to the ear. This scratch must be legible. Keep helmet turned toward picture RIGHT. No dark blue helmet, drink, container, delivery bag, logos or vehicle.\nImage 2 is ONLY the object and garment continuity guide. Use precisely that yellow helmet, navy center stripe, raised clear visor, dark slash and outfit, with no rain. Completely remove the phone. He turns his head toward viewer RIGHT with an expectant sideways smile and asks a neighbor whether they drew him thin enough. Body angled forward, neck extended a little, brows gently raised and friendly open mouth. His right hand (picture LEFT) pauses, half-raised just beside the visible ear, fingers loosely curled, back of hand toward us. The implied gesture matters: a ONE-FINGER-WIDE gap of green must still be clearly visible between his fingers and the helmet. He is about to touch the scratch, does not actually touch it. Fingers below temple, above jaw, no salute, no clenched fist, no wave. Keep the slash fully visible. Other hand relaxed on his shoulder strap. No phone, comic book or takeaway bag.",
+    "sha256": {
+      "raw": "2ec10e13e18d88e6aec8b00ec30c89d940617a731541b1a2263ed660c74d99b2",
+      "base": "f08ab9e6bcf1b76106a7d98ad4b9d7df97c38448817e0690315fb19ad14c852e",
+      "png": "f55cfb62f2f91580879da0a3565dcfaadd867dd65768d8a5b77861b0b2aa98ea",
+      "webp": "63d8b76e2395442e02857c9ccf3e96edaab8d30580c9204ad5ec8c193b7897d3"
+    }
+  },
+  "rider_qiang_book": {
+    "actor": "rider_qiang",
+    "mood": "book",
+    "title": "雨衣里藏着一本",
+    "file": "assets/characters/rider-qiang/rider_qiang_book_v1.webp",
+    "png": "assets/characters/rider-qiang/rider_qiang_book_v1.png",
+    "eyes": [778, 660],
+    "top": 347,
+    "bottom": 1823,
+    "gesture": [559, 1113],
+    "scale": 0.554,
+    "plate": "bg_overpass_night",
+    "visible": "垂眼将薄册护进外套，右手正拉拉链，胸前只露一角封面，头盔侧面仍有刮痕。",
+    "scene": "c09_n850 桥下藏册子时，拉链到下巴前。",
+    "source": "docs/prompts/requests/rider_qiang_book_v1.md",
+    "inputs": [
+      "rider_qiang_base_v1",
+      "rider_qiang_order_v1"
+    ],
+    "raw": ".raw_assets/characters/rider_qiang_book_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00FF66 green, flat from edge to edge.\nWang Qiang, age 31, warm tan complexion, black fringe, brown eyes, athletic delivery rider. Keep his ochre-yellow and navy waterproof jacket with silver reflective chest and arm bands, charcoal T-shirt, black crossbody strap descending from viewer LEFT shoulder to viewer RIGHT hip and black fastened chin strap with red buckle. For this story the entire helmet shell is a bright sunflower YELLOW, with only a narrow navy stripe over its crown, dark rim and visor lifted above his eyes. A single long distinct charcoal gray scuff cuts diagonally down the visible YELLOW side above his own right ear, on the LEFT side of the picture. The slash leans like /, descending from upper right toward lower left and stopping very close to the ear. This scratch must be legible. Keep helmet turned toward picture RIGHT. No dark blue helmet, drink, container, delivery bag, logos or vehicle.\nImage 2 is ONLY the object and garment reference. Copy precisely that yellow helmet, raised visor, dark slash on the side and outfit. Remove the phone. He bends his neck right down and looks intently at the zipper of his jacket with a fond shy smile, oblivious to being greeted. He is carefully tucking one thin A5 comic booklet inside the front opening of his jacket to keep it safe. His left hand at picture RIGHT pushes down the small book into his jacket against his chest, fingertips resting on its top edge. Only the top third of one pale cream comic with small geometric rusty red and sky-blue artwork but no text peeks up between the lapels. The JACKET COVERS THE REST OF THE BOOK. His right hand at picture LEFT pinches the zipper pull, sliding it upwards from the sternum toward his chin. Make the slider in physical contact with the single vertical central zipper. Keep the slash near the ear clearly visible. No phone, rain effects, drink, plastic bags or extra objects.",
+    "sha256": {
+      "raw": "8788d441f79fd1d0d0a88989b0b33194f3d108dd4fd5df565bcf3109ef45477d",
+      "base": "f08ab9e6bcf1b76106a7d98ad4b9d7df97c38448817e0690315fb19ad14c852e",
+      "png": "2db9f65540d87ffb63ef558852c1b4a87fe01d2ab0903e3bdb69a90611243234",
+      "webp": "c2ac94fac2c11c4b2e737725e3cc17bd800432ad40450694cd03a67ea5af5eee"
+    }
+  },
+  "cafe_zhou_listen": {
+    "actor": "cafe_zhou",
+    "mood": "listen",
+    "title": "等你编片名",
+    "file": "assets/characters/cafe-staff/cafe_zhou_listen_v1.webp",
+    "png": "assets/characters/cafe-staff/cafe_zhou_listen_v1.png",
+    "eyes": [578, 582],
+    "top": 334,
+    "bottom": 1823,
+    "gesture": [539, 1297],
+    "scale": 0.549,
+    "plate": "bg_cafe_morning",
+    "visible": "抱臂探身，手表在左腕，抬眉憋笑，手里没有茶巾和杯子。",
+    "scene": "c07_l26a_01、c05_f125、c05_l094、c04_n380 听客人编电视剧时。",
+    "source": "docs/prompts/requests/cafe_zhou_listen_v1.md",
+    "inputs": [
+      "cafe_zhou_base_v1"
+    ],
+    "raw": ".raw_assets/characters/cafe_zhou_listen_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00E5FF cyan, flat from edge to edge.\nZhou, 38-year-old neighborhood cafe owner. Keep his wide jawline with the same hint of stubble, crow's feet, dark amber eyes, short side-parted espresso hair, soft cinnamon and brown plaid shirt with rolled sleeves and chocolate canvas apron with square pocket. Buckle of leather apron strap is at viewer LEFT, three brass rivets at viewer RIGHT. Brown leather mechanical watch stays only on his LEFT wrist (viewer RIGHT at elbow). No mug or towel. \nHe's just realized the customer is actually the hero of the TV show they claim to have watched. Nothing in either hand. Arms casually folded across his chest, with his watch on his LEFT wrist and hand laid loosely over the opposite bicep, other hand tucked out of sight under his opposite arm. Lean forward from an angled torso, head tipped to the viewer's LEFT. One eyebrow lifted, lips held tight to suppress laughter and eyes keenly watching our reaction. Leave both elbows well inside the image. No tools, paper, pencils or cups.",
+    "sha256": {
+      "raw": "68a9eed30722c7a4d49fe48495601d2378a03424a4cea33c4fee9660ba1bf4e8",
+      "base": "235e41707a92ed4acdf0610e8c9674415d9501d95dfeec6995e3951c25e30751",
+      "png": "df5ed46e4f8faf865cc0f54bc9de8794b080dd0a3fa2ed3cc77467f3517b7f6d",
+      "webp": "8dce7c4148f599bb8feb9e7d90d45cccb7685eaf28afc3a3181f793b354030bf"
+    }
+  },
+  "cafe_zhou_slip": {
+    "actor": "cafe_zhou",
+    "mood": "slip",
+    "title": "收据背面",
+    "file": "assets/characters/cafe-staff/cafe_zhou_slip_v1.webp",
+    "png": "assets/characters/cafe-staff/cafe_zhou_slip_v1.png",
+    "eyes": [628, 514],
+    "top": 297,
+    "bottom": 1823,
+    "gesture": [879, 1184],
+    "scale": 0.549,
+    "plate": "bg_cafe_morning",
+    "visible": "右手捏住收据一角，左手递出金属自动铅笔，纸张朝外的一面空白。",
+    "scene": "c05_l096 拔掉笔帽后、c05_f127 连笔带纸推过来时、c07_l26a_03 翻转收据时。",
+    "source": "docs/prompts/requests/cafe_zhou_slip_v1.md",
+    "inputs": [
+      "cafe_zhou_base_v1"
+    ],
+    "raw": ".raw_assets/characters/cafe_zhou_slip_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00E5FF cyan, flat from edge to edge.\nZhou, 38-year-old neighborhood cafe owner. Keep his wide jawline with the same hint of stubble, crow's feet, dark amber eyes, short side-parted espresso hair, soft cinnamon and brown plaid shirt with rolled sleeves and chocolate canvas apron with square pocket. Buckle of leather apron strap is at viewer LEFT, three brass rivets at viewer RIGHT. Brown leather mechanical watch stays only on his LEFT wrist (viewer RIGHT at elbow). No mug or towel. \nStanding upright in a three-quarter turn toward viewer LEFT, he offers the customer a place to write their answer. One eyebrow lifted and mouth slightly open mid-joke, a kind conspiratorial grin, eyes on the customer. His right hand on viewer LEFT reaches toward us near his upper chest, holding just the corner of ONE narrow rectangular white paper receipt (about 6 by 11 cm). It curves a little naturally, with the entire outward-facing white side totally blank. In his other hand at viewer RIGHT he holds out ONE slim charcoal mechanical pencil with a short silver cone and a pocket clip, black lead end pointed inwards, eraser end offered. No pen cap, no visible text, ink, brand or ruled markings. Make fingers precise. Absolutely no extra prop, cup or napkin.",
+    "sha256": {
+      "raw": "19c96da5a5e2a7a1bdd36b723d7e5bcc35794f39fa0285c3c60b7fe9e06b777c",
+      "base": "235e41707a92ed4acdf0610e8c9674415d9501d95dfeec6995e3951c25e30751",
+      "png": "286535eae0572443658eb4b4a7a8863d9d150c866871130168bda0b07b35fe3c",
+      "webp": "4f43ed60de912c3c4b92555de075867b8fc90c1e6f4078bdc8a1d263f9a825bb"
+    }
+  },
+  "cafe_zhou_water": {
+    "actor": "cafe_zhou",
+    "mood": "water",
+    "title": "要续杯吗",
+    "file": "assets/characters/cafe-staff/cafe_zhou_water_v1.webp",
+    "png": "assets/characters/cafe-staff/cafe_zhou_water_v1.png",
+    "eyes": [736, 545],
+    "top": 326,
+    "bottom": 1823,
+    "gesture": [696, 1203],
+    "scale": 0.549,
+    "plate": "bg_cafe_morning",
+    "visible": "左手提半壶水，玻璃壶在深色围裙前，侧头征询，尚未倒出。",
+    "scene": "c04_n379 端水来时，或 c08_n024_x1 问客人是否续茶时。",
+    "source": "docs/prompts/requests/cafe_zhou_water_v1.md",
+    "inputs": [
+      "cafe_zhou_base_v1"
+    ],
+    "raw": ".raw_assets/characters/cafe_zhou_water_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00E5FF cyan, flat from edge to edge.\nZhou, 38-year-old neighborhood cafe owner. Keep his wide jawline with the same hint of stubble, crow's feet, dark amber eyes, short side-parted espresso hair, soft cinnamon and brown plaid shirt with rolled sleeves and chocolate canvas apron with square pocket. Buckle of leather apron strap is at viewer LEFT, three brass rivets at viewer RIGHT. Brown leather mechanical watch stays only on his LEFT wrist (viewer RIGHT at elbow). No mug or towel. \nHis body turns toward viewer RIGHT, gentle inquisitive eyes seeking the customer's permission to refill, brows up, lips parted slightly in a question. His LEFT hand (picture right) wearing its brown leather watch grips the handle of ONE clear glass cafe pitcher at upper chest height. Its spout points toward viewer RIGHT, just tipping it slightly before pouring. Liquid level half full, almost colorless and horizontal. Entire glass silhouette IN FRONT OF HIS DARK BROWN APRON for contrast. Clean pale contour and tight ivory reflections, warm dark brown apron tones through faceted glass, NO cyan rim. His right hand rests empty on his own hip. No spills, stream, mug or other object.",
+    "sha256": {
+      "raw": "f99f82d4a598efad9286d6eb9ec4737c7944c3b9a79760b4391254e10c77c4cc",
+      "base": "235e41707a92ed4acdf0610e8c9674415d9501d95dfeec6995e3951c25e30751",
+      "png": "d3a413bf656e4ab8c9a201418422039dbfd684ffd14d443a58055ce71c6fdb98",
+      "webp": "311981b4d96503dbedd26c6e3f8b3bcb774aeb4ce5beb98fad3c48b01c01e51d"
+    }
+  },
+  "cafe_lin_proof": {
+    "actor": "cafe_lin",
+    "mood": "proof",
+    "title": "刚拆开的样书",
+    "file": "assets/characters/cafe-staff/cafe_lin_proof_v1.webp",
+    "png": "assets/characters/cafe-staff/cafe_lin_proof_v1.png",
+    "eyes": [728, 667],
+    "top": 308,
+    "bottom": 1823,
+    "gesture": [981, 1158],
+    "scale": 0.465,
+    "plate": "bg_cafe_morning",
+    "visible": "双手摊开胶装样书，封面只有窗边的空椅子。深蓝挂绳下校牌无字。",
+    "scene": "c05_l060，或 c05_f091 至 f092。f090 还没解绳，f093 双星绫已取书，均排除。",
+    "source": "docs/prompts/requests/cafe_lin_proof_v1.md",
+    "inputs": [
+      "cafe_lin_base_v1"
+    ],
+    "raw": ".raw_assets/characters/cafe_lin_proof_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00FF66 green, flat from edge to edge.\nXiao Lin, a 21 year old adult university student who works part-time at the cafe. Keep her long messy high black ponytail with the same blue scrunchie, bright amber eyes, pale blue slightly oversized hoodie with matching strings and ribbed cuffs, dark blue jeans, dark navy lanyard, small campus pass carrying only a pair of pale blue and peach bars, no letters. Empty, neutral solid green behind her. No apron or coffee props.\nShe has opened a newly printed proof copy of a neighborhood album. Tilt shoulders gently toward viewer LEFT, head bowed with a small proud smile, eyes focused on the spread instead of the camera. Hold one thin landscape-format PERFECT-BOUND BOOK open with both hands at upper chest height, fingers cradling the lower corners, white page edges. We see kraft-paper covers with a narrow glued spine, never a metal spiral. On the FRONT COVER at viewer RIGHT only, show a single full-bleed impressionistic image of an EMPTY wooden cafe chair touched by golden daylight. The back is plain warm kraft paper. Nothing readable. No people or faces in the printed image, loose photos, polaroids, spiral wire, speech or letters.",
+    "sha256": {
+      "raw": "ffaac7d3f42ec890eb558bf4deb519981326412d1d63d064580f96bb7dd272fa",
+      "base": "69e8b13d26c4301920f41726dc32b8c2a5d03afa37eef12cf40dd4b547a6ab6c",
+      "png": "105c34cd4ceaae9d50cc0dd2ad298d88bd4274919c4b29172c1698326bf9982a",
+      "webp": "d01a573727777a634d79b5ee05def837fb8cb42682dd0aa3c5ba904e996d089c"
+    }
+  },
+  "cafe_lin_free": {
+    "actor": "cafe_lin",
+    "mood": "free",
+    "title": "腾张桌子",
+    "file": "assets/characters/cafe-staff/cafe_lin_free_v1.webp",
+    "png": "assets/characters/cafe-staff/cafe_lin_free_v1.png",
+    "eyes": [799, 616],
+    "top": 332,
+    "bottom": 1823,
+    "gesture": [659, 1173],
+    "scale": 0.549,
+    "plate": "bg_cafe_night",
+    "visible": "左手提起右袖口，右掌向画左摊开让座，胸前只有校牌。",
+    "scene": "c05_fe_end001 放下汽水后及店内的同类空手动作。",
+    "source": "docs/prompts/requests/cafe_lin_free_v1.md",
+    "inputs": [
+      "cafe_lin_base_v1"
+    ],
+    "raw": ".raw_assets/characters/cafe_lin_free_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00FF66 green, flat from edge to edge.\nXiao Lin, a 21 year old adult university student who works part-time at the cafe. Keep her long messy high black ponytail with the same blue scrunchie, bright amber eyes, pale blue slightly oversized hoodie with matching strings and ribbed cuffs, dark blue jeans, dark navy lanyard, small campus pass carrying only a pair of pale blue and peach bars, no letters. Empty, neutral solid green behind her. No apron or coffee props.\nBoth hands empty. She steps aside for the customers, leaning a little toward viewer RIGHT, bright and welcoming, smiling with mouth slightly open and eyes on the guest. Her upper body turned toward viewer LEFT, extending her right forearm diagonally toward viewer LEFT at chest height, palm gently open and upward as if inviting someone to an empty table just outside the frame. Her other hand pulls the ribbed cuff of her RIGHT sleeve back from her wrist. Her campus badge hangs freely. A crisp but relaxed readable gesture and foreshortening, no table or other customers, no book, photos, drink or tray. All fingertips inside canvas.",
+    "sha256": {
+      "raw": "a86642f8d97c76aa2df1d3a0d5b31222c6f15bbe04716e0dc9779febd85af11c",
+      "base": "69e8b13d26c4301920f41726dc32b8c2a5d03afa37eef12cf40dd4b547a6ab6c",
+      "png": "d9b83206c561bba7a3ba3aad3b5bd82a3e2138a6615f78eb1cc4e3fafb4f4e8e",
+      "webp": "0e050355abcae15a6109740bda04f95508d57874830bea990877f0859545c80c"
+    }
+  },
+  "doubao_casual_hush": {
+    "actor": "doubao",
+    "mood": "casual_hush",
+    "title": "唔，您先",
+    "file": "assets/characters/doubao/doubao_casual_hush_v1.webp",
+    "png": "assets/characters/doubao/doubao_casual_hush_v1.png",
+    "eyes": [643, 601],
+    "top": 322,
+    "bottom": 1823,
+    "gesture": [801, 995],
+    "scale": 0.637,
+    "plate": "bg_overpass_night",
+    "visible": "驼色长风衣和乳白针织袖口。双眼睁大，右手拉红围巾遮住嘴，左手按住另一头。",
+    "scene": "c09_n607 说「唔」时。n605、n608 和 n967 已共围，均排除。",
+    "source": "docs/prompts/requests/doubao_casual_hush_v1.md",
+    "inputs": [
+      "doubao_base_v1",
+      "doubao_casual_share_v1"
+    ],
+    "raw": ".raw_assets/characters/doubao_casual_hush_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00E5FF cyan, flat from edge to edge.\nDou Nuan, 24-year-old adult. Her hair is a short dark chestnut bob with a clean side part and tucked behind the ear at picture RIGHT, one round pearl stud visible. Warm brown almond eyes, soft blush. Keep the ivory fabric shoulder bag with beige strap over her own LEFT shoulder descending to the small hip bag on viewer LEFT. No notebook, no paper, pen or other accessory. Use ONLY the clothes in image 2 as the wardrobe reference.\nShe almost interrupted a dear friend and realized she had promised to listen first. The shy comedy is in her eyes. Both eyebrows leap up, eyes suddenly wide and attentive, looking slightly to the left of camera as she physically stops herself mid-sentence. Shoulders come up close and chin tucks in. With her right hand at picture LEFT, she pulls the fold of her soft red cable-knit scarf up over her lips, covering her mouth completely but stopping below the nose. The wool is plush and loose. Her other hand at picture RIGHT tenderly holds the end against her own upper chest. Only she wears this scarf, both fringed ends gathered in front, no trailing horizontal fabric. Exact camel trench coat of image 2 with belted waist, dark double buttons, both long sleeves with stitched tab, dark metal buckles and ivory knitted turtleneck beneath, brown trousers. Keep both hands anatomically natural.",
+    "sha256": {
+      "raw": "cf3d8d9fd0831a2f695ea8f339a6bc0c673a4abb6df8542234fc5ebc3e7891ec",
+      "base": "2fd13d6edc706e18bceda5415ce7233396dddf910862db4880de841bbb5b4dd5",
+      "png": "3cd040c60ca91ada9ea3b9ded57c27d0dffa7a6b78a4f6f2835eeb06e597e359",
+      "webp": "f27ea31cd97e5f75d1a4d829f014c2dd7130dfc841233ecaf928f9a4b2697303"
+    }
+  },
+  "doubao_loops": {
+    "actor": "doubao",
+    "mood": "loops",
+    "title": "接一下活扣",
+    "file": "assets/characters/doubao/doubao_loops_v1.webp",
+    "png": "assets/characters/doubao/doubao_loops_v1.png",
+    "eyes": [659, 563],
+    "top": 321,
+    "bottom": 1823,
+    "gesture": [671, 1197],
+    "scale": 0.549,
+    "plate": "bg_desk_day",
+    "visible": "米色短袖原装，颈间无围巾。十指摊开，各绷一个红线圈，下面连着未织完的麻花围巾。",
+    "scene": "c09_n366 至 n369 请人帮忙时。n370 交给玩家、n372 改用筷子后均排除。",
+    "source": "docs/prompts/requests/doubao_loops_v1.md",
+    "inputs": [
+      "doubao_base_v1",
+      "doubao_emptyhand_v1"
+    ],
+    "raw": ".raw_assets/characters/doubao_loops_v1.png",
+    "prompt": "Use case: identity-preserve. Single 2:3 portrait sprite of one adult from our own original anime visual novel. Image 1 is the edit target and only identity reference. Preserve age, face, signature details, eye shape, hair and original proportions. Redraw the action, weight, angle of shoulders, gaze and expression naturally. Exact same fine colored ink, rich cel-shaded planes and subtle hand-painted fabric and hair details as reference. Neutral white light. Keep head source size in a crown-to-mid-thigh crop ending at bottom edge. Leave clear solid margins above the hair and down BOTH sides so every elbow and fingertip is fully inside, and keep the important gesture high near the chest. Realistic hands with five natural digits each, no extras. Nothing else in frame. No type, markings, logo, speech, FX, ground, props besides those specified, shadows on background, tint, spill or halo. Background fully opaque and perfectly uniform solid chroma #00E5FF cyan, flat from edge to edge.\nDou Nuan, 24-year-old adult. Her hair is a short dark chestnut bob with a clean side part and tucked behind the ear at picture RIGHT, one round pearl stud visible. Warm brown almond eyes, soft blush. Keep the ivory fabric shoulder bag with beige strap over her own LEFT shoulder descending to the small hip bag on viewer LEFT. No notebook, no paper, pen or other accessory. Use ONLY the clothes in image 2 as the wardrobe reference.\nShow an instantly readable domestic mishap, gentle comic urgency. Her knitting has slipped off the needle! Her whole neck and black crew-neck are fully uncovered, no scarf around her neck. Wear ONLY the short-sleeved cropped cream tweed jacket with small silver buttons, black tee, grey pleated high waist pants of reference 2. She holds BOTH open palms directly towards us at shoulder height just below her chin, our left hand is her right. Spread the fingers clearly, thumbs facing inward, exactly four fingers plus one thumb per palm. A single big loop of bright red thick yarn hangs off EACH of her ten fingers like a tiny yarn ring, with a strand going from the loop down to the next knit stitch. No extra loops. Directly under those ten raised fingers a SINGLE unfinished red cable-knit scarf panel hangs straight down the middle of her chest, vertically past her waist to the bottom of frame, weight visibly supported by the separated stitches across her fingertips. Visible red yarn and warm skin between each finger. Her face is slightly tilted up toward us, pleading brown eyes, inner brows up and lips parted to call for help. No ropes, no knots, no sleeves at the wrists, no second scarf, no needles, chopsticks, yarn ball, furniture, extra person or table.",
+    "sha256": {
+      "raw": "b03910f6be32811d1f3adc6ba5c7266998bfc9de7fcd04563f213d5d824f1254",
+      "base": "2fd13d6edc706e18bceda5415ce7233396dddf910862db4880de841bbb5b4dd5",
+      "png": "66a44bbf19052a429061045416b05016ba1030e4ddf543792c072367114af91f",
+      "webp": "1bf20f9e22b3d25435f6efd6048b6c67a913e504c762dcfc41c37dbde86daeda"
+    }
+  }
+}

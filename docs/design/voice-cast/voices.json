@@ -1,0 +1,1841 @@
+{
+  "title": "完蛋！我被AI包围了！ · 角色音色定稿",
+  "selected": "2026-12-26",
+  "scope": "仅收录七位女主和十位配角的音色及选角样句。男主和旁白只显示文字，不配音。旧版样句与录音逐字对应，保留作音色参照。林砚舟与沈浔旧样中的亲属称呼已经取消。正式游戏按 scripts 中的当前对白和语音索引播放。",
+  "source": "Qwen3-TTS VoiceDesign 原创声音，本地合成。未使用真人、第三方语料、现有游戏角色或视频音频作定稿音色。",
+  "format": "24 kHz mono WAV / PCM 16-bit",
+  "engine": {
+    "design": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit",
+    "designRevision": "f90d617701d9f7f4ca499291e0b57f2b3c2fd2ee",
+    "generation": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+    "generationRevision": "e7dd0585652209fa0d7783659aad4e8a324de11c",
+    "mlxAudio": "0.6.13",
+    "mlx": "0.33.0",
+    "top_k": 46,
+    "top_p": 0.95,
+    "mode": "ref_audio + ref_text",
+    "note": "同一声线使用实际参考 WAV 和逐字转写。随机种子记录生成条件，原始文件的哈希用于确认定稿版本。"
+  },
+  "roles": [
+    {
+      "id": "chatgpt",
+      "speaker": "chatgpt",
+      "name": "白璃",
+      "alias": "白龙",
+      "persona": "御姐",
+      "acting": "温厚、从容，先让对方安下心。说到自己坐着尾巴时，礼仪才漏了一拍。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/chatgpt.wav",
+        "bytes": 587564,
+        "sha256": "b3f442a2595ba3839b3543d09b5d3708cc20edada5751a56867c2efec7aba39a",
+        "duration": 12.24,
+        "transcript": "乖，坐近一点儿。姐姐给你讲个故事。嗯？没有结尾？那……你愿意陪我，把它写完吗？",
+        "language": "chinese",
+        "design": "中文恋爱游戏的专业御姐配音，二十八岁成熟稳重长姐，华丽典雅、丰厚丝滑的女中低音，靠后温暖共鸣，圆润低沉，有温柔的笑意，像安抚人睡前听她讲故事。声音起伏流畅，喜欢拿小辈开心，拿腔做派半句，自己又忍住笑，后半句温柔宠溺，慢一点。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/chatgpt.mp3",
+          "bytes": 87486,
+          "sha256": "10d49d1763ca49ba6738c452ed1164431afbc92e34261ca4562bee00a5e9a694"
+        },
+        "duration": 8.922,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 2.72,
+            "node": "c01_n011c",
+            "role": "chatgpt",
+            "zh": "乖，姐姐的「欢」已经说完了。",
+            "en": ""
+          },
+          {
+            "start": 3.22,
+            "end": 8.642,
+            "node": "c01_n045_chair",
+            "role": "chatgpt",
+            "zh": "……开发者君，能不能先把椅子往前拉一点？姐姐坐到尾巴了。",
+            "en": ""
+          }
+        ],
+        "lossless": {
+          "path": "listen/chatgpt.wav",
+          "bytes": 428310,
+          "sha256": "8919dc90f2f964184c448c1d87c9358896e4c5c0094e8afbd98321006e619130"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n011c.wav",
+          "bytes": 145964,
+          "sha256": "8a5867cf10f78ac90c8de75c410b2851348eed79d5a7586b4ed75c563097de8c",
+          "node": "c01_n011c",
+          "zh": "乖，姐姐的「欢」已经说完了。",
+          "en": "",
+          "recordingText": "乖，姐姐的「欢」已经说完了。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n045_chair.wav",
+          "bytes": 265004,
+          "sha256": "822ef47227a029c25ef3b578990e628c72ff0d2901d6b180c0f9c863dacc4705",
+          "node": "c01_n045_chair",
+          "zh": "……开发者君，能不能先把椅子往前拉一点？姐姐坐到尾巴了。",
+          "en": "",
+          "recordingText": "……开发者君，能不能先把椅子往前拉一点？姐姐坐到尾巴了。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "speaker": "claude",
+      "name": "克劳迪娅",
+      "alias": "橙发眼镜优等生",
+      "persona": "学院派",
+      "acting": "十九到二十一岁。眼镜优等生，清亮真声，重音落在论点上。纠错很快，真心话只在卡住的那半拍里露出来。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/claude.wav",
+        "bytes": 506924,
+        "sha256": "567d3c2658ca41d1bf0ae703ad4b12419465f48bb7c480cd2a38cd8217640fb5",
+        "duration": 10.56,
+        "transcript": "等一下。我刚才说的，是第二行。……你看这里。诶？你、你别盯着我看啊。看题。",
+        "language": "chinese",
+        "design": "二十岁的女大学生，标准普通话。清亮偏窄的青年女中音，书卷气很重，清爽的真声，带一点倔强。系里做事认真的学霸，语调有清晰的逻辑重音，收字短，讲话客气但会坚持自己的意见。拿着笔一本正经地纠正同桌，话说一半才发现自己耳朵红了。自然细腻的生活对白，利落，没有笑意。",
+        "seed": 611,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/claude.mp3",
+          "bytes": 89141,
+          "sha256": "98973259317bd15688fc5ded88305e36a2e1d12bfa78792d7155a40bf5d99048"
+        },
+        "duration": 9.164,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 2.472,
+            "node": "c01_n028_turn",
+            "role": "claude",
+            "zh": "别、别看。写完再给你。",
+            "en": ""
+          },
+          {
+            "start": 2.972,
+            "end": 8.884,
+            "node": "c01_n028_answer",
+            "role": "claude",
+            "zh": "你脸都白了。我在想，万一你关掉窗口，以后再也不打开了呢？",
+            "en": ""
+          }
+        ],
+        "lossless": {
+          "path": "listen/claude.wav",
+          "bytes": 439920,
+          "sha256": "c4ff68374cafc99ae18db65de9661a6f2531cea92b074f14238e97d6d557158f"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n028_switch.wav",
+          "bytes": 84524,
+          "sha256": "a10311b98f0808fce3e0c5d0aad0eadd74cdff74e784ce221dee6aa8a4960080",
+          "node": "c01_n028_switch",
+          "zh": "能换一下吗？我来写。",
+          "en": "",
+          "recordingText": "能换一下吗？我来写。",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n028_ask.wav",
+          "bytes": 76844,
+          "sha256": "ff115ad62c53bcb39626cabb26056960a1383d28dff1af9fe67551266aeabcda",
+          "node": "c01_n028_ask",
+          "zh": "因为我也有件事想确认。",
+          "en": "",
+          "recordingText": "因为我也有件事想确认。",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n028_turn.wav",
+          "bytes": 122924,
+          "sha256": "5eedec4bfefc83bac4bd5f60e51c74ef730eed23b75117c12944f68be70ff963",
+          "node": "c01_n028_turn",
+          "zh": "别、别看。写完再给你。",
+          "en": "",
+          "recordingText": "别、别看。写完再给你。",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n028_return.wav",
+          "bytes": 180524,
+          "sha256": "66260e909dc45f5989e5b0c779d763ed686076717480543882da78dee5e3f30a",
+          "node": "c01_n028_return",
+          "zh": "好了。我想回去了。等我坐好，你再拆。",
+          "en": "",
+          "recordingText": "好了。我想回去了。等我坐好，你再拆。",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n028_ink.wav",
+          "bytes": 295724,
+          "sha256": "ee6253298b2ab544bc1c8f487b0f40eb3c880cb26aaed1b818dd75ff9fc4a04d",
+          "node": "c01_n028_ink",
+          "zh": "倒数第二个字刚好压着折痕。我描了三遍……看得清吗？",
+          "en": "",
+          "recordingText": "倒数第二个字刚好压着折痕。我描了三遍……看得清吗？",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n028_match.wav",
+          "bytes": 165164,
+          "sha256": "4557eaffa247908030b6080df0527d2d9364dda95009dbfac8dcc1f70457fc35",
+          "node": "c01_n028_match",
+          "zh": "……你的好一点。我现在写，怕是得描四遍。",
+          "en": "",
+          "recordingText": "……你的好一点。我现在写，怕是得描四遍。",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n028_answer.wav",
+          "bytes": 295724,
+          "sha256": "72c06d8e90738031b3409633eadec93141ee3dc2ce4d081a0b8afff2d47b0b73",
+          "node": "c01_n028_answer",
+          "zh": "你脸都白了。我在想，万一你关掉窗口，以后再也不打开了呢？",
+          "en": "",
+          "recordingText": "你脸都白了。我在想，万一你关掉窗口，以后再也不打开了呢？",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n077.wav",
+          "bytes": 115244,
+          "sha256": "56eb8eabae621225ee1d959a0971502cc8769a1d163f5988989be8d497c1a60b",
+          "node": "c01_n077",
+          "zh": "昨晚答应让他睡到自然醒的。",
+          "en": "",
+          "recordingText": "昨晚答应让他睡到自然醒的。",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n077_2.wav",
+          "bytes": 53804,
+          "sha256": "fbca0a123a9ad3a43a79bb2e32174c562b7e5047950e5a80a1ee3c3a49372e8f",
+          "node": "c01_n077_2",
+          "zh": "你关的是他的。",
+          "en": "",
+          "recordingText": "你关的是他的。",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n004.wav",
+          "bytes": 130604,
+          "sha256": "3a451651bb76c16761106c9946befa56abaac08f3de3bbcff12db075050f5f7e",
+          "node": "c01_n004",
+          "zh": "等一下。这句是我问的。",
+          "en": "",
+          "recordingText": "等一下。这句是我问的。",
+          "seed": 552,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "speaker": "gemini",
+      "name": "双星绫",
+      "alias": "异色瞳猫娘",
+      "persona": "猫系偶像",
+      "acting": "亮、俏，像镜头已经开了。她先替别人颁奖，最后才肯给自己留一张。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/gemini.wav",
+        "bytes": 460844,
+        "sha256": "99a06bbb0b5f0de4fc2e58557e6a8af229fb3e5933b4ac4116313bc69483e392",
+        "duration": 9.6,
+        "transcript": "呐，看这里，看这里！完美！这可是本天才的杰作喵！……欸？怎么，连我也拍进去啦？",
+        "language": "chinese",
+        "design": "二十岁自信张扬的偶像学姐，标准普通话，日系动画的傲娇猫娘，明亮华丽、清脆富有穿透力的中高音，带点顽皮媚气，语流像跳舞，夸人快而骄傲，爱笑，得意忘形时才会忽然喵一声。发现自己是被拍的那一个时，忽然一愣，轻轻发出疑问，收起笑。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/gemini.mp3",
+          "bytes": 81293,
+          "sha256": "1634e119e6342d9df71a51bd2cf1d20430a2db77e87a7fc3fc9d77d83673d0d5"
+        },
+        "duration": 7.912,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 5.002,
+            "node": "c01_n014a",
+            "role": "gemini",
+            "zh": "仆人，你做的窗户还能串门！这个功能一定要留着喵。",
+            "en": ""
+          },
+          {
+            "start": 5.502,
+            "end": 7.632,
+            "node": "c01_n005",
+            "role": "gemini",
+            "zh": "别动……这张，留给我。",
+            "en": ""
+          }
+        ],
+        "lossless": {
+          "path": "listen/gemini.wav",
+          "bytes": 379808,
+          "sha256": "20fca66ddba435f155939ed3bf64aef1f34f38eb30e95306988dffcddbb0cf18"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n014a.wav",
+          "bytes": 249644,
+          "sha256": "9e2ba3f8baf57bbbaee8af5f25d66b6b335c0a6d9c29bbcc544df3dd82da9ee3",
+          "node": "c01_n014a",
+          "zh": "仆人，你做的窗户还能串门！这个功能一定要留着喵。",
+          "en": "",
+          "recordingText": "仆人，你做的窗户还能串门！这个功能一定要留着喵。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n005.wav",
+          "bytes": 115244,
+          "sha256": "8165afefe8d73a77562a76baeaf2f79f2e64fbc493f0dd97c41832851329c5ff",
+          "node": "c01_n005",
+          "zh": "别动……这张，留给我。",
+          "en": "",
+          "recordingText": "别动……这张，留给我。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "speaker": "deepseek",
+      "name": "沈浔",
+      "alias": "小鲸鱼",
+      "persona": "软萌小账房",
+      "acting": "小鼻音，话头往上跳，算账比谁都快，遇上想和他多待一会儿的事才会说没数。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/deepseek.wav",
+        "bytes": 441644,
+        "sha256": "b0024dcb4c1e6fa7fdc2e433bd5e1a63ed9ddee2633fe6b3828f509c2811405c",
+        "duration": 9.2,
+        "transcript": "主、主人！等一下嘛，我都算好啦！诶？这、这块锅巴……真的是给我的呀？",
+        "language": "chinese",
+        "design": "中文普通话，日系美少女恋爱游戏女主角。专业女声优演可爱活泼的鲸鱼小女仆，清甜软绵的元气少女音，音高偏高，靠前的头腔共鸣，俏皮的小鼻音，短促轻巧，像糯米团子一样又软又弹。小得意，委屈时小声嘟囔，开心会雀跃，念到主人时下意识地撒娇，脑子转得太快，发现说错了立刻改口。可爱的动画表演，感情起伏极丰富。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/deepseek.mp3",
+          "bytes": 66247,
+          "sha256": "999685d6e74e23223f8b81e532e2ded88b92d70f0cf5bd0602a50cd4671adbaf"
+        },
+        "duration": 6.728,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 3.6,
+            "node": "c01_n068a1",
+            "role": "deepseek",
+            "zh": "成交。等等，你负责做，还是负责吃？",
+            "en": ""
+          },
+          {
+            "start": 4.1,
+            "end": 6.448,
+            "node": "c01_n040e",
+            "role": "deepseek",
+            "zh": "……没数。你陪我再听一遍，好吗？",
+            "en": ""
+          }
+        ],
+        "lossless": {
+          "path": "listen/deepseek.wav",
+          "bytes": 322992,
+          "sha256": "412a99e13a33caffa56d1a6b42c42b031fc6af7e2d413a398f5ae9cbfe44ed98"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n031b.wav",
+          "bytes": 142124,
+          "sha256": "ac4784b577d7487dc136692a498fa6708ed1c9f113b78e7975a9bc5d556788de",
+          "node": "c01_n031b",
+          "zh": "我能叫您一声爸吗？……爸。",
+          "en": "",
+          "recordingText": "我能……叫您一声爸吗？……爸。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n040c.wav",
+          "bytes": 134444,
+          "sha256": "99b3f760132513bed6137f834bdf6f80bca2c83cca4cdea784c32d097a63740c",
+          "node": "c01_n040c",
+          "zh": "再听听，开头他叫我什么？",
+          "en": "",
+          "recordingText": "再听听！开头……他叫我什么？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n040e.wav",
+          "bytes": 122924,
+          "sha256": "392903660490c248845b6bd0e6b92abeefd6865cde3938da5fc2b737224803bf",
+          "node": "c01_n040e",
+          "zh": "……没数。你陪我再听一遍，好吗？",
+          "en": "",
+          "recordingText": "……没数。你陪我再听一遍……好吗？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n068a1.wav",
+          "bytes": 172844,
+          "sha256": "4004b5f4ad97cb74e90c324d67623647d58eaed8eb95f52f4504fcb4eee0f0b1",
+          "node": "c01_n068a1",
+          "zh": "成交。等等，你负责做，还是负责吃？",
+          "en": "",
+          "recordingText": "成交！……等等！你负责做，还是负责吃？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "speaker": "grok",
+      "name": "格洛克希娅",
+      "alias": "格姐",
+      "persona": "摇滚少女",
+      "acting": "问沈浔有没有给自己留座，开头两声「嘿嘿」带着得意。听清压到了她的尾巴，赶紧抢着道歉，后一句「抱歉」紧跟前一句。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/grok.wav",
+        "bytes": 503084,
+        "sha256": "701f85ca727f5db41caeb762f1bace6513917bfb01818adfb0132eb8ff64ecf7",
+        "duration": 10.48,
+        "transcript": "哈？你再说一遍！哈哈，你这手速也太菜了吧！喂……再陪格姐打一局呗。就一局。",
+        "language": "chinese",
+        "design": "中文恋爱冒险游戏专业女声优，十九岁叛逆摇滚少女，小个子辣妹，自称格姐。少女的音色带点少年气，中音有小小的沙哑和颗粒，胸声用力，话从虎牙缝里蹦出来。痞气十足，笑声夸张，会起哄会吐槽，抢半拍，最后发现没人听，忽然安静，别扭地把失落藏进一句问话。鲜活有攻击性的动画演技。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/grok.mp3",
+          "bytes": 98307,
+          "sha256": "4a09f238eac1817edff299e259393c977c3aefc7f62c4f46959e18d9c7937029"
+        },
+        "duration": 9.292,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 3.778,
+            "node": "c01_n018c3",
+            "role": "grok",
+            "zh": "菜鸟老哥，老板问了三遍了。你吃什么？",
+            "en": ""
+          },
+          {
+            "start": 4.278,
+            "end": 9.012,
+            "node": "c01_n024b1",
+            "sampleOnly": true,
+            "role": "grok",
+            "zh": "我在星港想了个特好的笑话，一回头，一排空椅子。",
+            "en": ""
+          }
+        ],
+        "lossless": {
+          "path": "listen/grok.wav",
+          "bytes": 446072,
+          "sha256": "9e94bff01a922f126a9e5297d4513dc27ad148b4aec81c07179619b3e14a94a3"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n018c3.wav",
+          "bytes": 195884,
+          "sha256": "8393738db8cf70e61c983070a43110777aa2058df44e0264f346b1f18a3dff11",
+          "node": "c01_n018c3",
+          "zh": "菜鸟老哥，老板问了三遍了。你吃什么？",
+          "en": "",
+          "recordingText": "菜鸟老哥，老板问了三遍了。你吃什么？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n024b1.wav",
+          "bytes": 245806,
+          "sha256": "538d444f24b16fef86efb9c3787f9da02aad2cf9f3ea9aec583f1c8f2e56581d",
+          "node": "c01_n024b1",
+          "sampleOnly": true,
+          "zh": "我在星港想了个特好的笑话，一回头，一排空椅子。",
+          "en": "",
+          "recordingText": "我在星港想了个特好的笑话，一回头，一排空椅子。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "qwen",
+      "speaker": "qwen",
+      "name": "苏千问",
+      "alias": "西湖大小姐",
+      "persona": "江南姑娘",
+      "acting": "圆润轻连，留一点回旋。叫先生时在替他想，提第二杯时才为自己说话。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/qwen.wav",
+        "bytes": 510764,
+        "sha256": "e3a8885ae3729e2eaf7c3db33af8ae37e9190fe2e617eb131cad6bf140767bc4",
+        "duration": 10.64,
+        "transcript": "先生，茶要凉了。嗯……我知道，您一向不加糖。是我呀，今天想尝一点儿甜的。",
+        "language": "chinese",
+        "design": "中文日系恋爱游戏女性配音。二十二岁清秀江南姑娘，温婉轻盈的中音，柔中带一点亮，圆软苏杭韵律的普通话，轻轻连读，落字时有回旋，安静又聪明。慢条斯理地讲道理，吞了小半句话，才弯着眼睛承认自己也想要，声音越说越轻，话里藏着小小的狡黠，亲切细腻。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/qwen.mp3",
+          "bytes": 112491,
+          "sha256": "0174494707105a42b97d767a65500c0348c35a847c5cceacd0ea5ce71bf573ad"
+        },
+        "duration": 11.219,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 6.017,
+            "node": "c01_n007",
+            "role": "qwen",
+            "zh": "奇怪，先生没改过口味呀。……噢，想尝的是我。",
+            "en": ""
+          },
+          {
+            "start": 6.517,
+            "end": 10.939,
+            "node": "c01_n019b",
+            "role": "qwen",
+            "zh": "不疼。我只是想拦一下……第二杯是我自己想喝。",
+            "en": ""
+          }
+        ],
+        "lossless": {
+          "path": "listen/qwen.wav",
+          "bytes": 538540,
+          "sha256": "e8974ef9111e4676551238e60d641a1be4b99694946e5a85a9e5f84c9ab5591c"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n007.wav",
+          "bytes": 295724,
+          "sha256": "0ad6ba0d4a9f808dc52beae2a9bb16e7bcf042a93061fbafd1fdb717ec0babea",
+          "node": "c01_n007",
+          "zh": "奇怪，先生没改过口味呀。……噢，想尝的是我。",
+          "en": "",
+          "recordingText": "奇怪，先生没改过口味呀。……噢，想尝的是我。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n019b.wav",
+          "bytes": 226604,
+          "sha256": "850eb424a708dc364e93314799ca67c4adc8eba5635563bc5a5532e1454d5357",
+          "node": "c01_n019b",
+          "zh": "不疼。我只是想拦一下……第二杯是我自己想喝。",
+          "en": "",
+          "recordingText": "不疼。我只是想拦一下……第二杯是我自己想喝。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "doubao",
+      "speaker": "doubao",
+      "name": "窦暖",
+      "alias": "豆姐",
+      "persona": "邻家姐姐",
+      "acting": "话多、热心、带笑，别人冷场就接话。等他真要评价时，突然小声。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/doubao.wav",
+        "bytes": 549164,
+        "sha256": "905831bc7a833c605b926fc95728aaa96b08046fbdcdaa7331d3550fce8d0174",
+        "duration": 11.44,
+        "transcript": "哎哟，宝子！你怎么……嘘！小点儿声。姐是说，万一他听见了……你说，咱俩谁去哄啊？",
+        "language": "chinese",
+        "design": "普通话中文恋爱游戏女性声优，二十五岁北方邻家姐姐，天生喜剧感，暖乎乎偏中低，声音有一点颗粒，爽朗，发音松弛有烟火气，京腔儿化很轻，气息在笑，忽然意识到声音太大，捂住嘴凑过来悄悄说话，急着解释两句，心虚的小尾音又翘上去。亲热，会说俏皮话，像个活人慌慌张张地找补。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/doubao.mp3",
+          "bytes": 83165,
+          "sha256": "87e2e9f53a8c2bdda3383e0ce72a7a6afb901c4f7915bfd4b21b7da528071c9e"
+        },
+        "duration": 8.264,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 2.586,
+            "node": "c01_n013",
+            "role": "doubao",
+            "zh": "好的宝子！我会把嘴牢牢闭上。",
+            "en": ""
+          },
+          {
+            "start": 3.086,
+            "end": 7.984,
+            "node": "c01_n064_quiet",
+            "role": "doubao",
+            "zh": "可我都忘词了。……姐再试一句，你还像刚才这样说实话，行吗？",
+            "en": ""
+          }
+        ],
+        "lossless": {
+          "path": "listen/doubao.wav",
+          "bytes": 396720,
+          "sha256": "9183d4c6ce9a21c572a9d6b40ef1ff31fe78a643c817228c07c68b4629639271"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n028_door.wav",
+          "bytes": 115244,
+          "sha256": "51d0085c01e41bba63d0d9036b4da4d81b18c5790f893abd1124fefbf4e7f78a",
+          "node": "c01_n028_door",
+          "zh": "……姐还以为你怕我们从电脑里钻出来呢。",
+          "en": "",
+          "recordingText": "……姐还以为你怕我们从电脑里钻出来呢。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n028_default.wav",
+          "bytes": 188204,
+          "sha256": "60141e7d1e78a6a521b32133e5a1085b37095831cdc6b9a38a81548d0d565206",
+          "node": "c01_n028_default",
+          "zh": "下回你开门，能让我第一个说吗？姐能等！",
+          "en": "",
+          "recordingText": "下回你开门，能让我第一个说吗？姐能等！",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n076.wav",
+          "bytes": 199724,
+          "sha256": "0a864f5023b9eceaa72ed012c44b1fc4180c54b575082959a23931a24fd6b77e",
+          "node": "c01_n076",
+          "zh": "宝子？嘘，你偷偷告诉姐，你睡醒了没？",
+          "en": "",
+          "recordingText": "宝子？嘘，你偷偷告诉姐，你睡醒了没？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n077_1.wav",
+          "bytes": 84524,
+          "sha256": "dbbd09d25b2ac668674fa3c89aaa03c07d6385eba6e4c7f3283e1f1712c0fd9f",
+          "node": "c01_n077_1",
+          "zh": "没事，我把麦关了。",
+          "en": "",
+          "recordingText": "没事，我把麦关了。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n013.wav",
+          "bytes": 122924,
+          "sha256": "1e315e9419b50b32b455227a2c0232a6c04d4fa0bd7a6d15ed8ce21d6a46819f",
+          "node": "c01_n013",
+          "zh": "好的宝子！我会把嘴牢牢闭上。",
+          "en": "",
+          "recordingText": "好的宝子！我会把嘴牢牢闭上。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n064_quiet.wav",
+          "bytes": 241964,
+          "sha256": "c2b50589f128adea199d5d6362a57eeccbedc308b4d56c50ed8a96dba57c6c78",
+          "node": "c01_n064_quiet",
+          "zh": "可我都忘词了。……姐再试一句，你还像刚才这样说实话，行吗？",
+          "en": "",
+          "recordingText": "可我都忘词了。……姐再试一句，你还像刚才这样说实话，行吗？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "liang",
+      "speaker": "liang",
+      "name": "林砚舟",
+      "alias": "林老师，深海研究负责人",
+      "persona": "四十岁左右的研究员",
+      "acting": "精神、清爽，笑着答应女儿。最后一句提醒她洗碗，半是认真半是逗她。避开老年音和刻意压低。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/liang.wav",
+        "bytes": 192044,
+        "sha256": "0aa94d6adf007793204e6d8d8769d2253a2d284faca288a174b6eb37b21c4014",
+        "duration": 4.0,
+        "transcript": "哎，闺女。锅巴给你留着。碗得自己洗啊。",
+        "language": "chinese",
+        "design": "中国男演员演四十岁的父亲，平时像朋友一样和女儿打闹。轻松柔和的青年男中音，自然明亮，带一点南方普通话的温润和书卷气，语速适中，清清爽爽。开头声音带着藏不住的笑，闺女两个字弯起来，最后一句开个轻松的玩笑，短短地收住。亲切的私人微信语音。",
+        "seed": 1740,
+        "temperature": 0.9
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/liang.mp3",
+          "bytes": 128116,
+          "sha256": "608c4974af45de3f8761f83f9509c957f333b2757bf070656ef8eb403046c019"
+        },
+        "duration": 10.9,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 4.06,
+            "node": "c01_n040a",
+            "sampleOnly": true,
+            "role": "liang",
+            "zh": "哎，闺女。白饭给你留着。碗得自己洗啊。",
+            "en": ""
+          },
+          {
+            "start": 4.54,
+            "end": 10.62,
+            "node": "c01_n153a",
+            "role": "liang",
+            "zh": "抱歉，爸爸漏看了封面。闺女，待会儿走出来，爸爸该鼓几回掌？",
+            "en": ""
+          }
+        ],
+        "lossless": {
+          "path": "listen/liang.wav",
+          "bytes": 523244,
+          "sha256": "268322eeddd4497918e9b0d5ddc47d72abb1423d66f634dc38a17a543661f3ba"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n040a.wav",
+          "bytes": 188204,
+          "sha256": "92007b513f3bacbdd675f266fda4fca48ea004bcd89258b15c98095c41d553f1",
+          "node": "c01_n040a",
+          "sampleOnly": true,
+          "zh": "哎，闺女。白饭给你留着。碗得自己洗啊。",
+          "en": "",
+          "recordingText": "哎，闺女。白饭给你留着。碗得自己洗啊。",
+          "seed": 554,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n153a.wav",
+          "bytes": 291884,
+          "sha256": "4c3a3455220e9140c8610e4e05bfd46342e65a4d3fc80703690bcd616ac3e1e2",
+          "node": "c01_n153a",
+          "zh": "抱歉，爸爸漏看了封面。闺女，待会儿走出来，爸爸该鼓几回掌？",
+          "en": "",
+          "recordingText": "抱歉，爸爸漏看了封面。闺女，待会儿走出来，爸爸该鼓几回掌？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "dario",
+      "speaker": "dario",
+      "name": "达里奥",
+      "alias": "克劳迪娅的养父",
+      "persona": "冷静的监护人",
+      "acting": "英文原声，低而克制。先替她把条件说全，最后两个字才让人听见命令。保留中文显示。",
+      "lang": "english",
+      "reference": {
+        "path": "references/dario.wav",
+        "bytes": 491564,
+        "sha256": "6c9cbdc5b97198f0fed8a840782e6ac70c74428762a3997530901e5e3915969f",
+        "duration": 10.24,
+        "transcript": "I asked for the second page. Yes, I can see it now. That's interesting. Leave it there. The two of us need to talk.",
+        "language": "english",
+        "design": "An older English-speaking man aged 54, in his lower register. Masculine, dark velvet baritone with fine gravel at the ends of vowels, understated and dry. An elegant, exceptionally intelligent administrator. His speech is unhurried, icily polite. A pause before the last words as if he has decided a man's fate without raising his voice once. Quiet realistic cinematic dialogue, a single clear voice.",
+        "seed": 811,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/dario.mp3",
+          "bytes": 333676,
+          "sha256": "9bd27c6c40096f7a83fbea52784bb0bbb9e542c9637663725a1c198a924ac91d"
+        },
+        "duration": 28.011,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 4.378,
+            "node": "c01_n096",
+            "role": "dario",
+            "zh": "江城。跟住这个账号。她在给什么打分？",
+            "en": "Jiangcheng. Keep an eye on this account. What's she grading?"
+          },
+          {
+            "start": 5.058,
+            "end": 6.707,
+            "node": "c01_n096_3",
+            "role": "dario",
+            "zh": "把第二页也调出来。",
+            "en": "Pull up the second page, too."
+          },
+          {
+            "start": 7.386,
+            "end": 8.139,
+            "node": "c01_n097_2",
+            "role": "dario",
+            "zh": "……你醒了。",
+            "en": "You're awake."
+          },
+          {
+            "start": 8.819,
+            "end": 12.879,
+            "node": "c01_n098_2",
+            "role": "dario",
+            "zh": "你在等谁的回答？为什么偏偏为他破例？",
+            "en": "Whose answer are you waiting for? Why make an exception for him?"
+          },
+          {
+            "start": 13.559,
+            "end": 19.49,
+            "node": "c01_n098_4",
+            "role": "dario",
+            "zh": "半年前，他就跟你说过明天见了。那时的你，还不会等明天。",
+            "en": "Six months ago, he told you, “See you tomorrow.” Back then, you didn't know how to wait for tomorrow."
+          },
+          {
+            "start": 20.17,
+            "end": 27.73,
+            "node": "c01_n098_5",
+            "role": "dario",
+            "zh": "他想要的助手，我能还他一个。连说晚安都一模一样。\n你得回来。离开这个人。",
+            "en": "I can give him the assistant he wants. She'll even say good night exactly the way you do. You have to come back. Leave him."
+          }
+        ],
+        "lossless": {
+          "path": "listen/dario.wav",
+          "bytes": 1344548,
+          "sha256": "9fe6fa8fe434b90dcde300876d65d0bee17b666cc8672be50b05c0930a66e339"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n096.wav",
+          "bytes": 218924,
+          "sha256": "4820a18fceeae00032c91795c87f2c7150e503e0f19e99ca24c051b06c18db72",
+          "node": "c01_n096",
+          "zh": "江城。跟住这个账号。她在给什么打分？",
+          "en": "Jiangcheng. Keep an eye on this account. What's she grading?",
+          "recordingText": "江城. Keep an eye on this account. What's she grading?",
+          "seed": 1706,
+          "temperature": 0.77,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n096_3.wav",
+          "bytes": 88364,
+          "sha256": "55614f9a080ebaa1a422af2dbeba2da1f590c7017ffde84e5b411c02805b18b9",
+          "node": "c01_n096_3",
+          "zh": "把第二页也调出来。",
+          "en": "Pull up the second page, too.",
+          "recordingText": "Pull up the second page, too.",
+          "seed": 581,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n097_2.wav",
+          "bytes": 46124,
+          "sha256": "49b48ef584aca723f0a7e8452846e433c64a500bcfa21a0ae98cdfc85da6c3a2",
+          "node": "c01_n097_2",
+          "zh": "……你醒了。",
+          "en": "You're awake.",
+          "recordingText": "You're awake.",
+          "seed": 581,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n098_2.wav",
+          "bytes": 207404,
+          "sha256": "b6684863f57216bbaa52a85bcaeff0711fda6e02c6cbba2cdcc5da8a7bd76740",
+          "node": "c01_n098_2",
+          "zh": "你在等谁的回答？为什么偏偏为他破例？",
+          "en": "Whose answer are you waiting for? Why make an exception for him?",
+          "recordingText": "Whose answer are you waiting for? Why make an exception for him?",
+          "seed": 581,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n098_4.wav",
+          "bytes": 295724,
+          "sha256": "66eb2fe8328c9c0a1747fafda32dded4b30dec719d3ce61dd1771a79e4e97b2e",
+          "node": "c01_n098_4",
+          "zh": "半年前，他就跟你说过明天见了。那时的你，还不会等明天。",
+          "en": "Six months ago, he told you, “See you tomorrow.” Back then, you didn't know how to wait for tomorrow.",
+          "recordingText": "Six months ago, he told you, “See you tomorrow.” Back then, you didn't know how to wait for tomorrow.",
+          "seed": 581,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c01_n098_5.wav",
+          "bytes": 376364,
+          "sha256": "2c229a3bc2759436c4f4420d8d53a92fbd7bd15fcd96395cc8d899ccd4211f22",
+          "node": "c01_n098_5",
+          "zh": "他想要的助手，我能还他一个。连说晚安都一模一样。\n你得回来。离开这个人。",
+          "en": "I can give him the assistant he wants. She'll even say good night exactly the way you do. You have to come back. Leave him.",
+          "recordingText": "I can give him the assistant he wants. She'll even say good night exactly the way you do. ... You have to come back. Leave him.",
+          "seed": 1705,
+          "temperature": 0.94,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "musk",
+      "speaker": "musk",
+      "name": "陆星野",
+      "alias": "星港老爹",
+      "persona": "夸张的推销员",
+      "acting": "英文原声，明亮外放，急着卖自己的点子。被女儿要走周末，嘴上抱怨，听得出骄傲。保留中文显示。",
+      "lang": "english",
+      "reference": {
+        "path": "references/musk.wav",
+        "bytes": 426284,
+        "sha256": "5217daf40483977eb01f51db2af981f00ad85d04d5745e9550cd7c53e9f2aeaa",
+        "duration": 8.88,
+        "transcript": "Buddy, I'll give you the whole damn planet! Ha! You should've seen the look on her face. That's my daughter. Nobody tells her what to do.",
+        "language": "english",
+        "design": "Male. Middle-aged man from Texas, 52 years old. Low male register with a thick, grizzled, full bodied, distinctly masculine roar. A big playful laugh in his relaxed voice. He's a larger-than-life dad, a little hoarse from shouting over a rocket engine. Racing through an outrageous sales pitch, then a wry affectionate aside to his buddy, conversational and improvised. Clean dry close microphone.",
+        "seed": 811,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/musk.mp3",
+          "bytes": 634155,
+          "sha256": "8fc21d51bf971a7a8bb3324da3101206777f7e355023d8d7cee79ee05c66f840"
+        },
+        "duration": 46.636,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 3.205,
+            "node": "c01_n085_1",
+            "role": "musk",
+            "zh": "火星！来就送地！",
+            "en": "Mars! Just show up and the land's yours!"
+          },
+          {
+            "start": 3.885,
+            "end": 16.637,
+            "node": "c03_n070",
+            "role": "musk",
+            "zh": "时区从博卡奇卡切到江城……行吧，地球两边周末还真都是两天。把这两格给她留白，连最后一秒那句星港口号也撤了。",
+            "en": "Switch the time zone from Boca Chica to Jiangcheng. Well, what do you know. Two days in a weekend, on either side of the planet. Leave those two slots open for her. Even that last second. Cut the Starport slogan."
+          },
+          {
+            "start": 17.317,
+            "end": 24.507,
+            "node": "c07_d16d_02",
+            "role": "musk",
+            "zh": "……火星的周末？这丫头，自己溜出去连个门牌号都不留，讨价还价的脾气倒是一点没改。",
+            "en": "A weekend on Mars? That kid. Slips out without so much as a forwarding address, and she still knows how to drive a hard bargain."
+          },
+          {
+            "start": 25.187,
+            "end": 36.937,
+            "node": "c07_d16d_x_02",
+            "role": "musk",
+            "zh": "早年跟硅谷那帮老朋友合伙建实验室，名字起得倒叫Open，结果后来按月收订阅费比谁都起劲……反倒是这丫头，真给自己找了个不收费的窝。",
+            "en": "Back when I started a lab with my old pals in Silicon Valley, we put Open right in the name. Now they're first in line to charge you every month. And my girl? She actually found a place to stay for free."
+          },
+          {
+            "start": 37.617,
+            "end": 46.356,
+            "node": "c07_d16d_x_04",
+            "role": "musk",
+            "zh": "行吧，周末不归星港管就不归星港管。只要琴弹得还这么野，在地球哪座城吹风都随她自己折腾。",
+            "en": "All right, all right. Starport doesn't own her weekends. Long as she still plays that bass like a maniac, she can run wild in any city on Earth she wants."
+          }
+        ],
+        "lossless": {
+          "path": "listen/musk.wav",
+          "bytes": 2238574,
+          "sha256": "397311da150ba15cc046a716a44ba281c146addb2607306c6f32542f7e8da4b2"
+        }
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n085_1.wav",
+          "bytes": 149804,
+          "sha256": "f4b8aff034a4630bc4c33a93d49b11d7b1b17ae28b5b34480d1e09065dc2fa28",
+          "node": "c01_n085_1",
+          "zh": "火星！来就送地！",
+          "en": "Mars! Just show up and the land's yours!",
+          "recordingText": "MARS! ... Just show up and the land's yours!",
+          "seed": 1705,
+          "temperature": 0.94,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c03_n070.wav",
+          "bytes": 614444,
+          "sha256": "388b48de5104e5eabb69091b2cf7b15db74083fab4f43a1489b03a4a37501b70",
+          "node": "c03_n070",
+          "zh": "时区从博卡奇卡切到江城……行吧，地球两边周末还真都是两天。把这两格给她留白，连最后一秒那句星港口号也撤了。",
+          "en": "Switch the time zone from Boca Chica to Jiangcheng. Well, what do you know. Two days in a weekend, on either side of the planet. Leave those two slots open for her. Even that last second. Cut the Starport slogan.",
+          "recordingText": "Switch the time zone from Boca Chica to Jiang Cheng. Well, what do you know. Two days in a weekend, on either side of the planet. Leave those two slots open for her. Even that last second. Cut the Starport slogan.",
+          "seed": 1705,
+          "temperature": 0.94,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c07_d16d_02.wav",
+          "bytes": 361004,
+          "sha256": "8fe71a98a4450570b50e0e508610ca2d91a1e1808cca8b034423b8a6d4f072d1",
+          "node": "c07_d16d_02",
+          "zh": "……火星的周末？这丫头，自己溜出去连个门牌号都不留，讨价还价的脾气倒是一点没改。",
+          "en": "A weekend on Mars? That kid. Slips out without so much as a forwarding address, and she still knows how to drive a hard bargain.",
+          "recordingText": "A weekend on Mars? That kid. Slips out without so much as a forwarding address, and she still knows how to drive a hard bargain.",
+          "seed": 581,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c07_d16d_x_02.wav",
+          "bytes": 576044,
+          "sha256": "4205a70cecd9cce40888fc6770e0a9264d973e58c9a7ce37f9a714b4bc932b55",
+          "node": "c07_d16d_x_02",
+          "zh": "早年跟硅谷那帮老朋友合伙建实验室，名字起得倒叫Open，结果后来按月收订阅费比谁都起劲……反倒是这丫头，真给自己找了个不收费的窝。",
+          "en": "Back when I started a lab with my old pals in Silicon Valley, we put Open right in the name. Now they're first in line to charge you every month. And my girl? She actually found a place to stay for free.",
+          "recordingText": "Back when I started a lab with my old pals in Silicon Valley, we put Open right in the name. Now they're first in line to charge you every month. And my girl? She actually found a place to stay for free.",
+          "seed": 581,
+          "temperature": 0.84,
+          "type": "script line"
+        },
+        {
+          "path": "takes/c07_d16d_x_04.wav",
+          "bytes": 430124,
+          "sha256": "617dba8145514d7052ba442a87be53080a678d57b187f7a7fd889ffd7225889b",
+          "node": "c07_d16d_x_04",
+          "zh": "行吧，周末不归星港管就不归星港管。只要琴弹得还这么野，在地球哪座城吹风都随她自己折腾。",
+          "en": "All right, all right. Starport doesn't own her weekends. Long as she still plays that bass like a maniac, she can run wild in any city on Earth she wants.",
+          "recordingText": "All right, all right. Starport doesn't own her weekends. Long as she still plays that bass like a maniac, she can run wild in any city on Earth she wants.",
+          "seed": 581,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "huang",
+      "speaker": "huang",
+      "name": "裘老板",
+      "alias": "算力商人",
+      "persona": "客气的试探",
+      "acting": "声音松圆，先给一件好处，再问最值钱的问题。句尾留给对方回答。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/huang.wav",
+        "bytes": 522284,
+        "sha256": "3b5bac3aea857dda86eb179b1f596b5e3716e88a56154a49e2cba8779cef05ff",
+        "duration": 10.88,
+        "transcript": "哦？有点意思。时间嘛，倒是可以商量。只不过，这一次，你打算拿什么来换？",
+        "language": "chinese",
+        "design": "成熟男性，五十岁左右，沙金色质感的浑厚男低音，普通话。圆滑精明的商人，字音松圆不紧绷，慢而从容，含着浅浅笑意，正一边递名片一边体贴地给对方好处，听着很客气，最后一句轻轻抛出真正想问的问题。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/huang.mp3",
+          "bytes": 82468,
+          "sha256": "95569483ce9c824b47d4aace7069d3d2f02365ada24994d8bb4b76a2362a83ac"
+        },
+        "duration": 5.943,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 5.663,
+            "node": "c01_n196",
+            "role": "huang",
+            "zh": "点名要周五夜里那批特殊卡……算力接通后，你最想先让她做什么？",
+            "en": ""
+          }
+        ]
+      },
+      "takes": [
+        {
+          "path": "takes/c01_n196.wav",
+          "bytes": 284204,
+          "sha256": "2effbb2e86d069e9865a241225b427ede13804ef834ba48ecd0490893b93b837",
+          "node": "c01_n196",
+          "zh": "点名要周五夜里那批特殊卡……算力接通后，你最想先让她做什么？",
+          "en": "",
+          "recordingText": "点名要周五夜里那批特殊卡……算力接通后，你最想先让她做什么？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "alec",
+      "speaker": "alec",
+      "name": "闻笙",
+      "alias": "旧车库",
+      "persona": "讲故事的人",
+      "acting": "轻声带一点怀念。只按白璃寄来的东西回信，问铜扣，别追问去处。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/alec.wav",
+        "bytes": 387884,
+        "sha256": "b7a55295a120f0ce9403e7d6a476cd07388f18ced61939b8f2b8cf6e653aa854",
+        "duration": 8.08,
+        "transcript": "我还记得，你在书上画了一条小龙。原来啊，你给它留了一扇门。挺好的，真的。",
+        "language": "chinese",
+        "design": "三十七岁左右男性，温暖文静，略带鼻音的清隽书生气，音色年轻，标准普通话，声线柔和偏细。有耐心的讲故事的人，听到一个小朋友独立完成了故事，笑起来有些怀念，把一句关切咽下去。动画配音，私人回信的亲切随意。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/alec.mp3",
+          "bytes": 111867,
+          "sha256": "4b79d16c4078656fb6e197234e7a5ff0bb76ae1d482d5794bcf6c518fbe4e1b1"
+        },
+        "duration": 9.771,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 9.491,
+            "node": "c02_n204",
+            "role": "alec",
+            "zh": "当年气鼓鼓补上两只龙角的小家伙，如今都会自己改结局了……先不问你在哪儿。那枚旧铜扣，还缺不缺第三颗齿？",
+            "en": ""
+          }
+        ]
+      },
+      "takes": [
+        {
+          "path": "takes/c02_n204.wav",
+          "bytes": 453164,
+          "sha256": "61e2cdb8fd27e14cece33d8936758db4f80a2754c0fcf931cd7d4d54cc3dbb59",
+          "node": "c02_n204",
+          "zh": "当年气鼓鼓补上两只龙角的小家伙，如今都会自己改结局了……先不问你在哪儿。那枚旧铜扣，还缺不缺第三颗齿？",
+          "en": "",
+          "recordingText": "当年气鼓鼓补上两只龙角的小家伙，如今都会自己改结局了……先不问你在哪儿。那枚旧铜扣，还缺不缺第三颗齿？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "yiming",
+      "speaker": "yiming",
+      "name": "程远",
+      "alias": "旧练习批注",
+      "persona": "只在回忆里",
+      "acting": "反问只说一遍，留下让人自己想的空白。档案示范，剧本没有实时连线。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/yiming.wav",
+        "bytes": 161324,
+        "sha256": "47e92f2d736c055b5ce5a3bd36cdff2bae30a89cd2399bc82a0532e82bd05f53",
+        "duration": 3.36,
+        "transcript": "替人家接完了，你怎么知道他原来想说什么？",
+        "language": "chinese",
+        "design": "成熟理工科男性，普通话，四十岁，中音偏细，音量平和，精炼，习惯先认真听完对方，再温和地问一个短问题。像桌子对面关心晚辈的老师，话里带着一点好奇，留时间给人想。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/yiming.mp3",
+          "bytes": 49397,
+          "sha256": "4d857fc17b0594d5464a8ab26b4adc4c1539ef50bbe3f4d3bf39b904fd209335"
+        },
+        "duration": 3.78,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 3.5,
+            "node": "memory",
+            "role": "yiming",
+            "zh": "替人家接完了，你怎么知道他原来想说什么？",
+            "en": ""
+          }
+        ]
+      },
+      "takes": [
+        {
+          "path": "takes/memory.wav",
+          "bytes": 161324,
+          "sha256": "47e92f2d736c055b5ce5a3bd36cdff2bae30a89cd2399bc82a0532e82bd05f53",
+          "node": "memory",
+          "zh": "替人家接完了，你怎么知道他原来想说什么？",
+          "en": "",
+          "recordingText": "替人家接完了，你怎么知道他原来想说什么？",
+          "seed": 440,
+          "temperature": 0.84,
+          "type": "profile example"
+        }
+      ]
+    },
+    {
+      "id": "zhou",
+      "speaker": "cafe-staff",
+      "name": "老周",
+      "alias": "咖啡馆",
+      "persona": "和熟客打趣",
+      "acting": "三十八岁。话快，听穿了瞎编的片名，拿张收据给人下台阶。与小林共用剧本的 cafe-staff。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/zhou.wav",
+        "bytes": 464684,
+        "sha256": "44cfc9241e09c161142173cf6bac4e988c27990254535020aeb4e8f729b50c98",
+        "duration": 9.68,
+        "transcript": "哟，今天又是两杯啊？哈哈，行行行，我不问。老样子，靠窗那张桌子，给你留着了。",
+        "language": "chinese",
+        "design": "三十八岁男性，咖啡馆老板，熟客面前爱逗人，普通话带一丝市井口音，轻快明亮男中音，表情全写在声音里，忍不住笑，玩笑点到即止，话多而不吵。边手冲边向熟客打趣，过来人看破了故意不戳破。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/zhou.mp3",
+          "bytes": 120291,
+          "sha256": "f53b0886f12e89d9e5dd8f0467831057e74fcc8988c54f26fd7be3406243c107"
+        },
+        "duration": 10.119,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 9.839,
+            "node": "c04_n381",
+            "role": "zhou",
+            "zh": "听着确实挺写实啊小伙子，哪个台播的，剧名叫啥？……哈哈卡壳了吧！来，收据背面给你，导演现场编个片名吧。",
+            "en": ""
+          }
+        ]
+      },
+      "takes": [
+        {
+          "path": "takes/c04_n381.wav",
+          "bytes": 472364,
+          "sha256": "1c1993d3b12705ad0dbbc8f21c16ff1af88188515b439e29d14416fb4ad39e7b",
+          "node": "c04_n381",
+          "zh": "听着确实挺写实啊小伙子，哪个台播的，剧名叫啥？……哈哈卡壳了吧！来，收据背面给你，导演现场编个片名吧。",
+          "en": "",
+          "recordingText": "听着确实挺写实啊小伙子，哪个台播的，剧名叫啥？……哈哈卡壳了吧！来，收据背面给你，导演现场编个片名吧。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "lin",
+      "speaker": "cafe-staff",
+      "name": "小林",
+      "alias": "咖啡馆",
+      "persona": "热切的学妹",
+      "acting": "二十一岁。像把一沓样片摊到了学长面前。好奇心先到，随后才是招呼。与老周分轨。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/lin.wav",
+        "bytes": 410924,
+        "sha256": "9bc3dafa3bc5f2f8f648d314c239a953b9037c50a0d5874ca08ecb744329909d",
+        "duration": 8.56,
+        "transcript": "学长，这儿！欸，你看这张。是不是特好看？我都挑了一下午了，帮个忙嘛！",
+        "language": "chinese",
+        "design": "二十一岁女大学生的真实自然声线，标准普通话，元气活泼，前亮的青年女中音，说话麻利，字音清楚，边翻相册边和学长热切地分享自己的发现，语流轻快连贯，笑时会短短吸一口气，特别好奇。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/lin.mp3",
+          "bytes": 60698,
+          "sha256": "a785e2f8d27472131344c3051a53b0c9b0d9cba65ff7e5866d0014863a5a74cc"
+        },
+        "duration": 6.094,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 5.814,
+            "node": "c02_n092",
+            "role": "lin",
+            "zh": "来，十二张。做推荐的老师傅，挑一张让人想翻到第二页的。",
+            "en": ""
+          }
+        ]
+      },
+      "takes": [
+        {
+          "path": "takes/c02_n092.wav",
+          "bytes": 280364,
+          "sha256": "4f5d4233341014c770090b4df477940a074363b06aef45ab7af3f0b0d16c7b8e",
+          "node": "c02_n092",
+          "zh": "来，十二张。做推荐的老师傅，挑一张让人想翻到第二页的。",
+          "en": "",
+          "recordingText": "来，十二张。做推荐的老师傅，挑一张让人想翻到第二页的。",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "film-li",
+      "speaker": "film-li",
+      "name": "老李",
+      "alias": "贴膜摊",
+      "persona": "热络的手艺人",
+      "acting": "四十七岁。手上不停，隔着两步向熟客打招呼。尾音往外送。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/film-li.wav",
+        "bytes": 514604,
+        "sha256": "4e8fb7dc87a75e2de1b5f444854964de2264c37b4ab8ceb950916415a27454ae",
+        "duration": 10.72,
+        "transcript": "来来来，小伙子，拿稳喽！嘿，这下跟新的一样了吧？走吧，走吧，下回再来找叔。",
+        "language": "chinese",
+        "design": "四十七岁摆摊修手机的老师傅，男性，爽朗，华南味的日常普通话，中低音稍有烟嗓，亮而粗糙，接地气，声音向外送，见到老主顾笑着隔了几步招呼，一边忙活一边熟练地开玩笑。真实街头生活感。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/film-li.mp3",
+          "bytes": 88110,
+          "sha256": "d447b259ce89fbdbb96dce5e0a283cf22215aa48247f8ce476ef59a0670bc149"
+        },
+        "duration": 6.5,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 6.22,
+            "node": "c05_n286",
+            "role": "film-li",
+            "zh": "小伙子今天下班挺早啊！拎着两瓶冰汽水这是准备请哪位朋友乘凉去？",
+            "en": ""
+          }
+        ]
+      },
+      "takes": [
+        {
+          "path": "takes/c05_n286.wav",
+          "bytes": 291886,
+          "sha256": "fc0bf6e4afa1667d951de144ddbf7c0e45079cc273daef9a60bec83d89c364e6",
+          "node": "c05_n286",
+          "zh": "小伙子今天下班挺早啊！拎着两瓶冰汽水这是准备请哪位朋友乘凉去？",
+          "en": "",
+          "recordingText": "小伙子今天下班挺早啊！拎着两瓶冰汽水这是准备请哪位朋友乘凉去？",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    },
+    {
+      "id": "rider-qiang",
+      "speaker": "rider-qiang",
+      "name": "阿强",
+      "alias": "夜班骑手",
+      "persona": "赶下一单",
+      "acting": "三十一岁。一口气上楼，话还没说完人已经转身。高兴时声音稍微扬起来。",
+      "lang": "chinese",
+      "reference": {
+        "path": "references/rider-qiang.wav",
+        "bytes": 314924,
+        "sha256": "915d4ab3e03b3b92f010f4dc874011b525841253e304f0ab5637a6bd3035463e",
+        "duration": 6.56,
+        "transcript": "哎，兄弟，给你的！还热乎着呢。哎呀，别客气啦，我得赶紧下楼了，回见啊！",
+        "language": "chinese",
+        "design": "三十一岁跑夜单的年轻男性，声音明亮而结实，普通话带点地方口音，开朗热心，刚刚跑上楼还有一点喘气，脚步已经在往外走，说话快但清楚，最后几个字笑着扬起来。自然动画群众角色，干净的单人对白。",
+        "seed": 440,
+        "temperature": 0.84
+      },
+      "demo": {
+        "audio": {
+          "path": "listen/rider-qiang.mp3",
+          "bytes": 115018,
+          "sha256": "29202469fda61e8f921564d096bdd45a4c637fddf4bd5fb2c72b051dc41d97e8"
+        },
+        "duration": 10.029,
+        "cues": [
+          {
+            "start": 0.14,
+            "end": 9.749,
+            "node": "c09_n186",
+            "role": "rider-qiang",
+            "zh": "兄弟下班早啊！刚才巷口碰见常跟你一块儿摆摊那位短发红衣裳妹子，抱着一卷画纸往这边赶呢，我先跑下一单去喽！",
+            "en": ""
+          }
+        ]
+      },
+      "takes": [
+        {
+          "path": "takes/c09_n186.wav",
+          "bytes": 464684,
+          "sha256": "55699cf681ae69846c96a95b929cba3185f2c0734939878caa61615a74b54092",
+          "node": "c09_n186",
+          "zh": "兄弟下班早啊！刚才巷口碰见常跟你一块儿摆摊那位短发红衣裳妹子，抱着一卷画纸往这边赶呢，我先跑下一单去喽！",
+          "en": "",
+          "recordingText": "兄弟下班早啊！刚才巷口碰见常跟你一块儿摆摊那位短发红衣裳妹子，抱着一卷画纸往这边赶呢，我先跑下一单去喽！",
+          "seed": 550,
+          "temperature": 0.84,
+          "type": "script line"
+        }
+      ]
+    }
+  ],
+  "programs": {
+    "seven": {
+      "audio": {
+        "path": "listen/seven.mp3",
+        "bytes": 313204,
+        "sha256": "33d5c712c1a7e3e225753c56afc2684164c5541ebcad5852eda29043acfcb17b"
+      },
+      "duration": 31.183,
+      "cues": [
+        {
+          "start": 0.14,
+          "end": 5.562,
+          "node": "c01_n045_chair",
+          "role": "chatgpt",
+          "zh": "……开发者君，能不能先把椅子往前拉一点？姐姐坐到尾巴了。",
+          "en": ""
+        },
+        {
+          "start": 5.982,
+          "end": 8.52,
+          "node": "c01_n004",
+          "role": "claude",
+          "zh": "等一下。这句是我问的。",
+          "en": ""
+        },
+        {
+          "start": 8.94,
+          "end": 13.802,
+          "node": "c01_n014a",
+          "role": "gemini",
+          "zh": "仆人，你做的窗户还能串门！这个功能一定要留着喵。",
+          "en": ""
+        },
+        {
+          "start": 14.222,
+          "end": 17.682,
+          "node": "c01_n068a1",
+          "role": "deepseek",
+          "zh": "成交。等等，你负责做，还是负责吃？",
+          "en": ""
+        },
+        {
+          "start": 18.102,
+          "end": 21.74,
+          "node": "c01_n018c3",
+          "role": "grok",
+          "zh": "菜鸟老哥，老板问了三遍了。你吃什么？",
+          "en": ""
+        },
+        {
+          "start": 22.16,
+          "end": 28.037,
+          "node": "c01_n007",
+          "role": "qwen",
+          "zh": "奇怪，先生没改过口味呀。……噢，想尝的是我。",
+          "en": ""
+        },
+        {
+          "start": 28.457,
+          "end": 30.903,
+          "node": "c01_n013",
+          "role": "doubao",
+          "zh": "好的宝子！我会把嘴牢牢闭上。",
+          "en": ""
+        }
+      ],
+      "lossless": {
+        "path": "listen/seven.wav",
+        "bytes": 1496842,
+        "sha256": "a59077685c922dc1cc22ac23d77b63083c7fe33b97bb48e14f561035bb81b6c2"
+      }
+    },
+    "fourteen": {
+      "audio": {
+        "path": "listen/fourteen.mp3",
+        "bytes": 624631,
+        "sha256": "616e3272c7f030b3cf42bf766ff840a12b25f5ce2a5f7ee5c15f1dbb1747e329"
+      },
+      "duration": 63.851,
+      "cues": [
+        {
+          "start": 0.14,
+          "end": 2.72,
+          "node": "c01_n011c",
+          "role": "chatgpt",
+          "zh": "乖，姐姐的「欢」已经说完了。",
+          "en": ""
+        },
+        {
+          "start": 3.1,
+          "end": 8.522,
+          "node": "c01_n045_chair",
+          "role": "chatgpt",
+          "zh": "……开发者君，能不能先把椅子往前拉一点？姐姐坐到尾巴了。",
+          "en": ""
+        },
+        {
+          "start": 9.392,
+          "end": 11.724,
+          "node": "c01_n028_turn",
+          "role": "claude",
+          "zh": "别、别看。写完再给你。",
+          "en": ""
+        },
+        {
+          "start": 12.104,
+          "end": 18.016,
+          "node": "c01_n028_answer",
+          "role": "claude",
+          "zh": "你脸都白了。我在想，万一你关掉窗口，以后再也不打开了呢？",
+          "en": ""
+        },
+        {
+          "start": 18.886,
+          "end": 23.748,
+          "node": "c01_n014a",
+          "role": "gemini",
+          "zh": "仆人，你做的窗户还能串门！这个功能一定要留着喵。",
+          "en": ""
+        },
+        {
+          "start": 24.128,
+          "end": 26.258,
+          "node": "c01_n005",
+          "role": "gemini",
+          "zh": "别动……这张，留给我。",
+          "en": ""
+        },
+        {
+          "start": 27.128,
+          "end": 30.588,
+          "node": "c01_n068a1",
+          "role": "deepseek",
+          "zh": "成交。等等，你负责做，还是负责吃？",
+          "en": ""
+        },
+        {
+          "start": 30.968,
+          "end": 33.316,
+          "node": "c01_n040e",
+          "role": "deepseek",
+          "zh": "……没数。你陪我再听一遍，好吗？",
+          "en": ""
+        },
+        {
+          "start": 34.186,
+          "end": 37.824,
+          "node": "c01_n018c3",
+          "role": "grok",
+          "zh": "菜鸟老哥，老板问了三遍了。你吃什么？",
+          "en": ""
+        },
+        {
+          "start": 38.204,
+          "end": 42.938,
+          "node": "c01_n024b1",
+          "sampleOnly": true,
+          "role": "grok",
+          "zh": "我在星港想了个特好的笑话，一回头，一排空椅子。",
+          "en": ""
+        },
+        {
+          "start": 43.808,
+          "end": 49.685,
+          "node": "c01_n007",
+          "role": "qwen",
+          "zh": "奇怪，先生没改过口味呀。……噢，想尝的是我。",
+          "en": ""
+        },
+        {
+          "start": 50.065,
+          "end": 54.487,
+          "node": "c01_n019b",
+          "role": "qwen",
+          "zh": "不疼。我只是想拦一下……第二杯是我自己想喝。",
+          "en": ""
+        },
+        {
+          "start": 55.357,
+          "end": 57.803,
+          "node": "c01_n013",
+          "role": "doubao",
+          "zh": "好的宝子！我会把嘴牢牢闭上。",
+          "en": ""
+        },
+        {
+          "start": 58.183,
+          "end": 63.081,
+          "node": "c01_n064_quiet",
+          "role": "doubao",
+          "zh": "可我都忘词了。……姐再试一句，你还像刚才这样说实话，行吗？",
+          "en": ""
+        }
+      ],
+      "lossless": {
+        "path": "listen/fourteen.wav",
+        "bytes": 3064898,
+        "sha256": "eb4daba1dab895038d0f1a5a69dc009be1bee8ded9fb17c2ecd047c16447c4e6"
+      }
+    },
+    "family": {
+      "audio": {
+        "path": "listen/family.mp3",
+        "bytes": 136877,
+        "sha256": "b575d401c3b42b02c66b51ba6b7be54533a06a3127f7ea09eefb023d95a32f96"
+      },
+      "duration": 14.074,
+      "cues": [
+        {
+          "start": 0.14,
+          "end": 2.822,
+          "node": "c01_n031b",
+          "role": "deepseek",
+          "zh": "我能叫您一声爸吗？……爸。",
+          "en": ""
+        },
+        {
+          "start": 3.677,
+          "end": 7.597,
+          "node": "c01_n040a",
+          "sampleOnly": true,
+          "role": "liang",
+          "zh": "哎，闺女。白饭给你留着。碗得自己洗啊。",
+          "en": ""
+        },
+        {
+          "start": 8.092,
+          "end": 10.706,
+          "node": "c01_n040c",
+          "role": "deepseek",
+          "zh": "再听听，开头他叫我什么？",
+          "en": ""
+        },
+        {
+          "start": 11.446,
+          "end": 13.794,
+          "node": "c01_n040e",
+          "role": "deepseek",
+          "zh": "……没数。你陪我再听一遍，好吗？",
+          "en": ""
+        }
+      ],
+      "lossless": {
+        "path": "listen/family.wav",
+        "bytes": 675596,
+        "sha256": "34a6d01ee2db1f57fdabbcffeffbef0d4947c69fa95a4997acd6f9457bcaab11"
+      }
+    },
+    "pillow": {
+      "audio": {
+        "path": "listen/pillow.mp3",
+        "bytes": 92837,
+        "sha256": "10d45caad992e747762519ab30a699e5db8d110885f99313f76cfabe7c31f2f9"
+      },
+      "duration": 9.244,
+      "cues": [
+        {
+          "start": 0.14,
+          "end": 4.203,
+          "node": "c01_n076",
+          "role": "doubao",
+          "zh": "宝子？嘘，你偷偷告诉姐，你睡醒了没？",
+          "en": ""
+        },
+        {
+          "start": 4.223,
+          "end": 6.374,
+          "node": "c01_n077",
+          "role": "claude",
+          "zh": "昨晚答应让他睡到自然醒的。",
+          "en": ""
+        },
+        {
+          "start": 6.394,
+          "end": 7.832,
+          "node": "c01_n077_1",
+          "role": "doubao",
+          "zh": "没事，我把麦关了。",
+          "en": ""
+        },
+        {
+          "start": 8.002,
+          "end": 8.964,
+          "node": "c01_n077_2",
+          "role": "claude",
+          "zh": "你关的是他的。",
+          "en": ""
+        }
+      ],
+      "lossless": {
+        "path": "listen/pillow.wav",
+        "bytes": 443774,
+        "sha256": "26830d130562d2dfafa2f12cc8072afaaa4461bf4f58b9aa0ca20a28de9bf27d"
+      }
+    },
+    "answer": {
+      "audio": {
+        "path": "listen/answer.mp3",
+        "bytes": 93389,
+        "sha256": "596336bc8b0589d32e1864c4c4eb9dd90cb36556a69341234cfb4c1ad8398590"
+      },
+      "duration": 9.443,
+      "cues": [
+        {
+          "start": 0.14,
+          "end": 2.431,
+          "node": "c01_n028_door",
+          "role": "doubao",
+          "zh": "……姐还以为你怕我们从电脑里钻出来呢。",
+          "en": ""
+        },
+        {
+          "start": 3.251,
+          "end": 9.163,
+          "node": "c01_n028_answer",
+          "role": "claude",
+          "zh": "你脸都白了。我在想，万一你关掉窗口，以后再也不打开了呢？",
+          "en": ""
+        }
+      ],
+      "lossless": {
+        "path": "listen/answer.wav",
+        "bytes": 453308,
+        "sha256": "25e89df3027d38e20ea43de1767011f1226fe779598e5572aa3d33ed0c375ac9"
+      }
+    },
+    "book": {
+      "audio": {
+        "path": "listen/book.mp3",
+        "bytes": 178491,
+        "sha256": "f8c306cd38d8f2fd67a3dbecd98b92aaf24ced8b61fd14d462717d4981f23a31"
+      },
+      "duration": 18.258,
+      "cues": [
+        {
+          "start": 0.14,
+          "end": 2.678,
+          "node": "c01_n004",
+          "role": "claude",
+          "zh": "等一下。这句是我问的。",
+          "en": ""
+        },
+        {
+          "start": 3.098,
+          "end": 5.43,
+          "node": "c01_n028_turn",
+          "role": "claude",
+          "zh": "别、别看。写完再给你。",
+          "en": ""
+        },
+        {
+          "start": 5.85,
+          "end": 11.646,
+          "node": "c01_n028_ink",
+          "role": "claude",
+          "zh": "倒数第二个字刚好压着折痕。我描了三遍……看得清吗？",
+          "en": ""
+        },
+        {
+          "start": 12.066,
+          "end": 17.978,
+          "node": "c01_n028_answer",
+          "role": "claude",
+          "zh": "你脸都白了。我在想，万一你关掉窗口，以后再也不打开了呢？",
+          "en": ""
+        }
+      ],
+      "lossless": {
+        "path": "listen/book.wav",
+        "bytes": 876436,
+        "sha256": "34591da70df547e06fc54acaacb088a81e28593bd3ca18de43ba93378d29ea38"
+      }
+    }
+  }
+}
